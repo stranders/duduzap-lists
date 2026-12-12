@@ -18,6 +18,18 @@ Lines that begin with `#` say nothing. The last line is `# end`: a file without 
 
 Every entry was judged one by one. Only what is surely no live TV is listed; anything doubtful is left out.
 
+## v1/known_logos-k<N>.txt
+
+Channels' own logos, made once a week from [iptv-org's public channel database](https://github.com/iptv-org/database).
+
+Each line is `key TAB logo TAB id`:
+
+- the key is the channel's place, a bar and its name written small without spaces or signs (`GB|dave`);
+- the logo is its address, written short for the two hosts most logos are on (`i:` and `u:`, `t:`), whole otherwise;
+- the id is the channel's id in that database.
+
+`<N>` is the number of the rules the keys are made by: a copy of the app reads only the list made by its own rules.
+
 ## Publishing
 
 Every change is checked by `check.py` before it goes to the public page. A list that fails the check is not

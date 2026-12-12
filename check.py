@@ -1,33 +1,47 @@
 #!/usr/bin/env python3
 """Checks every list in v1/ before it is published. A list that fails is not published; the one online stays.
 
-A list is whole when its last line is "# end"; it is 4 MB at most; it holds no address; every entry is
-"key TAB letter" with a key of the form PLACE|name and a letter L, E or R; no key twice; and it has not
-lost more than half of the entries of the list published before (a cut-off file with an end line).
+Every list is whole when its last line is "# end", is 4 MB at most, has no key twice and every key of the form
+PLACE|name.
+
+- not_channels.txt: every entry is "key TAB letter", the letter L, E or R; no address stands in it; it has not
+  lost more than half of the entries of the list published before (a cut-off file with an end line).
+- known_logos-k<N>.txt: every entry is "key TAB logo TAB id"; the logo is an address written short (i:, u:, t:)
+  or a whole https address; the list holds 10,000 entries at least; against the list published before it has
+  lost no more than a tenth of its entries and changed the logo of no more than a fifth (a database that went
+  wrong for a week is not passed on).
 """
 import os
+import re
 import subprocess
 import sys
 
 MAX_BYTES = 4 * 1024 * 1024
 END = "# end"
 LETTERS = {"L", "E", "R"}
+LOGOS = re.compile(r"known_logos-k\d+\.txt$")
+FEWEST_LOGOS = 10_000
 
 
-def entries(text):
+def entries(text, logos):
     out = {}
     faults = []
     for n, line in enumerate(text.split("\n"), 1):
         if not line.strip() or line.startswith("#"):
             continue
         parts = line.split("\t")
-        if len(parts) != 2 or parts[1] not in LETTERS:
-            faults.append(f"line {n}: not 'key TAB letter'")
-            continue
         key = parts[0]
         bar = key.find("|")
         if bar <= 0 or key.endswith("|") or key != key.strip():
             faults.append(f"line {n}: the key is not PLACE|name")
+            continue
+        if logos:
+            ok = len(parts) == 3 and parts[2] and (parts[1].startswith(("i:", "u:", "t:", "https://"))) and " " not in parts[1]
+            if not ok:
+                faults.append(f"line {n}: not 'key TAB logo TAB id'")
+                continue
+        elif len(parts) != 2 or parts[1] not in LETTERS:
+            faults.append(f"line {n}: not 'key TAB letter'")
             continue
         if key in out:
             faults.append(f"line {n}: the key stands twice")
@@ -36,14 +50,14 @@ def entries(text):
     return out, faults
 
 
-def before(path):
+def before(path, logos):
     try:
-        old = subprocess.run(["git", "show", f"HEAD~1:{path}"], capture_output=True, timeout=30)
+        old = subprocess.run(["git", "show", f"HEAD~1:{path}"], capture_output=True, timeout=60)
     except Exception:
         return None
     if old.returncode != 0:
         return None
-    return entries(old.stdout.decode("utf-8", "replace"))[0]
+    return entries(old.stdout.decode("utf-8", "replace"), logos)[0]
 
 
 def main():
@@ -54,6 +68,11 @@ def main():
         return 1
     for name in names:
         path = f"v1/{name}"
+        logos = bool(LOGOS.match(name))
+        if not logos and name != "not_channels.txt":
+            print(f"{path}: a list this check does not know")
+            bad = True
+            continue
         raw = open(path, "rb").read()
         faults = []
         if len(raw) > MAX_BYTES:
@@ -68,15 +87,25 @@ def main():
             faults.append("carriage returns")
         if not text.rstrip().endswith("\n" + END):
             faults.append(f"the last line is not '{END}'")
-        if "://" in text:
+        if not logos and "://" in text:
             faults.append("an address stands in it")
-        now, more = entries(text)
+        now, more = entries(text, logos)
         faults += more[:20]
         if not now:
             faults.append("no entry")
-        old = before(path)
-        if old and len(now) * 2 < len(old):
-            faults.append(f"{len(now)} entries where {len(old)} were published before")
+        if logos and len(now) < FEWEST_LOGOS:
+            faults.append(f"{len(now)} entries where {FEWEST_LOGOS} are the least")
+        old = before(path, logos)
+        if old:
+            lost = sum(1 for k in old if k not in now)
+            other = sum(1 for k in old if k in now and now[k] != old[k])
+            if logos:
+                if lost * 10 > len(old):
+                    faults.append(f"{lost} of the {len(old)} entries published before are gone")
+                if other * 5 > len(old):
+                    faults.append(f"{other} of the {len(old)} entries published before have another logo")
+            elif len(now) * 2 < len(old):
+                faults.append(f"{len(now)} entries where {len(old)} were published before")
         if faults:
             bad = True
             for f in faults:
