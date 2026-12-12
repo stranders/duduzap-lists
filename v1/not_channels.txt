@@ -563,6 +563,13 @@ ES|directofoq	L
 ES|ib3radio	R
 ES|karaoke1	L
 ES|lqsa	L
+ES|mligacampeonest2	E
+ES|mligacampeonest3	E
+ES|mligacampeonest4	E
+ES|mligacampeonest5	E
+ES|mligacampeonest6	E
+ES|mligacampeonest7	E
+ES|mligacampeonest8	E
 ES|pocoyo	L
 ES|radio90	R
 ES|radioarenysdemar	R

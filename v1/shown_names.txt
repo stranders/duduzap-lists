@@ -1,6 +1,7 @@
 # DuduZap: channels' names known one by one. "key TAB name": the name to show for the channel of that key,
 # where a playlist misspells it or no rule can know it. An entry touches the channels of exactly that key.
 # Lines that begin with # say nothing.
+AF|shamshad	Shamshad TV
 AF|shamshed	Shamshad TV
 AT|hitradiooe3	Hitradio Ö3
 AT|rtlzwei	RTL Zwei
@@ -18,13 +19,33 @@ DE|n24dokcu	N24 Doku
 ES|atresseries	Atreseries
 ES|elconfedencial	El Confidencial TV
 ES|factoradeficcin	Factoría de Ficción
-ES|mligacampeonest8	M+ Liga de Campeones 8
 ES|paramountn	Paramount Network
 ES|syfyvos	Syfy VOS
 ES|vivirconperros	Vivir con perros
 FI|viasatexplorer	Viasat Explore
-FR|cineplusfamilly	Ciné+ Family
+FR|cineplusfamilly	Cine+ Family
+FR|f3alpes	France 3 Alpes
+FR|f3alsace	France 3 Alsace
+FR|f3aquitaine	France 3 Aquitaine
+FR|f3auvergne	France 3 Auvergne
+FR|f3bnormandie	France 3 Basse-Normandie
+FR|f3bourgogne	France 3 Bourgogne
+FR|f3bretagne	France 3 Bretagne
+FR|f3champardenne	France 3 Champagne-Ardenne
+FR|f3corseviastella	France 3 Corse ViaStella
+FR|f3cotedazur	France 3 Côte d'Azur
+FR|f3franchecomte	France 3 Franche-Comté
+FR|f3hnormandie	France 3 Haute-Normandie
 FR|f3languedocrou	France 3 Languedoc-Roussillon
+FR|f3limousin	France 3 Limousin
+FR|f3lorraine	France 3 Lorraine
+FR|f3midipyrenees	France 3 Midi-Pyrénées
+FR|f3nordpdc	France 3 Nord-Pas-de-Calais
+FR|f3parisidf	France 3 Paris Île-de-France
+FR|f3paysdelaloire	France 3 Pays de la Loire
+FR|f3picardie	France 3 Picardie
+FR|f3poitouchar	France 3 Poitou-Charentes
+FR|f3provalpes	France 3 Provence-Alpes
 FR|rmcalertesecurs	RMC Alerte Secours
 FR|techeco	Tech & Co
 GH|adome	Adom TV
