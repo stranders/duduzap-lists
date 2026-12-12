@@ -841,7 +841,6 @@ ARAB|iendoros10	i:boqakNi.png	iendoros10.sa
 ARAB|ifm	i:9oEaZ9Y.png	ifmtv.tn
 ARAB|imamali	i:3ljuok7.png	imamalitv.iq
 ARAB|imamasr	i:SLoSBTh.png	imamasrtv.iq
-ARAB|imamhussein1	i:pDdUvz7.png	imamhusseintv1.iq
 ARAB|imamhussein2	i:IXVSPdJ.png	imamhusseintv2.iq
 ARAB|imamhussein3	i:emQRHQZ.png	imamhusseintv3.iq
 ARAB|imamhussein4	i:0UYcylY.png	imamhusseintv4.iq
@@ -1928,6 +1927,7 @@ AR|canalxfn	i:Hw37hNs.png	canalxfn.ar
 AR|caras	i:7dl4yQY.jpeg	carastv.ar
 AR|catamarca	i:CEuPoqG.png	catamarcatv.ar
 AR|celta	i:rwoIF4w.png	celtatv.ar
+AR|centraldenoticiasmadariaga	https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png	cnmnoticias.ar
 AR|chacra	i:gy7AEfO.png	chacratv.ar
 AR|chamame	i:JigzJck.png	chamametv.ar
 AR|chilecito	i:zGubmgZ.png	chilecitotv.ar
@@ -1941,6 +1941,8 @@ AR|cl3cablevision	i:qQpXuh6.png	cl3cablevision.ar
 AR|cmelcanaldelamusica	i:gwpETyS.png	cmelcanaldelamusica.ar
 AR|cnardeportes	i:07ki2df.png	cnardeportes.ar
 AR|cnarnoticias	i:yOk4bHZ.png	cnarnoticias.ar
+AR|cnm93 3	https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png	cnmnoticias.ar
+AR|cnmnoticias	https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png	cnmnoticias.ar
 AR|comarca	https://yt3.ggpht.com/ytc/AKedOLQ4omXGgPfRXZn1xvIZI9536HN2JR_VoDmZ-K1_yw=s500-c-k-c0x00ffffff-no-rj	comarcatv.ar
 AR|complejodance	i:i3XohGC.png	complejodance.ar
 AR|conexioneducativa	i:oFSSgiF.png	conexioneducativa.ar
@@ -2772,6 +2774,7 @@ BD|atnbangla	i:K1HmMRz.png	atnbangla.bd
 BD|atnislamic	https://www.jagobd.com/wp-content/uploads/2016/02/atnislamictv.jpg?x50681	atnislamictv.bd
 BD|atnmusic	https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic.jpg?x50681	atnmusic.bd
 BD|atnnews	i:4qZQKjo.png	atnnews.bd
+BD|ayna	https://aynatv.bd/images/1000109104.png	aynatv.bd
 BD|b24c	https://www.jagobd.com/wp-content/uploads/2023/01/b24c-1.jpeg	b24c.bd
 BD|bangla21	https://www.jagobd.com/wp-content/uploads/2016/02/bangla21tv.jpg?x50681	bangla21tv.bd
 BD|banglaeurope	i:DLGjTfI.png	banglatveurope.bd
@@ -3110,6 +3113,7 @@ BG|city	i:mFL452f.png	citytv.bg
 BG|codefashion	i:mVc2g64.png	codefashiontv.bg
 BG|codehealth	i:NXBMzGV.png	codehealthtv.bg
 BG|dianakabel	https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeVdycjMz51Qpk2thyvVi7iz1aV3QC1db99kZx64NUHeIPtWGRqYePnq55fMztX329rR0&usqp=CAU	dianakabeltv.bg
+BG|diema	https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656	diema.bg
 BG|diemafamily	i:SgNVY4d.png	diemafamily.bg
 BG|diemasport	i:NFsWTVp.png	diemasport.bg
 BG|discovery	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannel.bg
@@ -3206,6 +3210,7 @@ BG|българскахристиянскателевизия	i:a96iXGL.png	bhtv
 BG|военентелевизионенканал	u:commons/c/c0/Vtktv1.png	vtk.bg
 BG|втк	u:commons/c/c0/Vtktv1.png	vtk.bg
 BG|дианакабелтв	https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeVdycjMz51Qpk2thyvVi7iz1aV3QC1db99kZx64NUHeIPtWGRqYePnq55fMztX329rR0&usqp=CAU	dianakabeltv.bg
+BG|диема	https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656	diema.bg
 BG|добруджатв	i:dwLKQNK.png	tvdobrudzha.bg
 BG|епархийскиглас	i:VEh0Vi2.png	eparhiyskiglastv.bg
 BG|етв	i:qTO3g37.png	etv.bg
@@ -4072,6 +4077,8 @@ BR|tntsport4brasil	i:Am70nWY.png	tntsports4.br
 BR|tntsport5	i:XA3zxEE.png	tntsports5.br
 BR|tntsport5brasil	i:XA3zxEE.png	tntsports5.br
 BR|tntsportbrasil	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.br
+BR|tooncastbrasil	https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058	tooncastbrasil.br
+BR|tooncastwebtv	https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058	tooncastbrasil.br
 BR|travelboxbrazil	i:3tBJERH.png	travelboxbrazil.br
 BR|tripbrasil	i:Aa7IbjR.png	tripbrasilchannel.br
 BR|tv3curitiba	https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776133208960-o2l2f7f02f.png	tv3curitiba.br
@@ -4558,6 +4565,7 @@ BZ|wave	i:V8Hfgis.jpg	wavetv.bz
 BZ|xtv	i:zDDM5hP.png	xtv.bz
 CA|3abncanada	i:U99CsEc.png	3abncanada.ca
 CA|5aab	i:jrGrfof.png	5aabtv.ca
+CA|addik	t:commons/7/76/Addik_TV.svg/960|p	addiktv.ca
 CA|addiktv	t:commons/7/76/Addik_TV.svg/960|p	addiktv.ca
 CA|adultswim	t:commons/e/e4/Adult_Swim_2003_logo.svg/960|p	adultswim.ca
 CA|afghannobel	https://i.ibb.co/0Mb1ZQC/IMG-20230628-133738.jpg	afghannobeltv.ca
@@ -4569,6 +4577,7 @@ CA|ami	i:nq9xa4N.png	amitv.ca
 CA|apnapunjab	i:IM4D8Wz.png	apnapunjabtv.ca
 CA|aptn	t:commons/b/be/APTN_Colour-300x300.svg/500|p	aptn.ca
 CA|aptnlanguages	https://www.aptntv.ca/wp-content/themes/aptntv-main/images/APTN%20Languages%20logo-VERT%20WHT.png	aptnlanguages.ca
+CA|assembleenationale	i:KFhhkEB.png	assembleenationaleduquebec.ca
 CA|assembleenationaleduquebec	i:KFhhkEB.png	assembleenationaleduquebec.ca
 CA|atnaapkacolors	i:RlTJx1f.png	atnaapkacolors.ca
 CA|atnaastha	i:rQ7930C.png	atnaasthatv.ca
@@ -4584,6 +4593,7 @@ CA|atnbritasia	i:qyWgPW4.png	atnbritasiatv.ca
 CA|atncolorsbangla	i:vNOe5sq.png	atncolorsbangla.ca
 CA|atncolorsmarathi	i:Sfh3E9t.png	atncolorsmarathi.ca
 CA|atncolorsrishtey	i:rQweU9H.png	atncolorsrishtey.ca
+CA|atncricketplus	i:C4WBetH.png	atncricketplus.ca
 CA|atnddbharati	i:bTdUdCx.png	atnddbharati.ca
 CA|atnddindia	i:wCgcsn8.png	atnddindia.ca
 CA|atnddnews	i:2jk0XxA.png	atnddnews.ca
@@ -4622,10 +4632,14 @@ CA|bbctorontogaundapunjab	https://bbctoronto.com/assets/images/logo.png	bbctoron
 CA|beacon	i:RjPvzQt.png	beacontv.ca
 CA|belmedia	i:xEbQsdj.png	belmediatv.ca
 CA|bet	https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/BET-2021Logo.svg/960px-BET-2021Logo.svg.png	bet.ca
+CA|bnn	t:commons/4/45/BNN_Bloomberg.svg/960|p	bnnbloomberg.ca
 CA|bnnbloomberg	t:commons/4/45/BNN_Bloomberg.svg/960|p	bnnbloomberg.ca
 CA|boomerang	t:commons/3/35/Boomerang_2014_logo.svg/960|p	boomerang.ca
 CA|bravo	https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png	bravo.ca
+CA|businessnews	t:commons/4/45/BNN_Bloomberg.svg/960|p	bnnbloomberg.ca
 CA|cable14hamilton	i:bJ7ygTq.png	cable14hamilton.ca
+CA|cablepublicaffairs	t:commons/2/2d/2016_CPAC_logo.svg/960|p	cpacenglish.ca
+CA|cablepublicaffairs fr	t:commons/2/2d/2016_CPAC_logo.svg/960|p	cpacfrench.ca
 CA|camoes	i:XMdQhgz.jpg	camoestv.ca
 CA|canadastar	i:57iXCDh.png	canadastartv.ca
 CA|canadianarab	i:rAZBgir.png	canadianarabtv.ca
@@ -4653,6 +4667,7 @@ CA|cfmz	https://proxy.zeno.fm/content/stations/f568c6c5-0b55-447d-a878-1b4fcf7af
 CA|cftvdt	t:commons/7/73/CFTV-DT_logo_2021.webp/960|p	cftvdt.ca
 CA|channely	i:OqSl2Qf.png	channely.ca
 CA|chat	i:uu1Ryg9.png	chattv.ca
+CA|chch	t:commons/6/61/CHCH2010.svg/960|p	chchdt.ca
 CA|chchdt	t:commons/6/61/CHCH2010.svg/960|p	chchdt.ca
 CA|chco	i:EpMawIy.png	chcotv.ca
 CA|chek	i:6cfrEAX.png	chek.ca
@@ -4675,6 +4690,7 @@ CA|cmusic	i:3UppN5P.png	stingraycmusic.ca
 CA|cottagelife	t:commons/c/c0/Cottage_Life_Logo.svg/960|p	cottagelife.ca
 CA|cowboycanada	i:xwntWOP.png	thecowboychannelcanada.ca
 CA|cp24	i:YzjZUEl.png	cp24.ca
+CA|cpac	t:commons/2/2d/2016_CPAC_logo.svg/960|p	cpacenglish.ca
 CA|cpac en	t:commons/2/2d/2016_CPAC_logo.svg/960|p	cpacenglish.ca
 CA|cpac fr	t:commons/2/2d/2016_CPAC_logo.svg/960|p	cpacfrench.ca
 CA|crave1	i:ZkRQ0r1.png	crave1.ca
@@ -4695,13 +4711,16 @@ CA|ctvscifi	t:commons/7/78/CTV_Sci-Fi_Channel_2019.svg/960|p	ctvscifichannel.ca
 CA|ctvspeed	u:commons/9/94/Updated_CTV_Speed_Channel_Logo.png	ctvspeedchannel.ca
 CA|ctvtravel	u:en/4/4e/T%2BE_Television.png	tpluse.ca
 CA|ctvwild	u:commons/6/68/CTV_Wild_Channel_Logo.png	ctvwildchannel.ca
+CA|daystar	i:oyQ6AaJ.png	daystartvcanada.ca
 CA|daystarcanada	i:oyQ6AaJ.png	daystartvcanada.ca
 CA|declassified	https://images.pluto.tv/channels/62bdaf9cf1bdc500073a8bcb/colorLogoPNG.png	declassified.ca
 CA|dejaview	i:LV4XcJf.png	dejaview.ca
 CA|deshebideshe	i:Ek1Ohj6.png	deshebideshetv.ca
 CA|deshi	i:PzqzgMm.png	deshitv.ca
 CA|discovery	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannel.ca
-CA|disneyxdcanada	i:hnMv1bZ.png	wildbraintv.ca
+CA|discoverycanada	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannel.ca
+CA|diy	t:commons/4/40/Magnolia_Network.svg/960|p	magnolianetwork.ca
+CA|diycanada	t:commons/4/40/Magnolia_Network.svg/960|p	magnolianetwork.ca
 CA|documentary	i:4YyMaxh.png	documentarychannel.ca
 CA|doyel	i:8pR8Q4J.png	doyeltv.ca
 CA|dtour	t:commons/e/e4/Dtour_Logo.svg/960|p	dtour.ca
@@ -4718,9 +4737,7 @@ CA|ertworld	t:commons/b/bc/ChannelLogo-ERTWORLD1.png/960	ertworld.ca
 CA|evasion	i:zC4JKJc.png	evasion.ca
 CA|fairchild1	i:oKP1he0.png	fairchildtv1.ca
 CA|fairchild2	i:eWfNXvf.png	fairchildtv2.ca
-CA|family	i:zG18942.png	familychannel.ca
-CA|familychrgd	i:hnMv1bZ.png	wildbraintv.ca
-CA|familyjunior	i:6xbK9lv.png	familyjr.ca
+CA|fantasysport	i:Lj69WbR.png	gameplus.ca
 CA|feva	i:QSi0YTS.png	fevatv.ca
 CA|fight	i:vlKPZHR.png	fightnetwork.ca
 CA|filipino	i:iFouUv0.png	filipinotv.ca
@@ -4732,13 +4749,13 @@ CA|fxx	t:commons/3/3e/FXX_Logo.svg/960|p	fxx.ca
 CA|game	i:9ddVzCC.png	gametv.ca
 CA|gameplus	i:Lj69WbR.png	gameplus.ca
 CA|gaundapunjab	i:ArRZRM3.png	gaundapunjabtv.ca
-CA|ginxesportscanada	i:6rlGu3V.png	ginxesportstvcanada.ca
 CA|global	t:commons/9/9c/Global_Television_Network_Logo.svg/960|p	globaltelevisionnetwork.ca
 CA|globalnews	i:xk1QOhW.png	globalnews.ca
 CA|globalnewsbc1	t:commons/c/ca/Global_News_BC_1.svg/960|p	globalnewsbc1.ca
 CA|gtncanada	i:7bQPJOd.png	gtncanada.ca
 CA|gursikhsabha	i:2EKCtQm.png	gursikhsabhatv.ca
 CA|gusto	i:swUX3hQ.png	gustotv.ca
+CA|h2canada	t:commons/c/c9/History2_logo_%282022%29.svg/500|p	history2.ca
 CA|hallabolkids	i:lPAy58q.png	hallabolkidstv.ca
 CA|hamdard	https://i.ibb.co/JcD2xck/logo-hamda.png	hamdardtv.ca
 CA|hardknocks	i:nt9B6jx.png	hardknocks.ca
@@ -4756,11 +4773,12 @@ CA|historia	i:TMXYZ3r.png	historia.ca
 CA|history	t:commons/0/01/History_%282021%29.svg/500|p	history.ca
 CA|history2	t:commons/c/c9/History2_logo_%282022%29.svg/500|p	history2.ca
 CA|hollywoodsuite0smovie	i:htw3D9U.png	hollywoodsuite00smovies.ca
+CA|hollywoodsuite2000s	i:htw3D9U.png	hollywoodsuite00smovies.ca
 CA|hollywoodsuite70smovie	i:Kfgv2vA.png	hollywoodsuite70smovies.ca
-CA|hollywoodsuite80smovie	i:eGmPbLS.png	hollywoodsuite80smovies.ca
-CA|hollywoodsuite90smovie	i:KDUOn6K.png	hollywoodsuite90smovies.ca
+CA|hollywoodsuite70splus	i:Kfgv2vA.png	hollywoodsuite70smovies.ca
 CA|home	t:commons/3/3a/Home_Network_logo.svg/1920|p	homenetwork.ca
 CA|homeful	https://www.homefultv.com/wp-content/uploads/2023/03/Homeful_Logo_MintWhite.png	homeful.ca
+CA|homegarden	https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/HGTV_Canada_Logo.png/960px-HGTV_Canada_Logo.png	hgtv.ca
 CA|hopecanada	i:AIDFtGr.png	hopechannelcanada.ca
 CA|houseassemblyofnewfoundlandlabrador	https://www.gov.nl.ca/exec/brand/files/NL-Brand-Logo-CMYK.jpg	houseassemblyofnewfoundlandandlabrador.ca
 CA|hpitv	i:6lhdgA1.png	hpitv.ca
@@ -4773,6 +4791,7 @@ CA|iciartv	u:commons/c/c3/ICI_ARTV.png	iciartv.ca
 CA|iciexplora	t:commons/6/6d/ICI_Explora_logo.svg/960|p	iciexplora.ca
 CA|iciradiocanadatele	t:commons/9/92/SRC-TV.svg/960|p	iciradiocanadatele.ca
 CA|icirdi	t:commons/0/0a/ICI_RDI_logo.svg/960|p	icirdi.ca
+CA|icitele	t:commons/9/92/SRC-TV.svg/960|p	iciradiocanadatele.ca
 CA|icnet1	i:aeS4Sjv.png	icnet1.ca
 CA|icnet2	i:Ke5xn4E.png	icnet2.ca
 CA|iipc	i:mIih39Y.png	iipctv.ca
@@ -4788,18 +4807,22 @@ CA|itvurbanmusic	https://i.ibb.co/pvLQmQK7/itv.png	itvurbanmusic.ca
 CA|jess	i:eJjV7Bu.png	jesstv.ca
 CA|jhanjarmusic	i:gBFvPZj.png	jhanjarmusic.ca
 CA|jhankar	https://www.jagobd.com/wp-content/uploads/2019/05/Jhankartv.jpg	jhankartv.ca
+CA|joy	t:commons/b/b7/Joytvlogo.svg/960|p	joytv.ca
 CA|justforlaughsstandup	i:JBP0Pv5.png	justforlaughsstandup.ca
 CA|kidoodle	i:MaFtbM5.png	kidoodletv.ca
 CA|knowledge	i:VfofmZZ.png	knowledgenetwork.ca
 CA|kotv	i:N3n85mh.png	kotv.ca
 CA|lcn	i:iKDLgOG.png	lcn.ca
 CA|leafsnation	u:en/a/ad/Leafs_Nation_Network.png	leafsnationnetwork.ca
+CA|lecanaldelassemblee	i:KFhhkEB.png	assembleenationaleduquebec.ca
 CA|lecanalnouvelles	i:iKDLgOG.png	lcn.ca
 CA|legislativeassemblynunavut	i:wY9WhYS.png	legislativeassemblytvnunavut.ca
 CA|legislativeassemblyofbritishcolumbia	i:5QGxHhh.png	legislativeassemblyofbritishcolumbia.ca
 CA|legislativeassemblyofontario	i:n24MrsX.png	legislativeassemblyofontario.ca
 CA|legislativeassemblyofthenorthwestterritories	i:NIJdKmR.png	legislativeassemblyofthenorthwestterritories.ca
 CA|lifetime	t:commons/9/9c/Logo_Lifetime_2020.svg/960|p	lifetime.ca
+CA|liguenationaledehockey1	i:C8p5ABH.png	liguenationaledehockey1.ca
+CA|liguenationaledehockey2	i:Uz7dzjL.png	liguenationaledehockey2.ca
 CA|linustechtips	https://i.ibb.co/jZMGDM3N/channels4-profile.jpg	ltttv.ca
 CA|lovenature	https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png	lovenature.ca
 CA|lovepets	https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png	lovepets.ca
@@ -4814,15 +4837,21 @@ CA|meteomedia	t:commons/e/ef/MeteoMedia_2011.svg/960|p	meteomedia.ca
 CA|mhz	i:a5fw83n.jpg	mhz.ca
 CA|miracle	u:en/8/8b/Miracle_Channel_logo.jpg	miraclechannel.ca
 CA|montrealgreek	i:Y5YnUit.png	montrealgreektv.ca
+CA|movie1	i:ZkRQ0r1.png	crave1.ca
+CA|movie2	i:e1qJ5Bp.png	crave2.ca
+CA|movie3	i:kOi0Adn.png	crave3.ca
+CA|movie4	i:MyH3Q2p.png	crave4.ca
 CA|moviemusicbystingray	https://provider-static.plex.tv/epg/cms/production/a28301e1-00c2-4783-9a44-1e822be96cb9/11810_MMS_Plex-TV_Channel-Logo_1500x1000_V01-Color-Rev.png	moviemusicbystingray.ca
 CA|movietime	t:en/1/1b/Movietime.svg/960|p	movietime.ca
 CA|much	i:JjYki5V.png	much.ca
+CA|muchmusic	i:JjYki5V.png	much.ca
 CA|nac	i:m69BINt.png	neepawaaccesstv.ca
 CA|nactv	i:FzM95rH.png	nactv.ca
 CA|nandan	i:rg7c5L2.jpg	nandantv.ca
 CA|nationalgeographic	t:commons/f/fc/Natgeologo.svg/960|p	nationalgeographic.ca
 CA|nationalgeographicwild	t:commons/2/27/National_Geographic_Wild_logo.svg/960|p	nationalgeographicwild.ca
 CA|naturetime	https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png	naturetime.ca
+CA|nba	u:en/a/a4/NBA_TV_Canada_2020.png	nbatvcanada.ca
 CA|nbacanada	u:en/a/a4/NBA_TV_Canada_2020.png	nbatvcanada.ca
 CA|neepawaaccess	i:m69BINt.png	neepawaaccesstv.ca
 CA|netvtoronto	i:WXRBuOW.png	netvtoronto.ca
@@ -4860,6 +4889,7 @@ CA|palmaresadisqparstingray	t:commons/a/af/ADISQ-Stingray_TV.svg/960|p	palmaresa
 CA|pamir	i:sCBbBOj.png	pamirtv.ca
 CA|pardesi	i:CwAdPpZ.jpg	pardesitv.ca
 CA|parnian	i:J8ejADF.png	parniantv.ca
+CA|planeteplus	i:xmwKS1g.png	planetepluscanada.ca
 CA|planetepluscanada	i:xmwKS1g.png	planetepluscanada.ca
 CA|players	i:OC3O87c.png	playerstv.ca
 CA|plymouthrock	i:KO3cVav.png	plymouthrocktv.ca
@@ -4877,6 +4907,8 @@ CA|rawal	https://cdn.tvpassport.com/image/station/100x100/rawaltv.png	rawaltv.ca
 CA|rds	t:commons/2/2a/RDS_logo.svg/960|p	rds.ca
 CA|rds2	t:commons/d/dc/Reseau_Des_Sport_2.svg/960|p	rds2.ca
 CA|rdsinfo	i:VC3c3WY.png	rdsinfo.ca
+CA|reseaudessport	t:commons/2/2a/RDS_logo.svg/960|p	rds.ca
+CA|reseaudessportinfo	i:VC3c3WY.png	rdsinfo.ca
 CA|rewind	i:vHVoxQp.png	rewind.ca
 CA|rfdcanada	i:pQoN31F.png	rfdtvcanada.ca
 CA|rush	https://bbcearth.ca/wp-content/uploads/2024/02/BBCEarth_Logo-1.png	bbcearth.ca
@@ -4897,6 +4929,8 @@ CA|slice	i:9UzQpum.png	slice.ca
 CA|smithsonian	t:commons/6/67/SmithsonianChannellogo.png/960	smithsonianchannel.ca
 CA|sohail	https://i.ibb.co/dtzjKfT/Sohail-TV.png	sohailtv.ca
 CA|sooriyan	https://i.ibb.co/LSyydKj/Sooriyan-TV-Tamil.jpg	sooriyantv.ca
+CA|space	t:commons/7/78/CTV_Sci-Fi_Channel_2019.svg/960|p	ctvscifichannel.ca
+CA|sportsman	i:ILNOuVs.png	sportsmanchannelcanada.ca
 CA|sportsmancanada	i:ILNOuVs.png	sportsmanchannelcanada.ca
 CA|sportsnet	t:commons/7/7f/Logo_Sportsnet_2011.svg/960|p	sportsnet.ca
 CA|sportsnet1	t:en/f/fc/Sportsnetone2011.svg/960|p	sportsnetone.ca
@@ -5018,7 +5052,7 @@ CA|stingrayy2k	i:5w0S7T2.png	stingrayy2k.ca
 CA|super1	i:ZFGjpwo.png	superchannelfuse.ca
 CA|super2	i:Mb1Xmh8.png	superchannelhearthome.ca
 CA|super3	i:mH8Yv7u.png	superchannelvault.ca
-CA|super4	i:6rlGu3V.png	ginxesportstvcanada.ca
+CA|superecran	i:uaQkxgr.png	superecran1.ca
 CA|superecran1	i:uaQkxgr.png	superecran1.ca
 CA|superecran2	i:0FWdZYk.png	superecran2.ca
 CA|superecran3	t:commons/8/88/Super_%C3%89cran_logo.png/960	superecran3.ca
@@ -5037,11 +5071,11 @@ CA|telealacarte1	i:IStyox9.png	telealacarte1.ca
 CA|telealacarte2	i:YwmgyoU.png	telealacarte2.ca
 CA|telebimbi	u:en/3/39/TeleBimbi.png	telebimbi.ca
 CA|teleculturellemedias	i:xabicXU.png	teleculturellemedias.ca
-CA|telemagino	i:UZhWqI9.png	telemagino.ca
+CA|telelatino	t:commons/7/7e/TLN_2015.png/500	tln.ca
+CA|telemag	i:AeeWZH1.png	telemagquebec.ca
 CA|telemagquebec	i:AeeWZH1.png	telemagquebec.ca
 CA|teleninos	i:lOuD2hh.png	teleninos.ca
 CA|telequebec	t:commons/2/20/T%C3%A9l%C3%A9-Qu%C3%A9bec_logo.svg/960|p	telequebec.ca
-CA|teletoon	t:commons/8/80/Cartoon_Network_2010_logo.svg/960|p	cartoonnetwork.ca
 CA|teletoon fr	i:dg65Odu.png	teletoonfrench.ca
 CA|televisionnortherncanada	t:commons/b/be/APTN_Colour-300x300.svg/500|p	aptn.ca
 CA|telile	i:P5qm3Sp.png	teliletv.ca
@@ -5051,12 +5085,18 @@ CA|tfo	i:eQFykNO.png	tfo.ca
 CA|thechanneltv	i:pVAD0Zf.png	thechanneltv.ca
 CA|tln	t:commons/7/7e/TLN_2015.png/500	tln.ca
 CA|tlnen es	t:commons/a/af/Logo_Univision_2019.svg/960|p	tlnenespanol.ca
+CA|tmn1	i:ZkRQ0r1.png	crave1.ca
+CA|tmn2	i:e1qJ5Bp.png	crave2.ca
+CA|tmn3	i:kOi0Adn.png	crave3.ca
+CA|tmn4	i:MyH3Q2p.png	crave4.ca
 CA|todaysshoppingchoice	t:commons/a/ab/TSC_logo.svg/960|p	tsc.ca
 CA|toonavision	i:j8BdQLk.png	toonavision.ca
 CA|toronto360	i:YJYdHKO.png	toronto360tv.ca
 CA|totalcrime	https://www.totalcrimetv.com/wp-content/uploads/2022/10/crimetime-logo-white.png	totalcrime.ca
+CA|totallyentertaining	u:en/4/4e/T%2BE_Television.png	tpluse.ca
 CA|tpluse	u:en/4/4e/T%2BE_Television.png	tpluse.ca
 CA|tq5	i:WW8mjYN.png	tq5tv.ca
+CA|travelescape	u:en/4/4e/T%2BE_Television.png	tpluse.ca
 CA|travelplusescape	u:en/4/4e/T%2BE_Television.png	tpluse.ca
 CA|treasure	t:en/9/91/BBC_First_Foxtel_logo.svg/960|p	bbcfirst.ca
 CA|treehouse	u:commons/0/0c/Treehouse_TV_2013.png	treehousetv.ca
@@ -5070,6 +5110,8 @@ CA|tsn5	i:HEzHpzz.png	tsn5.ca
 CA|tsntheocho	https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png	tsntheocho.ca
 CA|turnerclassicmoviecanada	t:commons/6/63/TCM_2021.svg/960|p	tcm.ca
 CA|tv16toronto	i:c4lLchb.png	tv16toronto.ca
+CA|tv5	t:commons/8/81/TV5_%28logo%29.svg/960|p	tv5quebeccanada.ca
+CA|tv5quebec	t:commons/8/81/TV5_%28logo%29.svg/960|p	tv5quebeccanada.ca
 CA|tv5quebeccanada	t:commons/8/81/TV5_%28logo%29.svg/960|p	tv5quebeccanada.ca
 CA|tva	t:commons/0/00/TVA_logo_2020.svg/960|p	tva.ca
 CA|tvaabitibitemiscamingue	i:t4QOexf.png	tvaabitibitemiscamingue.ca
@@ -5092,16 +5134,19 @@ CA|uvagut	i:RR7ATr2.png	uvaguttv.ca
 CA|valemountcommunity	i:4uEXMkc.png	valemountcommunitytv.ca
 CA|venus0	i:phH4QJ9.png	venus0.ca
 CA|venus1	i:X84Geyf.png	venus1.ca
+CA|vision	t:en/d/d2/Vision_TV_logo.svg/500|p	visiontv.ca
 CA|visiontv	t:en/d/d2/Vision_TV_logo.svg/500|p	visiontv.ca
 CA|vos	i:pmZ6hRB.png	vostelevision.ca
 CA|vrak	i:QmbMHh2.png	vrak.ca
+CA|vtele	t:commons/5/52/Noovo_logo.png/960	noovo.ca
 CA|watanemaa	https://i.ibb.co/1rDrKJG/Watan-E-Maa-Tv-Logo-300-Dpi.png	watanemaatv.ca
 CA|water	i:gs42ACM.png	watertelevisionnetwork.ca
 CA|wcgtv	i:q7UPbEG.png	wcgtv.ca
 CA|weather	i:V6ZUwUY.png	theweathernetwork.ca
 CA|weatherspy	i:KIEKOt1.png	weatherspy.ca
+CA|wfncanada	i:ILNOuVs.png	sportsmanchannelcanada.ca
 CA|wild	t:en/a/a7/Wild_TV_logo_2020.png/960	wildtv.ca
-CA|wildbraintv	i:hnMv1bZ.png	wildbraintv.ca
+CA|worldfishingcanada	i:ILNOuVs.png	sportsmanchannelcanada.ca
 CA|wwe	t:commons/8/88/WWE_Network_logo.svg/500|p	wwenetwork.ca
 CA|yes	t:commons/9/91/YesTV_Canada.svg/960|p	yestv.ca
 CA|yescalgary	i:ewcGlSU.png	yestvcalgary.ca
@@ -5127,6 +5172,7 @@ CA|yourtvwindsor	i:YIsP8q2.png	yourtvwindsor.ca
 CA|ytv	u:en/2/29/YTV_Canada_logo.png	ytv.ca
 CA|zeecanada	i:mARKUZ9.png	zeetvcanada.ca
 CA|zeste	i:gS8BioG.png	zeste.ca
+CA|ztele	t:commons/1/12/Zt%C3%A9l%C3%A9_2014.svg/960|p	z.ca
 CA|শরষঠতববলদশ	i:8pR8Q4J.png	doyeltv.ca
 CA|新時代電視	i:oKP1he0.png	fairchildtv1.ca
 CA|新時代電視2台	i:eWfNXvf.png	fairchildtv2.ca
@@ -5208,6 +5254,7 @@ CD|fepaco	i:2gL9hat.jpeg	radiotelefepaco.cd
 CD|fire	i:cmp3ldS.jpeg	firetv.cd
 CD|fondationmaluwa	i:Q4RDz9f.jpeg	fondationmaluwatv.cd
 CD|fournisseursdejesustravelling	i:BhqzH5C.jpeg	fournisseursdejesustravellingtv.cd
+CD|frycoms	i:x5SWiL9.png	frycomstv.cd
 CD|geopolis	i:WzGAIYe.jpg	geopolistv.cd
 CD|gmrtv	i:FaVhqgP.png	gmrtv.cd
 CD|groupemalumaradio	i:FaVhqgP.png	gmrtv.cd
@@ -5292,6 +5339,7 @@ CD|ratelki	i:fh2eVrM.png	ratelki.cd
 CD|rck	i:eDINSfg.jpeg	rcktv.cd
 CD|rcv	i:H4HQrlJ.png	rcvtv.cd
 CD|reb	i:y1yIGog.jpeg	rebtv.cd
+CD|refondation	i:VINYNG5.png	refondationtv.cd
 CD|rfmtv	i:N8n8TE5.png	rfmtv.cd
 CD|rlpro	i:PIBtCEN.jpeg	rlprotv.cd
 CD|rtcemonde	i:of6nhNf.png	rtcemonde.cd
@@ -7080,7 +7128,7 @@ CN|zibolifestyle	https://www.tvchinese.net/uploads/tv/zbshpd.jpg	zibolifestylech
 CN|zibonews	https://www.tvchinese.net/uploads/tv/zbxwpd.jpg	zibonewschannel.cn
 CN|ziboscienceeducation	https://www.tvchinese.net/uploads/tv/zbkjpd.jpg	ziboscienceeducationchannel.cn
 CN|ztvworld	i:NTtqRMK.png	ztvworld.cn
-CN|العربيةعلى	i:Erol9gj.png	closeupchina.cn
+CN|الصينعنقرب	i:Erol9gj.png	closeupchina.cn
 CN|七彩戏剧	i:1pprDEC.png	colorfuldramachannel.cn
 CN|上海外语频道	i:iHGKPCO.png	ics.cn
 CN|东方卫视	i:WqM6xnF.png	dragontv.cn
@@ -7619,7 +7667,9 @@ CO|ladespechada	i:PqHJ4JH.png	ladespechadatv.co
 CO|lafuente	i:Zq5pfQc.jpeg	lafuentestereotv.co
 CO|lahermandadsalsera	i:7Wlt6bc.png	lahermandadsalsera.co
 CO|lahermosa	i:ErRzfcI.jpeg	lahermosastereotv.co
-CO|lakalle	https://www.tdtparatodos.tv/sites/default/files/la_kalle.png	lakalle.co
+CO|lakalle	https://www.tdtparatodos.tv/sites/default/files/la_kalle.png	radiolakalle969fmbogota.co
+CO|lakalle96 9fm	https://www.tdtparatodos.tv/sites/default/files/la_kalle.png	radiolakalle969fmbogota.co
+CO|lakallebogota	https://www.tdtparatodos.tv/sites/default/files/la_kalle.png	radiolakalle969fmbogota.co
 CO|lamega	i:G3yZ9KX.png	lamega.co
 CO|lamoradaradio	i:E3wDEX5.png	lamoradaradiotv.co
 CO|lapopular	i:ucUO6S1.png	lapopularstereotv.co
@@ -7670,7 +7720,6 @@ CO|multivisioncanal8	i:wpaqzFU.jpeg	multivisioncanal8.co
 CO|mundomas	i:CREs19T.png	mundomas.co
 CO|nacion	i:MRwyETD.png	naciontv.co
 CO|narino	i:BrloBr7.jpeg	canalntv.co
-CO|nationalgeographic	i:2RZtafm.png	nationalgeographic.co
 CO|necocli	i:QnnNrKZ.png	necoclitv.co
 CO|negociosditu	i:tYbPiMh.png	negociosditu.co
 CO|neo	i:70KA4OT.jpeg	neotv.co
@@ -7710,6 +7759,7 @@ CO|putumayo	i:AejOhSZ.png	putumayotv.co
 CO|pyc	i:3qxBDhV.png	canalpyc.co
 CO|quinchia	i:LgM0jAn.png	quinchiatelevision.co
 CO|radiola	i:3AXjotA.jpg	radiolatv.co
+CO|radiolakalle96 9fmbogota	https://www.tdtparatodos.tv/sites/default/files/la_kalle.png	radiolakalle969fmbogota.co
 CO|radionacional	i:bmbwsGk.png	radionacional.co
 CO|radionica	i:fMThEZ2.png	radionica.co
 CO|radiosunidas	i:cBQseQd.png	radiosunidastelevision.co
@@ -8628,6 +8678,7 @@ DE|niederbayernpassau	i:0wnFhNi.png	niederbayerntvpassau.de
 DE|nitro	t:commons/8/87/Nitro_Logo.svg/960|p	nitro.de
 DE|noa4hamburg	i:7A2LRKI.png	noa4hamburg.de
 DE|noa4norderstedt	i:941nrGb.png	noa4norderstedt.de
+DE|nordtv24	https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg	nordtv24.de
 DE|noviymir	i:eZDtR7T.png	noviymir.de
 DE|nrwision	i:RkF2Kmx.png	nrwision.de
 DE|ntv	t:commons/f/f6/N-tv_logo-september2017.svg/960|p	ntv.de
@@ -9551,13 +9602,13 @@ EC|abc	i:DMNHAaj.jpg	abctv.ec
 EC|alfa	i:CCFc1Bu.png	alfatv.ec
 EC|ally	i:d6oNdGP.jpeg	allytv.ec
 EC|ambatv	i:ycQdBUe.png	ambatv.ec
-EC|americaestereoguayaquil	i:gUqKymM.png	americaestereoguayaquil.ec
-EC|americaestereoibarra	i:gUqKymM.png	americaestereoibarra.ec
-EC|americaestereoquito	i:gUqKymM.png	americaestereoquito.ec
-EC|americaestereotulcan	i:gUqKymM.png	americaestereotulcan.ec
+EC|americaestereoguayaquil	i:gUqKymM.png	radioamericaestereoguayaquil.ec
+EC|americaestereoibarra	i:gUqKymM.png	radioamericaestereoibarra.ec
+EC|americaestereoquito	i:gUqKymM.png	radioamericaestereoquito.ec
+EC|americaestereotulcan	i:gUqKymM.png	radioamericaestereotulcan.ec
 EC|american	i:JmXBvzn.png	americantv.ec
 EC|antelcanal29	i:VWxSVbS.jpeg	antelcanal29.ec
-EC|antenaunoradiovideo	i:PCN6iZJ.png	antenaunoradiovideo.ec
+EC|antenaunoradiovideo	i:PCN6iZJ.png	radioantenaunocuenca.ec
 EC|arena	i:HFuRFTt.jpeg	arenatv.ec
 EC|asomavision	i:VqwyCV1.png	asomavision.ec
 EC|austral	i:zgGuCYL.png	australtv.ec
@@ -9617,8 +9668,10 @@ EC|elcanaldelfutbol2	i:Wj5ZaJw.png	elcanaldelfutbol2.ec
 EC|elcanaldelfutbol3	i:Wj5ZaJw.png	elcanaldelfutbol3.ec
 EC|elite	i:8TJM8vc.png	elitetelevision.ec
 EC|estvcanalpeninsular	i:6Whfe7C.png	estvcanalpeninsular.ec
+EC|exaecuador	https://exafm.net/video/wp-content/uploads/2024/07/exa_fm_logo.png	radioexa925fmquito.ec
+EC|exafm	https://exafm.net/video/wp-content/uploads/2024/07/exa_fm_logo.png	radioexa925fmquito.ec
 EC|ficoa	i:ohiygbS.jpg	ficoatv.ec
-EC|fmmundo	i:1nNnYQO.png	fmmundo.ec
+EC|fmmundo	i:1nNnYQO.png	radiofmmundoquito.ec
 EC|futbolecuatoriano	i:J6h1Wf3.png	futbolecuatoriano.ec
 EC|gamavision	u:commons/9/94/Gamavisi%C3%B3n2018new.png	gamavision.ec
 EC|gaviota	i:1vlZA6O.png	gaviotatv.ec
@@ -9638,7 +9691,7 @@ EC|juve	i:dXAJigB.png	juvedigital.ec
 EC|kasterweymedia	https://kasterweymedia.com/wp-content/uploads/2026/05/favicon.png	kasterweymedia.ec
 EC|kchtv	i:CwQmZm7.jpeg	kchtv.ec
 EC|lamana	i:8zLG6mj.jpeg	lamanatv.ec
-EC|lanuevaradio97 7	i:19FN4Lp.png	lanuevaradiotv977.ec
+EC|lanuevaradio97 7	i:19FN4Lp.png	radiolanueva977fmtulcan.ec
 EC|laperlaradio	i:8wDMgmB.jpg	laperlaradiotv.ec
 EC|lapipol	i:z5fdp0i.jpg	lapipoltv.ec
 EC|laredonda	i:a5SxXvJ.jpg	laredondatv.ec
@@ -9667,6 +9720,7 @@ EC|montalvo	i:Q93et6O.jpeg	montalvotv.ec
 EC|multicanal	i:clHrDRW.png	multicanal.ec
 EC|multicanalcatamayo	i:IHKBGmu.png	multicanalcatamayo.ec
 EC|nortvision	i:MLzcPgT.jpg	nortvision.ec
+EC|nuevaradiofm97 7	i:19FN4Lp.png	radiolanueva977fmtulcan.ec
 EC|nuka	i:4r2Ycju.png	nukatv.ec
 EC|oktv	i:3KYBuh4.png	oktv.ec
 EC|ondasquevedenas	i:K9pW0LA.jpeg	ondasquevedenastv.ec
@@ -9688,19 +9742,31 @@ EC|plus	i:TZqOINg.png	plustv.ec
 EC|premier	i:d9sDim9.jpeg	premiertelevision.ec
 EC|prensaec	i:j3rofV7.png	prensaec.ec
 EC|princesaestereo	i:KFBjTDa.png	princesaestereotv.ec
-EC|puntorojoradio	i:x98pulH.png	puntorojoradio.ec
+EC|puntorojoradio	i:x98pulH.png	radiopuntorojo897fmguayaquil.ec
 EC|puruwa	i:CYldC2R.png	puruwatv.ec
 EC|radioalegria98 5fm	i:N00aS3x.png	radioalegria985fm.ec
-EC|radiobonita106 7	i:IvZtqyz.png	radiobonita1067.ec
+EC|radioamericaestereoguayaquil	i:gUqKymM.png	radioamericaestereoguayaquil.ec
+EC|radioamericaestereoibarra	i:gUqKymM.png	radioamericaestereoibarra.ec
+EC|radioamericaestereoquito	i:gUqKymM.png	radioamericaestereoquito.ec
+EC|radioamericaestereotulcan	i:gUqKymM.png	radioamericaestereotulcan.ec
+EC|radioantenaunocuenca	i:PCN6iZJ.png	radioantenaunocuenca.ec
+EC|radiobonita106 7	i:IvZtqyz.png	radiobonita1067fmlamana.ec
+EC|radiobonita106 7fmlamana	i:IvZtqyz.png	radiobonita1067fmlamana.ec
 EC|radiocima	i:5uJZRhN.jpg	radiocimatv.ec
 EC|radiocuencaestereo	i:qZzSOeU.png	radiocuencaestereo.ec
-EC|radiofantastica98 9fm	i:mpcIbrH.jpg	radiofantastica989fm.ec
+EC|radioexa92 5fmquito	https://exafm.net/video/wp-content/uploads/2024/07/exa_fm_logo.png	radioexa925fmquito.ec
+EC|radiofantastica98 9fm	i:mpcIbrH.jpg	radiofantastica989fmtulcan.ec
+EC|radiofantastica98 9fmtulcan	i:mpcIbrH.jpg	radiofantastica989fmtulcan.ec
+EC|radiofmmundoquito	i:1nNnYQO.png	radiofmmundoquito.ec
 EC|radioimpacto2	i:YvK1hm7.png	radioimpacto2.ec
+EC|radiolanueva97 7fmtulcan	i:19FN4Lp.png	radiolanueva977fmtulcan.ec
 EC|radiolaoriginal	i:niPTXLQ.jpg	radiolaoriginaltv.ec
-EC|radiomonumental	i:a97MaV2.png	radiomonumentaltv.ec
+EC|radiomonumental	i:a97MaV2.png	radiomonumental1510amquito.ec
+EC|radiomonumental1510amquito	i:a97MaV2.png	radiomonumental1510amquito.ec
 EC|radioonline	i:mZUtvkW.png	radioonlineec.ec
+EC|radiopuntorojo89 7fmguayaquil	i:x98pulH.png	radiopuntorojo897fmguayaquil.ec
 EC|radiorocafuerte	i:GPoIN7H.png	radiorocafuertetv.ec
-EC|rblapoderosa	i:IvZtqyz.png	radiobonita1067.ec
+EC|rblapoderosa	i:IvZtqyz.png	radiobonita1067fmlamana.ec
 EC|rectv	i:azVcKbJ.png	rectv.ec
 EC|redtveventanas	i:Pzf2ZAW.png	redtveventanas.ec
 EC|reycanal39	i:Vsa29Jx.jpeg	reytvcanal39.ec
@@ -9855,13 +9921,13 @@ ES|101malaga	i:GzI3RC4.png	101tvmalaga.es
 ES|101ronda	i:GzI3RC4.png	101tvronda.es
 ES|101sevilla	i:GzI3RC4.png	101tvsevilla.es
 ES|11	i:XpBgRo0.png	11tv.es
-ES|12	i:VSTgXsh.png	12tv.es
+ES|12alicante	i:VSTgXsh.png	12tvalicante.es
 ES|13	t:commons/c/c4/Trece.svg/960|p	trece.es
 ES|24horas	https://i.ibb.co/21sXZ3GT/24h.png	24horas.es
 ES|24horascanarias	https://i.ibb.co/21sXZ3GT/24h.png	24horascanarias.es
 ES|24horascatalunya	https://i.ibb.co/21sXZ3GT/24h.png	24horascatalunya.es
 ES|25	i:sADbx7S.png	25tv.es
-ES|28kanala	i:DyvK28q.png	28kanala.es
+ES|28kanalatolosa	i:DyvK28q.png	28kanalatolosa.es
 ES|324	t:commons/6/69/3CatInfo_logo.svg/960|p	3catinfo.es
 ES|3catcameresdeltemps	i:zXy2kbe.png	3catcameresdeltemps.es
 ES|3catelbunquer	i:wiqdIjd.png	3catelbunquer.es
@@ -9881,6 +9947,8 @@ ES|987	i:LpD7j8z.jpg	987tv.es
 ES|9kisstv	t:commons/5/50/DKISS_2019_logo.svg/960|p	dkiss.es
 ES|9laloma	i:WQP3el2.png	9lalomatv.es
 ES|a3	t:commons/8/89/Logo_Antena_3_2025_%28Naranja%29.svg/960|p	antena3.es
+ES|a3cine	t:commons/b/bc/Atrescine_logo.svg/960|p	atrescine.es
+ES|a3series	t:commons/1/16/Atreseries_2020_logo.svg/960|p	atreseriesinternacional.es
 ES|accionpormovistarplusplus	t:commons/e/ea/Acci%C3%B3n_por_Movistar_Plus%2B_2023_Logo.svg/960|p	accionpormovistarplusplus.es
 ES|acprincipado	i:b5Sm5vI.jpeg	acprincipadotv.es
 ES|actionmovie	i:VmnsUpd.png	actionmovies.es
@@ -9889,7 +9957,7 @@ ES|actualidad360	i:3YeTu0n.png	actualidad360.es
 ES|ae	https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512	amcbreak.es
 ES|afortunadas	i:geVZYUA.png	afortunadastv.es
 ES|agalega	i:dvkzH8n.png	televisiondegalicia.es
-ES|ahora	i:pJjzVb2.png	ahoratv.es
+ES|ahoratenerife	i:pJjzVb2.png	ahoratvtenerife.es
 ES|alacanti	i:pcWU6e1.png	alacantitv.es
 ES|alcarria	i:pzJAYan.png	alcarriatv.es
 ES|allflamenco	i:XmFciGq.png	allflamenco.es
@@ -9912,7 +9980,8 @@ ES|antenaneox	t:commons/3/3c/Neox_2023_logo.svg/500|p	neox.es
 ES|antenatres	t:commons/8/89/Logo_Antena_3_2025_%28Naranja%29.svg/960|p	antena3.es
 ES|apunt	t:commons/8/82/Logotip_d%27%C3%80_Punt_%282017-%29.svg/960|p	apunt.es
 ES|aquinohayquienviva	i:lfco9ht.png	aquinohayquienviva.es
-ES|arabi	https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png	arabitv.es
+ES|arabi	https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png	arabitvyecla.es
+ES|arabiyecla	https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png	arabitvyecla.es
 ES|aragon	i:6YSi1zW.png	aragontv.es
 ES|aragoninternacional	https://static.wikia.nocookie.net/logopedia/images/1/12/Arag%C3%B3n_Internacional.png/revision/latest/scale-to-width-down/512	aragontvinternacional.es
 ES|astroshow	i:ETo6ADa.png	astroshow.es
@@ -9937,7 +10006,7 @@ ES|banyolestelevisio	i:iguzZ7u.png	banyolestelevisio.es
 ES|basqueradio	i:5xcHlWQ.png	eitb.es
 ES|bcn	i:ZKAnehs.png	bcngospeltv.es
 ES|bcngospel	i:ZKAnehs.png	bcngospeltv.es
-ES|bdn	i:ktasO33.png	bdn.es
+ES|bdnbadalona	i:ktasO33.png	bdnbadalona.es
 ES|bemad	t:commons/7/7d/BeMad_2022_Logo.svg/960|p	bemad.es
 ES|betania	i:W5L6Zyh.png	betaniatv.es
 ES|beteve	t:commons/e/ef/Logotip_betev%C3%A9.svg/960|p	beteve.es
@@ -9954,7 +10023,8 @@ ES|burrianateve	i:G3nIGHh.png	burrianateve.es
 ES|buzznegro	i:g8zMKwk.png	amccrime.es
 ES|cacavision	i:PbgTxWw.png	cacavision.es
 ES|caceresteve	i:dygieYS.png	caceresteve.es
-ES|cadenaelite	i:3yeGDTP.png	cadenaelite.es
+ES|cadenaelite	i:3yeGDTP.png	cadenaelitegranada.es
+ES|cadenaelitegranada	i:3yeGDTP.png	cadenaelitegranada.es
 ES|calamocha	i:Ui4JUBk.png	calamochatv.es
 ES|campinasur	i:jhnCUH4.png	campinasurtv.es
 ES|canal10emporda	i:ojQ6wzX.png	canal10emporda.es
@@ -9966,26 +10036,26 @@ ES|canal2000	i:9RoBASf.png	canal2000.es
 ES|canal21ebre	https://www.canal21ebre.com/wp-content/uploads/2019/08/C21_LOGO_ROIG_NORMAL.png	canal21ebre.es
 ES|canal24horascanarias	https://i.ibb.co/21sXZ3GT/24h.png	24horascanarias.es
 ES|canal24horascatalunya	https://i.ibb.co/21sXZ3GT/24h.png	24horascatalunya.es
-ES|canal25	i:p6YA5k0.png	canal25tv.es
+ES|canal25barbastro	i:p6YA5k0.png	canal25tvbarbastro.es
 ES|canal2andalucia	t:commons/b/b4/Canal_Sur_2_-_2017_logo.png/500	canalsur2.es
 ES|canal33	i:frKCBTN.png	el33.es
 ES|canal33madrid	t:commons/c/c3/Logo_Canal_33_Madrid_2025.jpg/960	canal33madrid.es
 ES|canal3biar	i:cnKCZkK.png	canal3tvbiar.es
 ES|canal4	i:YTLCFz4.png	canal4tv.es
-ES|canal45	i:yEfSnGt.png	canal45.es
+ES|canal45andujar	i:yEfSnGt.png	canal45andujar.es
 ES|canal4catalunya	i:tQh8C3s.png	canal4catalunya.es
 ES|canal4mallorca	i:tQh8C3s.png	canal4mallorca.es
 ES|canal4manchacentro	i:t3O3O9M.png	canal4manchacentro.es
 ES|canal4tenerife	i:Egymir4.png	canal4tenerife.es
 ES|canal54	i:hwHhqym.png	canal54.es
-ES|canal56	i:pwRVbCz.png	canal56.es
+ES|canal56castellon	i:pwRVbCz.png	canal56castellon.es
 ES|canal6	i:js031sK.png	canal6.es
 ES|canal7televalencia	i:ILfXDRs.png	canal7televalencia.es
 ES|canal9	i:dfqBBBZ.png	canal9.es
 ES|canalblau	i:fQmwmiy.png	canalblau.es
 ES|canalcocina	i:OYB7lJ0.png	canalcocina.es
 ES|canalcoin	i:3QPJIpa.png	canalcointv.es
-ES|canalcosta	i:ap4FmYb.png	canalcosta.es
+ES|canalcostahuelva	i:ap4FmYb.png	canalcostahuelva.es
 ES|canaldiocesano	i:uWhVKL3.png	canaldiocesano.es
 ES|canaldonana	i:0WrKIxm.png	canaldonana.es
 ES|canalextremadura	t:commons/7/7c/CEXMA_new.png/500	canalextremadura.es
@@ -10046,7 +10116,7 @@ ES|cordoba	i:qVe0hET.png	cordobatv.es
 ES|cortsvalencianes	i:bVkRBg5.png	cortsvalencianes.es
 ES|cosmo	i:L2KKKuB.png	cosmo.es
 ES|costadelsol	i:01acb17.png	costadelsoltv.es
-ES|costanoroeste	i:iM9AN6Z.png	costanoroestetv.es
+ES|costanoroestesanlucardebarrameda	i:iM9AN6Z.png	costanoroestetvsanlucardebarrameda.es
 ES|crimenhistoria	https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png	crimenhistoria.es
 ES|crimeninvestigacion	i:g8zMKwk.png	amccrime.es
 ES|crimenplusinvestigacion	i:g8zMKwk.png	amccrime.es
@@ -10092,7 +10162,7 @@ ES|erlotelebista	i:2QKuggT.png	erlotelebista.es
 ES|esport3	t:commons/9/9a/Esport3.svg/960|p	esport3.es
 ES|estecanal	i:jDT5XFs.jpg	estecanaltv.es
 ES|estepona	i:rMAB720.png	esteponatelevision.es
-ES|estutele	i:bsAbcmC.png	estutele.es
+ES|estutelemadrid	i:bsAbcmC.png	estutelemadrid.es
 ES|etb1	t:commons/f/f4/ETB1_2022_logo.svg/960|p	etb1.es
 ES|etb2	t:commons/c/c4/ETB2_2022_logo.svg/960|p	etb2.es
 ES|etbbat	t:commons/f/f4/ETB1_2022_logo.svg/960|p	etb1.es
@@ -10170,11 +10240,12 @@ ES|iberalia100pesca	i:tYqIQBh.png	iberalia100pesca.es
 ES|iberaliaoriginal	i:tCoZRnu.png	iberaliaoriginalhd.es
 ES|iberoamerica	i:N3K6PAG.png	iberoamericatv.es
 ES|ibizaglobal	i:7etSMR5.png	ibizaglobaltv.es
-ES|imas	i:a9hgTmM.png	imastv.es
+ES|imas	i:a9hgTmM.png	imastvciudadreal.es
+ES|imasciudadreal	i:a9hgTmM.png	imastvciudadreal.es
 ES|informacion	i:RGawqRs.png	informaciontv.es
 ES|inquietos	i:FizKu1X.png	atresplayerinquietos.es
 ES|interalmeria	i:ulSkAjZ.png	interalmeriatv.es
-ES|intercomarcal	i:KLPSnAT.png	intercomarcaltv.es
+ES|intercomarcalalicante	i:KLPSnAT.png	intercomarcaltvalicante.es
 ES|intereconomia	u:commons/9/93/Eltorotv.png	eltorotv.es
 ES|islatel	i:4w8DULY.png	islatel.es
 ES|juntadecastillaleon	i:hGR3tv9.png	juntadecastillayleon.es
@@ -10212,7 +10283,7 @@ ES|laliga9pormovistarplusplus	i:N4fpo9t.png	laliga9pormovistarplusplus.es
 ES|laligabar	i:I8ldXf5.png	laligatvbar.es
 ES|laligainside	https://i.ibb.co/TMWhbKXs/liga.png	laligainside.es
 ES|lamovidalatina	i:OsGZ9Wq.png	lamovidalatina.es
-ES|lancelot	i:RlzVIJP.png	lancelottv.es
+ES|lancelotlanzarote	i:RlzVIJP.png	lancelottvlanzarote.es
 ES|laocho	https://tbsfibra.es/wp-content/uploads/2022/07/17-8-MEDITERRANEO.png	la8mediterraneo.es
 ES|laotra	t:commons/7/7a/La_Otra_logo_%282017%29.svg/960|p	laotra.es
 ES|laresistencia	i:4Fu9gU1.png	laresistencia.es
@@ -10336,7 +10407,7 @@ ES|rakutentopmovie	i:Meew6eX.png	rakutentvtopmovies.es
 ES|realmadrid	i:5pMo7dL.png	realmadridtv.es
 ES|realmadrid en	i:5pMo7dL.png	realmadridtvenglish.es
 ES|ribera	i:mPvSubP.png	riberatv.es
-ES|rioja	https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png	tvr.es
+ES|rioja	https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png	tvrlarioja.es
 ES|rneparatodos	https://i.ibb.co/dsgrWTP8/fast-rneaudioparatodos-nac.png	rneparatodos.es
 ES|rneradio3	t:commons/1/1b/RNE_Radio_3_2026.svg/500|p	radio3.es
 ES|rotvvalencia	i:0TDnVQ4.png	rotvvalencia.es
@@ -10363,7 +10434,8 @@ ES|runtimeromance	https://img1.static-ottera.com/prod/run/linear_channel/thumbna
 ES|runtimeseries	https://img2.static-ottera.com/prod/run/linear_channel/thumbnails/widescreen/360x180/runtime_series_16x9_0.jpg	runtimeseries.es
 ES|runtimethriller	https://img3.static-ottera.com/prod/run/linear_channel/thumbnails/widescreen/360x180/runtime_thriller.jpg	runtimethriller.es
 ES|runtimethrillerterror	https://img3.static-ottera.com/prod/run/linear_channel/thumbnails/widescreen/360x180/runtime_thriller.jpg	runtimethriller.es
-ES|sal	i:7ewYJ4Y.jpg	saltelevision.es
+ES|sal	i:7ewYJ4Y.jpg	saltelevisioncadiz.es
+ES|salcadiz	i:7ewYJ4Y.jpg	saltelevisioncadiz.es
 ES|selekt	i:g0BNmNB.png	selekt.es
 ES|sevillafc	i:yujGVbm.png	sevillafctv.es
 ES|showtimeextreme	t:commons/6/60/XTRM_Espa%C3%B1a.png/960	xtrm.es
@@ -10385,13 +10457,13 @@ ES|sundance	t:commons/0/01/SundanceTV_2014.svg/960|p	sundancetv.es
 ES|super3	t:commons/0/01/SX3_logo.svg/960|p	sx3.es
 ES|sx3	t:commons/0/01/SX3_logo.svg/960|p	sx3.es
 ES|syfy	i:4fMWhUE.png	syfy.es
-ES|tac12	i:XHOVbSu.png	tac12.es
+ES|tac12campdetarragona	i:XHOVbSu.png	tac12campdetarragona.es
 ES|tarotvision	i:yOQ9e3a.png	tarotvision.es
 ES|tbnespana	i:oGvsUH9.png	tbnespana.es
 ES|tcm	i:juCNJxd.png	tcm.es
 ES|tdp	t:commons/d/d1/TDP_2026.svg/960|p	teledeporte.es
-ES|tef	i:WVVIDoA.png	tef.es
-ES|tele7	i:JcuV9ZE.png	tele7.es
+ES|tefeivissaiformentera	i:WVVIDoA.png	tefeivissaiformentera.es
+ES|tele7bizkaia	i:JcuV9ZE.png	tele7bizkaia.es
 ES|telebilbao	i:x2HmBq1.png	telebilbao.es
 ES|telecija	i:iyytL9I.png	telecija.es
 ES|telecinco	t:commons/1/13/Telecinco_2024_Logo.svg/960|p	telecinco.es
@@ -10413,7 +10485,8 @@ ES|telesafor	i:EowJfr0.png	telesafor.es
 ES|teletoledo	i:Nmb9fBx.png	teletoledo.es
 ES|televigo	i:4iVmlFa.png	televigo.es
 ES|televisiocastello	i:SbgQbC8.jpeg	televisiocastello.es
-ES|televisionaranda	i:FwIIdKG.png	televisionaranda.es
+ES|televisionaranda	i:FwIIdKG.png	televisionarandadeduero.es
+ES|televisionarandadeduero	i:FwIIdKG.png	televisionarandadeduero.es
 ES|televisionautonomicadecanarias	https://rtvc.es/archivos/2020/03/logo-mobilretina.png	televisioncanaria.es
 ES|televisioncanaria	https://rtvc.es/archivos/2020/03/logo-mobilretina.png	televisioncanaria.es
 ES|televisionconsciente	i:6QVHKPw.png	televisionconsciente.es
@@ -10436,7 +10509,8 @@ ES|tito	https://tvomix.com/Logos/Titotv.png	titotv.es
 ES|tnt	i:QtGQR0c.png	warnertv.es
 ES|todonovelas	i:NuYwGok.png	todonovelas.es
 ES|toros	i:vdE2c4B.png	toros.es
-ES|torrevision	i:3Kb01OO.png	torrevision.es
+ES|torrevision	i:3Kb01OO.png	torrevisionalhaurindelatorre.es
+ES|torrevisionalhaurindelatorre	i:3Kb01OO.png	torrevisionalhaurindelatorre.es
 ES|tpa2	i:KVG83Fr.png	tpa8.es
 ES|tpa7	i:q3yYJ8R.png	tpa7.es
 ES|tpa8	i:KVG83Fr.png	tpa8.es
@@ -10491,9 +10565,9 @@ ES|tvmcordoba	i:jN5k8Ob.png	tvmcordoba.es
 ES|tvmelilla	i:NeaRzwk.png	televisionmelilla.es
 ES|tvojesus	https://tvomix.com/Logos/Tvojesus.png	tvojesus.es
 ES|tvomix	https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png	tvomix.es
-ES|tvr	https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png	tvr.es
 ES|tvreus	i:Ee0C8UH.jpg	tvreus.es
 ES|tvripolles	i:S5KB9DS.png	tvripolles.es
+ES|tvrlarioja	https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png	tvrlarioja.es
 ES|tvsabadellvalles	i:fSTsGbG.png	tvsabadellvalles.es
 ES|tvsantcugat	i:4ypVY2K.png	tvsantcugat.es
 ES|tvshows	i:oMXfdkV.png	tvshows.es
@@ -10518,7 +10592,7 @@ ES|vision6	i:TB1wMQ7.jpg	vision6tv.es
 ES|viva	i:oiZwI7y.png	vivatv.es
 ES|vivamovil	i:QQviU5m.png	vivamovil.es
 ES|vivamurcia	i:8G2FlfF.jpg	vivamurciatv.es
-ES|votv	i:1g2Z64L.png	votv.es
+ES|votvvallesoriental	i:1g2Z64L.png	votvvallesoriental.es
 ES|voyagessaveurs	https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png	voyagessaveurs.es
 ES|warner	i:QtGQR0c.png	warnertv.es
 ES|warnerespana	i:QtGQR0c.png	warnertv.es
@@ -10767,6 +10841,7 @@ FR|alpedhuez	i:090tCQ5.png	alpedhueztv.fr
 FR|alsace20	i:2GqJf6f.png	alsace20.fr
 FR|amuseanimation	i:DbfG9QU.png	amuseanimation.fr
 FR|angerstele	i:CMKKbaP.png	angerstele.fr
+FR|animationvideophotowebtv	https://direct.animationvideophoto.fr/logo/logo-webtv.png	animationvideophotowebtv.fr
 FR|animaux	i:FM9FVAG.png	animaux.fr
 FR|antennereunion	i:EPIMMaB.png	antennereunion.fr
 FR|aplus	i:tkUjnWD.png	aplus.fr
@@ -10778,6 +10853,7 @@ FR|astrocenter	i:3xlJV7O.png	astrocentertv.fr
 FR|astv	i:E4DYRWs.png	astv.fr
 FR|atelierdeschefs	i:laArg26.png	atelierdeschefs.fr
 FR|automotolachaine	i:ebf2uc7.png	automotolachaine.fr
+FR|avpwebtv	https://direct.animationvideophoto.fr/logo/logo-webtv.png	animationvideophotowebtv.fr
 FR|bazik	i:BmHiap5.png	baziktv.fr
 FR|bazikhot	i:BmHiap5.png	baziktvhot.fr
 FR|bazikrumba	i:vlVrC3Y.jpg	baziktvrumba.fr
@@ -11112,6 +11188,7 @@ FR|parispremiere	i:ily4bEm.png	parispremiere.fr
 FR|pearldiffusion	i:AyFhX65.jpg	pearldiffusion.fr
 FR|persiana1	i:X1Dv6st.png	persiana1.fr
 FR|persianabillboard	i:R5Tfv8j.png	persianabillboard.fr
+FR|persianachina	https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Persiana%20China.jpeg	persianachina.fr
 FR|persianacinema	i:hgIro9r.png	persianacinema.fr
 FR|persianacomedy	i:DBZ3Pi5.png	persianacomedy.fr
 FR|persianafamily	i:lMZsuWi.png	persianafamily.fr
@@ -11285,7 +11362,9 @@ FR|tv7bordeaux	i:lJdlu2r.png	tv7bordeaux.fr
 FR|tv7colmar	i:kSdGi43.png	tv7colmar.fr
 FR|tv8montblanc	i:dOXRNVj.png	tv8montblanc.fr
 FR|tv8moselleest	i:0stdr4W.jpeg	tv8moselleest.fr
+FR|tvai	i:Xk7g2bW.png	tvalsaceinternational.fr
 FR|tvalsace	https://academie.kasumay.international/ico/radioalsace.png	tvalsace.fr
+FR|tvalsaceinternational	i:Xk7g2bW.png	tvalsaceinternational.fr
 FR|tvbreizh	i:O8W4yhn.png	tvbreizh.fr
 FR|tverstein	i:fNm7rS5.jpeg	tverstein.fr
 FR|tvfinance	i:G3qimo4.png	tvfinance.fr
@@ -11441,6 +11520,7 @@ GB|bbcredbutton8	i:g2Aga13.png	bbcredbutton8.uk
 GB|bbcredbutton9	i:g2Aga13.png	bbcredbutton9.uk
 GB|bbcscotland	t:commons/6/66/BBC_Scotland_2021_%28channel%29.svg/960|p	bbcscotland.uk
 GB|bbcservice	t:commons/8/8b/BBC_One_logo_2021.svg/960|p	bbcone.uk
+GB|bbcworldnews	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BBC-logo_2000_X_1125_Transparent.png	bbcnews.uk
 GB|beano	i:IKHFZDJ.png	beanotv.uk
 GB|ben	i:DUAjjvT.png	bentelevision.uk
 GB|bestdirect	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb4100.png	bestdirect.uk
@@ -11496,6 +11576,8 @@ GB|cbeebiesmiddleeast	t:en/1/16/CBeebies.svg/960|p	cbeebiesmiddleeast.uk
 GB|cbsjusticeafrica	t:commons/b/b4/CBS_Justice_2018.svg/960|p	cbsjusticeafrica.uk
 GB|cbsrealityafrica	t:commons/8/80/CBS_Reality.png/960	cbsrealityafrica.uk
 GB|cbsrealityemea	t:commons/8/80/CBS_Reality.png/960	cbsrealityemea.uk
+GB|celebtvuk	https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png	celebtvuk.uk
+GB|celebuk	https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png	celebtvuk.uk
 GB|cgtneurope	i:oz0FQsE.png	cgtneurope.uk
 GB|challenge	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2202.png	challenge.uk
 GB|channel4	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png	channel4.uk
@@ -11619,6 +11701,7 @@ GB|espn	https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/t
 GB|etn	i:iw5XaLi.png	elshaddaitelevisionnetwork.uk
 GB|eurochannel	i:yXAtmI6.png	eurochannel.uk
 GB|eurogenc	i:s8Iomak.png	eurogenc.uk
+GB|europeanracing	https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arena_Racing_Company_logo.png/960px-Arena_Racing_Company_logo.png	europeanracingchannel.uk
 GB|eurovisionsport	https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png	eurovisionsport.uk
 GB|fadak	i:MBZ4sSA.png	fadaktv.uk
 GB|faithuk	i:mn8I2wt.png	faithuk.uk
@@ -11690,6 +11773,7 @@ GB|ibctamilcanada	i:wXQ3cz8.png	ibctamilcanada.uk
 GB|ibctamilsrilanka	i:sdETpNI.png	ibctamilsrilanka.uk
 GB|idealworld	i:su6GH7i.png	idealworldtv.uk
 GB|iduk	t:commons/3/35/InvestigationDiscoveryLogo2020.svg/960|p	investigationdiscovery.uk
+GB|ihypnosis	https://tv.ihypnosis.org.uk/logo.png	ihypnosistv.uk
 GB|intense	i:NcznUIb.png	intense.uk
 GB|investigationdiscovery	t:commons/3/35/InvestigationDiscoveryLogo2020.svg/960|p	investigationdiscovery.uk
 GB|ion	i:E8VwnK7.png	iontv.uk
@@ -12617,7 +12701,7 @@ GR|ertsport3	i:HbXg3li.png	ertsports3.gr
 GR|et1	i:UKbCtC1.png	ert1.gr
 GR|et2	i:nMHKG3A.png	ert2.gr
 GR|et3	i:f2l9bDR.png	ert3.gr
-GR|euro	https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png	eurotv.gr
+GR|euro	https://www.eurotv.gr/assets/logo-dark-96.webp	eurotv.gr
 GR|europe1	https://europe1.gr/wp-content/uploads/2022/08/logo5.png	europe1.gr
 GR|eurovision	i:pP0eAJf.png	erteurovisionchannel.gr
 GR|extacy	i:DGZFlvp.png	extacytv.gr
@@ -12642,7 +12726,7 @@ GR|hlektra	i:sbgWQEo.jpg	hlektratv.gr
 GR|ionian	i:JILN3kS.png	ioniantv.gr
 GR|irida	i:SAhG923.png	iridatv.gr
 GR|keedoo	i:bfvVUyb.png	keedoo.gr
-GR|kontra	https://kontrachannel.gr/images/kontrachannel24.png	kontrachannel.gr
+GR|kontra	https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png	kontrachannel.gr
 GR|kos	i:bdJnQ1W.png	kostv.gr
 GR|kriti	i:X7jKwYl.png	krititv.gr
 GR|kriti1	https://www.kriti1.gr/wp-content/uploads/2024/01/KRHTH1_.png	kriti1.gr
@@ -12762,7 +12846,7 @@ GR|tvkosmos	https://play-lh.googleusercontent.com/72ZSoN11sHL5AtqrapJ5nHRPGDG-CR
 GR|tvm	u:commons/8/88/Action24-logo-small.png	action24.gr
 GR|tvmagic	u:commons/8/88/Action24-logo-small.png	action24.gr
 GR|tvrodopi	i:1u9a6G7.png	tvrodopi.gr
-GR|tvκιλκίς	https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png	eurotv.gr
+GR|tvκιλκίς	https://www.eurotv.gr/assets/logo-dark-96.webp	eurotv.gr
 GR|tvπειραιάς	https://i.ibb.co/1ZbXtD1/480px-RISE-FINAL-LOGO-1.png	risetv.gr
 GR|tηλεορασηδωδεκανησου	i:SAhG923.png	iridatv.gr
 GR|vergina	i:abQmFoH.png	verginatv.gr
@@ -13626,7 +13710,6 @@ HU|7tv	i:CnUhAlK.png	7tv.hu
 HU|alfold	i:W6jg8iM.png	alfoldtv.hu
 HU|alfoldtelevizio	i:W6jg8iM.png	alfoldtv.hu
 HU|apostol	i:C43Cc9N.png	apostoltv.hu
-HU|arena4	i:uAaQDr6.png	arena4.hu
 HU|atv	i:85sIvrX.png	atv.hu
 HU|atvspirit	i:JINE5xS.png	atvspirit.hu
 HU|autonomia	i:uOBQJZS.png	dunaworld.hu
@@ -13666,11 +13749,9 @@ HU|estv	i:OCZ8CfK.png	estv.hu
 HU|ewtnbonum	i:LdsRz2E.png	ewtnbonumtv.hu
 HU|fehervar	https://www.fehervartv.hu/css/img/icon-1-2.png	fehervartv.hu
 HU|fem3	i:AF4Sz8Z.png	fem3.hu
-HU|film4	i:X5N8CHf.png	film4.hu
 HU|filmcafe	i:jaKRnzU.png	filmcafe.hu
 HU|filmcafehungary	i:jaKRnzU.png	filmcafe.hu
 HU|filmmania	i:crhsomk.png	filmmania.hu
-HU|filmnow	i:sSoRvGz.png	filmnow.hu
 HU|filmplus	i:OWqzJyy.png	filmplus.hu
 HU|filmplus2	i:PwbLDUQ.png	rtlgold.hu
 HU|fishinghunting	i:KcTTnUA.png	thefishinghuntingchannel.hu
@@ -13679,7 +13760,6 @@ HU|fix	i:PLhh0Ps.png	fixtv.hu
 HU|fonix	https://i.ibb.co/ZMRpGqY/6171.png	fonixtv.hu
 HU|food	t:commons/f/f9/Food_Network_New_Logo.png/960	foodnetwork.hu
 HU|fplus	i:OWqzJyy.png	filmplus.hu
-HU|galaxy4	i:fTG99xh.png	galaxy4.hu
 HU|globo	i:PJ4c4jq.png	globotv.hu
 HU|golya	i:TeK6Pzb.png	golyatv.hu
 HU|gran	https://i.ibb.co/qJN7Qh2/gran-kicsi.png	grantv.hu
@@ -13724,13 +13804,9 @@ HU|m1	i:r4tgKZK.png	m1.hu
 HU|m2	i:B0nYT0l.png	m2.hu
 HU|m2petofi	i:N7fc9X6.png	m2petofi.hu
 HU|m3	i:IaQREoF.png	m3.hu
-HU|m4sport	i:TQ4uJZk.png	m4sport.hu
-HU|m4sportplus	i:0wrFYdN.png	m4sportplus.hu
 HU|m5	i:y21wFd0.png	m5.hu
 HU|magyarmozi	i:cXajs8V.png	magyarmozitv.hu
 HU|makoivarositelevizio	i:PF3BP4X.png	makoivarositelevizio.hu
-HU|match4	i:hzexBLX.png	match4.hu
-HU|max4	t:commons/c/cd/Max4_logo.png/960	max4.hu
 HU|mezokovesditelevizio	i:2zCOXmH.png	mezokovesditelevizio.hu
 HU|minimax	i:WWOlm1x.png	minimax.hu
 HU|miskolc	i:IoiNus2.png	miskolctv.hu
@@ -13740,7 +13816,6 @@ HU|moranet	i:yT0RmKi.png	moranettv.hu
 HU|moziklub	t:commons/2/2d/Moziklub.svg/1920|p	moziklub.hu
 HU|moziplus	i:LtCnPFJ.png	moziplus.hu
 HU|moziverzum	i:NMifecQ.png	moziverzum.hu
-HU|music	i:pzU6FrQ.png	musicchannel.hu
 HU|musicplus	i:2Wnsf6V.png	musicplus.hu
 HU|muzsika	i:kmQ5vYC.png	muzsikatv.hu
 HU|nationalgeographic	t:commons/f/fc/Natgeologo.svg/960|p	nationalgeographic.hu
@@ -13815,7 +13890,6 @@ HU|tv2040	https://i.ibb.co/7Y7mnRj/5443.png	tv2040.hu
 HU|tv2comedy	i:B02hbcV.png	tv2comedy.hu
 HU|tv2kids	i:Zltlezm.png	tv2kids.hu
 HU|tv2sef	i:8GFj3XP.png	tv2sef.hu
-HU|tv4	i:cjypCfu.png	tv4.hu
 HU|tvbudakalasz	i:97xpqt0.png	tvbudakalasz.hu
 HU|tveger	i:GUVW073.png	tveger.hu
 HU|tvkeszthely	i:2LE8xSW.png	tvkeszthely.hu
@@ -14296,8 +14370,10 @@ IE|virginmediamore	i:Fj5wxEv.png	virginmediamore.ie
 IE|wireland	i:3ZEnJWU.png	wireland.ie
 IL|5max	https://i.postimg.cc/XNmh01pH/5sport-max-il.png	5max.il
 IL|9канал	i:pttM3KQ.png	channel9.il
+IL|apluskids	https://imgur.com/ZUVvwC0.png	apluskids.il
 IL|arutzhayeladim	i:n1KusFW.png	arutzhayeladim.il
 IL|baby	u:he/b/b8/LogoBabyIsrael.png	baby.il
+IL|beautyz	https://cbilling-tv.app/logos/d1ac0595dc05.webp	beautyz.il
 IL|bigbrotherisrael	i:LOUMm2z.png	bigbrotherisrael.il
 IL|bollyshow	i:TGigOsW.png	bollyshow.il
 IL|bollywood	https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzqVHuwdhVpyiSqMrUtwO1FlbSdczC-8mWTQ_M4jec6kzjeZOe	bollywood.il
@@ -14309,13 +14385,16 @@ IL|channel9	i:pttM3KQ.png	channel9.il
 IL|channel98	https://cdn.epg.one/img2/2700.png	channel98.il
 IL|comedy	https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/	comedychannel.il
 IL|comedycentral	i:5JFKVHF.png	comedycentral.il
+IL|dailydrama	i:KwiMqHN.png	dailydramachannel.il
 IL|discovery	https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Discovery_Channel_-_Logo_2019.svg/960px-Discovery_Channel_-_Logo_2019.svg.png	discovery.il
 IL|docu	i:uzlBIQX.png	yesdocu.il
 IL|dvdbox	i:u0y5Fpm.png	yesdvdbox.il
 IL|economy	https://tv10.co.il/wp-content/uploads/2024/01/logotv10-1.png	economychannel.il
 IL|entertainment	i:TWFDkap.png	e.il
+IL|fomo	https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png	fomo.il
 IL|food	i:mpXPmfw.png	foodchannel.il
 IL|foody	https://images.open-epg.com/18748363.png	foody.il
+IL|freetvmoviefeelgood	https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png	freetvmoviesfeelgood.il
 IL|goodlife	https://cdn.epg.one/img2/2686.png	goodlife.il
 IL|gtv	i:YvCikwY.png	gtv.il
 IL|hala	i:028M4Ew.png	halatv.il
@@ -14352,9 +14431,12 @@ IL|junior	i:w8fYTnw.png	junior.il
 IL|kabbalahforthepeopleisrael	i:VxAHOgr.png	kabbalahforthepeopleisrael.il
 IL|kan11	t:commons/c/c8/Kan11Logo.svg/960|p	kan11.il
 IL|kaneducational	t:commons/6/6b/KanHinuchit.svg/960|p	kaneducational.il
+IL|karaoke	https://www.karaoketv.co.il/images/logo.png	karaokechannel.il
 IL|knesset	i:QXB1jv8.png	knessetchannel.il
+IL|logi	https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png	logi.il
 IL|luli	https://cdn.epg.one/img2/2695.png	luli.il
 IL|makan	i:RVtQTed.png	makan33.il
+IL|mtvmusicisrael	https://static.wikia.nocookie.net/logopedia/images/f/fe/MTVM_IL.jpg/revision/latest?cb=20261117154711	mtvmusicisrael.il
 IL|music24	i:WLs67QI.png	channel24.il
 IL|musicboxmuzon	https://yes-ru.co.il/static/channels/logos/c61a6b658fe998e3010d5050b796b4d75c127a8f.png	musicboxmuzon.il
 IL|musicil	i:tTVOc31.png	musicil.il
@@ -14365,6 +14447,8 @@ IL|nickjunior	i:KT4tdQs.png	nickjr.il
 IL|onedoco	https://images.open-epg.com/18748370.png	onedoco.il
 IL|oneedge	https://images.open-epg.com/x1761.png	oneedge.il
 IL|orhachaim	i:S8yWavo.png	orhachaim.il
+IL|patefona	https://patefona.com/img/icon-512.png	patefonatv.il
+IL|pele	https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png	pele.il
 IL|ranisrael	https://i.ibb.co/yhY2TD5/IMG-20230629-135926.jpg	rantvisrael.il
 IL|real	https://www.hot.net.il/UploadedImages//03_2020/HOT_REAL_LOGO_510_147.png	hotreal.il
 IL|reality	https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png	realitychannel.il
@@ -14399,6 +14483,8 @@ IL|vivasheli	i:D7uQ3TI.png	vivasheli.il
 IL|vivatelenovelas	https://static.g-cdn.app/streams/viva-il.png	vivatelenovelas.il
 IL|vivavintage	https://static.g-cdn.app/streams/viva-vintage-il.png	vivavintage.il
 IL|weddingatfirstsight	https://static.g-cdn.app/streams/wedding-at-first-sight-channel-il-hd.png	weddingatfirstsightchannel.il
+IL|yaldut	i:gzEiHXT.png	yalduti.il
+IL|yaldutisongs	i:cAo4Npm.png	yaldutisongs.il
 IL|yaldutisraelit	https://yaldut.tv/wp-content/uploads/sites/12/2024/04/logo_0_%D7%99%D7%9C%D7%93%D7%95%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA_2019.png	yaldutisraelit.il
 IL|yamtichoni	t:he/5/58/YamTichoniChannel.svg/1280|p	yamtichoni.il
 IL|yamtichoni2	t:he/5/58/YamTichoniChannel.svg/1280|p	yamtichoni2.il
@@ -14414,11 +14500,13 @@ IL|yesmoviedrama	i:SOypDWu.png	yesmoviesdrama.il
 IL|yesmoviekids	i:nvq1tTR.png	yesmovieskids.il
 IL|yesnews	i:irDNkCg.png	yesnews.il
 IL|ynetlive	i:ora9Tjw.png	ynetlive.il
+IL|yoyo	https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png	yoyo.il
 IL|zone	t:he/0/00/HOT_Zone.svg/250|p	hotzone.il
 IL|zoom	t:he/f/fb/%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_ZOOM_2022.svg/1920|p	zoom.il
 IL|zoomtoon	https://thumb.wikimedia.org/wikipedia/he/thumb/5/5c/%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_ZOOM_TOON_2022.svg/960px-%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_ZOOM_TOON_2022.svg.png?utm_source=he.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20250901200035	zoomtoon.il
 IL|באזז	https://www.hot.net.il/UploadedImages//05_2024/%D7%AA%D7%9E%D7%95%D7%A0%D7%AA%20%D7%9B%D7%95%D7%AA%D7%A8%D7%AA%20%D7%91%D7%90%D7%96%D7%96.jpg	hotbuzz.il
 IL|בידור	t:he/1/13/HOT_%D7%91%D7%99%D7%93%D7%95%D7%A8.svg/250|p	hotentertainment.il
+IL|הופ	i:bScuilD.png	hop.il
 IL|הלא	i:028M4Ew.png	halatv.il
 IL|הנופשערוץ	https://static.g-cdn.app/streams/vacation-channel-il-hd.png	vacationchannel.il
 IL|הערוץהיםתיכוני	t:he/5/58/YamTichoniChannel.svg/1280|p	yamtichoni.il
@@ -14427,16 +14515,21 @@ IL|הערוץהיםתיכוניplus	t:he/5/58/YamTichoniChannel.svg/1280|p	yamti
 IL|לולי	https://cdn.epg.one/img2/2695.png	luli.il
 IL|עכשיו14	i:Iq2Kb69.png	now14.il
 IL|ערוץדרמותטורקיות3	https://cdn.epg.one/img2/4031.png	turkishdramas3.il
+IL|ערוץדרמותיומיות	i:KwiMqHN.png	dailydramachannel.il
 IL|ערוץהדרמותההודיות1	https://static.g-cdn.app/streams/indian-series-il-hd.png	indiandrama1.il
 IL|ערוץהדרמותההודיות2	https://static.g-cdn.app/streams/indian-series2-il-hd.png	indiandrama2.il
 IL|ערוץהדרמותהטורקיות2	https://cdn.epg.one/img2/9075.png	turkishdramas2.il
 IL|ערוץהדרמותהטורקיותplus	https://cdn.epg.one/img2/9076.png	turkishdramasplus.il
+IL|ערוץהילדים	i:n1KusFW.png	arutzhayeladim.il
+IL|ערוץהקריוקי	https://www.karaoketv.co.il/images/logo.png	karaokechannel.il
 IL|ערוץהריאליטי	https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png	realitychannel.il
 IL|ערוץחתונהממבטראשון	https://static.g-cdn.app/streams/wedding-at-first-sight-channel-il-hd.png	weddingatfirstsightchannel.il
 IL|ערוץכנסת	i:QXB1jv8.png	knessetchannel.il
 IL|ערוץשתיים	i:wbaaB83.png	channel2.il
+IL|פלא	https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png	pele.il
 IL|קומדיסנטרל	i:5JFKVHF.png	comedycentral.il
 IL|רלוונט	i:jCZ5gFO.png	relevanttv.il
+IL|שיריילדותי	i:cAo4Npm.png	yaldutisongs.il
 IL|שלנו	i:UVz2Ojq.png	shelanutv.il
 IN|10	https://dtil.tmsimg.com/assets/s142495_ld_h15_aa.png?lock=720x540	10tv.in
 IN|1snews	i:QsfYi9v.png	1snews.in
@@ -14530,6 +14623,7 @@ IN|anandham	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/
 IN|anandpurlive	https://papaji.freetvindia.com/media/Anandpur_Live.png	anandpurlive.in
 IN|anandwari	https://papaji.freetvindia.com/media/channels/anandvari.png	anandwaritv.in
 IN|anbnews	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ANB%20News.png	anbnews.in
+IN|anbu	https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Anbu%20TV.jpg	anbutv.in
 IN|and	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/%26TV_Transparent_c5cc189b-8493-48d2-b07c-3fa4f92d754a.png	andtv.in
 IN|andpictures	https://dtil.tmsimg.com/assets/GNLZZGG002FYK4V.png?lock=720x540	andpictures.in
 IN|andxplor	https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDXPLOR_HD/images/LOGO_HD/LOGO_HD_image.png	andxplorhd.in
@@ -15218,6 +15312,7 @@ IN|marathitalkies	https://www.hathway.com/channelImages/XNFNmhAs.png	marathitalk
 IN|marutam	i:cFNw4Af.png	marutamtv.in
 IN|marvel	https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUPER_HUNGAMA/images/LOGO_HD/image.png	superhungama.in
 IN|mastiii	i:lxgXHx4.png	mastiii.in
+IN|matha	https://crstv.org/tamil-christian-tv-channel/upload/channel/XJio_IMG-20230429-WA0009.jpg	mathatv.in
 IN|mathrubhuminews	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Mathrubhumi%20News.png	mathrubhuminews.in
 IN|maxmovie	https://livetv.ashokadigital.net/upload/logo/1732168422_WhatsApp%20Image%202024-11-21%20at%2010.18.47%20AM.jpeg	maxmovies.in
 IN|maxmusic	https://livetv.ashokadigital.net/upload/logo/1732168750_WhatsApp%20Image%202024-11-21%20at%2011.05.55%20AM%20(1).jpeg	maxmusic.in
@@ -16249,6 +16344,8 @@ IR|ifilm en	u:commons/b/b9/IFILM.png	ifilmenglish.ir
 IR|ifilm2	u:fa/c/ce/Ifilm2logo.png	ifilm2.ir
 IR|ifilmpersian	u:commons/b/b9/IFILM.png	ifilmpersian.ir
 IR|ilam	t:commons/5/50/Ilam_TV.png/960	ilamtv.ir
+IR|imamhussein1	i:pDdUvz7.png	imamhusseintv1.ir
+IR|imamhusseintv1	https://live.imamhussein.tv/streamassest/images/1.png	imamhusseintv1.ir
 IR|iranbeauty	i:e8vc8vh.jpg	iranbeauty.ir
 IR|iranearyaee	i:EYlcV3e.png	iranearyaeetv.ir
 IR|iraneman	https://static.telewebion.com/channelsLogo/9ee212fa-ad8b-45eb-a5fa-d737b4b6ef05/default	iraneman.ir
@@ -16299,6 +16396,7 @@ IR|oxir	i:MGMhUDx.png	oxirtv.ir
 IR|palestinetv	https://i.ibb.co/svrZNZTX/Palestine.png	palestinetv.ir
 IR|payvand	i:o2Ww77N.png	payvandtv.ir
 IR|persian1	i:5ZTaxcO.png	persiantv1.ir
+IR|persianateen	i:XVl46WU.png	persianateen.ir
 IR|persianfilm	i:AB0BaaA.png	persianfilm.ir
 IR|pltv	i:heWo9rY.png	pltv.ir
 IR|pooya	u:fa/5/5a/POOYA_tv_2.png	pooyatv.ir
@@ -17058,7 +17156,6 @@ IT|unire	i:QRQRCSD.png	uniretv.it
 IT|unire1	i:5HayM1y.png	uniretv1.it
 IT|unireblu	i:Et3xdTl.png	unireblu.it
 IT|uniresat	i:o732hZf.png	uniresat.it
-IT|v2beat	i:PXGqyLn.png	v2beattv.it
 IT|value24	i:FdEyI96.png	value24tv.it
 IT|vera	i:7o1bq3p.png	veratv.it
 IT|vh1	i:ZZEvehR.png	vh1.it
@@ -17069,7 +17166,6 @@ IT|videolinasardegna	i:nQwXaef.png	videolinasardegna.it
 IT|videonovara	i:AJAYgyN.png	videonovara.it
 IT|videorola	i:9w54eVy.png	videorola.it
 IT|videostarcanale193	i:iqWxxi1.png	videostarcanale193.it
-IT|viib	i:PXGqyLn.png	v2beattv.it
 IT|virginradio	i:aUY2KvX.png	virginradiotv.it
 IT|visualradio	i:ah14ah0.png	visualradio.it
 IT|vuemme	i:Cs1kX12.png	vuemme.it
@@ -19374,6 +19470,7 @@ MN|mongoliannews	https://www.mongolsat.mn/assets/img/channel/25.png	mongoliannew
 MN|mongolkino	https://www.ddishtv.mn/images/mongol-kino.png	mongolkino.mn
 MN|mongolsatpromo	https://www.mongolsat.mn/assets/img/channel/1.png	mongolsatpromo.mn
 MN|mongoltsuvral	https://connect.ddishtv.mn/img/logo/mongolTsuvral.png	mongoltsuvral.mn
+MN|monichatglobal	https://i.ibb.co/DDR4ktpq/Screenshot-2026-12-08-083133.png	monichatglobal.mn
 MN|moviebox	https://www.mongolsat.mn/assets/img/channel/909.png	moviebox.mn
 MN|moviemax	i:q0F1ba3.png	moviemax.mn
 MN|muont1	i:chqFY0J.png	muont1.mn
@@ -19405,7 +19502,6 @@ MN|spsglobal	i:TIvgVQD.png	spsglobal.mn
 MN|spsnational	i:7g3ByLb.png	spsnational.mn
 MN|spsnba	i:LxpqOU1.png	spsnbatv.mn
 MN|spsplus	i:40PYZiq.png	spsplus.mn
-MN|spsprime	i:TgdNzkw.png	spsprime.mn
 MN|star	https://www.mongolsat.mn/assets/img/channel/15.png	startv.mn
 MN|sukhbaatar	i:dQmrzcG.png	sukhbaatartv.mn
 MN|suld	https://www.mongolsat.mn/assets/img/channel/20.png	suldtv.mn
@@ -20448,6 +20544,7 @@ NG|deeperchristianlifeministry	i:2gpIuc6.png	deeperchristianlifeministry.ng
 NG|deltarainbow	i:H9n7ypK.png	drtvwarri.ng
 NG|dexterity	i:PDBA4mn.png	dexteritytv.ng
 NG|divinehand	i:ZdOB7D1.png	divinehandtv.ng
+NG|dondedieu	https://fan-club-cine.dondedieu.live/assets/logo-tsA66aHQ.jpg	dondedieutv.ng
 NG|dove	i:wOlMfCR.png	dovetv.ng
 NG|drtvwarri	i:H9n7ypK.png	drtvwarri.ng
 NG|dunamis	i:thGAXeM.png	dunamistv.ng
@@ -21688,6 +21785,7 @@ PE|kallpa	i:QmQJgMe.png	kallpatv.pe
 PE|karibena	i:cgHjg1e.png	karibena.pe
 PE|kbo	i:RL8NOts.png	kbo.pe
 PE|kebuena	i:F3IuQD6.png	kebuena.pe
+PE|kidstoons	https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaDtPFvg_5-EfZi_GC7S8liHzEGtLNn1ktNk1vwRTHjgMWFdNwDOp2sG1p&s=10	kidstoons.pe
 PE|kora	i:ahBYv4x.png	koratv.pe
 PE|l1	i:eRmXneK.png	l1.pe
 PE|l1max	i:2fziU2B.png	l1max.pe
@@ -22038,7 +22136,7 @@ PH|light	i:bsjhl6L.png	lighttv.ph
 PH|livingasia	i:q3UToRM.png	livingasiachannel.ph
 PH|magic89 9	https://i1.sndcdn.com/artworks-26briZyv3GjlLrIe-xkElxA-t1080x1080.jpg	magic899.ph
 PH|metro	i:mRMPwfl.jpg	metrochannel.ph
-PH|mindanow	i:xBlYirh.jpeg	mindanownetworktv.ph
+PH|mindanow	i:xBlYirh.jpeg	mindanownetwork.ph
 PH|myx	i:pbHuUuV.png	myx.ph
 PH|myxmiddleeast	i:ajLKbQv.png	myxmiddleeast.ph
 PH|nationalgeographic	t:commons/f/fc/Natgeologo.svg/960|p	nationalgeographic.ph
@@ -22473,7 +22571,6 @@ PL|novelasplus	t:commons/9/90/Novelas%2B_logo.png/960	novelasplus.pl
 PL|nowa	i:8cHK49r.png	nowatv.pl
 PL|nuta	i:JHFUxDu.png	nutatv.pl
 PL|nutagold	i:BEs160o.png	nutagold.pl
-PL|panerextv	https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg	panerextv.pl
 PL|paramount	t:commons/9/9f/Paramount_Network.svg/960|p	paramountnetwork.pl
 PL|paramountpoland	t:commons/9/9f/Paramount_Network.svg/960|p	paramountnetwork.pl
 PL|pinotv	https://i.ibb.co/bR80zsz5/7701.jpg	pinotv.pl
@@ -22788,10 +22885,10 @@ PT|adalmada	i:AlKQZcZ.jpeg	adalmadatv.pt
 PT|adb	https://i.ibb.co/HGfTJwt/ADBTV.jpg	adbtv.pt
 PT|adburaca	https://i.ibb.co/HGfTJwt/ADBTV.jpg	adbtv.pt
 PT|advnce	i:TjDIy0N.png	advnce.pt
-PT|ae	https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512	amcbreak.pt
+PT|ae	i:oKmTtOE.png	amcbreak.pt
 PT|agueda	i:MDL0vmo.png	aguedatv.pt
 PT|almalusa	i:LnLFf8D.png	almalusa.pt
-PT|amcbreak	https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512	amcbreak.pt
+PT|amcbreak	i:oKmTtOE.png	amcbreak.pt
 PT|amccrime	i:zTujTRr.png	amccrime.pt
 PT|animaxportugal	i:tJQckal.png	axnmovies.pt
 PT|artv	i:y00t9hr.png	artv.pt
@@ -22800,8 +22897,8 @@ PT|axnblackportugal	i:tJQckal.png	axnmovies.pt
 PT|axnmovie	i:tJQckal.png	axnmovies.pt
 PT|axnportugal	t:commons/5/52/AXN_logo_%282015%29.svg/960|p	axn.pt
 PT|benfica	i:l6LACto.png	benficatv.pt
-PT|biography	https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512	amcbreak.pt
-PT|blaze	https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512	amcbreak.pt
+PT|biography	i:oKmTtOE.png	amcbreak.pt
+PT|blaze	i:oKmTtOE.png	amcbreak.pt
 PT|bomsom	i:pUKZ9ec.png	bomsomtv.pt
 PT|campopequeno	i:37kKyy1.png	campopequenotv.pt
 PT|canal11	i:mbQCGm5.png	canal11.pt
@@ -22828,7 +22925,7 @@ PT|famatv	https://i.ibb.co/tMmRp18/Fama-TV-cor-whitebg-hotizontal.jpg	famatv.pt
 PT|fox	i:hSDN9YQ.png	fox.pt
 PT|foxcomedy	i:yLZZPPy.png	foxcomedy.pt
 PT|fuel	i:I8mviBy.png	fueltv.pt
-PT|globo	t:commons/b/bf/Globo_2024.svg/960|p	globo.pt
+PT|globo	i:kd8ed6d.png	globo.pt
 PT|globonow	i:PYTHMEm.png	globonow.pt
 PT|historia	i:VUy8xIG.png	historia.pt
 PT|iestv	i:zYj5pU5.png	iestv.pt
@@ -22866,6 +22963,8 @@ PT|radiocrista	i:nqKpNLn.jpeg	radiotelevisaocrista.pt
 PT|radiodofolcloreportugues	i:I60nQuR.png	rfptv.pt
 PT|radiosines	i:Oe6F1nL.png	radiosines.pt
 PT|radiotelevisaocrista	i:nqKpNLn.jpeg	radiotelevisaocrista.pt
+PT|recordnews	i:wN2GZZS.png	recordnews.pt
+PT|recordnewsinternacional	i:wN2GZZS.png	recordnews.pt
 PT|recordtveuropa	i:DvxfBTE.png	recordtveuropa.pt
 PT|rfptv	i:I60nQuR.png	rfptv.pt
 PT|rtp1	https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp1_2026.png	rtp1.pt
@@ -22916,7 +23015,7 @@ PT|tvcineedition	i:G2pYTem.png	tvcineedition.pt
 PT|tvcineemotion	i:5yfDDx3.png	tvcineemotion.pt
 PT|tvcinetop	i:uMmmK0s.png	tvcinetop.pt
 PT|tvfatima	i:0Nz2GqC.png	tvfatima.pt
-PT|tvi	i:H8Tgl7m.png	tvi.pt
+PT|tvi	i:H9AZgJq.png	tvi.pt
 PT|tvi24	i:bc6tYVZ.png	cnnportugal.pt
 PT|tviafrica	https://i.ibb.co/vBbSHB4/Tvi-africa.png	tviafrica.pt
 PT|tviinternacional	i:l1cun8s.png	tviinternacional.pt
@@ -22933,7 +23032,7 @@ PT|tvverdade	i:I8zHWEG.png	tvverdade.pt
 PT|unife	i:0gFp6Xr.png	unifetv.pt
 PT|vintv	https://static.wikia.nocookie.net/logopedia/images/5/5b/VinTV_Portugal_2026.png	vintv.pt
 PT|vitecazores	i:NaDX3sm.png	vitecazorestv.pt
-PT|vplustvi	u:pt/e/ef/V%2BTVI_Logo.png	vplustvi.pt
+PT|vplustvi	i:HHHCHCT.png	vplustvi.pt
 PT|way	https://i.ibb.co/gdpvKpS/cropped-Asset-1.png	waytv.pt
 PT|манацерковьонлайн	i:PruXLqS.png	manatserkovonlayn.pt
 PT|твманарусский	i:fACHqmY.png	tvmanarusskiy.pt
@@ -23082,6 +23181,7 @@ PY|rtvdelsur	i:VOHomfA.png	rtvdelsur.py
 PY|salto	i:npL1bPz.jpg	saltotv.py
 PY|satelital	i:UqPuwQb.png	satelitaltv.py
 PY|senado	i:LzgODUS.png	senadotv.py
+PY|simplementecielo	i:LehQBmc.png	simplementecielotv.py
 PY|somosdeleste	i:xkT9d1a.png	somosdeleste.py
 PY|sponline	i:tC3loE2.jpeg	sptvonline.py
 PY|suceso	i:BwRNes1.png	sucesotv.py
@@ -23114,6 +23214,7 @@ PY|urbana	i:sHVUzAf.png	urbanatv.py
 PY|urbanoradio96 5	i:tjoNcrj.jpg	urbanoradiotv965.py
 PY|venusmedia	i:XwmUbfp.png	venusmedia.py
 PY|villaelisaradio	i:ryzCsvy.jpg	villaelisaradiotv.py
+PY|xpressparaguari	i:egb0NmD.jpeg	xpresstvparaguari.py
 PY|yaguaronradio	i:GVjRc0L.jpeg	yaguaronradiotv.py
 RE|canalnumeriquejeunesseoceanindien	i:uUzEdhe.png	cnjoitv.re
 RE|canalplusreunion	i:E2p7ur6.png	canalplusreunion.re
@@ -23159,6 +23260,7 @@ RO|arges	i:qufz6nk.png	argestv.ro
 RO|as	https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320	astv.ro
 RO|asbistrita	https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320	astv.ro
 RO|asiaexpressnonstop	https://assets.antenaplay.ro/2026/08/25/00keSCoSw0EaWnICcuYB.png	asiaexpressnonstop.ro
+RO|asiatv	https://static.wikia.nocookie.net/logopedia/images/b/b5/Asia_TV_2026.png/revision/latest?cb=20260307173634	asiatv.ro
 RO|atlas	https://vranceaatlastv.ro/wp-content/uploads/2018/02/cropped-logo-site-1-1.png	atlastv.ro
 RO|atlasfocsani	https://vranceaatlastv.ro/wp-content/uploads/2018/02/cropped-logo-site-1-1.png	atlastv.ro
 RO|atomic	i:O4uI0Uy.png	atomictv.ro
@@ -23205,7 +23307,7 @@ RO|discovery	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannel.ro
 RO|diva	i:bgBZgW0.png	diva.ro
 RO|divaromania	i:bgBZgW0.png	diva.ro
 RO|dobrogea	https://i.ibb.co/5vqQn2V/fb-logo.png	dobrogeatv.ro
-RO|dotto	i:pfs882Z.png	dottotv.ro
+RO|dotto	https://static.wikia.nocookie.net/logopedia/images/1/1a/Dotto_TV.png/revision/latest?cb=20241108194725	dottotv.ro
 RO|emi	i:B5zssCz.png	emitv.ro
 RO|euronewsromania	i:jUOVUXt.png	euronewsromania.ro
 RO|exclusiv	i:xw1IWoO.png	exclusivtv.ro
@@ -23360,8 +23462,6 @@ RO|rrtm	https://myradioonline.ro/public/uploads/radio_img/radio-romania-targu-mu
 RO|rtvd	i:jA1DnDu.png	radiotelevizuneadiasporei.ro
 RO|salajeanulinfo	i:IoSqOH7.png	salajeanulinfo.ro
 RO|sangeorz	https://sangeorztv.ro/wp-content/uploads/2025/12/sangeorz-tv-3.png	sangeorztv.ro
-RO|senateofromania	https://www.senat.ro/img/LogoSenat.webp	senateofromania.ro
-RO|senatulromaniei	https://www.senat.ro/img/LogoSenat.webp	senateofromania.ro
 RO|sens	https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523	senstv.ro
 RO|smart	i:3QUH7WS.png	smarttv.ro
 RO|smartfm	https://www.smartradio.ro/wp-content/themes/smart-radio/img/Logo_SmartRadio.png	smartradio.ro
@@ -23393,7 +23493,6 @@ RO|traditional	https://i.ibb.co/G5bNH48/Traditional-TV-HD.png	traditionaltv.ro
 RO|tralala	i:xJBMnjy.png	tralalatv.ro
 RO|transilvanialook	i:hROcepe.png	primasport2.ro
 RO|transilvanialve	https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905	primasport1.ro
-RO|trinitas	i:mOPEttN.png	trinitastv.ro
 RO|ttv	i:hROcepe.png	primasport2.ro
 RO|turnerclassicmovieromania	t:commons/5/5e/Warner2018LA.png/960	warnertv.ro
 RO|tv1	https://tv1sm.ro/uploads/logo/logo_6725d98a792221-79839652.jpg	tv1.ro
@@ -23561,6 +23660,7 @@ RS|kcn2music	i:iOJhLJU.png	tvkcn2.rs
 RS|kcn3	i:F89h2Bp.png	tvkcn3.rs
 RS|kitchen	i:WcGKc4C.png	kitchentv.rs
 RS|koreni	i:kXUQrp2.png	koreni.rs
+RS|ktv	https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png	ktv.rs
 RS|kurir	i:HBPnUD5.png	kurirtv.rs
 RS|kurirtelevizija	i:HBPnUD5.png	kurirtv.rs
 RS|lol	i:fPdlyJJ.png	lol.rs
@@ -24044,6 +24144,106 @@ RU|amediapremium	i:UUjehw9.png	amediapremium.ru
 RU|amurskoyeoblastnoye	i:L55yGJu.png	amurskoyeoblastnoyetv.ru
 RU|anekdot	i:wKfB79s.png	anekdottv.ru
 RU|ani	i:i2AP0hp.png	ani.ru
+RU|antenna2000smovie	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png	antenna2000smovies.ru
+RU|antenna70smovie	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png	antenna70smovies.ru
+RU|antenna80smovie	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png	antenna80smovies.ru
+RU|antennaactioncomedy	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png	antennaactioncomedy.ru
+RU|antennaadventure	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png	antennaadventure.ru
+RU|antennaamoral	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png	antennaamoral.ru
+RU|antennaanime	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png	antennaanime.ru
+RU|antennacartoons	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png	antennacartoons.ru
+RU|antennachinahongkong	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png	antennachinahongkong.ru
+RU|antennacomedy	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png	antennacomedy.ru
+RU|antennacrime	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png	antennacrime.ru
+RU|antennadetective	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png	antennadetective.ru
+RU|antennadisastermovie	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png	antennadisastermovies.ru
+RU|antennaeasterneurope	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png	antennaeasterneurope.ru
+RU|antennaepicslegends	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png	antennaepicslegends.ru
+RU|antennafairytales	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png	antennafairytales.ru
+RU|antennafamily	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png	antennafamily.ru
+RU|antennafamilycomedy	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png	antennafamilycomedy.ru
+RU|antennafantasy	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png	antennafantasy.ru
+RU|antennagermancinema	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png	antennagermancinema.ru
+RU|antennaheist	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png	antennaheist.ru
+RU|antennahistorymovie	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png	antennahistorymovies.ru
+RU|antennahollywoodclassics	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png	antennahollywoodclassics.ru
+RU|antennahorror	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png	antennahorror.ru
+RU|antennahorrorcomedy	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png	antennahorrorcomedy.ru
+RU|antennajapanesecinema	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png	antennajapanesecinema.ru
+RU|antennakids	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png	antennakids.ru
+RU|antennakoreancinema	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png	antennakoreancinema.ru
+RU|antennamafiagangsters	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png	antennamafiagangsters.ru
+RU|antennamartialarts	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png	antennamartialarts.ru
+RU|antennamonsterszombies	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png	antennamonsterszombies.ru
+RU|antennanewreleases	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png	antennanewreleases.ru
+RU|antennanewyearmovie	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png	antennanewyearmovies.ru
+RU|antennanoir	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png	antennanoir.ru
+RU|antennaprisonescape	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png	antennaprisonescape.ru
+RU|antennaretro	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png	antennaretro.ru
+RU|antennaretroscifi	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png	antennaretroscifi.ru
+RU|antennaromanticcomedy	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png	antennaromanticcomedy.ru
+RU|antennarussiancinema	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png	antennarussiancinema.ru
+RU|antennarussiancomedy	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png	antennarussiancomedy.ru
+RU|antennascandinaviancinema	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png	antennascandinaviancinema.ru
+RU|antennasovietdetective	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png	antennasovietdetective.ru
+RU|antennaspymovie	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png	antennaspymovies.ru
+RU|antennasuperheroes	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png	antennasuperheroes.ru
+RU|antennasurvival	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png	antennasurvival.ru
+RU|antennateenmovie	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png	antennateenmovies.ru
+RU|antennaturkishcinema	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png	antennaturkishcinema.ru
+RU|antennawar	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png	antennawar.ru
+RU|antennawesterns	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png	antennawesterns.ru
+RU|antennawwii	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png	antennawwii.ru
+RU|antennaаморал	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png	antennaamoral.ru
+RU|antennaаниме	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png	antennaanime.ru
+RU|antennaбоевыеискусства	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png	antennamartialarts.ru
+RU|antennaвеликаяотечественная	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png	antennawwii.ru
+RU|antennaвестерны	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png	antennawesterns.ru
+RU|antennaвоенные	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png	antennawar.ru
+RU|antennaвосточнаяевропа	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png	antennaeasterneurope.ru
+RU|antennaвыживание	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png	antennasurvival.ru
+RU|antennaголливудскаяклассика	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png	antennahollywoodclassics.ru
+RU|antennaдетективы	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png	antennadetective.ru
+RU|antennaдетскоекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png	antennakids.ru
+RU|antennaдлявсейсемьи	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png	antennafamily.ru
+RU|antennaистория	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png	antennahistorymovies.ru
+RU|antennaкино2000х	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png	antenna2000smovies.ru
+RU|antennaкино70х	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png	antenna70smovies.ru
+RU|antennaкино80х	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png	antenna80smovies.ru
+RU|antennaкитайигонконг	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png	antennachinahongkong.ru
+RU|antennaкомедии	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png	antennacomedy.ru
+RU|antennaкомедииужасов	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png	antennahorrorcomedy.ru
+RU|antennaкомедийныебоевики	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png	antennaactioncomedy.ru
+RU|antennaкорейскоекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png	antennakoreancinema.ru
+RU|antennaкриминал	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png	antennacrime.ru
+RU|antennaмафияигангстеры	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png	antennamafiagangsters.ru
+RU|antennaмонстрыизомби	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png	antennamonsterszombies.ru
+RU|antennaмультфильмы	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png	antennacartoons.ru
+RU|antennaнемецкоекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png	antennagermancinema.ru
+RU|antennaновинки	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png	antennanewreleases.ru
+RU|antennaновогоднеекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png	antennanewyearmovies.ru
+RU|antennaнуар	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png	antennanoir.ru
+RU|antennaограбления	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png	antennaheist.ru
+RU|antennaподростковоекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png	antennateenmovies.ru
+RU|antennaприключения	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png	antennaadventure.ru
+RU|antennaретро	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png	antennaretro.ru
+RU|antennaретрофантастика	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png	antennaretroscifi.ru
+RU|antennaромантическиекомедии	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png	antennaromanticcomedy.ru
+RU|antennaроссийскиекомедии	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png	antennarussiancomedy.ru
+RU|antennaроссийскоекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png	antennarussiancinema.ru
+RU|antennaсемейныекомедии	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png	antennafamilycomedy.ru
+RU|antennaсказки	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png	antennafairytales.ru
+RU|antennaскандинавскоекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png	antennascandinaviancinema.ru
+RU|antennaсоветскиедетективы	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png	antennasovietdetective.ru
+RU|antennaсупергерои	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png	antennasuperheroes.ru
+RU|antennaтурецкоекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png	antennaturkishcinema.ru
+RU|antennaтюрьмаипобег	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png	antennaprisonescape.ru
+RU|antennaужасы	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png	antennahorror.ru
+RU|antennaфильмыкатастрофы	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png	antennadisastermovies.ru
+RU|antennaфэнтези	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png	antennafantasy.ru
+RU|antennaшпионскоекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png	antennaspymovies.ru
+RU|antennaэпосыилегенды	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png	antennaepicslegends.ru
+RU|antennaяпонскоекино	https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png	antennajapanesecinema.ru
 RU|appetitniy	https://ntvplus.tv/files/image/91/78/10/aap.png	appetitniy.ru
 RU|arigus	i:Hb303ch.png	arigus.ru
 RU|aris24	i:CTFVEAb.png	aris24.ru
@@ -24639,6 +24839,7 @@ RU|smotrim100klassika	i:aASNpKq.png	smotrim100klassika.ru
 RU|smotrim100lyubov	i:4EFh0nu.png	smotrim100lyubov.ru
 RU|smotrim100muzhskoe	i:UY3fjYU.png	smotrim100muzhskoe.ru
 RU|smotrim100prazdnik	i:NEcqFse.png	smotrim100prazdnik.ru
+RU|smotrim100serial	https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg	smotrim100serial.ru
 RU|smotrim100talkshow	https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg	smotrim100talkshow.ru
 RU|soblazn	https://images.restream-media.net/images/dav01vomifecd0sp7gh0.png	soblazn.ru
 RU|sochi24	i:iwWxkl6.png	sochi24.ru
@@ -25366,6 +25567,7 @@ RU|смотрим100классика	i:aASNpKq.png	smotrim100klassika.ru
 RU|смотрим100любовь	i:4EFh0nu.png	smotrim100lyubov.ru
 RU|смотрим100мужское	i:UY3fjYU.png	smotrim100muzhskoe.ru
 RU|смотрим100праздник	i:NEcqFse.png	smotrim100prazdnik.ru
+RU|смотрим100сериал	https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg	smotrim100serial.ru
 RU|смотрим100токшоу	https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg	smotrim100talkshow.ru
 RU|смотрим100факты	i:dB3cJzO.png	smotrim100fakty.ru
 RU|соблазн	https://images.restream-media.net/images/dav01vomifecd0sp7gh0.png	soblazn.ru
@@ -25506,6 +25708,7 @@ RW|contact	i:sb6gK3K.jpeg	contacttv.rw
 RW|eamg	i:YOVFZlZ.png	eamgtv.rw
 RW|etvrwanda	i:jSj1zR8.png	etvrwanda.rw
 RW|flash	i:0IViNQw.png	flashtv.rw
+RW|ganza	i:03QcWZa.jpeg	ganzatv.rw
 RW|genesis	i:Py8AVFv.jpeg	genesistv.rw
 RW|goodrich	i:52ouIBt.png	goodrichtv.rw
 RW|isango	i:EfsHaMQ.png	isangotv.rw
@@ -26298,6 +26501,7 @@ SN|a2ireligion	i:54WrwyN.jpg	a2ireligion.sn
 SN|africa7	i:wQStKXE.png	africa7.sn
 SN|afrikapoulaar	i:Lh1v1Wh.jpg	afrikapoulaartv.sn
 SN|ahloumouride	i:db3Yhif.jpg	ahloumouridetv.sn
+SN|ahlousunnah	https://sunnahmediagroupe.com/logo.webp	ahlousunnahtv.sn
 SN|alfayda	i:FUb56OW.jpeg	alfaydatv.sn
 SN|alkhadimiyyah	i:xMYkX8d.jpg	alkhadimiyyahtv.sn
 SN|almouridiyyah	i:aqS5qhq.png	almouridiyyahtv.sn
@@ -26374,6 +26578,7 @@ SN|seneweb	i:i9P2qjs.png	senewebtv.sn
 SN|senjeunes	i:MeCSPsI.jpg	senjeunestv.sn
 SN|siweul	i:qAHD1vb.png	siweultv.sn
 SN|sk2	i:1C8HGta.jpeg	sk2tv.sn
+SN|sunnahmediagroupe	https://sunnahmediagroupe.com/logo.webp	ahlousunnahtv.sn
 SN|sunugal24	i:7ynSfen.png	sunugal24.sn
 SN|sunulabel	i:Ibp7IBk.jpeg	sunulabeltv.sn
 SN|sunuyeuf	i:WSlppQj.png	sunuyeuf.sn
@@ -27085,6 +27290,7 @@ TR|cekmekoy	i:sjAGFWu.png	cekmekoytv.tr
 TR|cem	i:x5YNUfz.png	cemtv.tr
 TR|cgtndocumentary	t:commons/d/d6/CGTN_Documentary_logo.png/960	cgtndocumentary.tr
 TR|ciftci	i:CLzP4vL.png	ciftcitv.tr
+TR|cine1	https://www.cine1.com.tr/img/cine1loogo.png	cine1.tr
 TR|cnbce	t:commons/d/dc/CNBC-e_2025.svg/960|p	cnbce.tr
 TR|cnbcturkiye	t:commons/d/dc/CNBC-e_2025.svg/960|p	cnbce.tr
 TR|cnnturk	t:commons/5/59/CNN_T%C3%BCrk_logo.svg/960|p	cnnturk.tr
@@ -27268,6 +27474,7 @@ TR|number1ask	i:slwbux7.png	number1ask.tr
 TR|number1damar	i:rYtbAGZ.png	number1damar.tr
 TR|number1dance	i:ZM4PSyq.png	number1dance.tr
 TR|number1turk	i:18zjk3q.png	number1turk.tr
+TR|obb	https://obbtv.com/obbtv-yeni/assets/logo.png	obbtv.tr
 TR|on4	i:qGRa1KI.png	on4tv.tr
 TR|on6	i:k7rS2gC.png	on6.tr
 TR|oncu	i:TGPNYrD.jpg	oncutv.tr
@@ -27287,6 +27494,7 @@ TR|powerturktaptaze	i:a5nW3HU.png	powerturktaptaze.tr
 TR|qaf	i:hrk7Uce.png	qaftv.tr
 TR|rehber	i:fpkaw78.png	rehbertv.tr
 TR|rumeli	i:xpRPX3a.png	rumelitv.tr
+TR|saban	https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png	sabantv.tr
 TR|salam	i:ivugNof.png	salamtv.tr
 TR|sariyer	i:lfHVabz.png	sariyertv.tr
 TR|semerkand	i:UVGGrQd.png	semerkandtv.tr
@@ -27764,8 +27972,8 @@ UA|1plus1україна	i:FlG7npq.png	1plus1ukraina.ua
 UA|1plus1інтернешнл	i:LOY0rtp.png	1plus1international.ua
 UA|24kanal	https://pbs.twimg.com/profile_images/1498285886714298374/EMSJzC-0_400x400.jpg	24kanal.ua
 UA|2plus2	i:v6KBgqk.png	2plus2.ua
-UA|2plus2marathon	i:v6KBgqk.png	2plus2marathon.ua
-UA|2plus2марафон	i:v6KBgqk.png	2plus2marathon.ua
+UA|2plus2marathon	u:commons/b/bb/2%2B2_Marathon.png	2plus2marathon.ua
+UA|2plus2марафон	u:commons/b/bb/2%2B2_Marathon.png	2plus2marathon.ua
 UA|36 6	i:sC0K5BZ.png	366tv.ua
 UA|4evercinema	i:vFOgVbG.png	4evercinema.ua
 UA|4everdrama	i:CD3vZU6.png	4everdrama.ua
@@ -28597,6 +28805,7 @@ UG|tayariwest	i:tbnOtUZ.jpeg	tayariwesttv.ug
 UG|tbs	i:SbMFm1J.jpeg	tbstv.ug
 UG|tooro	i:2bwPHgZ.png	toorotv.ug
 UG|top	i:aKbHjFO.png	toptv.ug
+UG|tridi	https://stream.tridi.org/static/tridi-logo.jpg	triditv.ug
 UG|trumpetoffaith	i:L7aP4ai.png	trumpetoffaithtv.ug
 UG|trust	i:01k6voZ.png	trusttv.ug
 UG|turn	i:icK8ob1.jpeg	turntv.ug
@@ -29052,6 +29261,7 @@ US|bayvoice	i:gcRT5lN.png	bayvoicetv.us
 US|baywatch	i:c2esKHg.png	baywatch.us
 US|bbca	https://imgx.fubo.tv/station_logos/bbc-america_c.png	bbcamerica.us
 US|bbcamerica	https://imgx.fubo.tv/station_logos/bbc-america_c.png	bbcamerica.us
+US|bbcfood	i:kcmHcSx.png	bbcfood.us
 US|bbchomegarden	i:rC0pi1D.png	bbchomegarden.us
 US|bbckids	i:vKUD64a.png	bbckids.us
 US|bbctravel	i:QiuYWs9.png	bbctravel.us
@@ -29818,6 +30028,7 @@ US|ditty	i:4PUeeZl.png	dittytv.us
 US|divaadria	i:iiuTYRU.png	divaadria.us
 US|diy	t:commons/4/40/Magnolia_Network.svg/960|p	magnolianetwork.us
 US|diya	i:1fC7tqH.png	diyatv.us
+US|djduro	https://live.srtmediahd.com/logo-email.png	djdurotv.us
 US|dkn	i:DIau0GB.png	dkn.us
 US|dmacommunityaccess	i:pb1K3dc.png	dmacommunityaccess.us
 US|dmagovernmentaccess	i:aJPp2VG.png	dmagovernmentaccess.us
@@ -30260,7 +30471,6 @@ US|fwtvcommunity	i:2IVjBqY.png	fortworthtvcommunitychannel.us
 US|fwtvmunicipal	i:2IVjBqY.png	fortworthtvmunicipalchannel.us
 US|fx	https://i.ibb.co/35wTxjfF/IMG-2451.png	fx.us
 US|fxlatinamerica	t:commons/4/4d/FX_International_logo.svg/960|p	fxlatinamerica.us
-US|fxm	https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9416865/8be9fa5d44c8ad685559379159e28ae9/284x160-Q75_8be9fa5d44c8ad685559379159e28ae9.png	fxm.us
 US|fxmovie	t:commons/c/cb/FX_Movies_logo.svg/960|p	fxmoviechannel.us
 US|fxx	https://i.ibb.co/Q7jLGRLN/IMG-2452.png	fxx.us
 US|fyi	t:commons/6/6d/FYI%2C_logo.svg/960|p	fyi.us
@@ -31644,6 +31854,7 @@ US|nbc	t:commons/7/7a/NBC_logo_2022_%28vertical%29.svg/960|p	nbc.us
 US|nbcamericancrimes	u:commons/4/4b/NBC_American_Crimes.png	nbcamericancrimes.us
 US|nbccomedyvault	i:nydZWwg.png	nbccomedyvault.us
 US|nbcnewsnow	i:lw2THVt.png	nbcnewsnow.us
+US|nbcsn	t:commons/9/9e/NBCSN_logo_%28flat%29.svg/960|p	nbcsn.us
 US|nbcsport	i:EzNf2Yx.png	nbcsportsnow.us
 US|nbcsportbayarea	i:MTgUVKx.png	nbcsportsbayarea.us
 US|nbcsportbayareaplus	i:AbjaryJ.png	nbcsportsbayareaplus.us
@@ -31990,6 +32201,7 @@ US|overcomers	https://overcomerstv.live/wp-content/uploads/2025/10/Overcomers-tv
 US|overtime	i:9S9k4IK.png	overtime.us
 US|oxygentruecrime	t:commons/d/df/Oxygen_TV_%282017_Logo%29.svg/960|p	oxygentruecrime.us
 US|p3	https://www.vivalivetv.com/public/files/shows/0/1/3449-294x165-FFFFFF.jpg	p3tv.us
+US|pac12insider	i:736QREy.png	pac12insider.us
 US|pac14	i:uD4R8Bz.png	pac14.us
 US|pacificblue	i:hmM26A5.png	pacificblue.us
 US|pacificisland	i:OtT1qYE.png	pacificislandnetwork.us
@@ -32518,6 +32730,7 @@ US|revrylatinx	https://admin.worldlivetv.stream/upload/files/thumbnail/vuth_1676
 US|revrynews	i:lKMYCkb.png	revrynews.us
 US|rewind	t:commons/0/0b/Rewind_TV_2021_slogan.svg/1920|p	rewindtv.us
 US|rfd	i:FcT3beY.png	rfdtv.us
+US|riah	https://riahstudio.github.io/riah-tv/logo-512.png	riahtv.us
 US|rialto	i:q5ewj3E.png	rialtonetwork.us
 US|rich	i:T0ajted.png	rich.us
 US|ride	i:QCRbXmf.png	ridetv.us
@@ -34169,6 +34382,7 @@ VE|latina	https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LAT
 VE|lgd	i:a9E0DTY.jpeg	lgdtelevision.ve
 VE|luzinternacional	i:sC8p438.png	luztvinternacional.ve
 VE|margarita	i:lxEkp0s.jpeg	margaritatv.ve
+VE|mas	https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg	masnetworktelevision.ve
 VE|mastalk	i:unE2LGz.jpg	mastalk.ve
 VE|maxanime	i:Oj3hEBh.jpg	maxanime.ve
 VE|maxima	i:HMZRVL5.jpeg	maximatv.ve
@@ -34185,6 +34399,8 @@ VE|nuestravision	i:bjaWvyW.png	nuestravision.ve
 VE|oasis	i:TEr1U90.png	oasistelevision.ve
 VE|omega	i:UjwUb37.jpeg	omegatv.ve
 VE|onza	i:usrP6T2.png	onzatv.ve
+VE|optiradiofm	https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png	optiradiofm.ve
+VE|optiradiofrecuenciamodulada	https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png	optiradiofm.ve
 VE|oxigeno	i:n3PweBQ.png	oxigenotv.ve
 VE|oye90 9fm	i:1z9W4rj.png	oye909fm.ve
 VE|panavision	i:qj1qBn1.png	panavision.ve
@@ -34321,6 +34537,7 @@ VN|360movie	https://i.ibb.co/G49Jx381/IMG-2886.png	360movies4k.vn
 VN|360mrbean	https://static.wikia.nocookie.net/logos/images/1/1d/360_Mr._Bean.png/revision/latest?cb=20261031105652&path-prefix=vi	360mrbean.vn
 VN|360phim	https://i.ibb.co/G49Jx381/IMG-2886.png	360movies4k.vn
 VN|360tennis	https://i.ibb.co/JRXXyTMJ/IMG-2894.png	360tennis.vn
+VN|360thamtuconan	https://static.wikia.nocookie.net/logos/images/7/7f/360_Th%C3%A1m_T%E1%BB%AD_Conan.png/revision/latest?cb=20261031105642&path-prefix=vi	360thamtuconan.vn
 VN|air	i:dooThJp.png	airtv.vn
 VN|angiang	i:efrauLr.png	angiangtv2.vn
 VN|angiang1	i:mgp6RAU.png	angiangtv1.vn
@@ -34352,6 +34569,7 @@ VN|daklak	i:gFfZvTW.png	daklaktv.vn
 VN|daknong	i:cha7S9e.png	daknongtv.vn
 VN|danang1	i:EOMuO1z.png	danangtv1.vn
 VN|danang2	https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/DRT%20-%20Da%20Nang%20TV/DRT2%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20%C4%90%C3%A0%20N%E1%BA%B5ng%202%20%E2%80%A2%20B%E1%BA%A3n%202.png	danangtv2.vn
+VN|detectiveconan360	https://static.wikia.nocookie.net/logos/images/7/7f/360_Th%C3%A1m_T%E1%BB%AD_Conan.png/revision/latest?cb=20261031105642&path-prefix=vi	360thamtuconan.vn
 VN|dhammasapha	i:TWJgMuE.jpg	dhammasaphatv.vn
 VN|dienbien	i:u308o8q.png	dienbientv.vn
 VN|dongnai1	i:oQyioVa.png	dongnaitv1.vn
@@ -34371,6 +34589,7 @@ VN|haugiang	https://i.ibb.co/JjVvkMsf/cantho2-2025.png	canthotv2.vn
 VN|hbtv	i:nyfysP7.png	hbtv.vn
 VN|hdtv	https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HDTV%20HD%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20H%E1%BA%A3i%20D%C6%B0%C6%A1ng/HDTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20H%E1%BA%A3i%20D%C6%B0%C6%A1ng%20(1).png	hdtv.vn
 VN|hgtv	https://i.ibb.co/JjVvkMsf/cantho2-2025.png	canthotv2.vn
+VN|hitv	https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png	hitv.vn
 VN|hollywoodclassic	t:commons/2/24/Hollywood_Classic.webp/960|p	hollywoodclassic.vn
 VN|houngfa	i:2pPssn4.png	houngfatv.vn
 VN|htv1	t:commons/0/04/HTV1.png/960	htv1.vn
@@ -34535,7 +34754,7 @@ VN|vtv9	u:commons/3/3b/VTV9_logo_2026.png	vtv9.vn
 VN|vtvhuyndaihomeshopping	i:g6it2z6.png	onhomeshopping.vn
 VN|vtvhyundaihomeshopping	i:ms11bjD.png	vtvhyundaihomeshopping.vn
 VN|yenbai	i:BwZRL7P.png	yenbaitv.vn
-VN|you	i:H8is0Qt.png	youtv.vn
+VN|youtv	i:H8is0Qt.png	youtv.vn
 VN|đongnai1	i:oQyioVa.png	dongnaitv1.vn
 VN|đongnai2	i:tNKPSkO.png	dongnaitv2.vn
 VN|đongnai3	i:6P39BiA.png	dongnaitv3.vn
