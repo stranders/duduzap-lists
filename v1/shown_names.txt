@@ -1,0 +1,109 @@
+# DuduZap: channels' names known one by one. "key TAB name": the name to show for the channel of that key,
+# where a playlist misspells it or no rule can know it. An entry touches the channels of exactly that key.
+# Lines that begin with # say nothing.
+AF|shamshed	Shamshad TV
+AT|hitradiooe3	Hitradio Ö3
+AT|rtlzwei	RTL Zwei
+BD|boisakshi	Boishakhi TV
+BG|suppertoons	Super Toons
+BG|viasatexplorer	Viasat Explore
+CA|noovooquebec	Noovo Quebec
+CA|stingrayeasylistenting	Stingray Easy Listening
+CH|telebiellingue	TeleBielingue
+CH|telezueri	TeleZüri
+CO|caracolinternational	Caracol Internacional
+CO|teleantoquia	Teleantioquia
+CR|telefibes	Telefides
+DE|n24dokcu	N24 Doku
+ES|atresseries	Atreseries
+ES|elconfedencial	El Confidencial TV
+ES|factoradeficcin	Factoría de Ficción
+ES|mligacampeonest8	M+ Liga de Campeones 8
+ES|paramountn	Paramount Network
+ES|syfyvos	Syfy VOS
+ES|vivirconperros	Vivir con perros
+FI|viasatexplorer	Viasat Explore
+FR|cineplusfamilly	Ciné+ Family
+FR|f3languedocrou	France 3 Languedoc-Roussillon
+FR|rmcalertesecurs	RMC Alerte Secours
+FR|techeco	Tech & Co
+GH|adome	Adom TV
+GR|axeloos	Acheloos TV
+GR|cosmotesporthighlight	Cosmote Sport Highlights
+GR|novasportpremiereleague	Novasports Premier League
+IL|knesset	Knesset Channel
+IL|realitychannell	Reality Channel
+IN|adhtiya	Adithya TV
+IN|amritha	Amrita TV
+IN|bhakti	Bhakthi TV
+IN|cnbcaawaz	CNBC Awaaz
+IN|cnbcbazar	CNBC Bajar
+IN|ddodiya	DD Odia
+IN|enter10	Enterr10
+IN|enter10bangla	Enterr10 Bangla
+IN|fakhtmarathi	Fakt Marathi
+IN|gujratfirst	Gujarat First
+IN|madhimugham	Madhimugam TV
+IN|malaimurasuseithikal	Malai Murasu Seithigal
+IN|mastii	Mastiii
+IN|mazavilmanorama	Mazhavil Manorama
+IN|putiyathalamurai	Puthiya Thalaimurai
+IN|shubhavaarta	Subhavaartha TV
+IN|starparvah	Star Pravah
+IN|studioonep	Studio One +
+IN|vandegujarati1	Vande Gujarat 1
+IN|vandegujarati10	Vande Gujarat 10
+IN|vandegujarati11	Vande Gujarat 11
+IN|vandegujarati12	Vande Gujarat 12
+IN|vandegujarati13	Vande Gujarat 13
+IN|vandegujarati15	Vande Gujarat 15
+IN|vandegujarati16	Vande Gujarat 16
+IN|vandegujarati2	Vande Gujarat 2
+IN|vandegujarati3	Vande Gujarat 3
+IN|vandegujarati4	Vande Gujarat 4
+IN|vandegujarati5	Vande Gujarat 5
+IN|vandegujarati6	Vande Gujarat 6
+IN|vandegujarati7	Vande Gujarat 7
+IN|vandegujarati8	Vande Gujarat 8
+IN|vandegujarati9	Vande Gujarat 9
+IN|vandhar	Vendhar TV
+IN|zeebollwood	Zee Bollywood
+IN|zeemarthi	Zee Marathi
+KZ|atamekenbusines	Atameken Business
+MX|depeliculaclassico	De Película Clásico
+MX|tvunam	TV UNAM
+NL|omroeppim	Omroep P&M
+NL|ziggosporttottal	Ziggo Sport Totaal
+PH|nbaphilipnes	NBA TV Philippines
+PK|ajjnews	Aaj News
+PK|geotezz	Geo Tez
+PK|lahorerung	Lahore Rang
+PL|cbsrrality	CBS Reality
+PT|sicinternational	SIC Internacional
+PT|tveinternational	TVE Internacional
+PT|tviinternational	TVI Internacional
+RO|viasatexplorer	Viasat Explore
+RS|belleami	Belle Amie
+RS|mojhappydrustvo	Moje Happy društvo
+RS|mojhappymuzika	Moja Happy muzika
+RS|mojhappyzemlja	Moja Happy zemlja
+RS|pinkcrimemysetry	Pink Crime & Mystery
+RS|pinkroll	Pink n Roll
+RS|pinkwesteren	Pink Western
+SO|putland	Puntland TV
+TR|discowery	Discovery Channel
+TR|exxenspor3	Exxen Spor 3
+TR|minicago	Minika Go
+TR|tabiisport6	Tabii Spor 6
+US|allrealitywetv	All Reality by WE tv
+US|cbssportgalazo	CBS Sports Golazo Network
+US|espnnews	ESPNews
+US|nbcsportphiladelfia	NBC Sports Philadelphia
+US|oneamericannews	One America News Network
+US|realamericanvoice	Real America's Voice
+UZ|dunyobolab	Dunyo bo'ylab
+UZ|ozbekoiston24	O'zbekiston 24
+VN|htvcgiadinh	HTVC Gia Đình
+ZA|supersportsaction	SuperSport Action
+ZA|supersportsmaximo1	SuperSport Maximo 1
+# end

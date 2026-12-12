@@ -18,6 +18,20 @@ Lines that begin with `#` say nothing. The last line is `# end`: a file without 
 
 Every entry was judged one by one. Only what is surely no live TV is listed; anything doubtful is left out.
 
+## v1/shown_names.txt
+
+Channels' names known one by one: the name to show where playlists misspell a channel's name or write it in a
+way no rule can put right.
+
+Each line is `key TAB name`:
+
+- the key is the channel's place, a bar and the name as playlists write it, small without spaces or signs
+  (`PL|cbsrrality`);
+- the name is the channel's own name (`CBS Reality`), 60 letters at most.
+
+An entry touches the channels of exactly that key and nothing else. Every entry was judged one by one against
+the channel's own name in public sources; anything doubtful is left out.
+
 ## v1/known_logos-k<N>.txt
 
 Channels' own logos, made once a week from [iptv-org's public channel database](https://github.com/iptv-org/database).
