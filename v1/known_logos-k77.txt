@@ -6013,6 +6013,7 @@ CL|radiopopular	i:71U0wTN.png	radiopopulartv.cl
 CL|radiopudahuel	https://cdn.m3u.cl/logo/429_Pudahuel_FM.png	radiopudahuel.cl
 CL|radioq	i:0eWFPHJ.png	radioq.cl
 CL|radiorancaguafm	i:ZzUc6je.png	radiorancaguafm.cl
+CL|radiorebuena	https://www.radiorebuena.cl/wp-content/uploads/2024/04/rebuena-log3-300x300.png	radiorebuena.cl
 CL|radioritmofm	i:qU3E0kX.png	radioritmofm.cl
 CL|radiotecawebstereo	i:iMyhchN.png	radiotecawebstereo.cl
 CL|radiotouch	i:U2ZC7gc.png	radiotouchtv.cl
@@ -14378,9 +14379,11 @@ IL|docu	i:uzlBIQX.png	yesdocu.il
 IL|dvdbox	i:u0y5Fpm.png	yesdvdbox.il
 IL|economy	https://tv10.co.il/wp-content/uploads/2024/01/logotv10-1.png	economychannel.il
 IL|entertainment	i:TWFDkap.png	e.il
+IL|eretznehederet	https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png	eretznehederet.il
 IL|fomo	https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png	fomo.il
 IL|foodchannel	i:mpXPmfw.png	foodchannel.il
 IL|foody	https://images.open-epg.com/18748363.png	foody.il
+IL|freetvmovie10stars	https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png	freetvmovies10stars.il
 IL|freetvmoviefeelgood	https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png	freetvmoviesfeelgood.il
 IL|goodlife	https://cdn.epg.one/img2/2686.png	goodlife.il
 IL|gtv	i:YvCikwY.png	gtv.il
@@ -14441,6 +14444,8 @@ IL|real	https://www.hot.net.il/UploadedImages//03_2020/HOT_REAL_LOGO_510_147.png
 IL|reality	https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png	realitychannel.il
 IL|relevant	i:jCZ5gFO.png	relevanttv.il
 IL|reshet13	i:eFM3bTq.png	channel13.il
+IL|sabrimaranan	https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png	savrimaranan.il
+IL|savrimaranan	https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png	savrimaranan.il
 IL|senior	t:commons/1/1b/HotNewLogo.svg/250|p	hotsenior.il
 IL|shelanu	i:UVz2Ojq.png	shelanutv.il
 IL|shopping	u:he/b/b9/%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%A7%D7%A0%D7%99%D7%95%D7%AA.jpg	theshoppingchannel.il
@@ -14463,6 +14468,7 @@ IL|turkishdramas3	https://cdn.epg.one/img2/4031.png	turkishdramas3.il
 IL|turkishdramasplus	https://cdn.epg.one/img2/9076.png	turkishdramasplus.il
 IL|tv7israelnews	i:8vrCn3n.png	tv7israelnews.il
 IL|vacation	https://static.g-cdn.app/streams/vacation-channel-il-hd.png	vacationchannel.il
+IL|vamos	https://antifriz.tv/storage/images/channel_logos/111d3098412cb6a5441bd9357cd16802.png	vamos.il
 IL|viva	i:kA3K5bw.png	viva.il
 IL|vivaistanbul	https://cdn.epg.one/img2/88006.png	vivaistanbul.il
 IL|vivaplus	i:JBffnYp.png	vivaplus.il
@@ -14471,6 +14477,7 @@ IL|vivasheli	i:D7uQ3TI.png	vivasheli.il
 IL|vivatelenovelas	https://static.g-cdn.app/streams/viva-il.png	vivatelenovelas.il
 IL|vivavintage	https://static.g-cdn.app/streams/viva-vintage-il.png	vivavintage.il
 IL|weddingatfirstsight	https://static.g-cdn.app/streams/wedding-at-first-sight-channel-il-hd.png	weddingatfirstsightchannel.il
+IL|wonderfulcountry	https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png	eretznehederet.il
 IL|yaldut	i:gzEiHXT.png	yalduti.il
 IL|yaldutisongs	i:cAo4Npm.png	yaldutisongs.il
 IL|yaldutisraelit	https://yaldut.tv/wp-content/uploads/sites/12/2024/04/logo_0_%D7%99%D7%9C%D7%93%D7%95%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA_2019.png	yaldutisraelit.il
