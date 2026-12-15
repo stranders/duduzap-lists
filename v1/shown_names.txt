@@ -7,6 +7,7 @@ AFRICA|tracerkitoko	Trace Kitoko
 AFRICA|tracetgropical	Trace Tropical
 AF|shamshad	Shamshad TV
 AF|shamshed	Shamshad TV
+AL|baby	BabyTV
 AL|eprmiere2	E Premiere 2
 AL|eprmiere4	E Premiere 4
 AL|explorershkenc	Explorer Shkence
@@ -22,7 +23,9 @@ ARAB|aljazeramubasher	Al Jazeera Mubasher
 ARAB|alshqrqiyanews	Al Sharqiya News
 ARAB|beinbaram	beIN Baraem
 ARAB|beinfatafeet	beIN Fatafeat
+ARAB|beinsport1 en	beIN Sports 1 English
 ARAB|beinsport1xstra	beIN Sports 1 Xtra
+ARAB|beinsport2 en	beIN Sports 2 English
 ARAB|beinsport2xstra	beIN Sports 2 Xtra
 ARAB|beinsport3xstra	beIN Sports 3 Xtra
 ARAB|beinsportxstra3	beIN Sports Xtra 3
@@ -30,6 +33,7 @@ ARAB|chiguit	Chinguit TV
 ARAB|dubairacin1	Dubai Racing 1
 ARAB|dwarabia	DW Arabic
 ARAB|fatafeet	Fatafeat
+ARAB|huda	Huda TV
 ARAB|jordonsport	Jordan Sport
 ARAB|kuweit2	Kuwait TV 2
 ARAB|kuweitethraa	Kuwait Ethraa
@@ -53,11 +57,14 @@ ARAB|thmanayh3	Thmanyah 3
 ARAB|yamanshabab	Yemen Shabab
 ARAB|قصصالأياتفيالقرآن	قصص الآيات في القرآن
 AT|hitradiooe3	Hitradio Ö3
+AT|kinowelt	KinoweltTV
 AT|plus4	Puls 4
 AT|rtlzwei	RTL Zwei
+AT|servus	ServusTV
 BA|aljezzerabalkans	Al Jazeera Balkans
 BD|boisakshi	Boishakhi TV
 BD|depto	Deepto TV
+BD|desh	Desh TV
 BE|abexlore	ABXplore
 BG|bgmusik	BG Music
 BG|suppertoons	Super Toons
@@ -70,9 +77,11 @@ BR|sport3	SporTV 3
 BR|sportiv2	SporTV 2
 CA|ellefiction	Elle Fictions
 CA|ellefictons	Elle Fictions
+CA|game	GameTV
 CA|gllobledmonton	Global Edmonton
 CA|globalcalagry	Global Calgary
 CA|historio	Historia
+CA|hpi	HPItv
 CA|iciexpora	ICI Explora
 CA|icitelemonitoba	ICI Tele Manitoba
 CA|iciteleotawagatineau	ICI Tele Ottawa-Gatineau
@@ -85,13 +94,17 @@ CA|sportsnwest	Sportsnet West
 CA|sportsnworld	Sportsnet World
 CA|sportsnworldextra4	Sportsnet World Extra 4
 CA|stingrayeasylistenting	Stingray Easy Listening
+CA|tlc	TLC
 CA|tvatroisrevieres	TVA Trois-Rivières
 CH|telebaern	TeleBärn
 CH|telebiellingue	TeleBielingue
 CH|telezueri	TeleZüri
 CH|telezuri	TeleZüri
+CL|ues	UESTV
+CM|cr	CRTV
 CO|canalinsitucional	Canal Institucional
 CO|caracolinternational	Caracol Internacional
+CO|city	Citytv
 CO|rcnnovela	RCN Novelas
 CO|teleantoquia	Teleantioquia
 CR|telefibes	Telefides
@@ -103,14 +116,17 @@ CZ|novesport1	Nova Sport 1
 CZ|novesport2	Nova Sport 2
 DE|clipyhorse	ClipMyHorse.TV
 DE|deutschmusikfernsehen	Deutsches Musik Fernsehen
+DE|dfb	DFB.TV
 DE|espots1	eSports1
 DE|kabeleinsdocu	Kabel Eins Doku
 DE|mdrthueringen	MDR Thüringen
 DE|motorvison	Motorvision
 DE|n24dokcu	N24 Doku
 DE|nicklodeon	Nickelodeon
+DE|redbull	Red Bull TV
 DE|rtliizwei	RTL Zwei
 DE|schlagerdelux	Schlager Deluxe
+DE|servus	ServusTV
 DE|skycinemapremiereplus24	Sky Cinema Premieren +24
 DE|skycrim	Sky Crime
 DE|skydocumentairs	Sky Documentaries
@@ -122,13 +138,17 @@ DK|tv2midvest	TV 2 Midt-Vest
 DK|tv2ostjylland	TV 2 Østjylland
 DO|altanto	Atlanto TV
 DO|televisondominicana	Televisión Dominicana
+EC|ecuador	Ecuador TV
+ES|aragon	Aragón TV
 ES|atresseries	Atreseries
+ES|betis	Betis TV
 ES|cazypesca	Caza y Pesca
 ES|dazntlaliga1	DAZN LaLiga 1
 ES|dazntlaliga2	DAZN LaLiga 2
 ES|elconfedencial	El Confidencial TV
 ES|enfamilla	Enfamilia
 ES|factoradeficcin	Factoría de Ficción
+ES|lebrija	Lebrija TV
 ES|maccin	M. Acción
 ES|mclassicos	M. Clásicos
 ES|mezoolive	Mezzo Live
@@ -144,8 +164,11 @@ ES|paramountn	Paramount Network
 ES|syfyvos	Syfy VOS
 ES|teledeportes	Teledeporte
 ES|vivirconperros	Vivir con perros
+ES|warner	Warner TV
 EXYU|pnkmovie	Pink Movies
 FI|viasatexplorer	Viasat Explore
+FR|baby	BabyTV
+FR|bfm	BFMTV
 FR|bfmbusniss	BFM Business
 FR|bfmdcihauteprovence	BFM DiCi Haute-Provence
 FR|bfmdicihautevsprovence	BFM DiCi Haute-Provence
@@ -160,6 +183,7 @@ FR|cstarhitsfrenance	CStar Hits France
 FR|disneyjuinior	Disney Junior
 FR|eeurosport1	Eurosport 1
 FR|elequipelive2	L'Équipe Live 2
+FR|englishclub	English Club TV
 FR|equida	Equidia
 FR|f3alpes	France 3 Alpes
 FR|f3alsace	France 3 Alsace
@@ -184,9 +208,16 @@ FR|f3picardie	France 3 Picardie
 FR|f3poitouchar	France 3 Poitou-Charentes
 FR|f3provalpes	France 3 Provence-Alpes
 FR|franceinnfo	France Info
+FR|graphe	Graphé TV
 FR|lachanemeteo	La Chaîne Météo
+FR|mgg	MGG TV
+FR|novelas	Novelas TV
+FR|ol	OLPLAY
+FR|olplay	OLPLAY
+FR|olympia	Olympia TV
 FR|parisremiere	Paris Première
 FR|planeteplusaventur	Planète+ Aventure
+FR|rfm	RFM TV
 FR|rmcalertesecurs	RMC Alerte Secours
 FR|techeco	Tech & Co
 FR|toutehistoire	Toute l'Histoire
@@ -198,8 +229,12 @@ FR|tracemizki	Trace Mziki
 FR|tracerafrica	Trace Africa
 FR|tv5mondoinfo	TV5Monde Info
 FR|ushaia	Ushuaïa TV
+FR|ushuaia	Ushuaïa TV
 FR|ushuaiat	Ushuaïa TV
+FR|zouk	Zouk TV
 GB|animalplant	Animal Planet
+GB|baby	BabyTV
+GB|babytv	Baby TV
 GB|bbc1northenireland	BBC One Northern Ireland
 GB|bbc1scottland	BBC One Scotland
 GB|bbc2northenireland	BBC Two Northern Ireland
@@ -209,6 +244,7 @@ GB|beinsprts2 en	beIN Sports 2 English
 GB|cartonito	Cartoonito
 GB|eurosports1	Eurosport 1
 GB|eurosports2	Eurosport 2
+GB|laliga	LaLigaTV
 GB|skydocumentries	Sky Documentaries
 GB|skysportpremiereleague	Sky Sports Premier League
 GB|skysportpremierleauge	Sky Sports Premier League
@@ -220,10 +256,16 @@ GR|eptsport2	ERT Sports 2
 GR|eptworld	ERT World
 GR|novasportpremiereleague	Novasports Premier League
 GR|zonepluskidspowerpuffgirl	Zone+ Kids Powerpuff Girls
+HR|baby	BabyTV
 HT|tmacarlibes	TMA Caraïbes
 HU|spieler	Spíler TV
 HU|spieler2	Spíler 2
+ID|jawapos	Jawa Pos TV
+ID|kompas	KompasTV
+IL|investigationdiscovery	Investigation Discovery
 IL|knesset	Knesset Channel
+IL|mezoo	Mezzo
+IL|mezoolive	Mezzo Live
 IL|realitychannell	Reality Channel
 IN|adhtiya	Adithya TV
 IN|amritha	Amrita TV
@@ -232,6 +274,7 @@ IN|cnbcaawaz	CNBC Awaaz
 IN|cnbcbazaar	CNBC Bajar
 IN|cnbcbazar	CNBC Bajar
 IN|colorsgujraticinema	Colors Gujarati Cinema
+IN|darshana	Darshana TV
 IN|ddodiya	DD Odia
 IN|ddsaptgiri	DD Saptagiri
 IN|ddsaptigiri	DD Saptagiri
@@ -241,8 +284,10 @@ IN|enterr10bangla	Enterr10 Bangla
 IN|etvbangal	ETV Bangla
 IN|fakhtmarathi	Fakt Marathi
 IN|gujratfirst	Gujarat First
+IN|hm	HMTV
 IN|kairal	Kairali TV
 IN|kairalnews	Kairali News
+IN|maa	Star Maa
 IN|madhimugham	Madhimugam TV
 IN|malaimurasuseithikal	Malai Murasu Seithigal
 IN|mastii	Mastiii
@@ -259,6 +304,7 @@ IN|starjalsamovie	Star Jalsha Movies
 IN|starjhalsamovie	Star Jalsha Movies
 IN|starparvah	Star Pravah
 IN|studioonep	Studio One +
+IN|sun	Sun TV
 IN|suriya	Surya TV
 IN|tataskytelegucinema	Tata Sky Telugu Cinema
 IN|vandegujarati1	Vande Gujarat 1
@@ -284,6 +330,7 @@ IR|iribiilam	IRIB Ilam TV
 IR|persianaanian	Persiana Iranian
 IR|simayazadi	Simaye Azadi
 IT|cartonito	Cartoonito
+IT|nasa	NASA TV
 IT|raiitaly	Rai Italia
 IT|realtme	Real Time
 IT|skycinemaactrion	Sky Cinema Action
@@ -292,33 +339,52 @@ IT|skycinemasuspance	Sky Cinema Suspense
 IT|skycinemasuspanse	Sky Cinema Suspense
 IT|skydocumentari	Sky Documentaries
 IT|skysportmmotogp	Sky Sport MotoGP
+IT|wine	Wine-TV
+KR|bbs	BBS TV
+KR|good	GOODTV
 KURD|minhrab	Mihrab TV
 KURD|rudwa	Rudaw
 KZ|atamekenbusines	Atameken Business
 LATAM|animalplannet	Animal Planet
+LATAM|axs	AXS TV
+LATAM|cvm	CVM TV
 LATAM|directsport2	DirecTV Sports 2
 LATAM|directtvsport	DirecTV Sports
 LATAM|directtvsport2	DirecTV Sports 2
 LATAM|hbosignatures	HBO Signature
 LATAM|lifetimerealwoman	Lifetime Real Women
+LATAM|mello	Mello TV
+LATAM|re	RETV
 LATAM|telemundofrenso	Telemundo Fresno
+LATAM|tru	truTV
 LATAM|zeewrld	Zee World
 LT|seimastiesiogia	Seimas Tiesiogiai
+ME|arenasport10	Arena Sport 10
+ME|arenasport1x2	Arena Sport 1x2
+ME|arenasport6	Arena Sport 6
+ME|arenasport7	Arena Sport 7
+ME|arenasport8	Arena Sport 8
+ME|arenasport9	Arena Sport 9
 MK|intvavsralija	INTV Avstralija
 MX|aeteca7	Azteca 7
 MX|depeliculaclassico	De Película Clásico
 MX|discoverytur	Discovery Turbo
 MX|discoverywor	Discovery World
+MX|foro	N+ FORO
+MX|nplusforo	N+ FORO
 MX|teleforumla	TeleFormula
 MX|televisamonterey	Televisa Monterrey
 MX|tvunam	TV UNAM
 MX|universalpremier	Universal Premiere
 NG|tvcontintental	TV Continental
+NL|baby	BabyTV
 NL|crimelnvestigation	Crime & Investigation
 NL|discoverscience	Discovery Science
+NL|fashion	FashionTV
 NL|ideolanddaargaanzeweer	Videoland Daar Gaan Ze Weer
 NL|l1murg	L1mburg
 NL|omroeppim	Omroep P&M
+NL|out	OUTtv
 NL|paramout	Paramount Network
 NL|rtlnoord	RTV Noord
 NL|rtloost	RTV Oost
@@ -329,8 +395,11 @@ NL|veronicadinseyxd	Veronica / Disney XD
 NL|ziggosporttottal	Ziggo Sport Totaal
 NL|ziziggosport4	Ziggo Sport 4
 NL|zziggosport2	Ziggo Sport 2
+NO|naturekanal1	Naturkanal1
+NO|naturkanal1	Naturkanal1
 NO|nrk1moreogromsdal	NRK1 Møre og Romsdal
 NO|rikstotodirekt	Rikstoto Direkte
+PE|sanjuanera	Sanjuanera TV
 PH|abcaustrailia	ABC Australia
 PH|cnnilippines	CNN Philippines
 PH|kapamily	Kapamilya Channel
@@ -339,23 +408,33 @@ PH|teleradio	TeleRadyo
 PK|ajjnews	Aaj News
 PK|arymusic	ARY Musik
 PK|arymuzik	ARY Musik
+PK|aryq	ARY QTV
 PK|filamx	Filmax
 PK|geotezz	Geo Tez
 PK|kohenoor	Kohinoor TV
 PK|kohenoornews	Kohinoor News
 PK|lahorerung	Lahore Rang
+PK|noor	Noor TV
 PL|alleinoplus	Ale Kino+
 PL|animalplane	Animal Planet
+PL|bbccbeebiespolska	BBC CBeebies
 PL|canalpluskuchinia	Canal+ Kuchnia
+PL|cbeebies	BBC CBeebies
 PL|cbsrrality	CBS Reality
+PL|minimini	MiniMini+
+PL|paramount	Paramount Network
+PL|paramountpolska	Paramount Network
 PL|tvphistory	TVP Historia
 PL|tvrebublika	TV Republika
+PL|warner	Warner TV
+PT|baby	BabyTV
 PT|caaaepesca	Caça e Pesca
 PT|caaavision	Caçavision
 PT|cacaepesca	Caça e Pesca
 PT|caceaepesca	Caça e Pesca
 PT|canacaonova	Canção Nova
 PT|cancoanova	Canção Nova
+PT|cm	CMTV
 PT|sicinternational	SIC Internacional
 PT|tvcalicia	TV Galicia
 PT|tveinternational	TVE Internacional
@@ -364,8 +443,11 @@ PT|tvireallity	TVI Reality
 RO|digiaanimalworld	Digi Animal World
 RO|disny	Disney Channel
 RO|nickolodeon	Nickelodeon
+RO|prima	Prima TV
+RO|pro	PRO TV
 RO|tarfa	Taraf TV
 RO|viasatexplorer	Viasat Explore
+RO|zu	ZU TV
 RS|belleami	Belle Amie
 RS|happyrealitu1	Happy Reality 1
 RS|kurrir	Kurir TV
@@ -388,6 +470,8 @@ RU|sskiydetektiv	Russkiy Detektiv
 RU|sskiyroman	Russkiy Roman
 SE|kanale5	Kanal 5
 SE|knal5	Kanal 5
+SN|lampfall	Lamp Fall TV
+SN|sen	SenTV
 SO|putland	Puntland TV
 SO|rtddjbouti	RTD Djibouti
 TH|uniquelyai	Uniquely Thai
@@ -416,12 +500,19 @@ TR|trtdiyanat	TRT Diyanet
 TR|trtsport2	TRT Spor 2
 TW|etfinacialnews	ET Financial News
 US|abc5westdesmoine	ABC 5 West Des Moines IA (WOI)
+US|allrealitywe	All Reality by WE tv
 US|allrealitywetv	All Reality by WE tv
+US|baby	BabyTV
 US|bloobmerg	Bloomberg
+US|bounce	Bounce
 US|cbssportgalazo	CBS Sports Golazo Network
+US|cineestrella	Cine EstrellaTV
+US|craftsy	CraftsyTV
 US|espnnews	ESPNews
+US|estrella	EstrellaTV
 US|fandual	FanDuel TV
 US|greatamericacountry	Great American Country
+US|haunt	HauntTV
 US|herosicons	Heroes & Icons
 US|infowar	Infowars
 US|jewelery	Jewelry Television
@@ -432,10 +523,17 @@ US|nbcphiledelphianews	NBC Philadelphia News
 US|nbcsportphiladelfia	NBC Sports Philadelphia
 US|news12conneticut	News 12 Connecticut
 US|oneamericannews	One America News Network
+US|pickle	PickleTV
+US|pickleball	PickleballTV
+US|players	PlayersTV
 US|realamericanvoice	Real America's Voice
+US|screambox	Screambox TV
 US|spectrumnew1madison	Spectrum News 1 Madison
+US|sundance	SundanceTV
+US|tru	truTV
 US|truewest	truTV West
 US|univison	Univision
+US|up	UPtv
 UY|canal11treintratres	Canal 11 Treinta y Tres
 UY|tvciuda	TV Ciudad
 UZ|dunyobolab	Dunyo bo'ylab
