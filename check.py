@@ -12,6 +12,11 @@ PLACE|name.
   or a whole https address; the list holds 10,000 entries at least; against the list published before it has
   lost no more than a tenth of its entries and changed the logo of no more than a fifth (a database that went
   wrong for a week is not passed on).
+- region_homes-k<N>.txt (D-438): every entry is "ARAB|name TAB state TAB id", the state two capital letters; 300
+  entries at least; against the list published before it has lost no more than a tenth of its entries and moved no
+  more than a tenth to another state.
+- region_wide-k<N>.txt (D-438): every entry is "REGION|name TAB countries", the countries "-" or two capital letters
+  each, comma between; 300 entries at least; against the list published before no more than a tenth lost.
 """
 import os
 import re
@@ -22,9 +27,14 @@ MAX_BYTES = 4 * 1024 * 1024
 END = "# end"
 LETTERS = {"L", "E", "R"}
 LOGOS = re.compile(r"known_logos-k\d+\.txt$")
+HOMES_FILE = re.compile(r"region_homes-k\d+\.txt$")
+WIDE_FILE = re.compile(r"region_wide-k\d+\.txt$")
+FEWEST_REGION = 300
+STATE = re.compile(r"[A-Z]{2}$")
+COUNTRIES = re.compile(r"(-|[A-Z]{2}(,[A-Z]{2})*)$")
 FEWEST_LOGOS = 10_000
 LONGEST_NAME = 60
-NOT, NAMES, LOGO = "not", "names", "logos"
+NOT, NAMES, LOGO, HOMES, WIDE = "not", "names", "logos", "homes", "wide"
 
 
 def kind_of(name):
@@ -32,6 +42,10 @@ def kind_of(name):
         return NOT
     if name == "shown_names.txt":
         return NAMES
+    if HOMES_FILE.match(name):
+        return HOMES
+    if WIDE_FILE.match(name):
+        return WIDE
     return LOGO if LOGOS.match(name) else None
 
 
@@ -56,6 +70,14 @@ def entries(text, kind):
             ok = len(parts) == 3 and parts[2] and (parts[1].startswith(("i:", "u:", "t:", "https://"))) and " " not in parts[1]
             if not ok:
                 faults.append(f"line {n}: not 'key TAB logo TAB id'")
+                continue
+        elif kind == HOMES:
+            if len(parts) != 3 or not key.startswith("ARAB|") or not STATE.match(parts[1]) or not parts[2]:
+                faults.append(f"line {n}: not 'ARAB|name TAB state TAB id'")
+                continue
+        elif kind == WIDE:
+            if len(parts) != 2 or not COUNTRIES.match(parts[1]):
+                faults.append(f"line {n}: not 'REGION|name TAB countries'")
                 continue
         elif len(parts) != 2 or parts[1] not in LETTERS:
             faults.append(f"line {n}: not 'key TAB letter'")
@@ -112,6 +134,8 @@ def main():
             faults.append("no entry")
         if kind == LOGO and len(now) < FEWEST_LOGOS:
             faults.append(f"{len(now)} entries where {FEWEST_LOGOS} are the least")
+        if kind in (HOMES, WIDE) and len(now) < FEWEST_REGION:
+            faults.append(f"{len(now)} entries where {FEWEST_REGION} are the least")
         old = before(path, kind)
         if old:
             lost = sum(1 for k in old if k not in now)
@@ -121,6 +145,11 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
+            elif kind in (HOMES, WIDE):
+                if lost * 10 > len(old):
+                    faults.append(f"{lost} of the {len(old)} entries published before are gone")
+                if kind == HOMES and other * 10 > len(old):
+                    faults.append(f"{other} of the {len(old)} entries published before have another state")
             elif len(now) * 2 < len(old):
                 faults.append(f"{len(now)} entries where {len(old)} were published before")
         if faults:
