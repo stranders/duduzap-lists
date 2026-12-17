@@ -17,6 +17,11 @@ PLACE|name.
   more than a tenth to another state.
 - region_wide-k<N>.txt (D-438): every entry is "REGION|name TAB countries", the countries "-" or two capital letters
   each, comma between; 300 entries at least; against the list published before no more than a tenth lost.
+- known_channels-k<N>.txt (D-459, D-463): the channels the list of logos has no line for. Three kinds of line:
+  "PLACE|name TAB id" with "@" after the id for a channel carried from abroad and, where the list of logos has no logo
+  of the channel, "TAB logo" (an address written short or a whole https address); "PLACE|name*end,end TAB id": the keys
+  name+end; "PLACE=OTHER TAB name,name" ("@" after OTHER: carried from abroad): PLACE|name is the channel the list of
+  logos has as OTHER|name. No address stands in it but a channel's logo. 1,500 keys at least, none twice; against the list published before no more than a tenth lost.
 """
 import os
 import re
@@ -29,12 +34,16 @@ LETTERS = {"L", "E", "R"}
 LOGOS = re.compile(r"known_logos-k\d+\.txt$")
 HOMES_FILE = re.compile(r"region_homes-k\d+\.txt$")
 WIDE_FILE = re.compile(r"region_wide-k\d+\.txt$")
+CHANNELS_FILE = re.compile(r"known_channels-k\d+\.txt$")
+FEWEST_CHANNELS = 1_500
+SAME = re.compile(r"[A-Z]{2,8}=[A-Z]{2,8}@?$")
+SHORT = ("i:", "u:", "t:", "https://")
 FEWEST_REGION = 300
 STATE = re.compile(r"[A-Z]{2}$")
 COUNTRIES = re.compile(r"(-|[A-Z]{2}(,[A-Z]{2})*)$")
 FEWEST_LOGOS = 10_000
 LONGEST_NAME = 60
-NOT, NAMES, LOGO, HOMES, WIDE = "not", "names", "logos", "homes", "wide"
+NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS = "not", "names", "logos", "homes", "wide", "channels"
 
 
 def kind_of(name):
@@ -46,6 +55,8 @@ def kind_of(name):
         return HOMES
     if WIDE_FILE.match(name):
         return WIDE
+    if CHANNELS_FILE.match(name):
+        return CHANNELS
     return LOGO if LOGOS.match(name) else None
 
 
@@ -57,6 +68,9 @@ def entries(text, kind):
             continue
         parts = line.split("\t")
         key = parts[0]
+        if kind == CHANNELS:
+            faults += channel_line(n, parts, out)
+            continue
         bar = key.find("|")
         if bar <= 0 or key.endswith("|") or key != key.strip():
             faults.append(f"line {n}: the key is not PLACE|name")
@@ -87,6 +101,42 @@ def entries(text, kind):
             continue
         out[key] = parts[1]
     return out, faults
+
+
+def channel_line(n, parts, out):
+    """One line of known_channels: its keys into [out] (key -> the channel), the faults found."""
+    key = parts[0]
+    found = {}
+    if any("://" in x for x in parts[:2]):
+        return [f"line {n}: an address stands in it that is no channel's logo"]
+    if "|" not in key:
+        names = parts[1].split(",") if len(parts) == 2 else []
+        if not SAME.match(key) or not names or any(not x or x != x.strip() for x in names):
+            return [f"line {n}: not 'PLACE=OTHER TAB name,name'"]
+        place, country = key.split("=")
+        for x in names:
+            found[f"{place}|{x}"] = f"{country}|{x}"
+    else:
+        bar = key.find("|")
+        ident = parts[1] if len(parts) in (2, 3) else ""
+        logo = parts[2] if len(parts) == 3 else None
+        ok = bar > 0 and not key.endswith("|") and key == key.strip() and ident and ident == ident.strip() and " " not in ident \
+            and (logo is None or (logo.startswith(SHORT) and " " not in logo))
+        if not ok:
+            return [f"line {n}: not 'PLACE|name TAB id' or 'PLACE|name TAB id TAB logo'"]
+        if "*" in key:
+            stem, ends = key.split("*", 1)
+            if not ends or any(not e for e in ends.split(",")):
+                return [f"line {n}: not 'PLACE|name*end,end TAB id'"]
+            for e in ends.split(","):
+                found[stem + e] = ident
+        else:
+            found[key] = ident
+    twice = [k for k in found if k in out]
+    if twice:
+        return [f"line {n}: the key {twice[0]} stands twice"]
+    out.update(found)
+    return []
 
 
 def before(path, kind):
@@ -126,7 +176,7 @@ def main():
             faults.append("carriage returns")
         if not text.rstrip().endswith("\n" + END):
             faults.append(f"the last line is not '{END}'")
-        if kind != LOGO and "://" in text:
+        if kind not in (LOGO, CHANNELS) and "://" in text:
             faults.append("an address stands in it")
         now, more = entries(text, kind)
         faults += more[:20]
@@ -134,6 +184,8 @@ def main():
             faults.append("no entry")
         if kind == LOGO and len(now) < FEWEST_LOGOS:
             faults.append(f"{len(now)} entries where {FEWEST_LOGOS} are the least")
+        if kind == CHANNELS and len(now) < FEWEST_CHANNELS:
+            faults.append(f"{len(now)} keys where {FEWEST_CHANNELS} are the least")
         if kind in (HOMES, WIDE) and len(now) < FEWEST_REGION:
             faults.append(f"{len(now)} entries where {FEWEST_REGION} are the least")
         old = before(path, kind)
@@ -145,7 +197,7 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
-            elif kind in (HOMES, WIDE):
+            elif kind in (HOMES, WIDE, CHANNELS):
                 if lost * 10 > len(old):
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
