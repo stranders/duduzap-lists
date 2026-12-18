@@ -22,6 +22,10 @@ PLACE|name.
   of the channel, "TAB logo" (an address written short or a whole https address); "PLACE|name*end,end TAB id": the keys
   name+end; "PLACE=OTHER TAB name,name" ("@" after OTHER: carried from abroad): PLACE|name is the channel the list of
   logos has as OTHER|name. No address stands in it but a channel's logo. 1,500 keys at least, none twice; against the list published before no more than a tenth lost.
+- tv_logos-k<N>.txt (D-472): the tv-logos collection's pictures. "@PLACE TAB folder TAB letters" heads a folder; then
+  "file" (the key PLACE|file without its dashes) or "name TAB file"; no address stands in it. 1,000 keys at least, none
+  twice; against the list published before no more than a tenth lost. OR the switch that takes the collection off every
+  TV: the two lines "# off" and "# end" (an off after a list, and a list after an off, are both passed).
 """
 import os
 import re
@@ -43,7 +47,12 @@ STATE = re.compile(r"[A-Z]{2}$")
 COUNTRIES = re.compile(r"(-|[A-Z]{2}(,[A-Z]{2})*)$")
 FEWEST_LOGOS = 10_000
 LONGEST_NAME = 60
-NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS = "not", "names", "logos", "homes", "wide", "channels"
+TV_FILE = re.compile(r"tv_logos-k\d+\.txt$")
+FEWEST_TV = 1_000
+TV_HEAD = re.compile(r"@[A-Z]{2,8}\t[a-z0-9-]+(/[a-z0-9-]+)?\t[a-z]{2,3}$")
+TV_WORD = re.compile(r"[^\s/\\#@]+$")
+OFF = "# off"
+NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS, TV = "not", "names", "logos", "homes", "wide", "channels", "tv"
 
 
 def kind_of(name):
@@ -57,10 +66,14 @@ def kind_of(name):
         return WIDE
     if CHANNELS_FILE.match(name):
         return CHANNELS
+    if TV_FILE.match(name):
+        return TV
     return LOGO if LOGOS.match(name) else None
 
 
 def entries(text, kind):
+    if kind == TV:
+        return tv_lines(text)
     out = {}
     faults = []
     for n, line in enumerate(text.split("\n"), 1):
@@ -139,6 +152,40 @@ def channel_line(n, parts, out):
     return []
 
 
+def is_off(text):
+    """The tv-logos switch (D-472): a line "# off"."""
+    return any(line.strip() == OFF for line in text.split("\n"))
+
+
+def tv_lines(text):
+    """The tv-logos list's keys (key -> folder/file), the faults found; the off switch has none, and no entry may stand beside it."""
+    out = {}
+    faults = []
+    if is_off(text):
+        if any(line.strip() and not line.startswith("#") for line in text.split("\n")):
+            faults.append("an entry beside the off switch")
+        return out, faults
+    head = None
+    for n, line in enumerate(text.split("\n"), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        if line.startswith("@"):
+            head = line[1:].split("\t") if TV_HEAD.match(line) else None
+            if head is None:
+                faults.append(f"line {n}: not '@PLACE TAB folder TAB letters'")
+            continue
+        parts = line.split("\t")
+        if head is None or len(parts) > 2 or not all(p and p == p.strip() and TV_WORD.match(p.replace(" ", "x") if i < len(parts) - 1 else p) for i, p in enumerate(parts)):
+            faults.append(f"line {n}: not 'file' or 'name TAB file' under a head")
+            continue
+        key = f"{head[0]}|" + (parts[0] if len(parts) == 2 else parts[0].replace("-", ""))
+        if key in out:
+            faults.append(f"line {n}: the key stands twice")
+            continue
+        out[key] = f"{head[1]}/{parts[-1]}-{head[2]}.png"
+    return out, faults
+
+
 def before(path, kind):
     try:
         old = subprocess.run(["git", "show", f"HEAD~1:{path}"], capture_output=True, timeout=60)
@@ -180,8 +227,12 @@ def main():
             faults.append("an address stands in it")
         now, more = entries(text, kind)
         faults += more[:20]
-        if not now:
+        # (The tv-logos switch, D-472: no entry, and no loss to count against the list before it, nor a list's after it.)
+        off = kind == TV and is_off(text)
+        if not now and not off:
             faults.append("no entry")
+        if kind == TV and not off and len(now) < FEWEST_TV:
+            faults.append(f"{len(now)} keys where {FEWEST_TV} are the least")
         if kind == LOGO and len(now) < FEWEST_LOGOS:
             faults.append(f"{len(now)} entries where {FEWEST_LOGOS} are the least")
         if kind == CHANNELS and len(now) < FEWEST_CHANNELS:
@@ -189,7 +240,7 @@ def main():
         if kind in (HOMES, WIDE) and len(now) < FEWEST_REGION:
             faults.append(f"{len(now)} entries where {FEWEST_REGION} are the least")
         old = before(path, kind)
-        if old:
+        if old and not off:
             lost = sum(1 for k in old if k not in now)
             other = sum(1 for k in old if k in now and now[k] != old[k])
             if kind == LOGO:
@@ -197,7 +248,7 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
-            elif kind in (HOMES, WIDE, CHANNELS):
+            elif kind in (HOMES, WIDE, CHANNELS, TV):
                 if lost * 10 > len(old):
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
@@ -210,7 +261,7 @@ def main():
                 print(f"{path}: {f}")
         else:
             was = "" if old is None else f" ({len(old)} before)"
-            print(f"{path}: {len(now)} entries{was}, whole")
+            print(f"{path}: " + ("the switch that takes the tv-logos pictures off every TV" if off else f"{len(now)} entries{was}") + ", whole")
     return 1 if bad else 0
 
 
