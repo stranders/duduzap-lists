@@ -2258,7 +2258,6 @@ ballysportdetroitplus	bally-sports-detroit-plus
 ballysportgreatlakes	bally-sports-great-lakes
 ballysportsocal	bally-sports-socal
 beauty	beauty-channel
-beinsport	bein-sports
 beinsport2	bein-sports-2
 beinsport es	bein-sports-espanol
 beinsportxtra es	bein-sports-xtra-espanol
@@ -2271,7 +2270,6 @@ cartoonito
 cbs-news
 cbs-news-dfw-dallas-fort-worth
 cbs-nfl
-cheddar
 cinemaxen es	cinemax-en-espanol
 cinemax-max-go
 cmc
@@ -2313,8 +2311,6 @@ fxmmovie	fxm-movie-channel
 gac-family
 gac-living
 gaiam	gaiam-tv
-get	get-tv
-gol	gol-tv
 hallmarkmovienow	hallmark-movies-now
 hapa
 hbo-films
@@ -2326,7 +2322,6 @@ hitz-2
 hitz-3
 hogardehg	hogar-de-hgtv
 home
-hope	hope-channel
 inspiration	inspiration-tv
 kabillion-girls-rule
 kids-street
@@ -2382,8 +2377,6 @@ nbcsn-philadelphia
 nbcsn-premier-league-extra-time
 nbcsn-premier-league-live
 nbcsn-washington
-news12-connecticut
-news12-the-bronx
 newsnet-northern-michigan
 nfl-game-pass
 nfl-thursday-night-football
@@ -2411,7 +2404,6 @@ plex-retroplex
 qubo
 rootsport	root-sports
 secplus	sec-network-plus-hz
-sho-bet
 shorts	shorts-tv
 showtime-anywhere
 showtime-boxing
