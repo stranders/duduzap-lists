@@ -1,0 +1,2626 @@
+# DuduZap: channels' logos from the tv-logos collection (github.com/tv-logo/tv-logos), where the public channel database gives none.
+# "@PLACE TAB folder TAB letters" heads a folder; then "file" or "name TAB file": the key PLACE|name, the picture folder/file-letters.png.
+# made 2026-12-18
+# tree d32e347bb7c4c640dceec23957802ad9182f58a6
+@AL	albania	al
+abc
+klan-kosova
+klan-macedonia
+supersport-kosova-1
+supersport-kosova-2
+supersport-kosova-3
+@AR	argentina	ar
+ae	a-and-e
+amc
+animal-planet
+atreseries
+axn
+baby	baby-tv
+boomerang
+canal-2-posadas
+canal-diez
+canal-ocho
+cartoon	cartoon-network
+cinemax
+cnnen es	cnn-en-espanol
+comedy-central
+discovery	discovery-channel
+discoveryhomehealth	discovery-home-and-health
+discovery-kids
+discovery-science
+discovery-turbo
+disney	disney-channel
+disneyjunior	disney-jr
+disney-xd
+dtvdiputados	dtv-diputados-television
+elgarage	el-garage-tv
+espn
+espn-2
+espn-3
+espn-extra
+euro	euro-channel
+ewtn
+food	food-network
+foxsportpremium	fox-sports-premium
+fx
+fxm
+golf	golf-channel
+hbo
+hbo-2
+hbo-family
+hbo-mundi
+hbo-plus
+hbo-pop
+hbo-signature
+hbo-xtreme
+hgtv
+history	history-channel
+history2	history-channel-2
+hola	hola-tv
+htv
+investigationdiscovery	id-investigation-discovery
+ip-informacion-periodistica
+lifetime
+mtv
+mtv0s	mtv-00s
+mtv-hits
+nat-geo-kids
+national-geographic
+national-geographic-wild
+nba	nba-tv
+nickjunior	nick-jr
+nick-music
+nickelodeon
+nuevaimagen	nueva-imagen-television
+paramount	paramount-network
+pasiones
+pxsport	px-sports
+rts
+sextreme
+somos-pergamino
+star-action
+star	star-channel
+star-cinema
+star-classics
+star-comedy
+star-fun
+star-hits
+star-hits-2
+star-life
+star-series
+studio-universal
+sun	sun-channel
+syfy
+tbs
+tcm
+telemundo-international
+tlc
+tls-telesol
+tn-todo-noticias
+tnt
+tnt-series
+universal	universal-tv
+@AU	australia	au
+10-sport
+aeplus2	a-and-e-plus-2
+abc-comedy
+abc-comedy-kids
+abc-family
+abc-kids-plus
+abclight	abc-light-hz
+adult-swim
+antenna-pacific
+arena-plus-2
+aus-mtv
+aussie-classics
+australian-played
+bathurst	bathurst-channel
+bbc-cbeebies
+bbc-drama
+bbc-uktv-plus-2
+ben-10-pop-up
+boomerang-looney-tunes
+boomerang-scooby-doo
+british
+british-plus-2
+c31
+cartoonadventuretimepopup	cartoon-network-adventure-time-pop-up
+cartoonbatman	cartoon-network-batman
+cartoonboomerangbearparty	cartoon-network-boomerang-bear-party
+classics-plus-2
+comedy-plus-2
+crime-plus-2
+daystar
+dgtv-dove-gospel
+discoveryplus2	discovery-channel-plus-2
+discovery-turbo-plus-2
+disney	disney-channel
+eplus2	e-entertainment-plus-2
+fox-8-plus-2
+fox-funny-plus-2
+fox-hits
+fox-hits-plus-2
+foxsport507	fox-sports-507
+foxsport508	fox-sports-508
+foxsportcricket501	fox-sports-cricket-501
+foxsportfooty504	fox-sports-footy-504
+foxsportleague502	fox-sports-league-502
+foxsportregular	fox-sports-regular
+foxsportthemeafl	fox-sports-theme-afl
+foxsportthemebasketball	fox-sports-theme-basketball
+foxsportthemecricket	fox-sports-theme-cricket
+foxsportthemefootball	fox-sports-theme-football
+foxsportthemegolf	fox-sports-theme-golf
+foxsportthememotorsport	fox-sports-theme-motorsport
+foxsportthemenetball	fox-sports-theme-netball
+foxsportthemenhl	fox-sports-theme-nhl
+foxsportthemenrl	fox-sports-theme-nrl
+foxsportthemerugby	fox-sports-theme-rugby
+foxsportthemetennis	fox-sports-theme-tennis
+foxsporttransparent	fox-sports-transparent
+foxtel1plus2	foxtel-one-plus-2
+foxw
+gwn7
+hillsong	hillsong-channel
+ishop	ishop-tv
+lifestyle-food-plus-2
+lifestyle-plus-2
+mtv-club
+network-10
+network-10-comedy
+network-10-drama
+nick-music
+nine
+nine-gem
+nine-go
+nine-life
+nine-now
+nine-rush
+optus-sport
+outdoor	outdoor-channel
+prime7
+real-crime
+real-history
+real-life-plus-2
+retro
+scifi-plus-2
+showcase-plus-2
+sky-news
+sky-news-covid-19
+sky-news-on-win
+sky-news-uk
+sky-racing
+sleuth-plus-2
+smooth-arts
+spike
+stan-event
+stan-sport
+tlc-plus-2
+universalplus2	universal-tv-plus-2
+west	west-tv
+win
+win-bold
+win-peach
+@AU	australia/foxtel-movies	au
+foxtel-80s-classics
+foxtelaussiemovie	foxtel-aussie-movies
+foxtelbarbiemovie	foxtel-barbie-movies
+foxtel-loved-up
+foxtelmonstermovie	foxtel-monster-movies
+foxtelmovie90sclassics	foxtel-movies-90s-classics
+foxtelmovieactionmen	foxtel-movies-action-men
+foxtelmovieactionplus2	foxtel-movies-action-plus-2
+foxtelmovieanimationnation	foxtel-movies-animation-nation
+foxtelmoviebestdirectors	foxtel-movies-best-directors
+foxtelmoviebiopics	foxtel-movies-biopics
+foxtelmovieblockbusters	foxtel-movies-blockbusters
+foxtelmovieblockbusters2	foxtel-movies-blockbusters2
+foxtelmoviechristmasmovie	foxtel-movies-christmas-movies
+foxtelmoviecomedyduos	foxtel-movies-comedy-duos
+foxtelmoviecomedyhits	foxtel-movies-comedy-hits
+foxtelmoviecruisecontrol	foxtel-movies-cruise-control
+foxtelmoviedcfilms	foxtel-movies-dc-films
+foxtelmoviefamilyfranchises	foxtel-movies-family-franchises
+foxtelmoviefamilyplus2	foxtel-movies-family-plus-2
+foxtelmoviefemalefighters	foxtel-movies-female-fighters
+foxtelmovieiconicfilms	foxtel-movies-iconic-films
+foxtelmovielife	foxtel-movies-life
+foxtelmoviepremiereplus2	foxtel-movies-premiere-plus-2
+foxtelmoviepulp	foxtel-movies-pulp
+foxtelmovieromcoms	foxtel-movies-rom-coms
+foxtelmoviespiderthon	foxtel-movies-spider-thon
+foxtelmoviespygames	foxtel-movies-spy-games
+foxtelmoviewizardingworld	foxtel-movies-wizarding-world
+foxtelrevheadsmovie	foxtel-rev-heads-movies
+@AT	austria	at
+123	123-tv
+arcadia
+bergblick
+bvn
+dmax-austria
+gutelaune	gute-laune-tv
+hse
+hse-extra
+hse-trend
+ht1
+magenta-infokanal
+magenta-sport-1
+magenta-sport-10
+magenta-sport-11
+magenta-sport-12
+magenta-sport-13
+magenta-sport-14
+magenta-sport-15
+magenta-sport-16
+magenta-sport-17
+magenta-sport-18
+magenta-sport-19
+magenta-sport-2
+magenta-sport-20
+magenta-sport-3
+magenta-sport-4
+magenta-sport-5
+magenta-sport-6
+magenta-sport-7
+magenta-sport-8
+magenta-sport-9
+orf-burgenland
+orf-karnten
+orf-niederosterreich
+orf-oberosterreich
+orf-salzburg
+orf-steiermark
+orf-tirol
+orf-vorarlberg
+orf-wien
+salzi	salzi-tv
+sky-sci-fi
+sky-sport-austria-8
+sky-sport-kompakt-1
+sky-sport-kompakt-2
+sky-sport-kompakt-3
+sky-sport-kompakt-4
+sky-sport-kompakt-5
+sport-myteamtv-1
+sport-myteamtv-10
+sport-myteamtv-11
+sport-myteamtv-12
+sport-myteamtv-13
+sport-myteamtv-14
+sport-myteamtv-15
+sport-myteamtv-16
+sport-myteamtv-17
+sport-myteamtv-18
+sport-myteamtv-2
+sport-myteamtv-3
+sport-myteamtv-4
+sport-myteamtv-5
+sport-myteamtv-6
+sport-myteamtv-7
+sport-myteamtv-8
+sport-myteamtv-9
+vulkan	vulkan-tv
+ztv
+@BE	belgium	be
+arte-belgique
+auvio-kids
+be	be-tv
+be1-plus
+bvn
+canal-c
+dazn1 fr	dazn-1-fr
+dazn1 nl	dazn-1-nl
+dazn2 fr	dazn-2-fr
+dazn2 nl	dazn-2-nl
+dazn3 fr	dazn-3-fr
+dazn3 nl	dazn-3-nl
+dazn-4
+dazn-5
+dazn-6
+daznproleague1 fr	dazn-pro-league-1-fr
+daznproleague1 nl	dazn-pro-league-1-nl
+daznproleague2 fr	dazn-pro-league-2-fr
+daznproleague2 nl	dazn-pro-league-2-nl
+daznproleague3 fr	dazn-pro-league-3-fr
+daznproleague3 nl	dazn-pro-league-3-nl
+elevensport1 fr	eleven-sports-1-fr
+elevensport1 nl	eleven-sports-1-nl
+elevensport2 fr	eleven-sports-2-fr
+elevensport2 nl	eleven-sports-2-nl
+elevensport3 fr	eleven-sports-3-fr
+elevensport3 nl	eleven-sports-3-nl
+elevensportproleague1 fr	eleven-sports-pro-league-1-fr
+elevensportproleague1 nl	eleven-sports-pro-league-1-nl
+elevensportproleague2 fr	eleven-sports-pro-league-2-fr
+elevensportproleague2 nl	eleven-sports-pro-league-2-nl
+elevensportproleague3 fr	eleven-sports-pro-league-3-fr
+elevensportproleague3 nl	eleven-sports-pro-league-3-nl
+ouf-tivi
+picksport1 fr	pick-sports-1-fr
+picksport1 nl	pick-sports-1-nl
+picksport10 fr	pick-sports-10-fr
+picksport10 nl	pick-sports-10-nl
+picksport2 fr	pick-sports-2-fr
+picksport2 nl	pick-sports-2-nl
+picksport3 fr	pick-sports-3-fr
+picksport3 nl	pick-sports-3-nl
+picksport4 fr	pick-sports-4-fr
+picksport4 nl	pick-sports-4-nl
+picksport5 fr	pick-sports-5-fr
+picksport5 nl	pick-sports-5-nl
+picksport6 fr	pick-sports-6-fr
+picksport6 nl	pick-sports-6-nl
+picksport7 fr	pick-sports-7-fr
+picksport7 nl	pick-sports-7-nl
+picksport8 fr	pick-sports-8-fr
+picksport8 nl	pick-sports-8-nl
+picksport9 fr	pick-sports-9-fr
+picksport9 nl	pick-sports-9-nl
+play
+play-actie
+play-reality
+playsport	play-sports
+playsport5	play-sports-5
+proximus
+rtbf
+rtv
+star	star-channel
+tf1
+tfx
+tmc
+tvo
+vrt
+vrt-max
+vrt-nws
+vtm-series
+@BR	brazil	br
+ae	a-and-e
+canal-empreender
+cancaonova	cancao-nova-tv
+cartoon	cartoon-network
+cartoonito
+difusora
+discovery-kids
+discovery-turbo
+dreamworks	dreamworks-channel
+espn-5
+fish	fish-tv
+globo
+hbo-pack
+jovempan	jovem-pan-tv
+paramount	paramount-network
+premiere
+rede-cnt
+redeinter	rede-inter-tv
+ric-record
+saborarte	sabor-and-arte
+sbt
+studio-universal
+tcm
+times-brasil-cnbc
+tnt
+tnt-series
+trace-brasil
+tv-sim
+universal	universal-tv
+usa
+venus
+xsport	x-sports
+zoomoo
+@BG	bulgaria	bg
+arena-action
+arena-comedy
+arena-life
+b1b-action
+b1b	b1b-tv
+barelylegal	barely-legal-tv
+bgmuic	bg-muic-channel
+chassepeche	chasse-et-peche
+classical-harmony
+dorcel-xxx
+ectv-kids
+ekids
+erox
+eroxxx
+evil-angel
+evrokom
+fixfoxi	fix-and-foxi
+hustler	hustler-tv
+karusel
+passion-xxx
+passion-xxx-2
+penthouse-gold
+penthouse-passion
+penthouserealitybangbros	penthouse-reality-tv-bang-bros
+playboy	playboy-tv
+private	private-tv
+ring
+skat
+super1	super-one
+tv-rodina
+unitel-classica
+xy-max
+xy-mix
+xy-plus
+@CA	canada	ca
+abudhabi	abu-dhabi-tv
+alnahar	al-nahar-tv
+ami-tele
+bbc-canada
+book	book-television
+cartoonplus	cartoon-network-plus
+cbc-identity
+cbc-ottawa
+cbc-toronto
+cbc-vancouver
+cbc-windsor
+crave
+ctvmovie	ctv-movies
+ctv-throwback
+cultmovie	cult-movie-network
+cw
+dazn
+disney-la-chaine
+dorcel-xxx
+euro-news
+ginxesports	ginx-esports-tv
+global-bc
+global-calgary
+global-durham
+global-edmonton
+global-halifax
+global-kingston
+global-lethbridge
+global-montreal
+global-new-brunswick
+global-okanagan
+global-peterborough
+global-regina
+global-saskatoon
+global-toronto
+global-winnipeg
+hollywoodsuite2000smovie	hollywood-suite-2000s-movies
+hpi-bet
+indigo
+inuit	inuit-tv
+investigation-discovery-flat
+investigation-discovery-icon-flat
+knowledge-kids
+mav	mav-tv
+nhl-centre-ice
+nickjunior	nick-jr
+ntv-cjon-dt
+omni-1
+omni-2
+one-get-fit
+one-soccer
+oxygen
+rev	rev-tv
+rfi
+sportsnet-canucks
+sportsnet-flames
+sportsnet-oilers
+sportsnet-ontario
+sportsnet-pacific
+sportsnet-sn
+sportsnet-sn1
+sportsnet-sn360
+sportsnet-sne
+sportsnet-snnow
+sportsnet-snnowplus
+sportsnet-sno
+sportsnet-snone
+sportsnet-snp
+sportsnet-snw
+sportsnet-snwl
+sportsnet-snworld
+sportsnet-west
+stingray-music
+stingray-palmares-adisq
+stingray-vibe
+super	super-channel
+superquest	super-channel-quest
+superthevault	super-channel-the-vault
+tcmmovie	tcm-movies
+tsn-hockey
+unis	unis-tv
+vie
+@CL	chile	cl
+13-cultura
+13-internacional
+13c
+t13
+t13-finde
+@CR	costa-rica	cr
+cdr-2
+dreamworks	dreamworks-channel
+repretel-11
+repretel-4
+repretel-6
+@HR	croatia	hr
+arena-esport
+arena-fight
+bbc-earth
+diva
+dizi
+dmc	dmc-tv
+dtx
+epic-drama
+fastfunbox	fast-and-funbox
+fight-box
+fight	fight-channel
+filmbox-arthouse
+filmbox-extra
+filmbox-plus
+filmbox-premium
+filmbox-stars
+gp1
+hbo
+hbo2
+hbo3
+lov-i-ribolov
+m1-film-family
+m1-film-gold
+maxsport1
+maxsport2
+mrezasplit	mreza-tv-split
+mrezazagreb	mreza-tv-zagreb
+nova-cinema
+nova-family
+nova-max
+nova-series
+nova-sport
+osjecka
+planet-sport-1
+planet-sport-2
+planet-sport-3
+planet-sport-4
+planet-sport-5
+slavonska-televizija
+sportklub
+sportklub-10
+sportklub-7
+sportklub-8
+sportklub-9
+sportklub-esports
+sportklub-golf
+sportska-televizija
+televizija-jadran
+tv-sibenik
+tv1000
+viasat-explore
+viasat-history
+viasat-nature
+zdrava-televizija
+@CZ	czech-republic	cz
+amc
+axn
+barrandov-kino
+barrandov	barrandov-tv
+canal-plus-sport-2
+ct-d
+ct-d-ct-art
+erox
+eroxxx
+filmbox
+filmbox-extra
+filmbox-family
+filmbox-premium
+filmbox-stars
+inultra
+joj-cinema
+joj-cinema-plus
+joj-family
+joj-svet
+jtv
+kanal1
+lala	lala-tv
+minimax
+nova
+nova-krimi
+oneplay-sport-1
+oneplay-sport-2
+oneplay-sport-3
+oneplay-sport-4
+passion-xxx
+premier-sport-1
+premier-sport-2
+premier-sport-3
+regiony-plus
+retro
+seznam	seznam-tv
+slagr-muzika
+slagr-original
+slagr-premium
+tv-v1
+@FR	france	fr
+ab3
+abx
+beinsport1 fr	bein-sports-1-french
+beinsport2 fr	bein-sports-2-french
+beinsport3 fr	bein-sports-3-french
+canal-plus-hello
+canal-plus-ligue1
+canal-plus-outremer
+canal-plus-story
+canal-plus-top-14-rugby
+culturebox
+driveinmovie	drive-in-movie-channel
+france-3
+ligue-1plus
+ligue-1plus-10
+ligue-1plus-2
+ligue-1plus-3
+ligue-1plus-4
+ligue-1plus-5
+ligue-1plus-6
+ligue-1plus-7
+ligue-1plus-8
+ligue-1plus-9
+mon-nickelodeon-junior
+motorvision	motorvision-tv
+multisports
+nickelodeon-plus
+one	one-tv
+pitchoun	pitchoun-tv
+rmc-sport
+rmc-sport-access-3
+rmc-sport-news
+stingray-brava
+stingray-djazz
+teletoon-plus-1
+tf1-plus
+tmc-plus
+@DE	germany	de
+123	123-tv
+anixe
+br
+br-sud
+comedyshows	comedy-and-shows
+craction
+crime-time
+current-time
+dazn
+dazn-rise
+defa	defa-tv
+deluxe-rock
+deutsches-musik-fernsehen
+disney-plus
+dlx-dance
+dlx-flashback
+dlx-rap
+dlx-rock
+euronews de	euronews-deutsch
+fabella
+farmland	farmland-tv
+go	gotv
+grjngo
+heimatkino
+hr
+ikono	ikono-tv
+insight	insight-tv
+just-cooking
+just-fishing
+kronehit
+mdr
+mdr-sachsen-anhalt
+mdr-thuringen
+melodie	melodie-tv
+mew-meine-einkaufswelt
+moconomy
+movie-dome-family
+mtv-music24
+ndr
+ndr-hamburg
+ndr-mecklenburg-vorpommern
+ndr-schleswig-holstein
+netzkino
+nick-mtv-plus
+ok-kl
+ok54-burgerrundfunk
+oktv-ludwigshafen
+oktv-mainz
+oktv-sudwestpfalz
+one-terra
+orf2-europe
+planet
+rbb
+rbb-berlin
+rbb-brandenburg
+red-adventure
+regio	regio-tv
+rhein-lokal
+rocketbeans	rocket-beans-tv
+rt-deutsch
+rtl-nord
+rtl-regional
+sat-1-bayern
+sat-1-hamburg-schleswig-holstein
+sat-1-niedersachsen-bremen
+sat-1-nordrhein-westfalen
+sat-1-rheinland-pfalz-hessen
+serien-plus
+servusdeutchland	servus-tv-deutchland
+silverline
+skycinema7	sky-cinema-007
+sky-cinema-christmas
+skycinemachristmasalt	sky-cinema-christmas-alt-hz
+sky-cinema-christmas-alt-snow
+sky-cinema-christmas-alt2
+sky-cinema-highlights
+skycinemaplus24	sky-cinema-plus24-hz
+sky-cinema-premiere
+sky-cinema-premieren-plus24
+sky-cinema-special
+sky-sci-fi
+sky-select
+sky-select-1
+sky-select-10
+sky-select-11
+sky-select-12
+sky-select-2
+sky-select-3
+sky-select-4
+sky-select-5
+sky-select-6
+sky-select-7
+sky-select-8
+sky-select-9
+sky-store
+sony-axn
+spannungemotionen	spannung-und-emotionen
+spiegelkonflikte	spiegel-tv-konflikte
+starke-frauen
+stars-in-gefahr
+stimmungsgarten	stimmungs-garten-tv
+stingray-classica
+swr
+swr-bw
+tempora	tempora-tv
+top-filme
+top-true-crime
+wdr
+wdr-aachen
+wdr-bielefeld
+wdr-bonn
+wdr-dortmund
+wdr-duisburg
+wdr-dusseldorf
+wdr-essen
+wdr-munster
+wdr-siegen
+wdr-wuppertal
+wedo-big-stories
+wedomovie	wedo-movies
+wedosport	wedo-sports
+xite
+@DE	germany/sky-sport	de
+sky-sport
+sky-sport-austria
+sky-sport-austria-1
+sky-sport-austria-2
+sky-sport-austria-3
+sky-sport-austria-4
+sky-sport-austria-5
+sky-sport-austria-6
+sky-sport-austria-7
+@GR	greece	gr
+aepsilon	a-epsilon-tv
+achaia	achaia-channel
+aegean-islands
+alfa	alfa-tv
+alithia	alithia-tv
+art1	art-tv_1
+axion	axion-tv
+creta
+ertsport4	ert-sports-4
+ertsport5	ert-sports-5
+ertsport6	ert-sports-6
+ert2-spor
+itv
+kosmos	kosmos-tv
+lyxnos	lyxnos-tv
+new	new-television
+novasport1	nova-sports-1
+novasport2	nova-sports-2
+novasport3	nova-sports-3
+novasport4	nova-sports-4
+novasport5	nova-sports-5
+novasport6	nova-sports-6
+novasportnews	nova-sports-news
+novasportprime	nova-sports-prime
+novasportstart	nova-sports-start
+orestiada	orestiada-tv
+peloponnese	peloponnese-tv
+rtp-kentpo
+star-central-greece
+super	super-tv
+syros	syros-tv
+thessaly
+tv10
+village-cinema
+vouli	vouli-tv
+@HK	hong-kong	hk
+animal-planet
+animax
+asianfood	asian-food-network
+axn
+blueant	blue-ant-entertainment
+blue-ant-extreme
+channel-v-international
+chk
+cinemax
+cnanewsasia	cna-channel-news-asia
+ctiasia	cti-asia-channel
+da-vinci
+discovery-asia
+dreamworks	dreamworks-channel
+ettvasia	ettv-asia-channel
+hbo
+hbo-family
+hbo-hits
+hbo-signature
+hkibchongkonginternationalbusiness	hkibc-hong-kong-international-business-channel
+hongkongopen	hong-kong-open-tv
+icablemovie	i-cable-movies
+mas	mastv
+matvmovie	matv-movie-channel
+mmov-concert-mv
+now-bnc
+nowdrama	now-drama-channel
+now-golf
+pearlriver	pearl-river-channel
+phoenixhk	phoenix-hk-channel
+rugbypass	rugby-pass-tv
+sansha	sansha-tv
+shenzhen	shenzhen-tv
+southern	southern-television
+tvb-mytv-super-18
+tvbs-asia
+tvn
+viu6	viu-tv-six
+warner	warner-tv
+watch-n-learn
+yicai	yicai-tv
+zhejiang	zhejiang-television
+@HU	hungary	hu
+9tv
+amc
+atv-extra
+axn
+balkanikamusic	balkanika-music-television
+epic-drama
+filmbox
+filmbox-extra
+filmbox-family
+filmbox-premium
+filmbox-stars
+game-toon
+hbo
+hbo2
+hbo3
+mezzo
+movies-24
+spiler-extra
+story4
+travelxp
+tv10
+tv2-klub
+tv2-sport
+tv2-sport-plus
+tv2-super
+vixen
+@IN	india	in
+a1	a1tv
+aakash-aath
+apn-news
+argus
+calcutta-news
+cinemaindia	cinema-tv-india
+cnanewsasia	cna-channel-news-asia
+divya
+first-india-news-rajasthan
+goodtimes
+ishwar	ishwar-tv
+mh1prime	mh-one-prime
+mtv
+news-11-bharat
+news-24-madhya-pradesh-chhattisgarh
+news-state
+oscarmovie	oscar-movies
+sadhna-bangla
+samay
+sansad	sansad-tv
+santwani
+sony10 5	sony-ten-5
+sport18	sports-18
+tata-sky-astro-duniya
+tataskycuriosity	tata-sky-curiosity-channel
+tata-sky-english-in-hindi
+tata-sky-hits
+tata-sky-hollywood-local
+tata-sky-javed-akhtar
+tata-sky-jee-prep
+tata-sky-neet-prep
+tata-sky-seniors
+tata-sky-smart-manager
+tata-sky-vedic-maths
+total	total-tv
+zee-jk-ladakh
+zee-madhya-pradesh-chattisgarh
+zee-malayalam-news
+zee-odisha-news
+zee-tamil-news
+zee-zindagi
+@ID	indonesia	id
+ctv-banten
+foodie
+hi
+indonesia-network
+karaoke	karaoke-channel
+firstcomedy	the-first-comedy-network
+tv1	tv-one
+@IE	ireland	ie
+rte-2-plus
+rtejunior	rte-jr
+rtekidsjunior	rte-kids-jr
+rte-news-now
+rte1plus	rte-one-plus
+virgin-media-kids
+virgin-media-news
+virginmedia1plus	virgin-media-one-plus
+virgin-media-player
+@IL	israel	il
+5sport4k
+conversation	conversation-channel
+design	design-channel
+holiday	holiday-channel
+hop-israeli-childhood
+bombay	hot-bombay
+hot-cinema-family
+hbo	hot-hbo
+hot-israeli-cinema
+lolly	hot-lolly
+hot-music
+hot-vod
+hot-vod-cinema
+vodyoung	hot-vod-young
+house-plus
+humor	humor-channel
+israelifashion	israeli-fashion-channel
+kan-kids
+kan11-yes-live
+mediterranean	mediterranean-channel
+mediterranean2	mediterranean-channel-2
+mediterraneanplus	mediterranean-channel-plus
+star	star-channel
+wiz
+yes-doco
+yes-israel
+popup	yes-pop-up
+@IT	italy	it
+100-paw-patrol
+alice
+antenna-50
+antenna-sud-13
+antenna-sud-85
+antenna-sud-90
+arte-italia-124
+bfc
+boomerang-plus
+caccia
+caccia-pesca
+canale-italia-161
+canale-italia-2
+canale-italia-4
+canale-italia-5
+canale-italia-6
+canale-otto
+caposud	capo-sud-television-channel
+cartoonplus	cartoon-network-plus
+casa-italia-141
+casa-italia-142
+davver	davver-tv
+dazn	dazn-channel
+dea-kids-plus
+discoveryplus	discovery-channel-plus
+doctorslife	doctors-life-channel
+er24
+fccrotone	fc-tv-crotone
+forzapescara	forza-pescara-tv
+fox-comedy
+fox-crime
+fox-crime-plus
+fox-crime-plus2
+fox-life
+fox-life-plus
+fox-plus
+historyplus	history-channel-plus
+hope	hope-channel
+imn
+intelligo	intelligo-tv
+italia-121
+italia-126
+italia-127
+italia-135
+italia-136
+italia-141
+italia-142
+italia-150
+italia-154
+italia-155
+italia-156
+italia-159
+italia-160
+italia-53
+labor	labor-tv
+magaze	magaze-tv
+national-geographic-plus
+national-geographic-wild-plus
+nickjuniorplus	nick-jr-plus
+nickelodeon-plus
+novara	novara-channel
+onenbc	one-tv-nbc
+ora	ora-tv
+paramountwhite	paramount-network-white-hz
+pesca
+piuvalli	piu-valli-tv
+piuenne
+piuenne-sport
+premiumcinema1 24	premium-cinema-1-24
+radiocolonna	radio-colonna-tv
+radio-kiss-kiss-italia
+radiokisskiss	radio-kiss-kiss-tv
+radiolombardia	radio-lombardia-tv
+rai-radio-2
+rds
+real-time-plus
+rei	rei-tv
+rmk	rmk-tv
+rtc-targato-napoli
+rtl-1025
+rtn	rtn-tv
+rttr
+rtua-orvieto
+rtv-san-marino
+serenissima	serenissima-televisione
+sky-adventure
+sky-atlantic-plus
+sky-cinema-due-plus24
+sky-cinema-uno-plus24
+sky-collection
+sky-crime-plus
+sky-documentaries-plus
+sky-investigation-plus
+sky-primafila
+sky-serie-plus
+sky-sport-bar
+sky-uno-plus
+standby	standby-tv
+start818	start-818-tv
+studio-100
+tc2-telecentre-2
+teentitansgo	teen-titans-go-channel
+tele-8
+tele-iride
+tele-radio-studio-98
+telecolore
+tenteleuropa	ten-teleuropa-network
+tesory	tesory-channel
+rugby	the-rugby-channel
+tmb	tmb-tv
+tomjerry	tom-and-jerry-channel
+topdriver	topdriver-tv
+tr-24
+trc	trc-tv
+trm	trm-network
+tstv-benevento-telesperanza
+tv-campane-gold
+tv-oggi
+tv-qui
+tv-yes
+tva
+tvr-sicilia
+tvs-televalassina
+twenty7	twenty-seven
+unica	unica-tv
+video-tele-carnia
+@LT	lithuania	lt
+4y
+duo3
+duo6
+epic-drama
+filmzone
+filmzone-plus
+kanal7-plus
+kidzone
+nickjunior	nick-jr
+nickelodeon
+pingviniukas
+smartzone
+super-baltic
+super-plus
+tv21
+tv3-plus
+@LU	luxembourg	lu
+mersch
+petange
+rtl-letzebuerg
+steesel	steesel-tv
+@MY	malaysia	my
+astro-arena-bola
+astro-arena-bola-2
+astro-badminton
+astro-badminton-2
+astro-boo
+astroboxofficemoviethangathirai	astro-box-office-movies-thangathirai
+astro-box-office-sport
+astro-golf
+astro-grandstand
+astro-maya
+astro-sensasi
+astrosportplus	astro-sports-plus
+astrotutor	astro-tutor-tv
+astro-vaanavil
+beinsportmax	bein-sports-max-hz
+didikkpm	didik-tv-kpm
+dreamworks	dreamworks-tv-hz
+enjoy5	enjoy-tv5
+go-shop
+hbo-hits
+ikim
+inspirasi
+iqiyi
+laku-mall
+moonbug-kids
+rtm
+tv-okey
+@MT	malta	mt
+7newssmash	7-news-smash-tv
+i-tv
+tns-1
+tns-2
+tns-3
+tns-4
+tns-5
+tns-6
+tns-7
+tns-8
+@MX	mexico	mx
+adrenalinasport	adrenalina-sports-network
+azteca
+azteca-clic
+azteca-noticias
+cartoonito
+de-pelicula
+las-estrellas-2-horas
+multimedios
+telehit-musica-plus
+telehit-plus
+telehit-urbano
+tlnovelas
+@NL	netherlands	nl
+100pnl	100p-nl-tv
+3voor12
+bbc	bbc-entertainment
+cartoon	cartoon-network
+crimeinvestigation	crime-and-investigation
+curiosity	curiosity-channel
+discovery-science
+dreamworks	dreamworks-channel
+espn-5
+espn-6
+evangelische-omroep
+evil-angel
+fashion	fashion-tv
+love-nature
+mezzo
+mezzo-live
+mtv-90s
+mtv-hits
+mtv-music24
+myzen	my-zen-tv
+nick-music
+njam
+npo-sport
+npo-themakanalen
+npo-zapp
+npo-zappelin
+penthouse-gold
+secret-circle
+shorts	shorts-tv
+spike
+stingray-classica
+stingray-djazz
+stingraylite	stingray-lite-tv
+tommy	tommy-tv
+utsav-gold
+utsav-plus
+veronica-disney-xd
+viaplay-xtra
+videoland
+ziggo-sport-extra1
+ziggo-sport-extra2
+ziggo	ziggo-tv
+@NZ	new-zealand	nz
+adult-swim
+arts
+box-sets
+bravo-plus
+eden-plus
+edge-slogan
+hope	hope-channel
+j2
+juice-x
+out	out-tv
+prime-plus
+sky-box-office
+sky-comedy
+sky-kids
+skymovieclassics	sky-movies-classics
+skymoviepopup	sky-movies-pop-up
+sky-news
+sky-sport-now
+sky-sport-pop-up-1
+sky-sport-pop-up-2
+sky-sport-pop-up-3
+spark-sport
+three-life
+three-life-plus
+three-now
+three-plus
+trackside-1
+trackside-2
+trackside-premier
+tvnz
+tvnz-1-plus
+tvnz-2-plus
+tvnz-on-demand
+@DK	nordic/denmark	dk
+animal-planet
+boomerang
+c-more-first
+c-more-hits
+c-more-series
+c-more-stars
+dansk-filmskat
+disney	disney-channel
+disneyjunior	disney-jr
+folketinget
+investigation-discovery
+min-bio
+motorvision-plus
+motorvision	motorvision-tv
+mtv-80s
+mtv-90s
+mtv-hits
+nickjunior	nick-jr
+nick-toons
+nordisk-film
+see
+sf-kanalen
+sky-showtime-1
+sky-showtime-2
+tv2-echo
+v-classics
+v-crime
+v-film-action
+v-film-family
+v-film-hits
+v-film-premiere
+v-series
+v-sport-golf
+v-sport-live
+v-sport-ultrahd
+vh1
+viaplay-sport-news
+viasat-explore
+viasat-history
+viasat-nature
+@FI	nordic/finland	fi
+deed
+liiga
+mt
+mtv-katsomo
+mtv-liiga-1
+mtv-liiga-2
+mtv-liiga-3
+mtv-liiga-4
+mtv-liiga-5
+mtv-liiga-6
+mtv-liiga-7
+mtv-urheilu-3
+tapahtumaeveo	tapahtuma-tv-eveo
+v-classics
+v-film-action
+v-film-family
+v-film-hits
+v-film-premiere
+v-sport
+v-sport-football
+v-sport-golf
+v-sport-live-1
+v-sport-live-2
+v-sport-live-3
+v-sport-live-4
+v-sport-live-5
+v-sport-premium
+v-sport-vinter
+@IS	nordic/iceland	is
+siminn-sport3
+siminn-sport4
+syn
+syn-sport
+syn-sport-2
+syn-sport-3
+syn-sport-4
+syn-sport-5
+syn-sport-6
+syn-sport-island
+syn-sport-island-2
+syn-sport-island-3
+syn-sport-viaplay
+vodafone-sport
+@NO	nordic/norway	no
+bilkanalenautomotorsport	bilkanalen-auto-motor-sport-tv
+c-more-first
+c-more-series
+eurosport-norge
+eurosport-pluss1
+eurosport-pluss10
+eurosport-pluss11
+eurosport-pluss12
+eurosport-pluss2
+eurosport-pluss3
+eurosport-pluss4
+eurosport-pluss5
+eurosport-pluss6
+eurosport-pluss7
+eurosport-pluss8
+eurosport-pluss9
+hits
+kanal10
+laliga	laliga-tv
+motorvision-plus
+motorvision	motorvision-tv
+norway-live
+rex
+sf-kanalen
+sky-showtime-1
+sky-showtime-2
+stars
+tv-ost
+tv2-nyheter
+tv2-oiii
+v-classics
+v-crime
+v-film-action
+v-film-family
+v-film-hits
+v-film-premiere
+v-series
+v-sport
+v-sport-golf
+v-sport-live-1
+v-sport-live-2
+v-sport-live-3
+v-sport-live-4
+v-sport-live-5
+v-sport-ultrahd
+viasat-explore
+viasat-history
+viasat-nature
+visjon-norge
+@SE	nordic/sweden	se
+24-corren
+v-film
+v-sport-live
+v-sport-ultrahd
+viaplay-sport
+@PH	philippines	ph
+allsport	all-sports-network
+aniplus
+beam	beam-tv
+cinemax
+cl	cltv
+dzrh	dzrh-tv
+dzrj810am	dzrj-810-am-tv
+ewtn
+gc	gctv
+hbo
+hbo-family
+hbo-hits
+hbo-signature
+ibc
+iz	iztv
+miao-mi
+mp	mptv
+newswatch-plus
+pinoxtreme	pino-xtreme-channel
+rj	rj-tv
+sonshine	sonshine-channel
+spo	spotv
+spotv2
+techstorm
+tmc
+tvnmoviepinoy	tvn-movies-pinoy
+yey
+zoe	zoe-tv
+@PL	poland	pl
+4fun-gold
+axn
+bbc-cbeebies
+blue-hustler
+brazzerseurope	brazzers-tv-europe
+dorcel	dorcel-tv
+esport	e-sport-tv
+englishclub	english-club-tv
+epic-drama
+extremesport	extreme-sports-channel
+filmax
+filmbox-action
+filmbox-arthouse
+filmbox-extra
+filmbox-family
+filmbox-premium
+fx
+fx-comedy
+ipla
+itvn
+love	love-tv
+music0s	music-00s
+music-80s
+music-90s
+music-box
+musicbox0s	music-box-00s
+music-box-80s
+music-box-90s
+music-box-classic
+music-box-dance
+music-box-hits
+music-box-sexy
+music-club
+music-hits
+nick-music
+novelas-plus1
+planet-water
+playboy	playboy-tv
+polsatcrimeinvestigation	polsat-crime-and-investigation
+polsat-film2
+private	private-tv
+show	show-tv
+superstacja
+topkidsjunior	top-kids-jr
+trwam
+tvc-reality
+tvp3
+vidoc1	vidoc-tv1
+vivid-touch
+wpolsce24
+zoom	zoom-tv
+@PT	portugal	pt
+amc
+btv
+caca-e-pesca
+cacavision
+canal-s-mais
+cbs-reality
+docubox
+elevensport1	eleven-sports-1
+fight-box
+fight	fight-network
+globo-internacional
+nba	nba-tv
+pfc
+sportmais	sport-tv-mais
+toros	toros-tv
+@RO	romania	ro
+amc
+animal-planet
+antena-3-iasi
+axn
+bollyshow
+cinema-est
+epic-drama
+global-news
+medika	medika-tv
+medika1	medika-tv_1
+mezzo
+money-news
+motorvision	motorvision-tv
+national	national-tv
+otv
+partymania
+penthouse-gold
+penthouse-passion
+penthouse-quickies
+pink-o-club
+playboy	playboy-tv
+prima-sport
+prima-sport-ppv-1
+prima-sport-ppv-2
+prima-sport-ppv-3
+prima-sport-ppv-4
+private	private-tv
+pro24	pro-24-tv
+reperul	reperul-tv
+ttv-oradea
+tvr-moldova
+tvr-tirgu-mures
+@RU	russia	ru
+gpm-rtv
+kanal-disney
+konnyy-mir
+ntv-stil
+plus-minus-16
+russkaya-noch
+shivi
+sonyblue	sony-channel-blue
+sony-sci-fi
+sony-sci-fi-green
+sony-turbo
+sony-turbo-red
+svoboda-plus
+tv3 1	tv3_1
+@RS	serbia	rs
+360-tunebox
+amc
+arena-1-premium
+arena-2-premium
+arena-3-premium
+axn
+babes	babes-tv
+baby	baby-tv
+bang-u
+bbc-earth
+bn-music
+boomerang
+brazzerseurope	brazzers-tv-europe
+cartoon	cartoon-network
+cbs-reality
+cinemax
+cinemax2
+crimeinvestigation	crime-and-investigation
+da-vinci
+discovery-science
+disney	disney-channel
+disneyjunior	disney-jr
+diva
+docubox
+dorcel	dorcel-tv
+dorcel-xxx
+dox	dox-tv
+dtx
+duck	duck-tv
+englishclub	english-club-tv
+epic-drama
+extremesport	extreme-sports-channel
+face	face-tv
+fashion	fashion-tv
+fashionbox
+fastfunbox	fast-and-fun-box
+fight	fight-network
+fightbox
+filmbox-extra
+filmbox-premium
+filmbox-stars
+food	food-network
+game-toon
+hayat
+hayat-folk
+hayat-music
+hayat-plus
+hayatovci
+hbo
+hbo2
+hbo3
+hgtv
+history	history-channel
+history2	history-channel-2
+hustler	hustler-tv
+insajder	insajder-tv
+jimjam
+kcn1-kopernikus
+kcn3-svet-plus
+klasik	klasik-tv
+kuvo	kuvo-tv
+luxe	luxe-tv
+mezzo
+mezzo-live
+minimax
+motorvision-plus
+motorvision	motorvision-tv
+mreza-most
+mtv
+mtv0s	mtv-00s
+mtv-80s
+mtv-90s
+mtv-club
+mtv-hits
+mtv-live
+museum
+myzen	my-zen-tv
+nba	nba-tv
+nick-toons
+palma-plus
+pink-bh
+pink-m
+pinkids
+playboy	playboy-tv
+private	private-tv
+ras	ras-tv
+realitykings	reality-kings-tv
+rtk-krusevac
+rtrs
+rtrs-plus
+rtv-pancevo
+rtvbn
+rtvbn-2
+star	star-channel
+star-crime
+starmovie	star-movies
+stingray-cmusic
+stingray-iconcerts
+tlc
+trace-sport-stars
+tv-front
+tv1000
+viasat-explore
+viasat-history
+viasat-nature
+@SG	singapore	sg
+asia-travel
+cctv4
+hubsport5	hub-sports-5
+karisma
+live-1
+live-2
+live-plus-1
+vijay	vijay-tv
+@SK	slovakia	sk
+cnn-prima-news
+cs-film
+cs-history
+cs-horror
+cs-mystery
+joj
+joj-cinema-plus
+joj-svet
+kanal1
+nova-sport-1
+nova-sport-2
+novasport3	nova-sport-3-sk
+novasport4	nova-sport-4-sk
+rtvs-24
+rtvs-sport
+tv-osem
+@SI	slovenia	si
+pop-kino
+rtvslo
+@ZA	south-africa	za
+boing
+emovie	e-movies
+emovieextra	e-movies-extra
+e-nca
+fixfoxi	fix-and-foxi
+itv-choice
+lnbs
+mnet101	m-net-channel-101
+mnetme	m-net-channel-me
+m-net-city
+mnetmovie	m-net-movies
+mnetmoviepremiere	m-net-movies-premiere
+mindset
+mtv
+mtv-base
+parliamentary	parliamentary-tv
+pearl-magic-prime
+rok
+supersport
+supersport-wwe
+tnt
+universal	universal-tv
+@ES	spain	es
+8tv
+accion-por-movistar-plus
+amc
+amc-selekt
+canal-futbol-replay
+canal-galeria
+canal-sur-1
+castilla-de-mancha
+cazavision
+cero
+cgtn es	cgtn-espanol
+cine-espanol-por-movistar-plus
+cine-por-movistar-plus
+clasicos-por-movistar-plus
+comedia-por-movistar-plus
+dazn
+dazn-laliga-3
+dazn-laliga-5
+deportes-2-por-movistar-plus
+deportes-3-por-movistar-plus
+deportes-4-por-movistar-plus
+deportes-5-por-movistar-plus
+deportes-6-por-movistar-plus
+deportes-7-por-movistar-plus
+deportes-8-por-movistar-plus
+deportes-por-movistar-plus
+documentales-por-movistar-plus
+drama-por-movistar-plus
+ellas-vamos-por-movistar-plus
+escapa	escapa-tv
+extremesport	extreme-sports-channel
+fashion	fashion-tv
+fastfunbox	fast-and-fun-box
+fdf
+fibwi4
+fight-box
+fightsport	fight-sports
+galicia
+galicia-2
+game-toon
+golf-2-por-movistar-plus
+golf-por-movistar-plus
+horse	horse-tv
+indie-por-movistar-plus
+inti
+la8
+laliga2pormovistarplus	laliga-tv-2-por-movistar-plus
+laliga3pormovistarplus	laliga-tv-3-por-movistar-plus
+laliga4pormovistarplus	laliga-tv-4-por-movistar-plus
+laliga5pormovistarplus	laliga-tv-5-por-movistar-plus
+laliga6pormovistarplus	laliga-tv-6-por-movistar-plus
+laliga7pormovistarplus	laliga-tv-7-por-movistar-plus
+laligahypermotion	laliga-tv-hypermotion
+laligahypermotion2	laliga-tv-hypermotion-2
+laligahypermotion3	laliga-tv-hypermotion-3
+laligahypermotion4	laliga-tv-hypermotion-4
+laligahypermotion5	laliga-tv-hypermotion-5
+laligapormovistarplus	laliga-tv-por-movistar-plus
+liga-de-campeones-10-por-movistar-plus
+liga-de-campeones-11-por-movistar-plus
+liga-de-campeones-12-por-movistar-plus
+liga-de-campeones-13-por-movistar-plus
+liga-de-campeones-14-por-movistar-plus
+liga-de-campeones-15-por-movistar-plus
+liga-de-campeones-16-por-movistar-plus
+liga-de-campeones-17-por-movistar-plus
+liga-de-campeones-3-por-movistar-plus
+liga-de-campeones-4-por-movistar-plus
+liga-de-campeones-5-por-movistar-plus
+liga-de-campeones-6-por-movistar-plus
+liga-de-campeones-7-por-movistar-plus
+liga-de-campeones-8-por-movistar-plus
+liga-de-campeones-9-por-movistar-plus
+liga-de-campeones-por-movistar-plus
+localia
+lolly-kids
+love-nature
+luxmallorca	lux-mallorca-tv
+mezzo
+mezzo-live
+moto-adv
+movistar-plus
+mtv0s	mtv-00s
+mtv-live
+musica-por-movistar-plus
+myzen	my-zen-tv
+nautical	nautical-channel
+originales-por-movistar-plus
+playboy	playboy-tv
+popularlarioja	popular-tv-la-rioja
+qwestmix	qwest-tv-mix
+run-time
+series-por-movistar-plus
+speed-factor
+stingray-classica
+stingray-djazz
+stingray-iconcerts
+super3-el-33
+suspense-por-movistar-plus
+tef-televisio-deivissa-i-formentera
+trace-sport-stars
+tve-1
+tve-2
+tve-2-cat
+u-beat
+vamos-por-movistar-plus
+@CH	switzerland	ch
+becurious	be-curious-tv
+booster	booster-tv
+canal-alpha
+canal-plus-sport-2
+folxmusic	folx-music-television
+mysport10	my-sports-10
+mysport2	my-sports-2
+mysport3	my-sports-3
+mysport4	my-sports-4
+mysport5	my-sports-5
+mysport6	my-sports-6
+mysport7	my-sports-7
+mysport8	my-sports-8
+mysport9	my-sports-9
+mysporteins	my-sports-eins
+mysportun	my-sports-un
+nickelodeon-schweiz
+rtr-televisiun-rumantscha
+tv-sudostschweiz
+@TR	turkey	tr
+ada	ada-tv
+bahar-turk
+bbn-turk
+brt-1
+brt-2
+brt-3
+bursaspor	bursaspor-tv
+ebailkokul	eba-tv-ilkokul
+ebalise	eba-tv-lise
+ebaortaokul	eba-tv-ortaokul
+ege	ege-tv
+fashion1	fashion-one-tv
+filmbox
+ht-hayat
+kanal-16
+kanal-ege
+kanal-sim
+kanal-t
+movie-smart-action
+movie-smart-family
+movie-smart-fest
+movie-smart-gold
+movie-smart-platin
+movie-smart-platin2
+nr1
+nr1-ask
+nr1-damar
+nr1-dance
+nr1-turk
+planet-cocuk
+planet-pembe
+planet-sinema
+planet-turk
+planet	planet-tv
+s-sport-plus
+stingray-ambiance
+tarim-turk
+tgrt-eu
+trt-3-spor
+trt-spor-2
+tv85
+ulusal	ulusal-tv
+uzay	uzay-tv
+vizyon-turk
+yildizen	yildiz-en-tv
+@UA	ukraine	ua
+366	366-tv
+a1
+epic-drama
+filmbox
+filmbox-arthouse
+fox
+ictv-ukraine
+m-series-top-2
+m-дика-роза
+m-до-дня-незалежності
+m-доктор-хаус
+mкіно	m-кіно-ua
+m-що-подивитися
+nickelodeon-ukraine
+nlo1	nlo-tv-1
+nlo2	nlo-tv-2
+novyi-kanal
+oce
+ost-west
+ost-west-24
+paramount	paramount-channel
+pryamiy-kanal
+star-family
+tv1000
+tv1000-action
+unian
+дивись-як-чутно
+дорама
+@GB	united-kingdom	uk
+4-more
+4-more-plus
+5-star-plus
+5-usa-plus
+aka
+alibi-plus
+aljazeera
+all-4
+animal-planet-plus
+ary-family
+babesbrazzerseurope	babes-tv-brazzers-tv-europe
+bbc-cbbc
+bbc-cbeebies
+bbc-cymru-wales
+bbc-northern-ireland
+bbc1northernireland	bbc-one-northern-ireland
+bbc1scotland	bbc-one-scotland
+bbc1wales	bbc-one-wales
+bbc2northernireland	bbc-two-northern-ireland
+bbc2wales	bbc-two-wales
+bbcworldnewswhite	bbc-world-news-white-hz
+bbc-world-service
+bet
+blaze-plus
+boomerang-plus
+boxmas
+bt-sport
+bt-sport-box-office-wwe
+bt-sport-ultimate
+c-itv
+cartoonplus	cartoon-network-plus
+cbs-drama
+cbs-justice-plus
+cbs-reality-plus
+ccx	ccx-tv
+challenge-plus
+channel-4-plus
+channel-5-plus
+chart-show-retro
+chelseabadge	chelsea-tv-badge
+classic-hits
+comedy-central-extra-plus
+comedy-central-plus
+cricket-365
+crimeinvestigationplus	crime-and-investigation-plus
+cula-4
+dazn-ppv
+directstor	direct-stortv
+discoveryicon2	discovery-channel-icon-2
+discoveryicon2plus	discovery-channel-icon-2-plus
+discoveryicon3	discovery-channel-icon-3
+discoveryicon3plus	discovery-channel-icon-3-plus
+discoveryiconplus	discovery-channel-icon-plus
+discoveryplus	discovery-channel-plus
+discovery-history-plus
+discoveryhomehealth	discovery-home-and-health
+discoveryhomehealthplus	discovery-home-and-health-plus
+discovery-science
+discovery-science-plus
+discovery-shed
+discovery-turbo-plus
+disney	disney-channel
+disney-xd
+disney-xd-plus
+dmax-plus
+drama-plus
+e-4-plus
+eden-plus
+emergency24 7	emergency-24-7
+eurosport-3
+eurosport-4
+eurosport-5
+eurosport-6
+eurosport-7
+eurosport-8
+eurosport-9
+eva
+extremesport	extreme-sports-channel
+fight	fight-network
+film-4-plus
+foodplus	food-network-plus
+forces	forces-tv
+fox
+fox-plus
+freesport	free-sports
+gaa-go
+gemporia-craft
+getlucky	get-lucky-tv
+gold-plus
+great-action-plus
+great-christmas-plus
+great-mystery-plus
+greatplus	great-tv-plus
+hgtv-plus
+hiimpact	hi-impact-tv
+highstreet	high-street-tv
+hochanda
+horrorplus	horror-channel-plus
+horror-xtra-plus
+investigation-discovery-plus
+itv-1-plus
+itv-2-plus
+itv-3-plus
+itv-4-plus
+itv-be-plus
+itv-encore
+itv-encore-plus
+itv-plus
+itvx-classic-comedy
+itvxclassicmovie	itvx-classic-movies
+itvxcomedy24 7	itvx-comedy-24-7
+itvx-crime-drama
+itvxessex	itvx-essex-tv
+itvx-hells-kitchen
+itvx-itv-classics
+itvx-itv-signed
+itvx-kids
+itvx-lego-universe
+itvx-love-island
+itvx-love-island-international
+itvx-loved-up
+itvx-massive-laughs
+itvx-midsomer-murders
+itvx-out-of-this-world
+itvxreality24 7	itvx-reality-24-7
+itvx-saturday-night-every-night
+itvx-the-chase
+itvx-the-real-housewives-uk
+itvx-true-crime-international
+itvx-unwind
+itvx-vera
+itvx-world-of-morse
+itvxxmasmovie	itvx-xmas-movies
+jml
+ketchup	ketchup-tv
+laliga	laliga-tv
+legend-xtra
+legend-xtra-plus
+lifetime
+live-360
+local	local-tv
+localbirmingham	local-tv-birmingham
+localbristol	local-tv-bristol
+localcardiff	local-tv-cardiff
+localleeds	local-tv-leeds
+localliverpool	local-tv-liverpool
+localmanchester	local-tv-manchester
+localnorthwales	local-tv-north-wales
+localteesside	local-tv-teesside
+localtynewear	local-tv-tyne-and-wear
+love-nature
+loveworld
+meet-the-babes
+mtv-club
+mtv-love
+mtv-music-plus
+mtv-omg
+mtv-plus
+mtv-pride
+mtv-rocks
+mtv-summer
+mtv-xmas
+my-5
+my	mytv
+national-geographic-plus
+ndtv-24x7
+nick-2
+nick-horrid-henry
+nickjuniorpawpatrol	nick-jr-paw-patrol
+nickjuniorplus	nick-jr-plus
+nick-spongebob
+nickelodeon-plus
+now-christmas
+paramountplus	paramount-network-plus
+pbs-america-plus
+pick-monkey-rescue
+pick-paranormal
+pick-plus
+pitaaramovie	pitaara-movies
+pop-max-plus
+pop-plus
+premiersport	premier-sports
+premiersport1	premier-sports-1
+premiersport2	premier-sports-2
+psychic-today
+pure-babes
+quest-plus
+quest-red-plus
+really-plus
+s4cdau2	s4c-dau-two
+shop-extra
+shopping-quarter
+sky-artist-of-the-year
+sky-atlantic-plus
+sky-cinema
+skycinema5starmovie	sky-cinema-5-star-movies
+sky-cinema-adventure
+sky-cinema-assassins
+sky-cinema-back-to-school
+sky-cinema-batman
+sky-cinema-best-of-2020
+sky-cinema-best-of-2021
+sky-cinema-best-of-the-80s
+sky-cinema-blockbusters
+sky-cinema-book-day
+skycinemacopsrobbers	sky-cinema-cops-and-robbers
+sky-cinema-cornetto
+sky-cinema-divergent
+sky-cinema-epic
+sky-cinema-feel-good
+sky-cinema-gangsters
+sky-cinema-godfather
+sky-cinema-halloween
+sky-cinema-indiana-jones
+sky-cinema-jokers
+sky-cinema-kids-books
+skycinemakillermovie	sky-cinema-killer-movies
+sky-cinema-lord-of-the-rings
+sky-cinema-magic
+sky-cinema-megahits
+sky-cinema-misfits
+sky-cinema-monsters
+sky-cinema-music
+sky-cinema-musicals
+skycinemamustseemovie	sky-cinema-must-see-movies
+sky-cinema-original-vs-remake
+sky-cinema-oscars
+sky-cinema-premiere-plus
+sky-cinema-race-against-time
+skycinemaroadmovie	sky-cinema-road-movies
+sky-cinema-space-week
+sky-cinema-spies
+sky-cinema-spooky
+sky-cinema-star-wars
+sky-cinema-superheroes
+sky-cinema-the-matrix
+sky-cinema-transformers
+sky-cinema-transformers-alt2
+sky-cinema-valentine
+sky-cinema-vengeance
+sky-cinema-villains
+sky-cinema-wizarding-world
+sky-cinema-women-in-film
+sky-comedy-plus
+sky-crime-plus
+sky-docs
+sky-history-plus
+sky1plus	sky-one-plus
+sky-showcase-plus
+skysportdarts	sky-sports-darts
+skysport	sky-sports-hz
+skysportmasters	sky-sports-masters
+skysportredbutton	sky-sports-red-button
+skysportrydercup	sky-sports-ryder-cup
+skysportthehundred	sky-sports-the-hundred
+skysportthelions	sky-sports-the-lions
+skysporttheopen	sky-sports-the-open
+skysporttheplayers	sky-sports-the-players
+skysportworldcup	sky-sports-world-cup
+sky-store
+sky2	sky-two
+sky2plus	sky-two-plus
+sky-witness-plus
+smile3	smile-tv3
+sony1comedy	sony-one-comedy-tv
+starz
+studio-66
+stv-plus
+syfy-plus
+tbn
+tcmmovieplus	tcm-movies-plus
+thane
+thats-80s
+thats-dance
+thats-fabulous
+thats-memories
+thats-rock
+thatsgold	thats-tv-gold
+tiny-pop-plus
+tjcthejewellery	tjc-the-jewellery-channel
+tlc-plus
+togetherplus	together-tv-plus
+trace-urban
+travel	travel-channel
+tru	tru-tv
+true-crime-plus
+true-crime-uk
+tvx-40-plus
+ucreative	u-and-creative
+udramaplus	u-and-drama-plus
+ulaughs	u-and-laughs
+urealheroes	u-and-real-heroes
+uthepast	u-and-the-past
+utransport	u-and-transport
+uwplus	u-and-w-plus
+uyesterdayplus	u-and-yesterday-plus
+uplus	u-tv-plus
+vh1
+viaplaysport1	viaplay-sports-1
+viaplaysport2	viaplay-sports-2
+viceland
+wplus	w-network-plus
+watch-free-uk
+xxx-college
+xxx-mums
+xxx-public-pickups
+yesterday-plus
+@US	united-states	us
+3abn
+3abndaretodream	3abn-dare-to-dream-network
+abc-live-event
+abc-localish
+abc-logo-1962
+abc-logo-2008
+abc-logo-2013-aluminum
+abc-logo-2013-butterscotch
+abc-logo-2013-default
+abc-logo-2013-garnet
+abc-news
+abcnewslight	abc-news-light-hz
+abc-news-live-event
+abcnewslivelight	abc-news-live-light-hz
+abc-news-live-light-square
+abc-news-livestream-coverage
+accextra	acc-network-extra
+africa-channel
+ambient	ambient-channel
+anime	anime-network
+attsportsnet	at-and-t-sportsnet
+azteca-america
+ballysport	bally-sports
+ballysportdetroitplus	bally-sports-detroit-plus
+ballysportgreatlakes	bally-sports-great-lakes
+ballysportsocal	bally-sports-socal
+beauty	beauty-channel
+beinsport	bein-sports
+beinsport2	bein-sports-2
+beinsport es	bein-sports-espanol
+beinsportxtra es	bein-sports-xtra-espanol
+bloomberg-live-events
+br-live
+brazzers	brazzers-tv
+c-span-1
+c-span-live
+cartoonito
+cbs-news
+cbs-news-dfw-dallas-fort-worth
+cbs-nfl
+cheddar
+cinemaxen es	cinemax-en-espanol
+cinemax-max-go
+cmc
+cnn-max
+cwsport	cw-sports
+dazn
+discoveryicon2	discovery-channel-icon-2
+discoveryicon3	discovery-channel-icon-3
+discovery-history
+discovery-science-icon-shade
+disney-plus
+dove	dove-channel
+dove-kids
+espn-3
+espn-accn
+espn-accn-extra
+espn-college-extra
+espn-college-football
+espn-monday-night-football
+espn-plus
+espn-saturday-night-football
+espnsecplus	espn-sec-plus-hz
+et-live-icon-blue
+fave	fave-tv
+filmrise-classics
+filmrise-crime
+filmrisemovie	filmrise-movies
+fmc-family-movie-classics
+fntsysport	fntsy-sports-network
+fox-news-framed
+fox-nfl
+foxsport	fox-sports
+foxsportdeportes	fox-sports-deportes
+foxsportdeportesflat	fox-sports-deportes-flat
+foxsportgo	fox-sports-go
+fubo-cycling
+funimation
+fxmmovie	fxm-movie-channel
+gac-family
+gac-living
+gaiam	gaiam-tv
+get	get-tv
+gol	gol-tv
+hallmarkmovienow	hallmark-movies-now
+hapa
+hbo-films
+hbo-max
+hbomaxcolor	hbo-max-color-hz
+hbo-on-demand
+hitz
+hitz-2
+hitz-3
+hogardehg	hogar-de-hgtv
+home
+hope	hope-channel
+inspiration	inspiration-tv
+kabillion-girls-rule
+kids-street
+light	light-tv
+live-now-fox
+livewell	live-well-network
+meplus	me-tv-plus
+metoons	me-tv-toons
+mgm-sci-fi
+mlb-extra-innings
+mls-direct-kick
+mls-logo
+monumentalsport	monumental-sports-network
+msgsn
+msgsn-2
+music-choice
+my	my-network-tv
+nasa	nasa-tv
+nasaglobelogo	nasa-tv-globe-logo
+nautical	nautical-channel
+nba-finals
+nba-league-pass-mls-direct-kick-combo
+nbcweau	nbc-13-weau
+nbc-13-who
+nbcwfie	nbc-14-wfie
+nbcwmtv	nbc-15-wmtv
+nbcwlex	nbc-18-wlex
+nbc-25-week
+nbcwagt	nbc-26-wagt
+nbcwgba	nbc-26-wgba
+nbcwvir	nbc-29-wvir
+nbc-golf-3d
+nbc-logo-2013
+nbclogoalt	nbc-logo-alt-hz
+nbc-logo-flat
+nbc-nascar
+nbc-news-flat
+nbc-news-online-only
+nbc-olympics-flat
+nbc-olympics-summer-tokyo-2020
+nbc-peacock-flat
+nbc-peacock-olympics-flat
+nbcsportengine	nbc-sports-engine
+nbcsportgold	nbc-sports-gold
+nbcsportliveextra	nbc-sports-live-extra
+nbc-sunday-night-football
+nbcsn-bay-area
+nbcsn-boston
+nbcsn-california
+nbcsn-chicago
+nbcsn-northwest
+nbcsn-philadelphia
+nbcsn-premier-league-extra-time
+nbcsn-premier-league-live
+nbcsn-washington
+news12-connecticut
+news12-the-bronx
+newsnet-northern-michigan
+nfl-game-pass
+nfl-thursday-night-football
+nhl-center-ice
+nhl-on-espn
+nick-2
+nick-night
+nick-on-demand
+olympic	olympic-channel
+one	one-tv
+outdoorplus	outdoor-channel-plus
+oxygen
+pac12	pac-12-network
+paramountpluswhite	paramount-network-plus-white-hz
+paramountwhite	paramount-network-white-hz
+paramount-plus
+pbskidsdash	pbs-kids-dash-icon
+pbskidsdot	pbs-kids-dot-icon
+peachtree	peachtree-tv
+pga-tour-live
+plex-indieplex
+plex-movieplex
+plex-movieplex-on-demand
+plex-retroplex
+qubo
+rootsport	root-sports
+secplus	sec-network-plus-hz
+sho-bet
+shorts	shorts-tv
+showtime-anywhere
+showtime-boxing
+showtime-championship-boxing
+showtime-on-demand
+showtime-ppv
+showtimesport	showtime-sports
+shudder
+sny
+spacecityhome	space-city-home-network
+spectrum-news-1
+spectrum-originals
+spectrumsport	spectrum-sports
+sportsnet-pittsburgh
+stadiumcollegesportatlantic	stadium-college-sports-atlantic
+stadiumcollegesportcentral	stadium-college-sports-central
+stadiumcollegesportpacific	stadium-college-sports-pacific
+starz-encore-on-demand
+starz-on-demand
+telemundo-deportes
+telexitos
+this	this-tv-network
+toonami
+tres
+tv-k-pop
+ufc
+ufc-fight-pass
+universalkidsen es	universal-kids-en-espanol
+usa
+v-me
+viendomovie	viendo-movies
+wgn-america
+wnba-league-pass
+world-pbs
+@AFRICA	world-africa	afr
+africa-magic-epic
+africa-magic-family
+africa-magic-hausa
+africamagicholiday	africa-magic-holiday-channel
+africa-magic-igbo
+africa-magic-showcase
+africa-magic-urban
+africa-magic-yoruba
+celebration	celebration-tv
+channels
+channels-24
+cnbc-africa
+curiosity	curiosity-channel
+dunamis	dunamis-tv
+novelas	novelas-tv
+star-mundo
+tbn-africa
+boxafrica	the-box-africa
+travelxp
+tvc-news
+@ASIA	world-asia	asi
+beinsportrugby	bein-sports-rugby
+blueant	blue-ant-entertainment
+blue-ant-extreme
+cinema-world
+disney-plus-hotstar
+foxsport	fox-sports
+foxsport1	fox-sports-1
+foxsport2	fox-sports-2
+foxsport3	fox-sports-3
+hits
+hitsmovie	hits-movies
+kix
+rock-action
+rock	rock-entertainment
+rock-extreme
+star
+@LATAM	world-latin-america	lam
+adrenalinasport	adrenalina-sports-network
+amc-selekt
+amc-series
+animal-planet
+azteca-cinema
+azteca-international
+bandamax
+bitme
+canal-claro
+cartoonito
+cine-canal
+cinemax
+claro-musica
+clarosport	claro-sports
+clarosport1	claro-sports-1
+clarosport2	claro-sports-2
+cnnen es	cnn-en-espanol
+de-pelicula
+de-pelicula-clasico
+de-pelicula-plus
+discoveryhomehealth	discovery-home-and-health
+discovery-kids
+discovery-kids-plus
+disney	disney-channel
+disneyjunior	disney-jr
+disney-xd
+distrito-comedia
+dreamworks	dreamworks-channel
+dsports
+dsports-plus
+dsports2
+el-gourmet
+espn
+espn-2
+espn-3
+espn-4
+espn-5
+espn-6
+espn-7
+espn-extra
+espn-premium
+filmarts	film-and-arts
+fox	fox-channel
+fox-life
+fox-premium
+fox-premium-action
+fox-premium-cinema
+fox-premium-classics
+fox-premium-comedy
+fox-premium-family
+foxpremiummovie	fox-premium-movies
+fox-premium-series
+foxsport	fox-sports
+foxsport1	fox-sports-1
+foxsport2	fox-sports-2
+foxsport3	fox-sports-3
+foxsportpremium	fox-sports-premium
+fx
+fxm
+golden
+golden-edge
+golden-plus
+golden-premier
+golfonnbc	golf-channel-on-nbc
+hbo
+hbo-2
+hbo-family
+hbo-mundi
+hbo-plus
+hbo-pop
+hbo-signature
+hbo-xtreme
+history	history-channel
+history2	history-channel-2
+i-sat
+much-music
+nat-geo-kids
+national-geographic
+national-geographic-wild
+nickelodeon
+sony	sony-channel
+space
+star-action
+star-cinema
+star-classics
+star-comedy
+star-fun
+star-hits
+star-hits-2
+star-life
+star-plus
+star-premium
+star-series
+studio-universal
+telehit
+tlnovelas
+tnt-novelas
+tnt-series
+tntsport	tnt-sports
+tntsportpremium	tnt-sports-premium
+tooncast
+unicable
+universal-cinema
+universal-comedy
+universal-crime
+universal-plus
+universal-premiere
+universal-reality
+universal	universal-tv
+usa-network
+vix
+vix-plus
+warner	warner-channel
+@ARAB	world-middle-east	mea
+star-action
+star-channels
+star-films
+star-life
+starmovie	star-movies
+star-series
+star-world
+@ARAB	world-middle-east/bein-sports	mea
+beinsport1 fr	bein-sports-1-french
+beinsport1max	bein-sports-1-max
+beinsport1premium	bein-sports-1-premium
+beinsport1xtra	bein-sports-1-xtra
+beinsport2 fr	bein-sports-2-french
+beinsport2max	bein-sports-2-max
+beinsport2premium	bein-sports-2-premium
+beinsport2xtra	bein-sports-2-xtra
+beinsport3 en	bein-sports-3-english
+beinsport3 fr	bein-sports-3-french
+beinsport3max	bein-sports-3-max
+beinsport3premium	bein-sports-3-premium
+beinsport4max	bein-sports-4-max
+beinsport5max	bein-sports-5-max
+beinsport6max	bein-sports-6-max
+beinsport ar	bein-sports-arabic
+# end
