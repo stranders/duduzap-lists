@@ -14,6 +14,7 @@ AFRICA|bbcnews	GB
 AFRICA|bbcworldnews	GB
 AFRICA|bblackafrica	-
 AFRICA|bloomberg	AU,US
+AFRICA|bloombergbusiness	AU,US
 AFRICA|byuglobal	-
 AFRICA|californialifestyle	US
 AFRICA|canaf54	GB
@@ -155,6 +156,7 @@ ARAB|berbere	DZ,FR
 ARAB|berberejeunesse	DZ,FR
 ARAB|berberemusic	DZ,FR
 ARAB|bloomberg	AU,US
+ARAB|bloombergbusiness	AU,US
 ARAB|cartoon ar	-
 ARAB|cartoonitomena	CY,GR,TR
 ARAB|cartoonmena	-
@@ -329,6 +331,7 @@ ASIA|bilimilim	-
 ASIA|bite	-
 ASIA|bjgtjmefreemovie	-
 ASIA|bloomberg	AU,US
+ASIA|bloombergbusiness	AU,US
 ASIA|btvworld	-
 ASIA|californialifestyle	US
 ASIA|cartoonasia	ID,TH,VN

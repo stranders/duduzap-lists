@@ -32547,6 +32547,7 @@ US|awc	i:cHrmJEV.png	awctv.us
 US|awcmedgov	i:LiBYzn0.png	awcmedgovchannel.us
 US|awcmpublic	i:eAQUABq.png	awcmpublicchannel.us
 US|awe	i:OjpCtGj.png	awe.us
+US|awealthof	i:OjpCtGj.png	awe.us
 US|aweinternational	i:VhxtMUQ.png	aweinternational.us
 US|aweplus	i:hL8i7Ar.png	aweplus.us
 US|awesomeness	i:RSRSWZt.png	awesomenesstv.us
@@ -32684,6 +32685,7 @@ US|beavercreek	i:LDW7vAo.png	beavercreektelevision.us
 US|bebecitobumsusamigos	i:bTXIYic.png	bebecitobumysusamigos.us
 US|bec	i:0AfVksn.png	bectv.us
 US|becon	i:Xh5mYi2.png	wbectv631.us
+US|beinsport	t:commons/d/d4/BeIN_Sports_logo_%28horizontal_version%29.svg/960|p	beinsportsusa.us
 US|beinsport3	i:UYSMao3.png	beinsports3.qa
 US|beinsport4	i:vwAgJNi.png	beinsports4.qa
 US|beinsport5	i:2Rha5aY.png	beinsports5.qa
@@ -32770,6 +32772,7 @@ US|blazediemonstermaschinennick	i:mMj4wOj.png	blazeunddiemonstermaschinennick.us
 US|blazelive	i:GwxneSQ.png	blazelive.us
 US|bloodydisgusting	i:cKEwuQc.png	bloodydisgusting.us
 US|bloomberg	i:R7FCaB5.png	bloombergtv.us
+US|bloombergbusiness	i:R7FCaB5.png	bloombergtv.us
 US|bloombergoriginals	https://provider-static.plex.tv/epg/cms/production/a69341a2-fce3-4a05-af2e-469540b25d73/BBOriginals_2023_Plex_Stacked_WHTrdx.png	bloombergoriginals.us
 US|bloombergquicktake	i:T4HwPUn.png	bloombergquicktake.us
 US|bloomington	i:mH14eZU.png	bloomingtontv.us
@@ -32964,9 +32967,11 @@ US|cbsnewslosangeles	i:klULxMV.png	cbsnewslosangeles.us
 US|cbsnewsmiami	i:DExbVa9.png	cbsnewsmiami.us
 US|cbsnewsminnesota	i:ubxwfMY.png	cbsnewsminnesota.us
 US|cbsnewsnewyork	i:bpc4v0u.png	cbsnewsnewyork.us
+US|cbsnewsphiladelphia	i:FmtTbNY.png	cbsnewsphilly.us
 US|cbsnewsphilly	i:FmtTbNY.png	cbsnewsphilly.us
 US|cbsnewspittsburgh	i:Un9IrUh.png	cbsnewspittsburgh.us
 US|cbsnewssacramento	i:0e1kSGX.png	cbsnewssacramento.us
+US|cbsnewstexas	i:PWXK33U.png	cbsnewsdfw.us
 US|cbsnliveevent	https://tvpmlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/70/06/67/USBA370000104_20200915T081312.png	cbsnliveevent.us
 US|cbssport^cbs sports hq	i:q8BENJg.png	cbssportshq.us
 US|cbssportnetwork	i:A8CnA8g.png	cbssportsnetworkusa.us
@@ -33024,6 +33029,7 @@ US|charmingchina	i:15XzghY.png	charmingchina.us
 US|chassy	i:ihwYB9Y.png	chassy.us
 US|chatshow	https://yt3.googleusercontent.com/aQ_vvywmcBt4X1SmeEMgT3uf7bb1Z__I9XVwabeg7RrSSEuIhswMlvwhyi0Wl4PlLHwXufLgOg=s900-c-k-c0x00ffffff-no-rj	thechatshowchannel.uk
 US|cheapthrills	i:qTIW9H6.png	cheapthrills.us
+US|cheddar	i:tuP9GW8.png	cheddarnews.us
 US|cheddarbusiness	https://dn721901.ca.archive.org/0/items/cheddar-business/cheddar%20business.png	cheddarbusiness.us
 US|cheddarnews	i:tuP9GW8.png	cheddarnews.us
 US|cheddaru	i:o5SA7rz.png	cheddaru.us
@@ -33061,7 +33067,6 @@ US|cinejaja	i:yJ6pwAY.png	cinejaja.us
 US|cinelatino	i:x444v2i.png	cinelatino.us
 US|cinelife	i:RIUNuMQ.png	cinelife.us
 US|cinemalibre	i:esUXuwn.png	cinemalibrechannel.us
-US|cinemax	t:commons/6/66/Cinemax_2016.svg/960|p	cinemax.us
 US|cinemaxaction	t:en/7/78/Cinemax_Action_Logo.png/960	cinemaxaction.us
 US|cinemaxclassics	t:en/6/66/Cinemax_Classics_Logo.png/960	cinemaxclassics.us
 US|cinemaxhits	https://i.ibb.co/Kp7m2G19/IMG-2477.png	cinemaxhits.us
@@ -33323,6 +33328,7 @@ US|cvtv194	i:loGNYCc.png	cvtvchannel194.us
 US|cvtv21	i:3OVpq3V.png	cvtvchannel21.us
 US|cvtv23	i:3OVpq3V.png	cvtvchannel23.us
 US|cw	t:commons/b/b1/The_CW_2024.svg/960|p	thecw.us
+US|cw56	t:commons/b/b1/The_CW_2024.svg/960|p	wlvi71.us
 US|cwc	i:qv3Dii2.png	caribbeanworldchannel.us
 US|cwplus	t:commons/8/84/The_CW_Plus_2021.svg/960|p	thecwplus.us
 US|cycleworld	i:RZE3Pwf.png	cycleworld.us
@@ -33332,6 +33338,8 @@ US|dabl	t:en/c/cb/Dabl_logo.svg/960|p	dabl.us
 US|dallas16	i:BDgl7dz.png	dallastv16.us
 US|dallas96	i:BDgl7dz.png	dallastv96.us
 US|dalsan	i:ggnWo1q.png	dalsantv.us
+US|danbi	https://www.danbitv.com/wp-content/uploads/2022/02/logo.png	danbichristiantv.us
+US|danbichristian	https://www.danbitv.com/wp-content/uploads/2022/02/logo.png	danbichristiantv.us
 US|dancestar	i:nPmlQ8a.png	dancestartv.us
 US|dancingbear	i:Gokdh1O.png	dancingbear.us
 US|danger	i:4aTk45R.png	dangertv.us
@@ -33414,7 +33422,6 @@ US|discoverykidslatinamerica	https://thumb.wikimedia.org/wikipedia/commons/thumb
 US|discoverylatinamerica	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannellatinamerica.us
 US|discoverylife	i:ObPFgT8.png	discoverylife.us
 US|discoverymiddleeastafrica	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannelmiddleeastafrica.us
-US|discoveryscience	t:commons/8/8b/Discovery_science_new_logo_2017.png/960	discoveryscience.us
 US|discoverysciencelatinamerica	t:commons/8/8b/Discovery_science_new_logo_2017.png/960	discoverysciencelatinamerica.us
 US|discoverytheaterlatinamerica	i:AqR0Jkn.png	discoverytheaterlatinamerica.us
 US|discoverytourismguyana	i:WULCjJZ.png	discoverytourismguyana.us
@@ -33595,9 +33602,12 @@ US|espnextralatinamerica	i:8P8N2Ov.png	espnextralatinamerica.us
 US|espnextranorte	i:8P8N2Ov.png	espnextralatinamerica.us
 US|espnextrasur	i:8P8N2Ov.png	espnextralatinamerica.us
 US|espnlatinamerica	t:commons/2/2f/ESPN_wordmark.svg/960|p	espnlatinamerica.us
+US|espnnews	t:commons/1/1b/ESPNews.svg/960|p	espnews.us
 US|espnnorte	t:commons/5/51/ESPN3_Logo.png/960	espn3latinamerica.us
+US|espnocho	https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png	espn8theocho.us
 US|espnu	i:HiBrysh.png	espnu.us
 US|esports	i:qHNV0f5.png	esportstv.us
+US|esr	https://satelliteprome.com/wp-content/uploads/2021/01/ESR-network.jpg	esr24x7esportsnetwork.us
 US|esr24x7esports	https://satelliteprome.com/wp-content/uploads/2021/01/ESR-network.jpg	esr24x7esportsnetwork.us
 US|esrpersia	i:sLZyb6I.png	esrpersia.us
 US|estrella	t:commons/2/22/Estrella_TV_Logo_2020.png/500	estrellatv.us
@@ -33777,7 +33787,6 @@ US|firstalertweathernow	https://image-resizer-cloud-cdn.api.graycms.quickplay.co
 US|firstcoastnewsweatherplus	t:en/b/bf/TWN_Logo_2011.svg/960|p	wjxx252.us
 US|fishtank	i:4wz5GQi.png	fishtank.us
 US|fite	i:4w95NZQ.png	fite.us
-US|fite24 7	i:ESV6qgH.png	fite247.us
 US|fl	i:lQZ9RoB.png	fltv.us
 US|flash	i:OXdYBAh.png	flash.us
 US|flashpoint	https://img1.wsimg.com/isteam/ip/d0b3ddce-59df-44df-ae95-8ef1cdbe6a2e/FP_NET_LOGO_COMP.png	flashpointtelevisionnetwork.us
@@ -33885,6 +33894,7 @@ US|fwtvcommunity	i:2IVjBqY.png	fortworthtvcommunitychannel.us
 US|fwtvmunicipal	i:2IVjBqY.png	fortworthtvmunicipalchannel.us
 US|fx	https://i.ibb.co/35wTxjfF/IMG-2451.png	fx.us
 US|fxlatinamerica	t:commons/4/4d/FX_International_logo.svg/960|p	fxlatinamerica.us
+US|fxm	t:commons/c/cb/FX_Movies_logo.svg/960|p	fxmoviechannel.us
 US|fxmovie	t:commons/c/cb/FX_Movies_logo.svg/960|p	fxmoviechannel.us
 US|fxx	https://i.ibb.co/Q7jLGRLN/IMG-2452.png	fxx.us
 US|fyi	t:commons/6/6d/FYI%2C_logo.svg/960|p	fyi.us
@@ -33932,6 +33942,8 @@ US|genesis	i:VZK8ECZ.png	genesistelevision.us
 US|genesisscience	i:CFAn996.png	genesissciencenetwork.us
 US|georgetown	i:9DpXysG.png	georgetowntv.us
 US|georgetowncommunity	i:7xjavSY.png	gctv.us
+US|germankinoplus	https://www.ethnicchannels.com/images/channeldetail/gkp/gkp-logo.png	germankinoplus.us
+US|get	https://cdn01.cimediacloud.com/cifiles/782e35e908d4416091758c46aca4fae8/renditions/thumbnail.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKjovL2NkbjAxLmNpbWVkaWFjbG91ZC5jb20vY2lmaWxlcy83ODJlMzVlOTA4ZDQ0MTYwOTE3NThjNDZhY2E0ZmFlOC9yZW5kaXRpb25zL3RodW1ibmFpbC5qcGciLCJDb25kaXRpb24iOnsiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9LCJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MjE0NTgzMDQwMH19fV19&Signature=DiLjktG2J7VL8LOfmC0Dlc6Xv5LjyqAFz985TJNPEU0StighCSow8LDKct~xn7daQw7ejjc43Xr1H4xFFfPmOd-UBnA5xLgasQ5Cc0sUJX3O7VKerMWRatKzBJnTFHbj5-Crzn6yWL5Rf1ASzB3s~pw7Dt0129YcDqXM0AVL9a8_&Key-Pair-Id=APKAJNUSFH4IKQRZ44WA	greatentertainmenttelevision.us
 US|getfactual	i:4oVcjLd.png	getfactual.us
 US|getveducation	i:mNxYGFO.png	getveducationtelevision.us
 US|gfn	i:pu4BC3M.png	gfntv.us
@@ -33974,8 +33986,10 @@ US|gntvkids	https://www.mygoodnewstv.com/uploaded_assets/11921-2020GNTVKids-Whit
 US|gntvlatino	https://www.mygoodnewstv.com/uploaded_assets/11922-2020GNTV_Latino-WhiteBorder.png	gntvlatino.us
 US|godiegogo	i:K7Zu8DR.png	godiegogo.us
 US|godslearning	t:commons/2/21/GLC_LOGO_Illustrator.png/960	godslearningchannel.us
+US|gol	i:pypul3s.png	goltvusa.us
 US|golazo	https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png	golazonetwork.us
 US|golden	https://alpha.uscreencdn.com/nullx100/images/logotypes/36356/all-orange-logo-on-transparent-background.1694501197.png	goldentv.us
+US|goldeneaglebroadcasting	t:commons/e/e8/GEB_logo_blue.png/960	gebnetwork.us
 US|golf	t:commons/f/fb/Golf_Channel_logo_2025.svg/960|p	golfchannel.us
 US|golfalternate	i:SKTE8Um.png	golfchannelalternate.us
 US|golfasia	i:TNyyZXj.png	golfchannelasia.us
@@ -34056,10 +34070,8 @@ US|gvtv881	i:NlgbrNN.png	gvtv881.us
 US|hagerie	i:8ezpYmX.png	hagerietv.us
 US|haitinews	https://m.media-amazon.com/images/I/51bJg+c7vRL.png	haitinewschannel.us
 US|hallmark	t:commons/5/53/Hallmark_Channel.svg/960|p	hallmarkchannel.us
-US|hallmarkdrama	t:commons/b/b0/Hallmark_Drama.svg/500|p	hallmarkdrama.us
 US|hallmarkfamily	t:commons/9/91/Hallmark_Family_2024.svg/960|p	hallmarkfamily.us
 US|hallmarkmoviemore	https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png	hallmarkmoviesmore.us
-US|hallmarkmoviemysteries	i:GPRGA9C.png	hallmarkmoviesmysteries.us
 US|hallmarkmystery	t:commons/3/32/Hallmark_Mystery_2024.svg/500|p	hallmarkmystery.us
 US|hampton	i:LoaDm8L.png	hamptontv.us
 US|hampton22	i:LbLOjzd.png	hamptonchannel22.us
@@ -34169,7 +34181,9 @@ US|hollywoodblackwhite	https://papaji.freetvindia.com/media/529_FreeTV_Hollywood
 US|hollywoodclassics	i:6oUKl6l.png	hollywoodclassics.us
 US|hollywoodclassicscolor	https://papaji.freetvindia.com/media/528_FreeTV_Hollywood_classic_CLR.png	hollywoodclassicscolor.us
 US|hom	i:vlt1GY9.png	homtv.us
+US|homegarden	t:commons/c/c5/HGTV_US_Logo_2015.svg/960|p	hgtv.us
 US|homemadenation	i:IdGNIoB.png	homemadenation.us
+US|homeshopping	t:commons/c/cb/HSN_logo.svg/960|p	hsn.us
 US|homesport	i:fuGKMAP.png	fanduelsportsnetworksouthwest.us
 US|homesunderhammer	i:P5Haaln.png	homesunderhammer.us
 US|hometalk	i:cRxwi1Y.png	hometalk.us
@@ -34177,6 +34191,7 @@ US|homicidehunter	i:ZSnATs0.png	homicidehunter.us
 US|honor	i:ndNXGbD.png	honortv.us
 US|honviet	i:rL8clpV.png	honviet.us
 US|hooplakidz	https://jiotvimages.cdn.jio.com/dare_images/images/Hoopla_Kids_TV.png	hooplakidztv.us
+US|hope	i:2qXqajS.png	hopechannelnorthamerica.us
 US|hope4life	i:p24tAjs.jpg	hope4lifetv.us
 US|hopeinteramerica	i:wzvgAch.png	hopechannelinteramerica.us
 US|hopeinteramerica en	i:wzvgAch.png	hopechannelinteramericaenglish.us
@@ -34250,7 +34265,6 @@ US|ilbancodeipugni	i:NZDUlME.png	ilbancodeipugni.us
 US|ilovelucy	https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoPNG.png	ilovelucy.us
 US|iman	i:Vo6cEYi.png	imantv.us
 US|impactplus	i:9eXFZya.jpeg	impactplus.us
-US|impactwrestling	i:XO8u1V7.png	impactwrestling.us
 US|impossiblequizshow	i:9EWffqx.png	impossiblequizshow.us
 US|inazumaeleven	i:pLv0T3D.png	inazumaeleven.us
 US|incountry	i:uIUDtMR.png	incountrytv.us
@@ -34373,6 +34387,7 @@ US|kanalyek	i:igskUo0.png	channelone.us
 US|karaokeporstingray	https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png	plutotvkaraokeporstingray.us
 US|kartoon	i:1luzP3T.png	kartoonchannel.us
 US|kartooncircus	i:K2TH3k9.png	kartooncircus.us
+US|kasw61 1	i:43s7KXt.png	knxvtv611.us
 US|katv192	i:YbIzWdr.png	kingdomaccesstvchannel192.us
 US|kauold	t:commons/3/31/QVC_logo_2019.svg/960|p	kauold155.us
 US|kauold15 5	t:commons/3/31/QVC_logo_2019.svg/960|p	kauold155.us
@@ -34402,6 +34417,7 @@ US|kbtvcd	i:Hx5t3kq.png	kbtvcd82.us
 US|kbtvcd8 2	i:Hx5t3kq.png	kbtvcd82.us
 US|kbzk7 2	t:commons/b/b1/The_CW_2024.svg/960|p	kbzk72.us
 US|kc	i:3sEnrIM.png	kingcountytv.us
+US|kcal	t:commons/e/e1/KCAL-TV_Logo..png/960	kcaltv91.us
 US|kcal9	t:commons/e/e1/KCAL-TV_Logo..png/960	kcaltv91.us
 US|kcal9 1	t:commons/e/e1/KCAL-TV_Logo..png/960	kcaltv91.us
 US|kcaldt	t:commons/e/e1/KCAL-TV_Logo..png/960	kcaltv91.us
@@ -34770,6 +34786,7 @@ US|lctv1303	i:p8shCIB.png	lctv1303.us
 US|lctvgovernment	i:GyjZwFt.png	lctvgovernmentchannel.us
 US|lctvpublic	i:GyjZwFt.png	lctvpublicchannel.us
 US|le	i:d5w2pT4.png	letv.us
+US|learning	t:commons/7/74/TLC_Logo.svg/960|p	tlc.us
 US|lee	i:qLaSlFN.png	leetv.us
 US|lego	i:xePwW13.png	legochannel.us
 US|legokids	i:tMfEsVr.png	legokidstv.us
@@ -35024,6 +35041,8 @@ US|milburyeducation	i:QR5RaoQ.png	milburyeducationchannel.us
 US|milburygovernment	i:XNzTCwH.png	milburygovernmentchannel.us
 US|milburypublic	i:oosfQlc.png	milburypublicchannel.us
 US|militaryhistory	i:S1SnpoA.png	militaryhistory.us
+US|militarymakeover	https://militarymakeover.tv/wp-content/uploads/2018/10/mmo-log-new-l.png	militarymakeover.us
+US|militarymakeoverwithmontel	https://militarymakeover.tv/wp-content/uploads/2018/10/mmo-log-new-l.png	militarymakeover.us
 US|millennium24	https://millenniumtv24.com/wp-content/uploads/2020/07/logo-new-24-02.png	millenniumtv24.us
 US|millenniumusa	i:iBHTpfQ.png	millenniumtvusa.us
 US|miltoneducation	i:bEcb0Pp.png	miltoneducationchannel.us
@@ -35298,19 +35317,13 @@ US|nbccomedyvault	i:nydZWwg.png	nbccomedyvault.us
 US|nbclxhome	t:commons/7/70/NBC_LX_Home_2023.svg/500|p	nbclxhome.us
 US|nbcnewsnow	i:lw2THVt.png	nbcnewsnow.us
 US|nbcsn	t:commons/9/9e/NBCSN_logo_%28flat%29.svg/960|p	nbcsn.us
-US|nbcsport	i:EzNf2Yx.png	nbcsportsnow.us
 US|nbcsportbayarea	i:MTgUVKx.png	nbcsportsbayarea.us
 US|nbcsportbayareaplus	i:AbjaryJ.png	nbcsportsbayareaplus.us
 US|nbcsportboston	t:commons/9/93/NBC_Sports_Boston.png/960	nbcsportsboston.us
 US|nbcsportcalifornia	t:commons/7/75/NBC_Sports_California.png/960	nbcsportscalifornia.us
-US|nbcsportchicago	t:commons/0/01/NBC_Sports_Chicago_Logo.svg/500|p	nbcsportschicago.us
-US|nbcsportchicagoplus	i:AzgFCLl.png	nbcsportschicagoplus.us
-US|nbcsportchicagoplus2	i:6HcSnDE.png	nbcsportschicagoplus2.us
 US|nbcsportnow	i:EzNf2Yx.png	nbcsportsnow.us
 US|nbcsportphiladelphia	t:commons/0/01/NBC_Sports_Philadelphia.png/960	nbcsportsphiladelphia.us
 US|nbcsportphiladelphiaplus	i:M4khZJP.png	nbcsportsphiladelphiaplus.us
-US|nbcsportwashington	i:j9mVaf3.png	nbcsportswashington.us
-US|nbcsportwashingtonplus	i:v7C3uxd.png	nbcsportswashingtonplus.us
 US|nbctruecrmz	u:commons/0/0c/NBC_True_CRMZ.png	nbctruecrmz.us
 US|nbcuniverso	i:RZ8pIKe.png	nbcuniverso.us
 US|nbt	i:oLvTOqQ.jpeg	nationalblacktv.us
@@ -35350,6 +35363,7 @@ US|newburypubliceducation	i:i8K3g10.png	tnctved.us
 US|newdetectives	https://images.pluto.tv/channels/62bdabbc5611f2000761ca30/colorLogoPNG.png	thenewdetectives.us
 US|newdumont	i:wsFie0M.png	nudutv.us
 US|newenglandcablenews	i:AxLdn9b.png	necn.us
+US|newenglandsportplus	i:j74nFmh.png	nesnplus.us
 US|newgreek	i:UuM5URp.png	newgreektv.us
 US|newkid	i:Z5t6cCe.jpg	newkidtv.us
 US|newkmovie	i:wCgirjc.png	newkmovies.us
@@ -35358,6 +35372,7 @@ US|newmarket13	i:X6D9MKf.png	newmarketchannel13.us
 US|neworleansgovernmentaccess	i:vwD5pPS.png	neworleansgovernmentaccess.us
 US|news12bronx	i:d6xQiaf.png	news12bronx.us
 US|news12brooklyn	i:fvcOzzK.png	news12brooklyn.us
+US|news12connecticut	t:commons/7/7a/News_12_logo_2019.png/960	news12conneticut.us
 US|news12conneticut	t:commons/7/7a/News_12_logo_2019.png/960	news12conneticut.us
 US|news12hudsonvalley	t:commons/7/7a/News_12_logo_2019.png/960	news12hudsonvalley.us
 US|news12longisland	t:commons/7/7a/News_12_logo_2019.png/960	news12longisland.us
@@ -35368,6 +35383,7 @@ US|news12plushudsonvalley	https://i.ibb.co/cKkdC203/news12plus-HV.jpg	news12plus
 US|news12pluslongisland	https://i.ibb.co/p6FPNcCk/news12plus-LI.jpg	news12pluslongisland.us
 US|news12plusnewjersey	https://i.ibb.co/qYCVcWDV/news12plus-NJ.jpg	news12plusnewjersey.us
 US|news12plusnewyork	https://i.ibb.co/tThKYM09/news12plus-NYC.jpg	news12plusnewyork.us
+US|news12thebronx	i:d6xQiaf.png	news12bronx.us
 US|news12westchester	t:commons/7/7a/News_12_logo_2019.png/960	news12westchester.us
 US|news2	https://rm-core-production.s3.amazonaws.com/logos/18366/large_Screenshot_2023-07-11_135231.jpg	wbrztv22.us
 US|news3anytime	https://pbs.twimg.com/profile_images/1220121744935215104/pVQJh1R5_400x400.png	wregtv32.us
@@ -36347,6 +36363,8 @@ US|shemaroobollywood	i:TFxLj80.png	shemaroobollywood.us
 US|shepherdschapel	i:r6SLvB4.png	shepherdschapel.us
 US|shinchan	https://image.tmdb.org/t/p/original/fIYWvHIeqc1A9D4PyayFkgjRxCh.png	shinchan.us
 US|shinniigaabroadcastingservice	i:bOHMrky.png	sbs.us
+US|sho2	t:commons/6/66/Showtime_2.svg/960|p	showtime2.us
+US|shobet	i:ZhoNt33.png	shoxbet.us
 US|shop	t:commons/2/22/Estrella_TV_Logo_2020.png/500	weqtld92.us
 US|shopbulldog	i:4TX1Agz.png	shopbulldogtv.us
 US|shophq	u:commons/6/69/ShopHQ_2019_Logo.png	shophq.us
@@ -36355,7 +36373,7 @@ US|shoplc	https://play-lh.googleusercontent.com/Gpe_0u3UpioH05kXOxaOlJtndzUBYpyd
 US|shortfilms	https://i.postimg.cc/xCvrFMzL/53b6aea91af90.png	shortfilmstv.fr
 US|shoutcult	i:xVidKDw.png	shoutcult.us
 US|shoutfactory	i:AgoGr6y.png	shoutfactorytv.us
-US|showtime	t:commons/0/09/Paramount%2B_with_Showtime_logo.svg/960|p	showtime.us
+US|showtime	t:commons/0/09/Paramount%2B_with_Showtime_logo.svg/960|p	paramountpluswithshowtime.us
 US|showtime2	t:commons/6/66/Showtime_2.svg/960|p	showtime2.us
 US|showtimeextreme	t:commons/2/2c/Showtime_Extreme.svg/960|p	showtimeextreme.us
 US|showtimefamilyzone	i:qwJUawJ.png	showtimefamilyzone.us
@@ -36363,6 +36381,7 @@ US|showtimenext	i:416F1kV.png	showtimenext.us
 US|showtimeselects	i:a7cbvwK.png	showtimeselects.us
 US|showtimeshowcase	i:CLyGvZZ.png	showtimeshowcase.us
 US|showtimewomen	t:commons/8/8a/Showtime_Women.svg/960|p	showtimewomen.us
+US|showtimexbet	i:ZhoNt33.png	shoxbet.us
 US|shoxbet	i:ZhoNt33.png	shoxbet.us
 US|silverspur	i:wPH3ruk.png	silverspurtv.us
 US|silverstatesport	t:en/e/e0/Bounce_TV_logo.svg/960|p	kvvutv52.us
@@ -36417,10 +36436,12 @@ US|somoselvalle	i:kTh2jgF.png	krgvtv52.us
 US|song	https://static.mobiletv.mobibase.com/html/logo/hd/channel_ld_495.png	songtv.us
 US|sonic	i:TKhRlrR.png	sonictv.us
 US|sonideros	i:Csohm39.png	soniderostv.us
+US|sonlifebroadcasting	i:JfRqVn6.png	sbntv.us
 US|sonyandes	t:commons/b/b9/Sony_Channel_Logo.png/960	sonychannelandes.us
 US|sonycanalcomedias	i:9QG3Jz6.png	sonycanalcomedias.us
 US|sonycanalcompetencias	i:Dut8Ftk.png	sonycanalcompetencias.us
 US|sonycanalescapeperfecto	i:ohE9IgP.png	sonycanalescapeperfecto.us
+US|sonycine	i:bZWoDTg.png	cinesony.us
 US|sonykalhindi	i:9Qq8DKh.png	sonykalhindi.us
 US|sonymax	i:LBICKI5.png	sonymaxus.us
 US|sonymaxus	i:LBICKI5.png	sonymaxus.us
@@ -36484,6 +36505,7 @@ US|sportschannelohio	i:dcNrFyg.png	fanduelsportsnetworkohio.us
 US|sportsgrid	i:ulGKX30.png	sportsgrid.us
 US|sportskool	i:R6FsKYj.png	sportskool.us
 US|sportsman	i:CXauv8M.png	sportsmanchannel.us
+US|sportsnetla	t:commons/f/f9/Spectrum_Sportsnet_LA.svg/960|p	spectrumsportsnetla.us
 US|sportsnetnewyork	t:commons/1/1c/SNY_logo.svg/960|p	sportsnetnewyork.us
 US|sportstak	i:id1acne.jpeg	sportstak.us
 US|sportswire	i:EyTwfjh.png	sportswire.us
@@ -36716,6 +36738,7 @@ US|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
 US|tm	https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png	tmtv.us
 US|tmh	i:LeM6IfJ.png	tmhtv.us
 US|tmz	i:eLIe7Va.png	tmz.us
+US|tnawrestling	https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png	tnawrestlingchannel.us
 US|tnced	i:i8K3g10.png	tnctved.us
 US|tnt	t:commons/2/24/TNT_Logo_2016.svg/960|p	tnt.us
 US|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
@@ -36880,13 +36903,13 @@ US|twinfalls6	u:commons/1/1e/LAFF_logo.png	ksawld62.us
 US|twit	i:I9M9TY0.png	twit.us
 US|txa21	t:commons/7/7d/KTXA_2012.png/960	ktxa211.us
 US|tylerperryslovethyneighbor	i:tBPSVDr.png	lovethyneighbor.us
-US|tyt	i:rZQWV08.png	tytnetwork.us
 US|ualr	i:cTwdOtV.png	ualrtv.us
 US|uc	i:ehMz9T5.png	uctv.us
 US|uchannel	https://www.uchanneltv.us/uploads/7/6/2/5/76251585/uchannel-tv-logo-update-v2.jpg	uchanneltv.us
 US|uctveducation	i:OeZiRu8.png	uctveducationchannel.us
 US|uctvgeneral	i:OeZiRu8.png	uctvgeneralchannel.us
 US|uctvgovernment	i:OeZiRu8.png	uctvgovernmentchannel.us
+US|uen	https://www.urbanedgenetwork.net/apple-touch-icon.png	urbanedgenetwork.us
 US|ug	i:SPTIUZI.png	ugtv.us
 US|ulfn	https://ulfn.org/wp-content/uploads/2023/03/Untitled-200-%C3%97-200-px-e1677949149961.png	ulfn.us
 US|ultimatemusic	https://i.ytimg.com/vi/nr8mH8PQmt0/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGHIgQyhIMA8=&rs=AOn4CLAXqg6UODpKP2xNj-pbCndyv_qdDQ	theultimatemusicchannel.us
@@ -36921,6 +36944,7 @@ US|universallivingfaith	i:Yb4ILR8.png	universallivingfaithnetwork.us
 US|universalpremiere	i:KdFk80C.png	universalpremiere.us
 US|universalreality	i:mqfUD1R.png	universalreality.us
 US|universityofnorthcarolinacenterforpublicmedia	https://static.wikia.nocookie.net/logopedia/images/2/2f/PBS_North_Carolina.svg/revision/latest/scale-to-width-down/500	pbsnorthcarolina.us
+US|universo	i:RZ8pIKe.png	nbcuniverso.us
 US|univision	t:commons/a/af/Logo_Univision_2019.svg/960|p	univision.us
 US|univisiontlnovelas	t:commons/f/f2/Univision_tlnovelas_%282019%29.svg/960|p	univisiontlnovelas.us
 US|unsolvedmysteries	i:De3khrX.png	unsolvedmysteries.us
@@ -36929,6 +36953,7 @@ US|unweb	i:UcAwBep.png	unwebtv.us
 US|up	i:AvR9LSn.png	uptv.us
 US|upfaithfamily	https://upfaithandfamily.com/wp-content/uploads/2019/05/UPFF-logo_2024_ORANGE-AND-BLUE.png	upfaithfamily.us
 US|urbanapublic	i:EeHqRBX.png	urbanapublictelevision.us
+US|urbanedge	https://www.urbanedgenetwork.net/apple-touch-icon.png	urbanedgenetwork.us
 US|urbt	i:6qxO4bc.png	urbttv.us
 US|usalatinamerica	t:commons/d/d7/USA_Network_logo_%282016%29.svg/960|p	usanetworklatinamerica.us
 US|usanetwork	t:commons/d/d7/USA_Network_logo_%282016%29.svg/960|p	usanetwork.us
@@ -37074,6 +37099,7 @@ US|wawd	u:commons/9/97/BeachTV.png	wawd581.us
 US|wawd58 1	u:commons/9/97/BeachTV.png	wawd581.us
 US|waxn	t:commons/e/ee/CBS_logo_%282020%29.svg/960|p	wbtv641.us
 US|waxn64	t:commons/e/ee/CBS_logo_%282020%29.svg/960|p	wbtv641.us
+US|waxn64 1	t:commons/e/ee/CBS_logo_%282020%29.svg/960|p	wbtv641.us
 US|way	i:v5CVK5z.png	thewaytv.us
 US|waypoint	i:9vvlJN9.png	waypointtv.us
 US|wbay2 2	https://www.wbay.com/resizer/fzcFmoorutRdfgtEHZLPGlxb_dg=/300x0/arc-photo-gray/arc3-prod/public/2BPXXHULV5HTVFX37W4X4CWL7I.jpg	wbaytv22.us
@@ -37109,11 +37135,13 @@ US|wcatpublic	i:28aTTFJ.png	wcatpublicchannel.us
 US|wcax3 6	i:sljBmBR.png	wcaxtv36.us
 US|wcaycd	i:os2okGl.png	wcaycd.us
 US|wcca	i:XJGY8iv.png	wccatv.us
+US|wccb	t:commons/b/b1/The_CW_2024.svg/960|p	wccb181.us
 US|wccb18 1	t:commons/b/b1/The_CW_2024.svg/960|p	wccb181.us
 US|wccbcharlotte	t:commons/b/b1/The_CW_2024.svg/960|p	wccb181.us
 US|wccbdt	t:commons/b/b1/The_CW_2024.svg/960|p	wccb181.us
 US|wceald	i:3Oh05hV.jpeg	wceald.us
 US|wcetv31 8	i:l0UO27k.png	wcetvdigitalchannel318.us
+US|wciu	t:commons/e/e3/WCIU-DT1_2019_CW_Logo.svg/960|p	wciutv261.us
 US|wciu26 1	t:commons/e/e3/WCIU-DT1_2019_CW_Logo.svg/960|p	wciutv261.us
 US|wciu26 2	t:commons/0/0f/WCIU_the_U_logo_2017.svg/960|p	wciutv262.us
 US|wcmeducation	i:nDMhIX8.png	wcmeducationchannel.us
@@ -37229,6 +37257,7 @@ US|wildwildwest	https://images.pluto.tv/channels/664e640a0120f40008be4582/colorL
 US|willamettefallsmediacenter	i:KwlFyem.png	willamettefallsmediacenter.us
 US|willinet	i:poeoC9t.png	willinet.us
 US|willow	https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png	willow.us
+US|willow2	i:1aRWrM9.png	willowxtra.us
 US|willowsport	https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png	willowsports.us
 US|willowxtra	i:1aRWrM9.png	willowxtra.us
 US|wilmettecommunity	i:zPF4Sdh.png	wctv66.us
@@ -37289,10 +37318,12 @@ US|wllad	u:commons/6/69/WLLA-TV64-Logo.png	wlla641.us
 US|wlma44 1	u:en/a/ab/WTLW.png	wlma441.us
 US|wlmb	i:KeELZ1Y.png	wlmb.us
 US|wlmt30 7	t:commons/7/7a/QVC2_logo_2019.svg/960|p	wlmt307.us
+US|wlny	i:ubsNr5F.jpg	wlnytv551.us
 US|wlny10 55	i:ubsNr5F.jpg	wlnytv551.us
 US|wlny55 1	i:ubsNr5F.jpg	wlnytv551.us
 US|wlnydt	i:ubsNr5F.jpg	wlnytv551.us
 US|wlsdt1 24 7news	u:commons/2/27/WWAY_logo.png	wlsdt1247news.us
+US|wlvi56 1	t:commons/b/b1/The_CW_2024.svg/960|p	wlvi71.us
 US|wlvi7 1	t:commons/b/b1/The_CW_2024.svg/960|p	wlvi71.us
 US|wmcteducational	i:AOqnCg9.png	wmcteducationalchannel.us
 US|wmctgovernment	i:nOatqtt.png	wmctgovernmentchannel.us
@@ -37302,6 +37333,7 @@ US|wmeucd48 1	t:commons/0/0f/WCIU_the_U_logo_2017.svg/960|p	wmeucd481.us
 US|wmfd	i:j90EaK3.png	wmfdtv681.us
 US|wmfd68 1	i:j90EaK3.png	wmfdtv681.us
 US|wmor	u:commons/2/27/WWAY_logo.png	wftstv321.us
+US|wmor32 1	u:commons/2/27/WWAY_logo.png	wftstv321.us
 US|wmvhcd	t:commons/f/f4/Cozi_TV_logo.svg/960|p	wmvhcd261.us
 US|wmvhcd26 1	t:commons/f/f4/Cozi_TV_logo.svg/960|p	wmvhcd261.us
 US|wmyo	t:commons/9/97/Comet_logo.svg/960|p	wmyocd245.us
@@ -37389,6 +37421,7 @@ US|wrtv8	i:LhmBpsh.png	wrtv8.us
 US|wsbk	t:commons/a/a0/WSBK-TV_2015_logo.svg/960|p	wsbktv381.us
 US|wsbk38 1	t:commons/a/a0/WSBK-TV_2015_logo.svg/960|p	wsbktv381.us
 US|wsbnow	i:fjP1mG6.png	wsbnow.us
+US|wsfl	i:jtXZXxY.png	wsfltv391.us
 US|wsfl39 1	i:jtXZXxY.png	wsfltv391.us
 US|wsfldt	i:jtXZXxY.png	wsfltv391.us
 US|wsky	i:j4Tx3a2.png	wskytv41.us
@@ -37487,6 +37520,7 @@ US|xtime	i:RspoI7r.png	xtimechannel.us
 US|xumofreewesterns	i:e2byk6g.png	xumofreewesterns.us
 US|yahoofinance	i:43oHsHL.png	yahoofinance.us
 US|yahoonews	i:SP62ut4.png	yahoonews.us
+US|yankeessport	t:commons/b/be/YES_Network_logo.svg/960|p	yesnetwork.us
 US|yaquelaveritequicompte	i:MDHN2Vc.png	yaquelaveritequicompte.us
 US|ycsd	i:4vDktjR.png	ycsdtv.us
 US|yes	t:commons/b/be/YES_Network_logo.svg/960|p	yesnetwork.us
@@ -37532,6 +37566,7 @@ US|يوسات	i:UQLd3fd.png	yousattv.us
 US|ܦܪܣܬܐܐܘܡܬܢܝܬܐܐܫܘܪܝܬܐ	i:T8fRsUB.png	assyriananb.us
 US|ससकरusa	i:5WBWruX.png	sanskarusa.in
 US|美國東森電視	i:XRk0QVA.png	ettvamerica.us
+US|단비기독교	https://www.danbitv.com/wp-content/uploads/2022/02/logo.png	danbichristiantv.us
 UY|33	i:gobt613.jpeg	33tv.uy
 UY|9tvcp	i:pu1FuRt.jpeg	canal9palmitas.uy
 UY|abccanalregional	i:tuiX3RD.jpeg	tvabcpalmira.uy

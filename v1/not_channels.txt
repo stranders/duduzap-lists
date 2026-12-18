@@ -1,50 +1,40 @@
 # DuduZap: names known to be no live TV, each judged one by one. "key TAB letter":
 # L a film or a series on a loop, E an event's slot, R a radio station.
 # An entry touches the channels of exactly that key. Lines that begin with # say nothing.
-4K|relax1 3840p	L
-4K|relax10 3840p	L
-4K|relax11 3840p	L
-4K|relax12 3840p	L
-4K|relax13 3840p	L
-4K|relax14 3840p	L
-4K|relax15 3840p	L
-4K|relax2 3840p	L
-4K|relax3 3840p	L
-4K|relax4 3840p	L
-4K|relax5 3840p	L
-4K|relax6 3840p	L
-4K|relax7 3840p	L
-4K|relax8 3840p	L
-4K|relax9 3840p	L
+4K|relax1	L
+4K|relax10	L
+4K|relax11	L
+4K|relax12	L
+4K|relax13	L
+4K|relax14	L
+4K|relax15	L
+4K|relax2	L
+4K|relax3	L
+4K|relax4	L
+4K|relax5	L
+4K|relax6	L
+4K|relax7	L
+4K|relax8	L
+4K|relax9	L
 4K|relaxaustralia	L
-4K|relaxaustralia3840p	L
 4K|relaxearthnature	L
-4K|relaxearthnature3840p	L
 4K|relaxeuropetowns	L
 4K|relaxflower	L
 4K|relaxforest	L
-4K|relaxforest3840p	L
 4K|relaxforestamerican	L
 4K|relaxiceland	L
-4K|relaxiceland3840p	L
 4K|relaxinspirationalmotivational	L
-4K|relaxinspirationalmotivational3840p	L
 4K|relaxitaly	L
 4K|relaxmorningrelaxing	L
 4K|relaxmorocco	L
-4K|relaxmorocco3840p	L
 4K|relaxnaturerelaxation	L
 4K|relaxnorway	L
-4K|relaxnorway3840p	L
 4K|relaxsnowwinter	L
 4K|relaxstardust	L
 4K|relaxswitzerland	L
 4K|relaxtheocean	L
-4K|relaxtheocean3840p	L
 4K|relaxtropicalbeach	L
-4K|relaxtropicalbeach3840p	L
 4K|relaxturkey	L
-4K|relaxturkey3840p	L
 4K|relaxvietnam	L
 AL|dragonballz	L
 AL|pjmasks	L

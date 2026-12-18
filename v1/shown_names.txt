@@ -150,9 +150,11 @@ ES|enfamilla	Enfamilia
 ES|factoradeficcin	Factoría de Ficción
 ES|lebrija	Lebrija TV
 ES|maccin	M. Acción
+ES|maccion	M. Acción
 ES|mclassicos	M. Clásicos
 ES|mezoolive	Mezzo Live
 ES|mplusaccin	M+ Acción
+ES|mplusaccion	M+ Acción
 ES|mplusdeporte	M+ Deportes
 ES|mplusdeporte1	M+ Deportes 1
 ES|mplusdeporte2	M+ Deportes 2
@@ -174,6 +176,7 @@ FR|bfmdcihauteprovence	BFM DiCi Haute-Provence
 FR|bfmdicihautevsprovence	BFM DiCi Haute-Provence
 FR|bfmgrandlile	BFM Grand Lille
 FR|bfmnicecotedazure	BFM Nice Côte d'Azur
+FR|bfmnicecotedazur	BFM Nice Côte d'Azur
 FR|bfmtoulonv ar	BFM Toulon Var
 FR|canalaplusdocs	Canal+ Docs
 FR|canalpluspremiereleague	Canal+ Premier League
@@ -240,7 +243,9 @@ GB|bbc1scottland	BBC One Scotland
 GB|bbc2northenireland	BBC Two Northern Ireland
 GB|bbcparlament	BBC Parliament
 GB|beinsprts1 en	beIN Sports 1 English
+GB|beinsport1 en	beIN Sports 1 English
 GB|beinsprts2 en	beIN Sports 2 English
+GB|beinsport2 en	beIN Sports 2 English
 GB|cartonito	Cartoonito
 GB|eurosports1	Eurosport 1
 GB|eurosports2	Eurosport 2
@@ -430,6 +435,7 @@ PL|warner	Warner TV
 PT|baby	BabyTV
 PT|caaaepesca	Caça e Pesca
 PT|caaavision	Caçavision
+PT|cacavision	Caçavision
 PT|cacaepesca	Caça e Pesca
 PT|caceaepesca	Caça e Pesca
 PT|canacaonova	Canção Nova
@@ -501,7 +507,6 @@ TR|trtsport2	TRT Spor 2
 TW|etfinacialnews	ET Financial News
 US|abc5westdesmoine	ABC 5 West Des Moines IA (WOI)
 US|allrealitywe	All Reality by WE tv
-US|allrealitywetv	All Reality by WE tv
 US|baby	BabyTV
 US|bloobmerg	Bloomberg
 US|bounce	Bounce

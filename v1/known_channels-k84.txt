@@ -523,6 +523,7 @@ CA|aquarium fr	aquariumchannelfrench.ca
 CA|aside	aside.ca	i:RR2LuIp.png
 CA|axnmovie	axnmovies.ca	https://static.wikia.nocookie.net/logopedia/images/d/d2/AXN_Movies_logo.svg/revision/latest/scale-to-width-down/512
 CA|bellfibe1	bellfibetv1.ca
+CA|big10	bigtennetwork.us@
 CA|bloombergcanada	bloombergtvcanada.ca	t:commons/a/a6/Bloomberg_TV_Canada_Logo.png/960
 CA|canada1	canadaone.ca
 CA|canadachinese	canadachinesetelevision.ca
@@ -1814,7 +1815,6 @@ IN|samayrajasthan	samayrajasthan.in
 IN|samayuputtarakhand	samayuputtarakhand.in
 IN|saraljeevan	saraljeevan.in
 IN|sarthak	sarthaktv.in	https://static.wikia.nocookie.net/logopedia/images/0/01/Sarthak225px.png
-IN|shorts	shortstv.uk@
 IN|sonymix	sonymix.in	t:commons/5/5e/Sony_Mix.jpg/500
 IN|sonysabasia	sonysabasia.in
 IN|star	star4k.in
@@ -2328,7 +2328,6 @@ NL|play4	play4.be@
 NL|prosieben	prosieben.de@
 NL|rtvarnhem	rtvarnhemtv.nl
 NL|sat1	sat1.de@
-NL|shorts	shortstv.uk@
 NL|stingraybrava	stingraybrava.nl	i:UT4a5Sc.png
 NL|stingrayclassica	stingrayclassica.ca@
 NL|stingraydjazz	stingraydjazz.ca@
@@ -3245,6 +3244,7 @@ US|amcserieslatinamerica	amcserieslatinamerica.us
 US|amcslightlyoff	amcslightlyoff.us
 US|americasvoice	americasvoice.us
 US|andisheh	andishehtv.us	i:5kOmZcS.png
+US|angelsbroadcast	angelsbroadcasttelevision.us
 US|ant1satellite	ant1satellite.gr@
 US|archive	thearchive.us
 US|arirangworld	arirangworld.kr@
@@ -3281,12 +3281,14 @@ US|ballysportsandiegoplus	ballysportssandiegoplus.us	i:EGXaoel.png
 US|batterypopxumo	batterypopxumo.us
 US|beinsporten es	beinsportsenespanol.qa@
 US|blacknews	blacknewschannel.us	i:oX5oR4d.png
+US|blossom	blossomtv.us
 US|bluebloods	bluebloods.us
 US|bluegrassmusic4u	bluegrassmusic4u.us
 US|blues	bluestelevisionnetwork.us
 US|boblepongeplus	boblepongeplus.us
 US|bobross	thebobrosschannel.us
 US|bogblag	bogblagtv.us
+US|bravesvision	bravesvision.us
 US|bumblebeeclassics1	bumblebeetvclassics1.us
 US|bumblebeeclassics2	bumblebeetvclassics2.us
 US|bumblebeecoronavirusgov	bumblebeetvcoronavirusgov.us
@@ -3324,6 +3326,7 @@ US|cnnairport	cnnairport.us	t:commons/f/f6/CNNAirport.svg/960|p
 US|cnncheckout	cnncheckoutchannel.us	t:commons/b/b1/CNN.svg/960|p
 US|colorsbangla	colorsbangla.in@
 US|comedycentralasia	comedycentralasia.us	t:commons/a/aa/Comedy_Central_2018.svg/960|p
+US|confessbynosey	confessbynosey.us
 US|courtmystery	courttvmystery.us	i:JotdfTw.png
 US|cptvspirit	cptvspirit.us
 US|cross	thecrosstv.us
@@ -3333,6 +3336,7 @@ US|dejaview	dejaview.ca@
 US|depeliculaclasico	depeliculaclasico.mx@
 US|directvsportfight	directvsportsfight.us	t:commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960
 US|discoverycivilizationlatinamerica	discoverycivilizationlatinamerica.us	i:FkRWEBQ.png
+US|discoveryscience	discoveryscience.us	t:commons/8/8b/Discovery_science_new_logo_2017.png/960
 US|disneyxdlatinamerica	disneyxdlatinamerica.us	t:commons/a/a8/2015_Disney_XD_logo.svg/500|p
 US|divineuk	divinetvuk.us
 US|divineusa	divinetvusa.us
@@ -3362,9 +3366,11 @@ US|ettvnews	ettvnews.tw@
 US|euronews en	euronewsenglish.fr@
 US|euronews fr	euronewsfrench.fr@
 US|fairchild2	fairchildtv2.ca@
+US|fanatiz1	fanatiz1.us
 US|fanduelsportgreatlakes	fanduelsportsnetworkgreatlakes.us	i:OyZZ2J5.png
 US|fanduelsportsocal	fanduelsportsnetworksocal.us
 US|fave	favetv.us
+US|fite24 7	fite247.us	i:ESV6qgH.png
 US|foxfamilymovie	foxfamilymovies.us	i:TnPN4nP.png
 US|foxlife	foxlife.us	i:O2miSLA.png
 US|foxmoviemiddle	foxmoviesmiddleeast.us	t:commons/9/93/Fox_Movies_%28Asia%29_logo.svg/960|p
@@ -3388,6 +3394,8 @@ US|greensboro	greensborotv.us
 US|grossout	grossouttv.us
 US|guideus	guideustv.us
 US|guinnessworldrecords	guinnessworldrecords.us
+US|hallmarkdrama	hallmarkdrama.us	t:commons/b/b0/Hallmark_Drama.svg/500|p
+US|hallmarkmoviemysteries	hallmarkmoviesmysteries.us	i:GPRGA9C.png
 US|harvestusa	harvestusa.in@
 US|hbofamily	hbofamily.us	t:commons/2/22/HBO_Family.svg/960|p
 US|hbosignature	hbosignature.us	t:commons/0/0e/HBO_Signature_%282014%29.svg/960|p
@@ -3399,6 +3407,7 @@ US|hollywoodsuite70smovie	hollywoodsuite70smovies.ca@
 US|ibc	ibctv.us
 US|iccplus	iccplus.us
 US|icirdi	icirdi.ca@
+US|impactwrestling	impactwrestling.us	i:XO8u1V7.png
 US|infowars	infowars.us	i:a7h9epj.png
 US|inspiration	inspirationtv.us
 US|intouchplus	intouchplus.us
@@ -3423,6 +3432,7 @@ US|kidsclick	kidsclick.us	i:yg7MHn9.png
 US|kingdomglory	kingdomglorytv.us
 US|kjeold32 14	kjeold3214.us
 US|kocowa	kocowa.us
+US|kong16 1	kong161.us
 US|kool	kooltv.us	i:6T2M9ND.png
 US|kqrold45 3	kqrold453.us
 US|kvqtld21 10	kvqtld2110.us
@@ -3439,6 +3449,7 @@ US|lifetimeafrica	lifetimeafrica.us	t:commons/9/9c/Logo_Lifetime_2020.svg/960|p
 US|lifevision	lifevisiontv.us
 US|lindell	lindelltv.us
 US|link	linktv.us	t:commons/2/20/LinkTV-2018.svg/960|p
+US|lionsgatecollection	lionsgatecollection.us
 US|lnktvhealth	lnktvhealth.us
 US|localnewslive	localnewslive.us
 US|longhorn	longhornnetwork.us	t:commons/9/93/Longhorn_Network_logo.svg/960|p
@@ -3506,6 +3517,8 @@ US|mlbextrainnings749	mlbextrainnings749.us
 US|mlbextrainnings8	mlbextrainnings8.us
 US|mlbextrainnings9	mlbextrainnings9.us
 US|mmajunkie	mmajunkie.us
+US|monumentalsport	monumentalsportsnetwork.us
+US|monumentalsport2	monumentalsportsnetwork2.us
 US|motorsportfast	motorsporttvfast.us
 US|motortrend	motortrend.us	i:hKDccCL.png
 US|movee4u	movee4u.us
@@ -3559,7 +3572,13 @@ US|nbaleaguepass766	nbaleaguepass766.us
 US|nbaleaguepass767	nbaleaguepass767.us
 US|nbaleaguepass768	nbaleaguepass768.us
 US|nbclx	nbclx.us	i:5iT7hEa.png
+US|nbcsportcaliforniaplus	nbcsportscaliforniaplus.us
+US|nbcsportchicago	nbcsportschicago.us	t:commons/0/01/NBC_Sports_Chicago_Logo.svg/500|p
+US|nbcsportchicagoplus	nbcsportschicagoplus.us	i:AzgFCLl.png
+US|nbcsportchicagoplus2	nbcsportschicagoplus2.us	i:6HcSnDE.png
 US|nbcsportnorthwest	nbcsportsnorthwest.us	t:commons/b/bd/NBC_Sports_Northwest.png/960
+US|nbcsportwashington	nbcsportswashington.us	i:j9mVaf3.png
+US|nbcsportwashingtonplus	nbcsportswashingtonplus.us	i:v7C3uxd.png
 US|ncaaseasonticket2	ncaaseasonticket2.us
 US|ncaaseasonticket3	ncaaseasonticket3.us
 US|ncaaseasonticket4	ncaaseasonticket4.us
@@ -3635,6 +3654,7 @@ US|scifi4u	scifi4u.us
 US|scorby	scorbytv.us	https://i.postimg.cc/432q9g12/In-Shot-20260908-063951605.png
 US|setinternational	setinternational.tw@
 US|sfree	sfree.us	https://i.postimg.cc/DZ47qB39/In-Shot-20260816-210045369.png
+US|shorts	shortstv.us
 US|showtimeattheapollo	showtimeattheapollo.us
 US|skpop	skpop.us	https://i.postimg.cc/521WRm5k/In-Shot-20260918-070004312.png
 US|skynewsarabia	skynewsarabia.ae@
@@ -3642,12 +3662,14 @@ US|slimecat	slimecatchannel.us	https://img.youtube.com/vi/3Q9C7fH-YHE/maxresdefa
 US|smetro	smetrotv.us	https://i.postimg.cc/1z72qQKC/In-Shot-20260908-064106298.png
 US|smile	smiletv.us	i:WYM3tj8.png
 US|sonycanalnovelas	sonycanalnovelas.us
+US|spacecityhome	spacecityhomenetwork.us
 US|spacecoastgovernment	spacecoastgovernmenttelevision.us
 US|sparklepower	sparklepower.us
 US|splayevent	splayevent.us	https://i.postimg.cc/5y6t70Mz/In-Shot-20260908-113231556.png
 US|sportnewshighlights	sportsnewshighlights.us	https://play-lh.googleusercontent.com/9w-Zd77j2DRRcviMIXebnKknar_E1Ykj0a42TAFFX6xmpHKMi_v4yp2w5_fqAm7GvU0
 US|sportsmancanada	sportsmanchannelcanada.ca@
 US|sportsnet1	sportsnetone.ca@
+US|sportsnetpittsburgh	sportsnetpittsburgh.us
 US|sportsnetworld	sportsnetworld.ca@
 US|spremium	spremium.us	https://i.postimg.cc/Mp1TTWq0/In-Shot-20260818-135217619.png
 US|starz1	starz1.ca@
@@ -3767,6 +3789,7 @@ US|tlnmediasanfrancisco	tlnmediasanfrancisco.us
 US|tomsings	tomsingstv.us	https://videocdn.bamboo-cloud.com/p/11389/sp/1138900/thumbnail/entry_id/0_osv1x0bp/version/100002/width/1920
 US|toongogglesen es	toongogglesenespanol.us
 US|topcine	topcine.us
+US|trillertv24 7	trillertv247.us
 US|truereal	truereal.us
 US|trutvlatinamerica	trutvlatinamerica.us	t:commons/3/36/TruTV_2014.svg/960|p
 US|ts	tstv.us
@@ -3786,10 +3809,12 @@ US|vanityfair	vanityfair.us
 US|venn	venn.us	u:en/b/b7/Venn_TV_logo.png
 US|vh1classiclatinamerica	vh1classiclatinamerica.us
 US|vh1latinamerica	vh1latinamerica.us
+US|vme	vme.us
 US|voaglobal	voatvglobal.us
 US|voaindianocean	voatvindianocean.us
 US|voalatinamerica	voatvlatinamerica.us
 US|vogue	vogue.us
+US|wapaamerica	wapaamerica.us
 US|weqtld9 1	weqtld91.us
 US|westerns4u	westerns4u.us
 US|wfnycd16 7	wfnycd167.us
@@ -3799,17 +3824,18 @@ US|wivmld39 1	wivmld391.us
 US|wjz13 4	wjztv134.us
 US|wktbcd47 1	wktbcd471.us
 US|wlngradio	wlngradio.us
-US|wlyh49 1	wlyh491.us
 US|wmfd68 2	wmfdtv682.us
 US|wotf26 1	wotftv261.us
 US|wownowkids	wownowkids.us
 US|wpde15 4	wpdetv154.us
+US|wpsg57 1	wpsg571.us
 US|wpvncd24 5	wpvncd245.us
 US|wqxtcd22 2	wqxtcd222.us
 US|wtgl	wtgl.us
 US|wttv4 2	wttv42.us
 US|wtxf57 3	wtxftv573.us
 US|wwj62 4	wwjtv624.us
+US|yahoosport	yahoosportsnetwork.us
 US|yahwehprophetic	yahwehprophetictv.us
 US|yogabbagabba	yogabbagabba.us
 US|yourtvmilton	yourtvmilton.ca@
@@ -3819,6 +3845,7 @@ US|zeemarathi	zeemarathi.in@
 US|zeesmile	zeesmile.us	i:GnhJY3J.png
 US|zeetamil	zeetamil.in@
 US|zeezest	zeezest.in@
+US|zonatudn	zonatudn.us
 UY|1000xhora	1000xhoratv.uy	i:wP3bbYr.png
 UY|a24	a24.ar@
 UY|amcserieslatinamerica	amcserieslatinamerica.us@
@@ -4307,7 +4334,6 @@ US|acapulcoshore*us	acapulcoshore.us@
 US|adultswim*west	adultswim.us@
 US|ae*west	ae.us@
 US|afvfamily*us	afvfamily.us@
-US|amc*west	amc.us@
 US|animalplanet*west	animalplanet.us@
 US|arcs*alaska	arcstv.us@
 US|asylum*us	theasylum.us@	i:dx9tt1B.png
@@ -4316,16 +4342,14 @@ US|babyfirst*us	babyfirst.us@
 US|baywatch*us	baywatch.us@
 US|bbcamerica*west	bbcamerica.us@
 US|beachtvtalkingpoints*talkingpoints	beachtvtalkingpoints.us@
-US|bet*west	bet.us@
 US|bether*west	bether.us@
 US|betpluto*us	betplutotv.us@
 US|beverlyhillbillies*us	beverlyhillbillies.us@	i:OV9hT93.png
 US|bloomberg*liveevent,politicsliveevent,us	bloombergtv.us@
 US|bloombergoriginals*us	bloombergoriginals.us@
-US|bravo*west	bravo.us@
 US|cartoon*west	cartoonnetwork.us@
 US|cbs*kajj,kalbdt2,kauu,kauz,kbak,kbjrdt2,kbmydt2,kbnz,kboi,kbsd,kbsh,kbsl,kbtx,kbzk,kcbs,kcby,kcci,kccw,kcjo,kcnc,kctv,kdbc,kdka,kdlo,kelo,kens,kepr,keyc,keye,keytdt2,kfda,kfdm,kfmb,kfsm,kfvs,kgan,kgin,kgmb,kgpe,kgwc,kgwl,kgwn,kgwr,khou,khqa,khsl,kifidt2,kima,kimt,kion,kiro,kjnbdt2,kktv,klas,klbk,klew,klfy,klst,kmov,kmtv,kmvt,knoe,knpl,koam,koatdt4,koin,kold,koln,kolr,kosa,kotv,kovr,kpax,kpho,kpic,kpix,kplo,kpspdt2,kpthdt3,krcg,krem,krex,krey,krtv,ksla,kstf,kswl,ktab,kthv,ktvl,ktvn,ktvq,ktvt,kubd,kutv,kval,kveodt2,kviq,kwch,kwtv,kwtx,kxdf,kxii,kxip,kxjb,kxlf,kxlh,kxlj,kxts,kyes,kyex,kylx,kyma,kytx,kzbz,kztv,mountain,wabi,wafb,wagm,waka,wane,waptdt4,wbbjdt3,wbbm,wbkb,wbng,wbns,wbtv,wbtw,wcav,wcax,wcbi,wcbs,wcco,wcia,wcsc,wctv,wcvi,wdbj,wdef,wdjt,wdtv,wecp,wenydt2,west,wevv,wfmy,wfor,wfrv,wfsb,wgfl,wgme,whbf,whio,whlt,whnt,whsvdt5,wibw,wifr,wink,wisc,wivb,wiye,wjax,wjhl,wkbn,wkbt,wkmg,wkof,wkrc,wkrg,wkyt,wlfi,wlky,wlns,wloxdt2,wltx,wmaz,wmbd,wmdn,wncn,wnct,wnem,wnkydt2,wohldt2,woio,wowk,wpec,wpri,wrbl,wrdw,wreg,wrgb,wroc,wsaw,wsbt,wsee,wshm,wswg,wtaj,wthi,wtkr,wtoc,wtol,wtrf,wtsp,wttk,wttv,wtvf,wtvr,wtvy,wupa,wusa,wvlt,wvns,wvtmdt4,wwaydt2,wwmt,wwtv,wwup,wxvt,wyffdt3,wymt,wyou	cbs.us@
-US|cinemax*west	cinemax.us@
+US|cinemax*west	cinemax.us@	t:commons/6/66/Cinemax_2016.svg/960|p
 US|cinemaxaction*west	cinemaxaction.us@
 US|cinemaxhits*west	cinemaxhits.us@
 US|cineterror*us	cineterror.us@
@@ -4333,6 +4357,7 @@ US|classicfamilies*us	classictvfamilies.us@
 US|cmt*west	cmt.us@
 US|comedycentral*west	comedycentral.us@
 US|comedycentralpluto*us	comedycentralplutotv.us@
+US|confessbynosey*us	confessbynosey.us@
 US|cw*central,kasn,kaut,kazt,kcba,kclo,kcwe,kcwh,kcwi,kcwo,kcwq,kdaf,kdfx,kdlh,keca,kfre,kgcw,khondt2,khpb,kiah,klcw,kmtrdt2,knct,knva,kolodt3,kplr,kpxj,kqca,kqcw,krcw,kron,krwb,kscw,kskn,ktla,kttcdt2,kttu,kucw,kuns,kusi,kuwb,kvcw,kviidt2,kwbq,kwgn,kxma,kxmb,kxmc,kxmd,kxtu,kycw,kyoudt4,kyuu,wbdt,wbfs,wbki,wbkp,wbmm,wbnx,wbrl,wbsf,wbui,wbxx,wcct,wcwf,wcwg,wcwj,wcwn,wcww,wdcw,wecx,west,wfli,wfna,wgcw,whamdt2,whdf,wiat,wise,wish,wjtv,wkbd,wkcf,wlfl,wlmt,wlov,wlvi,wmyt,wnacdt2,wnne,wnol,wnuv,woaidt2,wpch,wphl,wpix,wpnt,wpxt,wqcw,wsavdt2,wsln,wspa,wswb,wtlf,wtta,wtvw,wtvx,wucw,wupv,wvtv,wwaydt3,wwcw,wwho,wwlpdt2,wxcw,wyow,wztvdt2	thecw.us@
 US|cwplus*central,mountain,west	thecwplus.us@
 US|daystarreflections*youtube	daystarreflections.us@
@@ -4365,11 +4390,10 @@ US|fx*west	fx.us@
 US|fxx*west	fxx.us@
 US|fyi*west	fyi.us@
 US|galavision*west	galavision.us@
-US|gameshow*caribbean,west	gameshownetwork.us@
+US|gameshow*caribbean	gameshownetwork.us@
 US|garfieldfriends*us	garfieldandfriends.us@
 US|glorykickboxing*us	glorykickboxing.us@
 US|hallmark*west	hallmarkchannel.us@
-US|hallmarkmoviemysteries*west	hallmarkmoviesmysteries.us@
 US|hallmarkmystery*west	hallmarkmystery.us@
 US|hbocomedy*west	hbocomedy.us@
 US|hbodrama*west	hbodrama.us@
@@ -4381,7 +4405,6 @@ US|heroesicons*west	heroesicons.us@
 US|hgtv*west	hgtv.us@
 US|history*west	history.us@
 US|hsn*west	hsn.us@
-US|ifc*west	ifc.us@
 US|ign*us	ign.us@
 US|indieplex*west	indieplex.us@
 US|instantsaga*us	instantsaga.us@
@@ -4495,7 +4518,7 @@ US|retroplex*west	retroplex.us@
 US|rifftrax*us	rifftrax.us@
 US|science*west	science.us@
 US|shemaroobollywood*us	shemaroobollywood.us@
-US|showtime*west	showtime.us@
+US|showtime*west	paramountpluswithshowtime.us@
 US|showtime2*west	showtime2.us@
 US|showtimeextreme*west	showtimeextreme.us@
 US|showtimefamilyzone*west	showtimefamilyzone.us@
@@ -4740,7 +4763,7 @@ CA=IT@	raiworldpremium
 CA=NL@	xitehits
 CA=PK@	geocanada
 CA=PL@	kinopolskainternational,kinopolskamuzykainternational
-CA=US@	48hours,alerteamalibu,americasnexttopmodel,andygriffithshow,animationplus,barrescue,bonanza,classicfamilies,cnn,conners,degrassithenextgeneration,dynasty,filmriseaction,filmriseanime,filmriseclassic,filmrisefreemovie,filmrisescifi,filmrisetruecrime,filmrisewestern,foxsportracing,golfalternate,gunsmoke,happydays,hln,ilovelucy,inkmaster,loveboat,matlock,missionimpossible,moviesphere,mtvspankinnew,nashbridges,nashville,nickjuniorpluto,onepiece,outdoor,pbctapesh,pbstravel,perrymason,plutoadventure,plutocars,plutocrimedrama,plutohorror,plutoparanormal,plutotruecrime,plutowesterns,priceisright,rawhide,threescompany,totallyturtles,walkertexasranger,willowsport,xite90sthrowback,xitecelebrates,xitehiphopevolution,xitenuevolatino,xiterapgame,xiterbfeels,xitesiemprelatino,yomtv
+CA=US@	48hours,alerteamalibu,americanheroes,americasnexttopmodel,andygriffithshow,animationplus,barrescue,bonanza,classicfamilies,cnbc,cnn,conners,degrassithenextgeneration,dynasty,filmriseaction,filmriseanime,filmriseclassic,filmrisefreemovie,filmrisescifi,filmrisetruecrime,filmrisewestern,foxbusiness,foxnews,foxsportracing,gameshow,germankinoplus,golfalternate,gunsmoke,happydays,hln,ifc,ilovelucy,inkmaster,loveboat,matlock,missionimpossible,moviesphere,msnow,mtvspankinnew,nashbridges,nashville,nickjuniorpluto,onepiece,outdoor,pbctapesh,pbstravel,perrymason,plutoadventure,plutocars,plutocrimedrama,plutohorror,plutoparanormal,plutotruecrime,plutowesterns,priceisright,rawhide,threescompany,totallyturtles,walkertexasranger,willowsport,xite90sthrowback,xitecelebrates,xitehiphopevolution,xitenuevolatino,xiterapgame,xiterbfeels,xitesiemprelatino,yomtv
 CD=CG@	maboke
 CD=FR@	bazikhot,bazikrumba,bostra,cdirect
 CD=GB@	jkmchurch,zaire
