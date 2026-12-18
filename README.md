@@ -44,6 +44,22 @@ Each line is `key TAB logo TAB id`:
 
 `<N>` is the number of the rules the keys are made by: a copy of the app reads only the list made by its own rules.
 
+## v1/shared_names-k<N>.txt
+
+Names that more than one channel of the same public database carries, made once a week with the logos above. One
+entry a line: a name written small without spaces or signs (`fem`), or a place, a bar and such a name where it is a
+part of another channel's name in that place (`FI|fem`). Where a name stands here, a channel abroad does not take a
+logo by its name alone. The app reads it together with its own copy, never instead of it.
+
+## v1/checked_logos-k<N>.txt
+
+Logos of the list above that were looked at by eye. Each line is `key TAB address`, the address written as in the
+list above, after `!` where it was found not the channel's logo of today, after `~` where it is the channel's but no
+better than what its copies show, after `+` where it was added by hand. The app reads it together with its own copy;
+a "found not" of either stands.
+
+Both lists may hold the two lines `# off` and `# end` instead: every copy of the app then reads its own copy alone.
+
 ## Publishing
 
 Every change is checked by `check.py` before it goes to the public page. A list that fails the check is not
