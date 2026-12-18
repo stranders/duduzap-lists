@@ -26,6 +26,14 @@ PLACE|name.
   "file" (the key PLACE|file without its dashes) or "name TAB file"; no address stands in it. 1,000 keys at least, none
   twice; against the list published before no more than a tenth lost. OR the switch that takes the collection off every
   TV: the two lines "# off" and "# end" (an off after a list, and a list after an off, are both passed).
+- shared_names-k<N>.txt (D-484): the names more than one channel of the public database carries, read by the app together
+  with its own copy (never instead of it). Every entry is a name ("cnn") or "PLACE|name" on a line of its own, no tab;
+  no address stands in it. 1,000 entries at least, none twice; against the list published before no more than a tenth
+  lost. OR the off switch, as for tv_logos ("# off", "# end"): every TV then reads its own copy alone.
+- checked_logos-k<N>.txt (D-484): the logos looked at by eye, read by the app together with its own copy (a "wrong" mark
+  of either stands). Every entry is "key TAB address", the address after "!" (wrong), "~" (held), "+" (added) or none
+  (right), written short or a whole https address; 100 entries at least, a key once; against the list published before
+  no more than a tenth lost. OR the off switch, as for tv_logos.
 """
 import os
 import re
@@ -48,11 +56,16 @@ COUNTRIES = re.compile(r"(-|[A-Z]{2}(,[A-Z]{2})*)$")
 FEWEST_LOGOS = 10_000
 LONGEST_NAME = 60
 TV_FILE = re.compile(r"tv_logos-k\d+\.txt$")
+SHARED_FILE = re.compile(r"shared_names-k\d+\.txt$")
+FEWEST_SHARED = 1_000
+SHARED_WORD = re.compile(r"[^\s\t]([^\t]*[^\s\t])?$")
+MARKS_FILE = re.compile(r"checked_logos-k\d+\.txt$")
+FEWEST_MARKS = 100
 FEWEST_TV = 1_000
 TV_HEAD = re.compile(r"@[A-Z]{2,8}\t[a-z0-9-]+(/[a-z0-9-]+)?\t[a-z]{2,3}$")
 TV_WORD = re.compile(r"[^\s/\\#@]+$")
 OFF = "# off"
-NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS, TV = "not", "names", "logos", "homes", "wide", "channels", "tv"
+NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS, TV, SHARED, MARKS = "not", "names", "logos", "homes", "wide", "channels", "tv", "shared", "marks"
 
 
 def kind_of(name):
@@ -68,12 +81,22 @@ def kind_of(name):
         return CHANNELS
     if TV_FILE.match(name):
         return TV
+    if SHARED_FILE.match(name):
+        return SHARED
+    if MARKS_FILE.match(name):
+        return MARKS
     return LOGO if LOGOS.match(name) else None
 
 
 def entries(text, kind):
     if kind == TV:
         return tv_lines(text)
+    # (D-484: the shared names and the looks have the tv-logos list's off switch too, and no entry may stand beside it.)
+    if kind in (SHARED, MARKS) and is_off(text):
+        bad = any(line.strip() and not line.startswith("#") for line in text.split("\n"))
+        return {}, (["an entry beside the off switch"] if bad else [])
+    if kind == SHARED:
+        return shared_lines(text)
     out = {}
     faults = []
     for n, line in enumerate(text.split("\n"), 1):
@@ -101,6 +124,11 @@ def entries(text, kind):
         elif kind == HOMES:
             if len(parts) != 3 or not key.startswith("ARAB|") or not STATE.match(parts[1]) or not parts[2]:
                 faults.append(f"line {n}: not 'ARAB|name TAB state TAB id'")
+                continue
+        elif kind == MARKS:
+            address = parts[1][1:] if len(parts) == 2 and parts[1][:1] in ("!", "~", "+") else (parts[1] if len(parts) == 2 else "")
+            if not address.startswith(SHORT) or " " in address:
+                faults.append(f"line {n}: not 'key TAB address'")
                 continue
         elif kind == WIDE:
             if len(parts) != 2 or not COUNTRIES.match(parts[1]):
@@ -150,6 +178,23 @@ def channel_line(n, parts, out):
         return [f"line {n}: the key {twice[0]} stands twice"]
     out.update(found)
     return []
+
+
+def shared_lines(text):
+    """The shared names (D-484): name -> name, the faults found."""
+    out = {}
+    faults = []
+    for n, line in enumerate(text.split("\n"), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        if "\t" in line or not SHARED_WORD.match(line) or "://" in line or (line.count("|") > 1) or line.startswith("|") or line.endswith("|"):
+            faults.append(f"line {n}: not a name or 'PLACE|name'")
+            continue
+        if line in out:
+            faults.append(f"line {n}: the name stands twice")
+            continue
+        out[line] = line
+    return out, faults
 
 
 def is_off(text):
@@ -223,12 +268,12 @@ def main():
             faults.append("carriage returns")
         if not text.rstrip().endswith("\n" + END):
             faults.append(f"the last line is not '{END}'")
-        if kind not in (LOGO, CHANNELS) and "://" in text:
+        if kind not in (LOGO, CHANNELS, MARKS) and "://" in text:
             faults.append("an address stands in it")
         now, more = entries(text, kind)
         faults += more[:20]
         # (The tv-logos switch, D-472: no entry, and no loss to count against the list before it, nor a list's after it.)
-        off = kind == TV and is_off(text)
+        off = kind in (TV, SHARED, MARKS) and is_off(text)
         if not now and not off:
             faults.append("no entry")
         if kind == TV and not off and len(now) < FEWEST_TV:
@@ -237,6 +282,10 @@ def main():
             faults.append(f"{len(now)} entries where {FEWEST_LOGOS} are the least")
         if kind == CHANNELS and len(now) < FEWEST_CHANNELS:
             faults.append(f"{len(now)} keys where {FEWEST_CHANNELS} are the least")
+        if kind == SHARED and not off and len(now) < FEWEST_SHARED:
+            faults.append(f"{len(now)} entries where {FEWEST_SHARED} are the least")
+        if kind == MARKS and not off and len(now) < FEWEST_MARKS:
+            faults.append(f"{len(now)} entries where {FEWEST_MARKS} are the least")
         if kind in (HOMES, WIDE) and len(now) < FEWEST_REGION:
             faults.append(f"{len(now)} entries where {FEWEST_REGION} are the least")
         old = before(path, kind)
@@ -248,7 +297,7 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
-            elif kind in (HOMES, WIDE, CHANNELS, TV):
+            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS):
                 if lost * 10 > len(old):
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
@@ -261,7 +310,7 @@ def main():
                 print(f"{path}: {f}")
         else:
             was = "" if old is None else f" ({len(old)} before)"
-            print(f"{path}: " + ("the switch that takes the tv-logos pictures off every TV" if off else f"{len(now)} entries{was}") + ", whole")
+            print(f"{path}: " + ("the off switch: every TV reads its own copy alone" if off else f"{len(now)} entries{was}") + ", whole")
     return 1 if bad else 0
 
 
