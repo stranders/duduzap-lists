@@ -214,7 +214,7 @@ FR|franceinnfo	France Info
 FR|graphe	Graphé TV
 FR|lachanemeteo	La Chaîne Météo
 FR|mgg	MGG TV
-FR|novelas	Novelas TV
+FR|novelas	Novelas+
 FR|ol	OLPLAY
 FR|olplay	OLPLAY
 FR|olympia	Olympia TV
@@ -548,4 +548,13 @@ VN|htvcgiadinh	HTVC Gia Đình
 ZA|supersportmotosport	SuperSport Motorsport
 ZA|supersportsaction	SuperSport Action
 ZA|supersportsmaximo1	SuperSport Maximo 1
+DE|disney	Disney TV
+DE|history	The History Channel
+DE|skycinemafamily	Sky Cinema Feelgood
+DE|skycinemapremieren	Sky Cinema Premiere
+DE|syfy	Sky Sci-Fi
+ES|disneyjunior	Disney Channel
+ES|syfy	SciFi
+MX|adn40	ADN Noticias
+PT|syfy	SciFi
 # end
