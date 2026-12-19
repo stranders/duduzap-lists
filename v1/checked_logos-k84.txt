@@ -858,4 +858,7 @@ US|cg	!https://champaignil.gov/wp-content/uploads/2011/06/cgtv-page-logo.jpg
 US|loupe	!https://www.samsung.com/us/smg/content/dam/s7/home/televisions-and-home-theater/tvs/tvplus/03232021/Loupe4K_190x190.png?raw=true
 US|lovehiphop	!https://www.samsung.com/us/smg/content/dam/s7/home/televisions-and-home-theater/tvs/tv-plus/all-channels/08182020/Love%20&%20Hip%20Hop_190x190.png?raw=true
 CZ|regionalnitelevize	!https://www.regionalnitelevize.cz/img/ico_152x152.png
+DE|naruto	+i:M8X3Kvc.png
+DE|inspectorgadget	+i:hguRs7X.png
+US|bluey	+t:commons/a/ad/TV_logo_for_Bluey.png/960
 # end
