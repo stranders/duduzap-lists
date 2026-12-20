@@ -958,4 +958,7 @@ IT|onda	!t:it/9/99/Ondatv.jpg/512
 IT|rtp	!t:it/8/86/Logo_Radio_Televisione_Peloritana.svg/512|p
 IT|tvavicenza	!t:it/0/0f/TVA_Vicenza_-_Logo_2018.svg/512|p
 TW|cts	!u:zh/8/8a/CTS_Logo.png
+US|news12connecticut	!t:commons/7/7a/News_12_logo_2019.png/960
+US|news12thebronx	!i:d6xQiaf.png
+US|cbsnewstexas	!i:PWXK33U.png
 # end

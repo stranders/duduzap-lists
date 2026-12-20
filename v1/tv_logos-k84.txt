@@ -2405,6 +2405,8 @@ nbcsn-premier-league-extra-time
 nbcsn-premier-league-live
 nbcsn-washington
 nesn
+news12-connecticut
+news12-the-bronx
 newsnet-northern-michigan
 nfl-game-pass
 nfl-thursday-night-football
