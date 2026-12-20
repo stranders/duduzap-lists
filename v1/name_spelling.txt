@@ -1,0 +1,232 @@
+# DuduZap: channels' names in their own spelling. "letters TAB spelling [TAB places]": the spelling's own
+# letters, figures, "+" and "&" in small letters without accents; places: two-letter places the entry is for
+# (none: all). Used only for a shown name with exactly those letters. Lines that begin with # say nothing.
+24kitchen	24Kitchen
+3sat	3sat
+ab3	AB3
+action	Action
+aljazeera	Al Jazeera
+amcbreak	AMC Break
+amccrime	AMC Crime
+amcliving	AMC Living
+animaux	Animaux
+antena3	Antena 3
+arte	ARTE	AT BE CH DE FR LU NL
+atreseries	Atreseries
+automotolachaine	Automoto la chaîne
+axnmovies	AXN Movies
+azteca7	Azteca 7
+bbcearth	BBC Earth
+bbcnordic	BBC Nordic
+bfmbusiness	BFM Business
+bfmtv	BFMTV
+boing	Boing
+boomerang	Boomerang
+canal5	Canal 5
+canalcatorce	Canal Catorce
+canalcocina	Canal Cocina
+canalj	Canal J
+canalsurandalucia	Canal Sur Andalucía
+canal+	Canal+
+canal+boxoffice	Canal+ Box Office
+canal+foot	Canal+ Foot
+canal+kids	Canal+ Kids
+canal+sport	Canal+ Sport
+canal+sport360	Canal+ Sport 360
+cartoonnetwork	Cartoon Network
+cazaypesca	Caza y Pesca
+chasse&peche	Chasse & Pêche
+cinemax	Cinemax	CZ HR HU PL
+cinemax2	Cinemax 2
+cine+classic	Ciné+ Classic
+cine+family	Ciné+ Family
+cine+festival	Ciné+ Festival
+cine+frisson	Ciné+ Frisson
+cine+emotion	Ciné+ Émotion
+cmtv	CMTV
+comedycentral	Comedy Central
+comedie+	Comédie+
+crime+investigation	Crime + Investigation	DE
+crime+investigation	Crime+Investigation	GB UK
+cstar	CStar
+cuatro	Cuatro
+daserste	Das Erste
+dazn5	DAZN 5
+daznf1	DAZN F1
+daznlaliga	DAZN LaLiga
+discoverychannel	Discovery Channel
+disneychannel	Disney Channel
+disneyjr	Disney Jr.
+divinity	Divinity
+eltorotv	El Toro TV
+elevensports1	Eleven Sports 1
+energy	Energy
+equidia	Equidia
+espn2	ESPN2	US
+euronewsfrench	Euronews French
+euronewsportuguese	Euronews Portuguese
+eurosport1	Eurosport 1
+eurosport2	Eurosport 2
+fightbox	FightBox
+france2	France 2
+france24	France 24
+france3	France 3
+france4	France 4
+france5	France 5
+franceinfo	franceinfo
+golf+	Golf+
+gulli	Gulli
+histoiretv	Histoire TV
+historia	Historia
+infosport+	Infosport+
+investigationdiscovery	Investigation Discovery
+kabeleins	Kabel Eins
+kabeleinsdoku	Kabel Eins Doku
+kika	KiKA
+kto	KTO
+lequipe	L'Équipe
+laotra	La Otra
+lasestrellas	Las Estrellas
+lasexta	laSexta
+lovenature	Love Nature
+mangas	Mangas
+mariavision	María Visión
+mbc1	MBC 1
+mbc2	MBC 2
+mbc4	MBC 4
+mega	Mega
+metv	MeTV
+mezzo	Mezzo
+mezzolive	Mezzo Live
+nationalgeographic	National Geographic
+nationalgeographicwild	National Geographic Wild
+nbcnewsnow	NBC News NOW
+nbcsportsnow	NBC Sports NOW
+neox	Neox
+net5	NET5
+nflnetwork	NFL Network
+nickjr	Nick Jr.
+nickelodeon	Nickelodeon
+nickelodeonjunior	Nickelodeon Junior
+npo2extra	NPO 2 Extra
+nrjhits	NRJ Hits
+odisea	Odisea
+onceninasyninos	Once Niñas y Niños
+parispremiere	Paris Première
+piwi+	Piwi+
+planete+	Planète+
+planete+aventure	Planète+ Aventure
+planete+crime	Planète+ Crime
+polar+	Polar+
+prosieben	ProSieben
+raisport	Rai Sport
+realmadridtv	Real Madrid TV
+redbulltv	Red Bull TV
+rmcdecouverte	RMC Découverte
+rmclife	RMC Life
+rmcstory	RMC Story
+rtl9	RTL9
+rtlzwei	RTLZwei	AT CH DE
+rtpnoticias	RTP Notícias
+sbs6	SBS6
+science&vietv	Science & Vie TV
+scifi	SciFi	FR
+seasons	Seasons
+siccaras	SIC Caras
+sicmulher	SIC Mulher
+sicnoticias	SIC Notícias
+sicradical	SIC Radical
+sixx	sixx
+skyatlantic	Sky Atlantic
+skycinemaaction	Sky Cinema Action
+skycinemaclassics	Sky Cinema Classics
+skycrime	Sky Crime
+skydocumentaries	Sky Documentaries
+skykrimi	Sky Krimi
+skysport1	Sky Sport 1
+skysport10	Sky Sport 10
+skysport2	Sky Sport 2
+skysport3	Sky Sport 3
+skysport4	Sky Sport 4
+skysport5	Sky Sport 5
+skysport6	Sky Sport 6
+skysport7	Sky Sport 7
+skysport8	Sky Sport 8
+skysport9	Sky Sport 9
+skysportbundesliga	Sky Sport Bundesliga
+skysportbundesliga1	Sky Sport Bundesliga 1
+skysportbundesliga10	Sky Sport Bundesliga 10
+skysportbundesliga2	Sky Sport Bundesliga 2
+skysportbundesliga3	Sky Sport Bundesliga 3
+skysportbundesliga5	Sky Sport Bundesliga 5
+skysportbundesliga6	Sky Sport Bundesliga 6
+skysportbundesliga7	Sky Sport Bundesliga 7
+skysportbundesliga8	Sky Sport Bundesliga 8
+skysportbundesliga9	Sky Sport Bundesliga 9
+skysportf1	Sky Sport F1
+skysportgolf	Sky Sport Golf
+skysportmix	Sky Sport Mix
+skysportmotogp	Sky Sport MotoGP
+skysportnews	Sky Sport News
+skysportpremierleague	Sky Sport Premier League
+skysporttennis	Sky Sport Tennis
+skysporttopevent	Sky Sport Top Event
+skytg24	Sky TG24
+somos	Somos
+sonysab	Sony SAB
+sonyyay	Sony YAY!
+space	Space
+sportenfrance	Sport en France
+sportklub1	Sport Klub 1
+sportklub3	Sport Klub 3
+sportingtv	Sporting TV
+sportsnet	Sportsnet
+sportsnetone	Sportsnet One
+starchannel	Star Channel	ES
+stingrayclassica	Stingray Classica
+supersport1	SuperSport 1
+supersport2	SuperSport 2
+supersport3	SuperSport 3
+supersport4	SuperSport 4
+supersport5	SuperSport 5
+supersport6	SuperSport 6
+svt1	SVT1
+serieclub	Série Club
+tcmcinema	TCM Cinéma
+telecinco	Telecinco
+teledeporte	Teledeporte
+telemadrid	Telemadrid
+teleritmo	Teleritmo
+tf1seriesfilms	TF1 Séries Films
+tiji	TiJi
+topchannel	Top Channel
+tracetoca	Trace Toca
+traceurban	Trace Urban
+trece	Trece
+trtworld	TRT World
+tsn4	TSN4
+tsn5	TSN5
+tv2	TV 2	DK
+tv538	TV 538
+tvbreizh	TV Breizh
+tvcineaction	TVCine Action
+tvcineemotion	TVCine Emotion
+tvcinetop	TVCine Top
+tvi	TVI
+teletoon+	Télétoon+
+teva	Téva
+unimas	UniMás
+universaltv	Universal TV
+ushuaiatv	Ushuaïa TV
+vfilmaction	V Film Action
+vfilmhits	V Film Hits
+vizionplus	Vizion Plus
+vrt1	VRT 1
+warnertv	Warner TV
+warnertvcomedy	Warner TV Comedy
+warnertvfilm	Warner TV Film
+warnertvserie	Warner TV Serie
+welt	WELT	AT CH DE
+zdfinfo	ZDFinfo
+zdfneo	ZDFneo
+# end
