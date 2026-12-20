@@ -1,6 +1,6 @@
 # DuduZap: names more than one channel of iptv-org's public channel database carries (the part of a channel's key after
 # the bar), then "PLACE|name" where such a name is a run of words of another channel's name in that place.
-# made 2026-12-20
+# made 2026-12-18
 10
 11
 12канал
@@ -132,8 +132,6 @@ atlantico
 atlas
 atm
 atn
-atnbangla
-atnmusic
 atnnews
 atreseries
 atv
@@ -1871,6 +1869,7 @@ AO|record
 AO|western
 ARAB|aan
 ARAB|abalfadhl
+ARAB|access
 ARAB|al
 ARAB|alalam
 ARAB|alhurra
@@ -1882,7 +1881,6 @@ ARAB|arabi
 ARAB|ary
 ARAB|asr
 ARAB|assirat
-ARAB|baraka
 ARAB|bas
 ARAB|beinsportxtra
 ARAB|berbere
@@ -1908,7 +1906,6 @@ ARAB|hd
 ARAB|hebron
 ARAB|hollywood
 ARAB|holy
-ARAB|iqiyi
 ARAB|just
 ARAB|kitchen
 ARAB|libyas
@@ -1989,7 +1986,6 @@ AR|formosa
 AR|foxsportpremium
 AR|garage
 AR|gracia
-AR|hogar
 AR|hola
 AR|ingenio
 AR|investigation
@@ -2241,6 +2237,7 @@ BE|une
 BE|voofoot
 BE|vrt
 BE|wild
+BF|aes
 BF|al
 BF|brvm
 BF|du
@@ -2534,13 +2531,11 @@ CA|18
 CA|90sthrowback
 CA|aapkacolors
 CA|aastha
-CA|abpnews
 CA|abpsanjha
 CA|access
 CA|actionmovie
 CA|afrobeats
 CA|alt
-CA|ambiance
 CA|ambience
 CA|american
 CA|americanheroes
@@ -2554,7 +2549,6 @@ CA|arymusik
 CA|arynews
 CA|aryzauq
 CA|asia
-CA|asianet
 CA|assembly
 CA|ayaz
 CA|az
@@ -2601,7 +2595,6 @@ CA|ddsport
 CA|ddurdu
 CA|degrassi
 CA|dora
-CA|dp
 CA|du
 CA|earth
 CA|energie
@@ -2647,7 +2640,6 @@ CA|mason
 CA|master
 CA|mission
 CA|moi
-CA|momo
 CA|movies
 CA|moviesphere
 CA|nashbridges
@@ -2728,13 +2720,11 @@ CA|tve
 CA|ultimate
 CA|univision
 CA|urbana
-CA|vijay
 CA|western
 CA|wfn
 CA|willow
 CA|worldfishing
 CA|xite
-CA|zeepunjabi
 CA|أفلام
 CD|26
 CD|amen
@@ -3885,6 +3875,7 @@ GB|and
 GB|arts
 GB|ary
 GB|asia
+GB|atnbangla
 GB|awesomeness
 GB|azadi
 GB|banglatv
@@ -3946,7 +3937,6 @@ GB|gh
 GB|ghost
 GB|ghosthunters
 GB|glory
-GB|gp
 GB|harmony
 GB|hausa
 GB|hayat
@@ -4093,7 +4083,6 @@ GR|cinema2
 GR|da
 GR|deep
 GR|earth
-GR|greekmusic
 GR|hellenic
 GR|london
 GR|lucky
@@ -4262,7 +4251,6 @@ HT|tele6
 HT|telehit
 HT|telemasters
 HT|wisdom
-HU|axncrime
 HU|cinemax2
 HU|da
 HU|digi
@@ -5057,6 +5045,7 @@ MZ|strong
 MZ|western
 MZ|zapviva
 NA|zone
+NE|aes
 NE|brvm
 NE|storychannel
 NE|tafouk
@@ -5227,6 +5216,7 @@ NP|khabar
 NP|movies
 NP|mynepal
 NP|nat
+NP|nepali
 NP|network
 NP|times
 NP|wild
@@ -5265,7 +5255,6 @@ PA|cultura
 PA|cumbia
 PA|eventos
 PA|fabulosa
-PA|hogar
 PA|hosanna
 PA|mixmusic
 PA|reforma
@@ -5603,7 +5592,6 @@ RS|premium
 RS|puls
 RS|radiohit
 RS|rts
-RS|rtv21
 RS|saga
 RS|series
 RS|sever
@@ -6358,7 +6346,6 @@ US|healthmedia
 US|hellskitchen
 US|hills
 US|hip
-US|hogar
 US|hollywood
 US|hollywoodmovie
 US|holy
