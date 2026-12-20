@@ -1,6 +1,6 @@
 # DuduZap: channels' logos from the tv-logos collection (github.com/tv-logo/tv-logos), where the public channel database gives none.
 # "@PLACE TAB folder TAB letters" heads a folder; then "file" or "name TAB file": the key PLACE|name, the picture folder/file-letters.png.
-# made 2026-12-18
+# made 2026-12-20
 # tree d32e347bb7c4c640dceec23957802ad9182f58a6
 @AL	albania	al
 abc
@@ -379,6 +379,7 @@ canal-empreender
 cancaonova	cancao-nova-tv
 cartoon	cartoon-network
 cartoonito
+cnn-brasil-money
 difusora
 discovery-kids
 discovery-turbo
@@ -517,6 +518,7 @@ sportsnet-snworld
 sportsnet-west
 stingray-music
 stingray-palmares-adisq
+stingray-retro
 stingray-vibe
 super	super-channel
 superquest	super-channel-quest
@@ -663,9 +665,11 @@ multisports
 nickelodeon-plus
 one	one-tv
 pitchoun	pitchoun-tv
+rmc-decouverte
 rmc-sport
 rmc-sport-access-3
 rmc-sport-news
+rmc-story
 stingray-brava
 stingray-djazz
 teletoon-plus-1
@@ -742,16 +746,24 @@ sat-1-rheinland-pfalz-hessen
 serien-plus
 servusdeutchland	servus-tv-deutchland
 silverline
+sky-cinema
 skycinema7	sky-cinema-007
+sky-cinema-action
+sky-cinema-best-of
 sky-cinema-christmas
 skycinemachristmasalt	sky-cinema-christmas-alt-hz
 sky-cinema-christmas-alt-snow
 sky-cinema-christmas-alt2
+sky-cinema-classics
+sky-cinema-family
+sky-cinema-fun
 sky-cinema-highlights
 skycinemaplus24	sky-cinema-plus24-hz
 sky-cinema-premiere
 sky-cinema-premieren-plus24
 sky-cinema-special
+sky-cinema-thriller
+sky1	sky-one
 sky-sci-fi
 sky-select
 sky-select-1
@@ -830,6 +842,7 @@ novasport6	nova-sports-6
 novasportnews	nova-sports-news
 novasportprime	nova-sports-prime
 novasportstart	nova-sports-start
+open	open-tv
 orestiada	orestiada-tv
 peloponnese	peloponnese-tv
 rtp-kentpo
@@ -953,6 +966,7 @@ zee-odisha-news
 zee-tamil-news
 zee-zindagi
 @ID	indonesia	id
+berita-satu
 ctv-banten
 foodie
 hi
@@ -1027,6 +1041,7 @@ discoveryplus	discovery-channel-plus
 doctorslife	doctors-life-channel
 er24
 fccrotone	fc-tv-crotone
+focus
 forzapescara	forza-pescara-tv
 fox-comedy
 fox-crime
@@ -1086,11 +1101,20 @@ rtv-san-marino
 serenissima	serenissima-televisione
 sky-adventure
 sky-atlantic-plus
+sky-cinema-action
+sky-cinema-collection
+sky-cinema-comedy
+sky-cinema-drama
 sky-cinema-due-plus24
+sky-cinema-family
+sky-cinema-romance
+sky-cinema-suspense
+sky-cinema-uno
 sky-cinema-uno-plus24
 sky-collection
 sky-crime-plus
 sky-documentaries-plus
+sky-investigation
 sky-investigation-plus
 sky-primafila
 sky-serie-plus
@@ -1148,6 +1172,7 @@ petange
 rtl-letzebuerg
 steesel	steesel-tv
 @MY	malaysia	my
+astro-aod
 astro-arena-bola
 astro-arena-bola-2
 astro-badminton
@@ -1219,7 +1244,6 @@ mezzo-live
 mtv-90s
 mtv-hits
 mtv-music24
-myzen	my-zen-tv
 nick-music
 njam
 npo-sport
@@ -1284,7 +1308,6 @@ c-more-hits
 c-more-series
 c-more-stars
 dansk-filmskat
-disney	disney-channel
 disneyjunior	disney-jr
 folketinget
 investigation-discovery
@@ -1494,6 +1517,7 @@ topkidsjunior	top-kids-jr
 trwam
 tvc-reality
 tvp3
+vidoc	vidoc-tv
 vidoc1	vidoc-tv1
 vivid-touch
 wpolsce24
@@ -1814,6 +1838,7 @@ popularlarioja	popular-tv-la-rioja
 qwestmix	qwest-tv-mix
 run-time
 series-por-movistar-plus
+somos
 speed-factor
 stingray-classica
 stingray-djazz
@@ -2170,6 +2195,7 @@ sky-comedy-plus
 sky-crime-plus
 sky-docs
 sky-history-plus
+sky1	sky-one
 sky1plus	sky-one-plus
 sky-showcase-plus
 skysportdarts	sky-sports-darts
@@ -2220,7 +2246,6 @@ utransport	u-and-transport
 uwplus	u-and-w-plus
 uyesterdayplus	u-and-yesterday-plus
 uplus	u-tv-plus
-vh1
 viaplaysport1	viaplay-sports-1
 viaplaysport2	viaplay-sports-2
 viceland
@@ -2257,6 +2282,7 @@ ballysport	bally-sports
 ballysportdetroitplus	bally-sports-detroit-plus
 ballysportgreatlakes	bally-sports-great-lakes
 ballysportsocal	bally-sports-socal
+bbc-america
 beauty	beauty-channel
 beinsport2	bein-sports-2
 beinsport es	bein-sports-espanol
@@ -2308,6 +2334,7 @@ foxsportgo	fox-sports-go
 fubo-cycling
 funimation
 fxmmovie	fxm-movie-channel
+fxx
 gac-family
 gac-living
 gaiam	gaiam-tv
@@ -2377,6 +2404,7 @@ nbcsn-philadelphia
 nbcsn-premier-league-extra-time
 nbcsn-premier-league-live
 nbcsn-washington
+nesn
 newsnet-northern-michigan
 nfl-game-pass
 nfl-thursday-night-football

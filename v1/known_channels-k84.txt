@@ -1,7 +1,8 @@
 # DuduZap: channels of iptv-org's public channel database by the app's key, where its list of logos has no line for the key.
 # "key TAB id", and "TAB logo" where that list has no logo of the channel; "@" after the id: carried from abroad. Lines that begin with # say nothing.
 # "key*end,end TAB id": the keys key+end. "PLACE=COUNTRY TAB name,name": PLACE|name is the channel the logo list has as COUNTRY|name.
-# made 2026-12-18
+# "id|name,name TAB PLACE? [TAB logo]": names of the channel a row's key may carry only with that id as its own guide ID.
+# made 2026-12-20
 AD|cineespanolpormovistarplusplus	cineespanolpormovistarplusplus.es@
 AD|cinepormovistarplusplus	cinepormovistarplusplus.es@
 AD|clasicospormovistarplusplus	clasicospormovistarplusplus.es@
@@ -80,6 +81,7 @@ ARAB|alkofiya	alkofiyatv.eg
 ARAB|alqudsopenuniversity	alqudsopenuniversity.ps	i:AHzY3Wn.png
 ARAB|alqudstoday	alqudstodaytv.ps	i:Q0E4LLi.png
 ARAB|alshams	alshamstv.eg
+ARAB|althania	althania.sy
 ARAB|ann	ann.sy
 ARAB|avafamily	avafamily.ir@
 ARAB|bangawaz	bangawaztv.iq
@@ -535,6 +537,7 @@ CA|discoveryscience	discoveryscience.ca	t:commons/8/8b/Discovery_science_new_log
 CA|discoveryvelocity	discoveryvelocity.ca	i:Q3rtPbl.png
 CA|disneyjunior	disneyjunior.ca	t:commons/3/36/2019_Disney_Junior_logo.svg/500|p
 CA|disneyxd	disneyxd.ca	t:commons/a/a8/2015_Disney_XD_logo.svg/500|p
+CA|dpworldtour	dpworldtour.uk@
 CA|dream2	dream2.ca	i:V6BPLAC.png
 CA|emciamerica	emcitvamerica.ca
 CA|espnclassic	espnclassic.ca	i:mUaIMOI.png
@@ -542,7 +545,6 @@ CA|family	familychannel.ca	i:zG18942.png
 CA|familyjunior	familyjr.ca	i:6xbK9lv.png
 CA|fyi	fyi.ca	https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/FYI%2C_logo.svg/1280px-FYI%2C_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail
 CA|ghcanada	ghcanadatv.ca
-CA|ginxesportscanada	ginxesportstvcanada.ca	i:6rlGu3V.png
 CA|goltvcanada	goltvcanada.ca	i:6iv6eri.png
 CA|haiti	haitihd.ca	i:TxzJ8L6.png
 CA|hollywoodsuite2010splus	hollywoodsuite2010splus.ca
@@ -593,6 +595,8 @@ CA|shawpayperview5	shawpayperview5.ca
 CA|shawpayperview6	shawpayperview6.ca
 CA|shawpayperview7	shawpayperview7.ca
 CA|shawpayperview8	shawpayperview8.ca
+CA|sportplus	sportplus.ca
+CA|stingrayambiance	stingrayambiance.ca	t:commons/7/7c/Stingray_Ambiance_logo.svg/500|p
 CA|stingraygreatesthits	stingraygreatesthits.ca
 CA|stingraytiktokradio	stingraytiktokradio.ca
 CA|stingrayvibe	stingrayvibe.ca
@@ -607,7 +611,9 @@ CA|telealacarte6	telealacarte6.ca
 CA|telemagino	telemagino.ca	i:UZhWqI9.png
 CA|temoin	temoin.ca
 CA|tvawest	tvawest.ca
+CA|tvme	tvme.ca
 CA|ultimatetriviabystingray	ultimatetriviabystingray.ca
+CA|vanakkam	vanakkamtv.ca
 CA|vbs	vbs.ca
 CA|venus10	venus10.ca
 CA|venus11	venus11.ca
@@ -682,7 +688,6 @@ CO|cinemaplus	cinemaplus.co	i:ExZeBRf.png
 CO|edupol3	edupol3.co
 CO|edupol4	edupol4.co
 CO|epoca	epocatv.co	i:trqmeS4.png
-CO|hogar	hogartv.co	i:zqovMhf.png
 CO|teleantioquia2	teleantioquia2.co	i:weLuMcS.png
 CO|tigomusic	tigomusic.co	https://static.wikia.nocookie.net/logopedia/images/2/23/Tigo_Music_2017_Vector.svg/revision/latest/scale-to-width-down/800?cb=20260101194649
 CU|cubavisionplus	cubavisionplus.cu	i:KTwZzGR.png
@@ -1432,8 +1437,6 @@ FR|tviinternacional	tviinternacional.pt@
 FR|tvmonaco	tvmonaco.mc@
 FR|tvppolonia	tvppolonia.pl@
 FR|tvri	tvri.id@
-FR|utsavbharat	utsavbharat.uk@
-FR|utsavplus	utsavplus.uk@
 FR|vedia	vedia.be@
 FR|voosportworld1	voosportworld1.be@
 FR|voosportworld2	voosportworld2.be@
@@ -1484,6 +1487,7 @@ GB|discoverywings	discoverywings.uk	i:DjcYM1s.png
 GB|disneyjunior	disneyjr.uk	t:commons/e/e3/2024_Disney_Jr._Logo.svg/500|p
 GB|disneyscandinavia	disneychannelscandinavia.uk	t:commons/3/3d/2022_Disney_Channel_logo.svg/500|p
 GB|divineuk	divinetvuk.us@
+GB|dpworldtour	dpworldtour.uk
 GB|epicdrama	epicdrama.uk	t:commons/5/53/Epic-Drama-TV.jpg/960
 GB|espnclassiceurope	espnclassiceurope.uk	t:commons/b/b4/ESPN_Classic_%28UK%29_logo.svg/960|p
 GB|eurosport1	eurosport1.fr@
@@ -1501,9 +1505,11 @@ GB|kerrang	kerrang.uk	i:3mwf8Uq.png
 GB|ketchup	ketchuptv.us@
 GB|kiss	kisstv.uk	i:cmwa5Wh.png
 GB|lcbn	lcbntv.uk
+GB|londonlive	londonlive.uk	i:qwgxxHa.png
 GB|magic	magic.uk	i:47ZkVhO.png
 GB|manchester	manchestertv.uk
 GB|manoto	manoto.uk	i:8wE1Lbp.png
+GB|motogp	motogpchannel.uk
 GB|moviemix	moviemix.uk	i:qcgXbuC.png
 GB|mtv0s	mtv00s.uk	i:l5wBRfF.png
 GB|mtv80s	mtv80s.uk	u:commons/8/8e/MTV_80s_2022.png
@@ -1513,7 +1519,9 @@ GB|mtvclassic	mtvclassic.uk	i:TWqrcBk.png
 GB|mtvhits	mtvhits.uk	t:commons/d/d6/MTV_Hits_2021.svg/960|p
 GB|mtvhitseurope	mtvhitseurope.uk	i:zNscEST.png
 GB|mtvlive	mtvlive.uk	t:commons/3/30/MTV_Live_2021_logo.svg/960|p
+GB|mtvmusic	mtvmusic.uk	i:hdyJ4PT.png
 GB|mtvrockseurope	mtvrockseurope.uk	i:3Gh80hk.png
+GB|nepali	nepalitv.uk	i:htVqEgU.jpg
 GB|newsmax	newsmaxtv.us@
 GB|nickhits	nickhits.uk	https://static.wikia.nocookie.net/logopedia/images/5/5e/Nick_Hits.svg/revision/latest/scale-to-width-down/500
 GB|nickmusiceurope	nickmusiceurope.uk	https://static.wikia.nocookie.net/logopedia/images/8/8d/NickMusic_%28Purple%29.svg/revision/latest/scale-to-width-down/500
@@ -1521,6 +1529,7 @@ GB|nicktoonsters	nicktoonsters.uk	i:C3ZyP15.png
 GB|notts	nottstv.uk	i:lTr2W0i.png
 GB|oceannews	oceannewsnetwork.uk
 GB|phoenixcne	phoenixcnechannel.hk@
+GB|popmax	popmax.uk	i:Z7XTTod.png
 GB|psychictoday	psychictoday.uk
 GB|realityxtra	realityxtra.uk	t:en/3/34/RealityXtra_logo.svg/960|p
 GB|rte1	rteone.ie@
@@ -1531,9 +1540,12 @@ GB|rugbypass	rugbypasstv.uk
 GB|setareh	setarehtv.uk
 GB|shots	shots.uk
 GB|siraj	sirajtv.uk
+GB|skycinemaanimation	skycinemaanimation.uk	i:oWQ5qan.png
 GB|skycinemaclassics	skymoviesclassics.uk
 GB|skymax	skymax.uk	i:yGZnTh7.png
+GB|skyreplay	skyreplay.uk	i:CfiSsmS.png
 GB|skyshowcase	skyshowcase.uk	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1276.png
+GB|skysportarena	skysportsarena.uk	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png
 GB|sonymax2	sonymax2.in@
 GB|sonysabasia	sonysabasia.in@
 GB|talkbirmingham	talkbirmingham.uk
@@ -1554,10 +1566,13 @@ GB|travelxp	travelxp.in@
 GB|trtworld	trtworld.tr@
 GB|tvcnews	tvcnews.ng@
 GB|universal	universaltv.uk	t:commons/0/0d/Universal_TV_2018.svg/960|p
+GB|utsavbharat	utsavbharat.uk	i:IQ2n0WY.png
+GB|utsavgold	utsavgold.uk	i:7pTZm9O.png
+GB|utsavplus	utsavplus.uk	i:TERVtWT.png
 GB|verite	veritetv.uk
-GB|vh1	vh1.uk
-GB|vh1adria	vh1adria.uk
-GB|vh1classiceurope	vh1classiceurope.uk
+GB|vh1	vh1.uk	https://static.wikia.nocookie.net/logopedia/images/c/c9/VH1_2020.svg/revision/latest/scale-to-width-down/500
+GB|vh1adria	vh1adria.uk	https://static.wikia.nocookie.net/logopedia/images/d/d3/VH1_2013_%28Light_Blue%29.svg/revision/latest/scale-to-width-down/500
+GB|vh1classiceurope	vh1classiceurope.uk	https://static.wikia.nocookie.net/logopedia/images/0/03/VH1_Classic.svg/revision/latest/scale-to-width-down/500
 GB|wildearth	wildearth.za@
 GE|gms	gmstv.ge
 GE|mall	malltv.ge
@@ -1721,6 +1736,8 @@ ID|useesport	useesports.id
 ID|vh1	vh1.id	https://i.postimg.cc/nV7t4mvP/255px-VH1-Logo-svg.png
 ID|vision1sport	vision1sports.id	https://static.wikia.nocookie.net/logopedia/images/d/d2/Vision_1_Sports.jpg
 ID|vision1thefootball	vision1thefootballchannel.id	https://static.wikia.nocookie.net/logopedia/images/b/bd/Vision1_football_channel.jpg
+IE|skyreplay	skyreplay.ie	i:CfiSsmS.png
+IE|skysportarena	skysportsarena.ie	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png
 IE|sonysabasia	sonysabasia.in@
 IE|virginmediasport	virginmediasport.ie	u:en/a/af/Virgin_Media_Sport.png
 IE|virginmediasportextra3	virginmediasportextra3.ie	https://static.wikia.nocookie.net/logopedia/images/d/d1/Virgin_Media_Sport_Extra_3_Horizontal.png
@@ -2131,6 +2148,7 @@ MG|radioplus	radioplustv.mg	i:mEGfUJl.png
 MK|dmsat	dmsat.rs@
 MK|hayatfolk	hayatfolk.ba@
 MK|m1gold	m1gold.hr@
+ML|aes	aestv.ml	i:bLxJMdT.png
 MM|canalpluskyilite	canalpluskyilite.mm
 MM|maharesports	maharesports.mm
 MM|mt	mttv.mm
@@ -2381,6 +2399,7 @@ PE|lovenature	lovenature.ca@
 PE|nacional	nacionaltv.pe	i:m6Q3imy.png
 PE|pxsport	pxsports.mx@
 PE|tvchile	tvchile.cl@
+PE|tvnperu	tvnperu.pe	https://static.wikia.nocookie.net/dreamlogos/images/1/1e/SpriteTV_2008.svg/revision/latest/scale-to-width-down/500
 PE|ucl	ucl.uy@
 PE|zeemundo	zeemundo.us@
 PH|buko	buko.ph	i:RTKu1jF.jpg
@@ -2457,9 +2476,9 @@ PL|npo2	npo2.nl@
 PL|npo3	npo3.nl@
 PL|nsportplus	nsportplus.pl	i:Kpx4GUi.png
 PL|nuta	nutatv.pl	i:JHFUxDu.png
+PL|nutagold	nutagold.pl	i:BEs160o.png
 PL|orf1	orf1.at@
 PL|orf2	orf2.at@
-PL|panerex	panerextv.pl
 PL|polsatfilm2	polsatfilm2.pl
 PL|polsatsport	polsatsport.pl	t:commons/4/40/Polsat_Sport_2021_gradient.svg/500|p
 PL|polsatsportextra	polsatsportextra.pl	t:commons/a/a8/Polsat_Sport_Extra_2021_gradient.svg/960|p
@@ -2821,6 +2840,7 @@ RU|traceurban	traceurban.fr@
 RU|trvmuji	trvmuji.ru
 RU|tsentrkrasnoyarsk	tsentrkrasnoyarsk.ru
 RU|tsr	tsr.ua@
+RU|tv1000	tv1000.ru	i:GHNsctR.png
 RU|tv21international	tv21international.ru
 RU|tvmall	tvmall.ru	i:CRhOb3J.png
 RU|tvs	tvs.ru	t:commons/6/6e/TVS_logo.svg/500|p
@@ -3268,7 +3288,6 @@ US|attsportsnetsouthwestplus	attsportsnetsouthwestplus.us	t:en/4/47/Logo_for_AT%
 US|attsportsnetutah	attsportsnetutah.us	t:en/4/47/Logo_for_AT%26T_SportsNet.svg/960|p
 US|audience	audience.us	i:UvYOmkc.png
 US|aweencore	aweencore.us	i:0utwZ63.png
-US|axncrime	axncrime.us
 US|aymsport	aymsports.mx@
 US|aztecaus	aztecaus.us	u:commons/a/aa/Azteca_America_2011_logo.png
 US|ballysportarizona	ballysportsarizona.us	i:SmZoEph.png
@@ -3343,6 +3362,7 @@ US|divineusa	divinetvusa.us
 US|doc	doctv.us
 US|docubox	docubox.nl@
 US|dove	dovechannel.us
+US|dpworldtour	dpworldtour.uk@
 US|dramalife	dramalife.us
 US|drgenescott	drgenescott.us	i:Db3EI19.png
 US|dsportsmotor	dsportsmotor.us	https://www.thedailytelevision.com/sites/default/files/notas/graficos/screenshot_2023-06-07_19.45.41.jpg
@@ -3370,7 +3390,6 @@ US|fanatiz1	fanatiz1.us
 US|fanduelsportgreatlakes	fanduelsportsnetworkgreatlakes.us	i:OyZZ2J5.png
 US|fanduelsportsocal	fanduelsportsnetworksocal.us
 US|fave	favetv.us
-US|fite24 7	fite247.us	i:ESV6qgH.png
 US|foxfamilymovie	foxfamilymovies.us	i:TnPN4nP.png
 US|foxlife	foxlife.us	i:O2miSLA.png
 US|foxmoviemiddle	foxmoviesmiddleeast.us	t:commons/9/93/Fox_Movies_%28Asia%29_logo.svg/960|p
@@ -3519,6 +3538,7 @@ US|mlbextrainnings9	mlbextrainnings9.us
 US|mmajunkie	mmajunkie.us
 US|monumentalsport	monumentalsportsnetwork.us
 US|monumentalsport2	monumentalsportsnetwork2.us
+US|motogp	motogpchannel.uk@
 US|motorsportfast	motorsporttvfast.us
 US|motortrend	motortrend.us	i:hKDccCL.png
 US|movee4u	movee4u.us
@@ -3807,8 +3827,8 @@ US|unbeatencombat	unbeatencombat.us
 US|universalkids	universalkids.us	t:commons/3/39/Universal_Kids_2019_Logo.svg/960|p
 US|vanityfair	vanityfair.us
 US|venn	venn.us	u:en/b/b7/Venn_TV_logo.png
-US|vh1classiclatinamerica	vh1classiclatinamerica.us
-US|vh1latinamerica	vh1latinamerica.us
+US|vh1classiclatinamerica	vh1classiclatinamerica.us	https://static.wikia.nocookie.net/logopedia/images/0/03/VH1_Classic.svg/revision/latest/scale-to-width-down/500
+US|vh1latinamerica	vh1latinamerica.us	https://static.wikia.nocookie.net/logopedia/images/9/91/VH1_LA_2013.svg/revision/latest/scale-to-width-down/1000?cb=20260928222822
 US|vme	vme.us
 US|voaglobal	voatvglobal.us
 US|voaindianocean	voatvindianocean.us
@@ -3938,6 +3958,805 @@ ZM|muvi2	muvitv2.zm
 ZM|muvisport	muvitvsports.zm
 ZM|prismafrica	prismafrica.zm
 ZW|zbc2	zbcchannel2.zw	i:akdeQKT.png
+AFRICA|africa24	africa24.fr
+AFRICA|b1	bonetv.cd
+AFRICA|congo	digitalcongotv.cd
+AFRICA|dr	drtvinternational.cg
+AFRICA|nollywood	nollywoodtv.fr
+AFRICA|nollywoodepic	nollywoodtvepic.fr
+AFRICA|novelas	novelastv.fr
+AFRICA|rtb	rtb.bf
+AFRICA|rtnb	rtnbtv.bi
+AFRICA|rtnc	rtnc.cd
+AFRICA|rwanda	rwandatv.rw
+AFRICA|tf1	tf1.fr
+AFRICA|traceafrica	traceafrica.fr@
+AFRICA|tracecaribbean	tracecaribbean.fr
+AFRICA|tracegospel	tracegospel.fr
+AFRICA|tracelatina	tracelatina.fr
+AFRICA|tracetoca	tracetoca.fr
+AFRICA|traceurban	traceurban.fr@
+AFRICA|vox	voxtv.cg
+AL|albuk	albuktv.uk@
+AL|alsatm	alsat.mk@
+AL|artanews	tvarta.xk@
+AL|baby	babytv.uk@
+AL|duck	ducktv.sk@
+AL|eurofilm	digitalbeurofilm.al
+AL|eurosport1	eurosport1.fr@
+AL|eurosport2	eurosport2.fr@
+AL|fightbox	fightbox.nl@
+AL|istogu	istoguchannel.xk@
+AL|kanal10	kanal10.xk@
+AL|klan	tvklan.al
+AL|klankosova	klankosova.xk@
+AL|klanmacedonia	klanmacedonia.mk@
+AL|ktv	kohavision.xk@
+AL|rtk1	rtk1.xk@
+AL|rtk2	rtk2.xk@
+AL|rtk3	rtk3.xk@
+AL|rtk4	rtk4.xk@
+AL|rtv21	rtv21.xk@
+AL|rtv21junior	21junior.xk@
+AL|rtv21mix	21mix.xk@
+AL|rtv21plus	21plus.xk@
+AL|rtv21popullore	21popullore.xk@
+AL|rtvfontana	rtvfontana.xk@
+AL|rtvpendimi	rtvpendimi.ch@
+AL|t	t.al	i:WwcQu03.png
+AL|t7	t7.xk@
+AL|teve1	teve1.xk@
+AL|tvdukagjini	rtvdukagjini.xk@
+AL|tvmitrovica	tvmitrovica.xk@
+AL|tvshenja	tvshenja.mk@
+AL|zico	zicotv.rs@
+ARAB|adsport3	abudhabisports3.ae
+ARAB|ajman	ajmantv.ae	i:hVNIwgE.png
+ARAB|alalamnews	alalam.ir
+ARAB|alawlairaq	alawlatv.iq
+ARAB|alemarat	abudhabiemirates.ae
+ARAB|alghadalaraby	alghadtv.eg
+ARAB|alhiwar	alhiwartv.uk
+ARAB|aljanoubia	aljanoubiyatv.tn
+ARAB|almasriya	almasriyah.eg
+ARAB|almustakila	almustakillah.uk
+ARAB|alqanat9	alqanat9.tr
+ARAB|animalplanet	animalplaneteurope.uk
+ARAB|arthekayat1	arthekayat.sa
+ARAB|bbcworldnews	bbcnews.uk
+ARAB|beindrama	beindrama1.qa
+ARAB|beinjeem	jeemtv.qa
+ARAB|beinmovie1	beinmovies1premiere.qa
+ARAB|beinmovie2	beinmovies2action.qa
+ARAB|beinmovie3	beinmovies3drama.qa
+ARAB|beinmovie4	beinmovies4family.qa
+ARAB|beinsport1 fr	beinsportsfrench1.qa
+ARAB|beinsport1xtra	beinsportsxtra1.qa
+ARAB|beinsport2 fr	beinsportsfrench2.qa
+ARAB|beinsport2xtra	beinsportsxtra2.qa
+ARAB|beinstarmovie	starmoviesmiddleeast.ae
+ARAB|discovery	discoverychannelmiddleeastafrica.us
+ARAB|disneyjunior	disneyjuniormena.uk
+ARAB|dubairacing1	dubairacing.ae
+ARAB|elsharq	elsharqtv.tr
+ARAB|france24	france24.fr
+ARAB|france24 ar	france24.fr@
+ARAB|iqraa	iqraaarabic.sa
+ARAB|iraqiasport	aliraqiasport.iq
+ARAB|m24maroc	m24tv.ma
+ARAB|majidkids	majid.ae
+ARAB|mbcdramaplus	mbcplusdrama.sa
+ARAB|mbcmasr1	mbcmasr.eg
+ARAB|nationalgeographicwild	nationalgeographicwildmiddleeast.uk
+ARAB|omanculture	omantvcultural.om
+ARAB|saudiquran	alquranalkareemtv.sa
+ARAB|saudisunnah	alsunnahalnabawiyahtv.sa
+ARAB|spacetoon	spacetoonarabic.ae
+ARAB|sudan	sudantv.sd
+ARAB|suroyo	suroyotv.se
+ARAB|tlc	tlcarabia.us
+ARAB|tunisianational1	elwatania1.tn
+ARAB|tunisianational2	elwatania2.tn
+ARAB|yassport	yastv.ae
+AR|espn2	espn2latinamerica.us@
+ASIA|baby	babytv.uk
+ASIA|starsport2	starsports2.in
+AT|dmax	dmax.de@
+AT|rtl	rtl.de@
+AT|sat1	sat1austria.at
+AT|sat1gold	sat1goldaustria.at
+AT|sport1	sport1.de@
+AU|9now9	channel9.au@
+AU|9now9gem	9gem.au@
+AU|9now9go	9go.au@
+AU|9now9life	9life.au@
+AU|9now9rush	9rush.au@
+AU|espn1	espn.au
+AU|foxsport502	foxleague.au
+AU|foxsport504	foxfooty.au
+AU|foxsport507	foxsportsmoreplus.au
+AU|redbull	redbulltv.at@
+BA|tvsarajevo	tvsa.ba
+BD|colorsbangla	colorsbangla.in@
+BD|starjalsha	starjalsha.in@
+BD|starjalshamovie	jalshamovies.in@
+BD|zeebangla	zeebangla.in@
+BE|ab1	ab1.fr@
+BE|baby	babytv.uk@
+BE|crimeinvestigation	crimeplusinvestigationbenelux.uk@
+BE|duck	ducktv.sk@
+BE|history	history.nl@
+BE|mezzo	mezzo.fr@
+BE|nicktoons	nicktoons.nl@
+BG|amc	amceurope.uk@
+BG|btvstory	btvlady.bg
+BG|cartoon	cartoonnetworkcee.uk@
+BG|diemasport1	diemasport.bg
+BG|docubox	docubox.nl@
+BG|evrokom	eurocom.bg
+BG|fightbox	fightbox.nl@
+BG|filmboxextra	filmboxplusemotion.pl@
+BG|planeta	planetatv.bg
+BG|rodina	tvrodina.bg
+BG|tracesportstars	tracesportstars.fr@
+BR|ae	aelatinamerica.us@
+BR|amc	amclatinamerica.us@
+BR|boomerang	cartoonitolatinamerica.us@
+BR|cartoon	cartoonnetworklatinamerica.us@
+BR|discovery	discoverychannellatinamerica.us@
+BR|discoveryhh	discoveryhomehealthlatinamerica.mx@
+BR|discoverykids	discoverykidslatinamerica.us@
+BR|discoveryscience	discoverysciencelatinamerica.us@
+BR|discoveryturbo	discoveryturbolatinamerica.us@
+BR|e	elatinamerica.us@
+BR|food	foodnetworklatinamerica.us@
+BR|globobrasilia	tvglobobrasilia.br
+BR|globoeptvcampinas	eptvcampinaseregiao.br
+BR|globominas	tvglobominas.br
+BR|globonordeste	tvglobonordeste.br
+BR|globorj	tvgloboriodejaneiro.br
+BR|globosp	tvglobosaopaulo.br
+BR|globotribunasantos	tvtribuna.br
+BR|history2	history2latinamerica.us@
+BR|lifetime	lifetimelatinamerica.us@
+BR|premiere2	premierefc2.br
+BR|premiere3	premierefc3.br
+BR|premiere4	premierefc4.br
+BR|premiere5	premierefc5.br
+BR|premiere6	premierefc6.br
+BR|premiere7	premierefc7.br
+BR|recordsp	recordtvsaopaulo.br
+BR|sbt	sbtnacional.br
+BR|studiouniversal	studiouniversallatinamerica.us@
+BR|tcm	tcmlatinamerica.us@
+BR|tlc	tlclatinamerica.us@
+BR|tnt	tntlatinamerica.us@
+BR|tntseries	tntserieslatinamerica.us@
+BR|universal	universaltvlatinamerica.us@
+BR|viva	globoplaynovelas.br
+CA|abc	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
+CA|ae	ae.us@
+CA|ahc	americanheroeschannel.us@
+CA|amc	amc.us@
+CA|bbcworldnews	bbcnews.uk@
+CA|cbccalgary	cbctelevision.ca@
+CA|cbccharlottetown	cbctelevision.ca@
+CA|cbcedmonton	cbctelevision.ca@
+CA|cbcfredericton	cbctelevision.ca@
+CA|cbchalifax	cbctelevision.ca@
+CA|cbcmontreal	cbctelevision.ca@
+CA|cbcottawa	cbctelevision.ca@
+CA|cbcstjohns	cbctelevision.ca@
+CA|cbctoronto	cbctelevision.ca@
+CA|cbcvancouver	cbctelevision.ca@
+CA|cbcwinnipeg	cbctelevision.ca@
+CA|citycalgary	citytv.ca@
+CA|citymontreal	citytv.ca@
+CA|citytoronto	citytv.ca@
+CA|cityvancouver	citytv.ca@
+CA|cnbc	cnbc.us@
+CA|cnninternational	cnninternational.us@
+CA|ctv2barrie	ctv2.ca@
+CA|ctv2london	ctv2.ca@
+CA|ctv2ottawa	ctv2.ca@
+CA|ctv2vancouver	ctv2.ca@
+CA|ctv2windsor	ctv2.ca@
+CA|ctvcalgary	ctv.ca@
+CA|ctvhalifax	ctv.ca@
+CA|ctvkitchener	ctv.ca@
+CA|ctvmontreal	ctv.ca@
+CA|ctvottawa	ctv.ca@
+CA|ctvregina	ctv.ca@
+CA|ctvsudbury	ctv.ca@
+CA|ctvtimmins	ctv.ca@
+CA|ctvtoronto	ctv.ca@
+CA|ctvvancouver	ctv.ca@
+CA|ctvwinnipeg	ctv.ca@
+CA|e	e.ca
+CA|ewtn	ewtn.us@
+CA|foxnews	foxnewschannel.us@
+CA|globalmaritimes	globaltelevisionnetwork.ca@
+CA|globaltoronto	globaltelevisionnetwork.ca@
+CA|globalvancouver	globaltelevisionnetwork.ca@
+CA|golf	golfchannel.us@
+CA|gsn	gameshownetwork.us@
+CA|icimontreal	iciradiocanadatele.ca@
+CA|iciradiocanadateletoronto	iciradiocanadatele.ca@
+CA|iciteleacadie	iciradiocanadatele.ca@
+CA|iciteleestrie	iciradiocanadatele.ca@
+CA|icivancouver	iciradiocanadatele.ca@
+CA|nbc	nbc.us@
+CA|nbcwest	nbc.us@
+CA|paramount	paramountnetwork.us@
+CA|sportsn	sportsnet.ca
+CA|sportsnontario	sportsnet.ca@
+CA|sportsnpacific	sportsnet.ca@
+CA|tlc	tlc.us@
+CA|traceurban	traceurban.fr@
+CA|tvamontreal	tva.ca@
+CA|unis	tv5unis.ca
+CA|wgn	wgntv91.us@
+CH|puls8	pulsacht.ch
+CH|srf2	srfzwei.ch
+CO|city	citytvbogota.co
+CR|repretel11	canal11.cr
+CR|repretel6	canal6.cr
+CY|ant1	ant1cyprus.cy
+CZ|amc	amceurope.uk@
+CZ|arenasport1	arenasport1.sk@
+CZ|axn	axncee.es@
+CZ|cartoon	cartoonnetworkcee.uk@
+CZ|dajto	markizadajto.sk@
+CZ|duck	ducktv.sk@
+CZ|epicdrama	viasatepicdrama.uk@
+CZ|filmboxextra	filmboxplusemotion.pl@
+CZ|filmboxfamily	filmboxpluscomedy.pl@
+CZ|filmboxpremium	filmboxplushits.pl@
+CZ|filmboxstars	filmboxpluslovecrime.pl@
+CZ|jednotka	jednotka.sk@
+CZ|nova	tvnova.cz
+CZ|tvjoj	tvjoj.sk@
+DE|anixe	anixehdserie.de
+DE|cartoon	cartoonnetworkcee.uk@
+DE|euronews	euronewsgerman.fr@
+DE|eurosport2	eurosport2.fr@
+DE|hse24	hse.de@
+DE|mdrsachsen	mdrfernsehen.de@
+DE|mlb	mlbnetwork.us@	i:sA5V39D.png
+DE|ndr	ndrfernsehen.de
+DE|orf1	orf1.at@
+DE|servus	servustvdeutschland.de
+DE|silverline	silverlinemoviechannel.de
+DE|skycinemahighlights	skycinemabestof.de
+DE|skysportaustria1	skysportaustria1.at@
+DE|skysportaustria2	skysportaustria2.at@
+DE|skysportaustria3	skysportaustria3.at@
+DE|skysportaustria4	skysportaustria4.at@
+DE|skysportaustria5	skysportaustria5.at@
+DE|skysportaustria6	skysportaustria6.at@
+DE|skysportaustria7	skysportaustria7.at@
+DE|sportfussball	sportdigitalfussball.de
+DE|wdr	wdrfernsehen.de
+DK|animalplanet	animalplanetnordic.uk@
+DK|bbcworldnews	bbcnews.uk@
+DK|cartoon	cartoonnetworkwesterneurope.uk@
+DK|cgtn	cgtn.cn@
+DK|cgtndocumentary	cgtndocumentary.cn@
+DK|cnninternational	cnninternational.us@
+DK|disney	disneychannelscandinavia.uk@	t:commons/3/3d/2022_Disney_Channel_logo.svg/500|p
+DK|history2	history2nordic.us@
+DK|nickjunior	nickjrscandinavia.nl@
+DK|tv2echo	tv2zulu.dk
+DK|tv2midtvest	tvmidtvest.dk
+DK|tv4hits	tv4hits.se@
+DK|tv4stars	tv4stars.se@
+DK|vfilmaction	vfilmaction.se@
+DK|vfilmfamily	vfilmfamily.se@
+DK|vfilmhits	vfilmhits.se@
+DK|viasatnature	viasatnature.se@
+DK|viasatseries	vseries.se@
+DO|microvision	microvision10.do
+EG|one	one.eg
+ES|24htve	24horas.es
+ES|amc	amceurope.uk@
+ES|aragonint	aragontvinternacional.es
+ES|axnwhite	axnmovies.es@
+ES|canalmalaga	canalmalagartv.es
+ES|castillalamancha	cmmtv.es
+ES|clantve	clan.es
+ES|dbike	dbikechannel.us@
+ES|elconfedencial	elconfidencialtv.es
+ES|extremadurasat	canalextremadurasatelite.es
+ES|fdf	factoriadeficcion.es
+ES|hollywood	canalhollywood.es
+ES|iberaliacaza	iberalia100caza.es
+ES|iberaliapesca	iberalia100pesca.es
+ES|maccion	accionpormovistarplusplus.es
+ES|mcomedia	comediapormovistarplusplus.es
+ES|mdeportes	deportespormovistarplusplus.es
+ES|mdeportes2	deportes2pormovistarplus.es
+ES|mdeportes3	deportes3pormovistarplus.es
+ES|mdeportes4	deportes4pormovistarplus.es
+ES|mdeportes5	deportes5pormovistarplus.es
+ES|mdeportes6	deportes6pormovistarplus.es
+ES|mdocumentales	documentalespormovistarplusplus.es
+ES|mdrama	dramapormovistarplusplus.es
+ES|mestrenos	cinepormovistarplusplus.es
+ES|mgolf	golfpormovistarplusplus.es
+ES|mgolf2	golf2pormovistarplusplus.es
+ES|mlaliga4	laligatv4pormovistarplusplus.es
+ES|moriginales	originalespormovistarplusplus.es
+ES|movistarcomedia	comediapormovistarplusplus.es
+ES|movistardeportes	deportespormovistarplusplus.es
+ES|movistardrama	dramapormovistarplusplus.es
+ES|movistarestrenos	cinepormovistarplusplus.es
+ES|movistargolf	golfpormovistarplusplus.es
+ES|movistarindie	indiepormovistarplusplus.es
+ES|movistarlaliga	laligatvpormovistarplusplus.es
+ES|movistarlaliga2	laligatv2pormovistarplusplus.es
+ES|movistarlaliga3	laligatv3pormovistarplusplus.es
+ES|movistaroriginales	originalespormovistarplusplus.es
+ES|movistarseries	seriespormovistarplusplus.es
+ES|mplusaccion	accionpormovistarplusplus.es
+ES|mpluscine es	cineespanolpormovistarplusplus.es
+ES|mplusclasicos	clasicospormovistarplusplus.es
+ES|mpluscomedia	comediapormovistarplusplus.es
+ES|mplusdeportes	deportespormovistarplusplus.es
+ES|mplusdeportes2	deportes2pormovistarplus.es
+ES|mplusdeportes3	deportes3pormovistarplus.es
+ES|mplusdeportes4	deportes4pormovistarplus.es
+ES|mplusdeportes5	deportes5pormovistarplus.es
+ES|mplusdeportes6	deportes6pormovistarplus.es
+ES|mplusdocumentales	documentalespormovistarplusplus.es
+ES|mplusdrama	dramapormovistarplusplus.es
+ES|mplusestrenos	cinepormovistarplusplus.es
+ES|mplusgolf	golfpormovistarplusplus.es
+ES|mplusgolf2	golf2pormovistarplusplus.es
+ES|mplusindie	indiepormovistarplusplus.es
+ES|mpluslaliga	laligatvpormovistarplusplus.es@
+ES|mpluslaliga2	laligatv2pormovistarplusplus.es@
+ES|mpluslaliga3	laligatv3pormovistarplusplus.es@
+ES|mplusligadecampeones	ligadecampeonespormovistarplusplus.es
+ES|mplusoriginales	originalespormovistarplusplus.es
+ES|mplusplus	movistarplusplus.es
+ES|mplusvamos	vamospormovistarplusplus.es
+ES|rmadrid	realmadridtv.es
+ES|telesur	telesur.ve@
+ES|tvcanaria	televisioncanaria.es
+ES|vamos	vamospormovistarplusplus.es
+ET|ebs	ebs.us@
+FI|animalplanet	animalplanetnordic.uk@
+FI|history2	history2nordic.us@
+FI|sub	mtvsub.fi
+FI|tv7	taivastv7.fi
+FI|vsportpremium	vsportpremium.se@
+FR|carac1	carac1.ch@
+FR|cartoon	cartoonnetworkcee.uk@
+FR|cstarhits	europe2poptv.fr
+FR|djazz	stingraydjazz.ca@
+FR|e	e.fr
+FR|equidialive	equidia.fr
+FR|es1	mggtv.fr
+FR|france3noa	france3.fr@
+FR|fusion	fusiontv.mq@
+FR|graphe	graphetv.mq@
+FR|guadeloupe1ere	guadeloupe1ere.gp@
+FR|i24news	i24newsfrench.il@
+FR|kourou	ktvguyane.gf@
+FR|lequipe21	lequipe.fr
+FR|luxe	luxetv.lu@
+FR|martinique1ere	martinique1ere.mq@
+FR|mtvfrance	mtv.fr
+FR|mycaraibes	mytvcaraibes.gp@
+FR|nautical	nauticalchannel.it@
+FR|nickelodeon4teen	nicktoons.fr@
+FR|novelasplus	novelastv.fr
+FR|planeteae	planeteplusaventure.fr
+FR|planeteci	planetepluscrime.fr
+FR|tmcplus1	tmc.fr@
+FR|tracevanilla	tracevanillaislands.fr
+FR|tvm3	tvm3.ch@
+GB|bbc1islands	bbcone.uk@
+GB|bbc1ni	bbcone.uk@
+GB|bbc1scot	bbcone.uk@
+GB|bbc2	bbctwo.uk@	t:commons/1/15/BBC_Two_logo_2021.svg/960|p
+GB|bbc3	bbcthree.uk	t:commons/7/76/BBC_Three_2022.svg/960|p
+GB|bbc4	bbcfour.uk	t:commons/6/6d/BBC_Four_logo_2021.svg/960|p
+GB|beinsport1 en	beinsportsenglish1.qa@
+GB|beinsport2 en	beinsportsenglish2.qa@
+GB|cnn	cnninternational.us@
+GB|colors	colors.in@	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/Colors_Transparent_16069908-8494-4eb4-bd40-5afca3969088.png
+GB|discoveryscience	discoveryscienceeurope.uk
+GB|euronews	euronewsenglish.fr@
+GB|history	skyhistory.uk
+GB|history2	skyhistory2.uk
+GB|itvcentraleast	itv1.uk@
+GB|itvgranada	itv1.uk@
+GB|itvlondon	itv1.uk
+GB|itvwales	itv1.uk@
+GB|premiersport1	premiersports1.ie@
+GB|premiersport1ireland	premiersports1.ie@
+GB|premiersport2	premiersports2.ie@
+GB|premiersport2ireland	premiersports2.ie@
+GB|racinguk	racingtv.uk
+GB|skyaction	skycinemaaction.uk
+GB|skyarts1	skyarts.uk
+GB|skydrama	skycinemadrama.uk
+GB|skygreats	skycinemagreats.uk
+GB|skynewslive	skynews.uk
+GB|skyscfihor	skycinemascifihorror.uk
+GB|skythriller	skycinemathriller.uk
+GB|viaplay1	premiersports1.ie@
+GB|viaplay2	premiersports2.ie@
+GB|zee	zeetvuk.uk
+GR|animalplanet	animalplaneteurope.uk@
+GR|baby	babytv.uk@
+GR|creta	tvcreta.gr
+GR|discovery	discoverychanneleurope.uk@
+GR|e	e.us@
+GR|ept1	ert1.gr
+GR|ept2	ert2.gr
+GR|ept3	ert3.gr
+GR|eptnews	ertnews.gr
+GR|magentasport1	cosmotesport1.gr
+GR|magentasport2	cosmotesport2.gr
+GR|magentasport3	cosmotesport3.gr
+GR|magentasport4	cosmotesport4.gr
+GR|magentasport5	cosmotesport5.gr
+GR|magentasport6	cosmotesport6.gr
+GR|magentasport7	cosmotesport7.gr
+GR|magentasport8	cosmotesport8.gr
+GR|novasport1	novasports1.gr
+GR|novasport2	novasports2.gr
+GR|novasport3	novasports3.gr
+GR|novasport4	novasports4.gr
+GR|novasport5	novasports5.gr
+GR|novasport6	novasports6.gr
+GR|novasportextra1	novasportsextra1.gr
+GR|novasportextra2	novasportsextra2.gr
+GR|novasportextra3	novasportsextra3.gr
+GR|novasportextra4	novasportsextra4.gr
+GR|novasportnews	novasportsnews.gr
+GR|novasportpremierleague	novasportspremierleague.gr
+GR|novasportprime	novasportsprime.gr
+GR|novasportstart	novasportsstart.gr
+GR|travel	travelchannelemea.uk@
+HN|telesistema	tsi.hn
+HR|osjecka	osjecketelevizije.hr
+HU|amc	amceurope.uk@
+HU|cartoon	cartoonnetworkcee.uk@
+HU|duck	ducktv.sk@
+HU|filmboxextra	filmboxplusemotion.pl@
+HU|filmboxpremium	filmboxplushits.pl@
+HU|m4	m4sport.hu
+HU|rtlklub	rtl.hu@
+ID|animax	animaxasia.sg@
+IE|rtejunior	rtejr.ie
+IL|e	e.il
+IL|eurosport2	eurosport2.fr@
+IL|keshet12	keshet12.il	i:fY3eakc.png
+IL|turkishdrama2	turkishdramas2.il
+IL|turkishdrama3	turkishdramas3.il
+IN|akaal	akaalchannel.uk@
+IN|apnnews	apn.in
+IN|colors	colors.in	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/Colors_Transparent_16069908-8494-4eb4-bd40-5afca3969088.png
+IN|colorskannadamovie	colorskannadacinema.in
+IN|etv	etvtelugu.in
+IN|indianewsgujarat	indianewsgujarati.in
+IN|indianewsup	indianewsuttarpradesh.in
+IN|primeasia	primeasiatv.ca@
+IN|sikh	sikhchannel.uk@
+IN|starvijay	starvijay.in
+IN|utsavplus	starplus.uk@
+IN|zeenewsbihar	zeebiharjharkhand.in
+IN|zeenewsmp	zeemadhyapradeshchhattisgarh.in
+IN|zeenewsup	zeeuttarpradeshuttarakhand.in
+IR|ganjehozour	ganjehozourtv.us@
+IR|gem	gemtv.tr@	https://gemgroup.tv/assets/images/channels/icon_16.png
+IR|iribnamayesh	namayeshtv.ir
+IR|iribnasim	nasim.ir
+IR|iribtamasha	tamasha.ir
+IR|iribvarzesh	varzeshtv.ir
+IR|khatereh	khaterehtv.de@
+IR|mbcpersia	mbcpersia.ae@
+IR|navahang	navahangtv.fi@
+IR|persianasport	persianasports.fr@
+IR|pmc	pmc.ae@
+IR|sat7pars	sat7pars.cy@
+IR|shabakeh7	shabakeh7.us@
+IR|tapesh	pbctapeshtv.us@
+IR|toosheh	tooshehtv.us@
+IT|canale20	20.it
+IT|deejay	deejaytv.it	i:YV27Chs.png
+IT|rsila1	rsila1.ch@
+IT|rsila2	rsila2.ch@
+IT|skycalcio1	skysport251.it
+IT|skycalcio2	skysport252.it
+IT|skycalcio3	skysport253.it
+IT|skycalcio4	skysport254.it
+IT|skycalcio5	skysport255.it
+IT|skycalcio6	skysport256.it
+IT|skycalcio7	skysport257.it
+IT|skycartoon	cartoonnetwork.it
+IT|skycomedycentral	comedycentral.it
+IT|skyinter	intertv.it
+IT|skymilan	milantv.it
+IT|skynickelodeon	nickelodeon.it
+IT|skysportgolf	skysportgolf.it	t:commons/2/2b/Sky_Sport_Golf_Logo_2022.svg/960|p
+KURD|cira	ciratv.de
+KURD|ishtar	ishtartv.iq
+KURD|jin	jintv.nl
+KURD|k24	kurdistan24.iq
+KURD|kirkuk	kirkuktv.iq
+KURD|kurdistantv	kurdistantv.iq
+KURD|kurdsat	kurdsat.iq
+KURD|medyahaber	medyahaber.tr
+KURD|payam	payamtv.iq
+KURD|rojava	rojavatv.sy
+KURD|ronahi	ronahitv.sy
+KURD|zagros	zagrostv.iq
+KURD|zarok	zaroktv.tr
+LATAM|ae	aelatinamerica.us
+LATAM|amc	amclatinamerica.us
+LATAM|axn	axnlatinamerica.us
+LATAM|baby	babytv.uk
+LATAM|cartoon	cartoonnetworklatinamerica.us
+LATAM|cinecanal	cinecanal.us
+LATAM|comedycentral	comedycentrallatinamerica.us
+LATAM|discoveryhomehealth	discoveryhomehealthlatinamerica.mx
+LATAM|discoverykids	discoverykidslatinamerica.us
+LATAM|discoveryscience	discoverysciencelatinamerica.us
+LATAM|discoveryturbo	discoveryturbolatinamerica.us
+LATAM|disney	disneychannellatinamerica.ar
+LATAM|espn3	espn3latinamerica.us
+LATAM|hbo	hbolatinamerica.us
+LATAM|hbofamily	hbofamilylatinamerica.us
+LATAM|hboplus	hbopluslatinamerica.us
+LATAM|nationalgeographic	nationalgeographiclatinamerica.us
+LATAM|nickelodeon	nickelodeonlatinamerica.us
+LATAM|space	space.ar
+LATAM|studiouniversal	studiouniversallatinamerica.us
+LATAM|tcm	tcmlatinamerica.us
+LATAM|telearuba	telearuba.aw
+LATAM|tnt	tntlatinamerica.us
+LATAM|tntseries	tntserieslatinamerica.us
+LATAM|tooncast	tooncast.us
+LATAM|tvjsport	tvjsportsnetwork.jm
+LATAM|universal	universaltvlatinamerica.us
+LATAM|univision	univision.us
+LATAM|univisiondeportes	tudn.us
+LATAM|warner	warnerchannel.us
+LK|ibcbakthi	ibcbakthi.uk@
+LV|fightsport	fightsports.us@
+MA|tamazight	tamazighttv.ma
+MK|24vesti	tv24.mk
+MK|tvpluskumanovo	tvplus.mk
+MX|a3series	atreseriesinternacional.es@
+MX|adrenalinasport	adrenalinasportsnetwork.us@
+MX|ae	aelatinamerica.us@
+MX|amc	amclatinamerica.us@
+MX|animalplanet	animalplanetlatinamerica.us@
+MX|axn	axnlatinamerica.us@
+MX|canaldelasestrellas	lasestrellas.mx
+MX|canaldelcongreso	canaldelcongreso451.mx
+MX|cartoon	cartoonnetworklatinamerica.us@
+MX|cbs	cbs.us@
+MX|cbs8desandiego	cbs.us@
+MX|comedycentral	comedycentrallatinamerica.us@
+MX|discovery	discoverychannellatinamerica.us@
+MX|discoverykids	discoverykidslatinamerica.us@
+MX|discoveryscience	discoverysciencelatinamerica.us@
+MX|discoverytheater	discoverytheaterlatinamerica.us@
+MX|discoveryturbo	discoveryturbolatinamerica.us@
+MX|discoveryworld	discoveryworld.us@
+MX|disney	disneychannellatinamerica.ar@
+MX|disneyjunior	disneyjrlatinamerica.ar@
+MX|dreamworks	dreamworkschannellatinamerica.us@
+MX|e	elatinamerica.us@
+MX|elgourmet	elgourmet.ar@
+MX|espn	espnlatinamerica.us@
+MX|espn2	espn2latinamerica.us@
+MX|espn3	espn3latinamerica.us@
+MX|food	foodnetworklatinamerica.us@
+MX|foxnews	foxnewschannel.us@
+MX|hbomundi	hbomundilatinamerica.us@
+MX|hboplus	hbopluslatinamerica.us@
+MX|hbopop	hbopoplatinamerica.us@
+MX|hbosignature	hbosignaturelatinamerica.us@
+MX|history2	history2latinamerica.us@
+MX|hln	hln.us@
+MX|hola	holatvlatinamerica.us@
+MX|investigationdiscovery	investigationdiscoverylatinamerica.us@
+MX|kpbs	pbs.us@
+MX|lifetime	lifetimelatinamerica.us@
+MX|mtv	mtvlatinamerica.us@
+MX|nbc	nbc.us@
+MX|nickelodeon	nickelodeonlatinamerica.us@
+MX|nickjunior	nickjrlatinamerica.us@
+MX|nu9ve	nueve.mx	t:commons/0/02/Nueve_%282018_logo%29.png/960
+MX|once	canalonce.mx
+MX|realmadrid	realmadridtv.es@
+MX|studiouniversal	studiouniversallatinamerica.us@
+MX|tcm	tcmlatinamerica.us@
+MX|tlc	tlclatinamerica.us@
+MX|tnt	tntlatinamerica.us@
+MX|tntnovelas	tntnovelas.us@
+MX|tntseries	tntserieslatinamerica.us@
+MX|uat	tvuat.mx
+MX|universal	universaltvlatinamerica.us@
+MX|universalcomedy	universalcomedy.us@
+MX|universalcrime	universalcrime.us@
+MX|universalpremiere	universalpremiere.us@
+MX|universalreality	universalreality.us@
+MX|univision	univision.us@
+MY|tvnmovie	tvnmoviesasia.hk@
+NL|aljazeera en	aljazeera.qa@
+NL|bbc1	bbcone.uk@
+NL|bbc2	bbctwo.uk@	t:commons/1/15/BBC_Two_logo_2021.svg/960|p
+NL|canvas	vrtcanvas.be@
+NL|cartoon	cartoonnetworkwesterneurope.uk@
+NL|cnn	cnninternational.us@
+NL|crimeinvestigation	crimeplusinvestigationbenelux.uk@
+NL|discoveryscience	discoveryscienceeurope.uk@
+NL|duck	ducktv.sk@
+NL|euronews	euronewsenglish.fr@
+NL|fashion	fashiontveurope.fr@
+NL|france24 en	france24.fr@
+NL|ketnet	ketnet.be@
+NL|myzen	myzentv.fr@	i:fIi8o0C.png
+NL|njam	njam.be@
+NL|oost	rtvoost.nl
+NL|tvdrenthe	rtvdrenthe.nl
+NL|tvgelderland	omroepgelderland.nl
+NL|tvoost	rtvoost.nl
+NL|tvrijnmond	rtvrijnmond.nl
+NL|veronicadisneyxd	veronicadisneyjr.nl
+NO|cartoon	cartoonnetworkwesterneurope.uk@
+NO|history2	history2nordic.us@
+NO|nickjunior	nickjrscandinavia.nl@
+NO|nicktoons	nicktoonsscandinavia.nl@
+NO|nrk1innlandet	nrk1.no@
+NO|nrk1midtnytt	nrk1.no@
+NO|nrk1møreogromsdal	nrk1.no@
+NO|nrk1nordland	nrk1.no@
+NO|nrk1nordnytt	nrk1.no@
+NO|nrk1rogaland	nrk1.no@
+NO|nrk1sørlandet	nrk1.no@
+NO|nrk1vestfoldogtelemark	nrk1.no@
+NO|tv2nyheter	tv2nyhetskanalen.no
+NO|vfilmaction	vfilmaction.se@
+NO|vfilmhits	vfilmhits.se@
+NO|vfilmpremiere	vfilmpremiere.se@
+NZ|tvsnshopping	tvsn.au@
+PK|geotezz	geotez.pk
+PK|hummasala	masalatv.pk
+PL|amc	amceurope.uk@
+PL|axn	axnpoland.pl
+PL|bbccbeebies	cbeebies.pl
+PL|boomerang	cartoonitocee.uk@
+PL|cartoon	cartoonnetworkcee.uk@
+PL|crimeinvestigation	crimeplusinvestigationpolsat.pl
+PL|discoveryscience	discoveryscienceeurope.uk@
+PL|domoplus	canalplusdomo.pl
+PL|e	e.pl
+PL|epicdrama	viasatepicdrama.uk@
+PL|eskarock	eskarocktv.pl	i:o0Fg19Q.png
+PL|eurosport1	eurosport1polska.pl
+PL|eurosport2	eurosport2polska.pl
+PL|extremesport	extremesportschannelpolska.pl
+PL|filmboxaction	filmboxplusaction.pl
+PL|filmboxarthouse	filmboxplusfestival.pl
+PL|filmboxextra	filmboxplusemotion.pl
+PL|filmboxfamily	filmboxpluscomedy.pl
+PL|filmboxpremium	filmboxplushits.pl
+PL|golf	golfzone.pl
+PL|kuchniaplus	canalpluskuchnia.pl
+PL|minimini	miniminiplus.pl
+PT|amc	amceurope.uk@
+PT|axnwhite	axnwhite.us@
+PT|baby	babytv.uk@
+PT|btv	benficatv.pt
+PT|cancaonova	tvcancaonova.pt
+PT|cartoon	cartoonnetworkwesterneurope.uk@
+PT|crimeinvestigation	amccrime.pt
+PT|fight	fightnetwork.ca@
+PT|hollywood	canalhollywood.pt@
+PT|investigationdiscovery	investigationdiscoveryeurope.us@
+PT|mcmtop	mcmtop.fr@
+PT|nba	nbatvinternational.us@
+PT|skynews	skynewsinternational.uk@
+PT|tv5monde	tv5mondeeurope.fr@
+PT|tve24h	24horas.es@
+PT|tvrecord	recordtveuropa.pt
+RO|amc	amceurope.uk@
+RO|animalplanet	animalplaneteurope.uk@
+RO|axnblack	axnblack.us@
+RO|axnwhite	axnwhite.us@
+RO|cartoon	cartoonnetworkcee.uk@
+RO|cinemax	cinemax.cz@
+RO|cnn	cnninternational.us@
+RO|discoveryscience	discoveryscienceeurope.uk@
+RO|e	e.ro	https://static.wikia.nocookie.net/logopedia/images/e/ef/E%21_2022_%28Scarlet%29.svg/revision/latest/scale-to-width-down/500
+RO|epicdrama	viasatepicdrama.uk@
+RO|filmboxpremium	filmboxplushits.pl@
+RO|tv5monde	tv5mondeeurope.fr@
+RS|pinkhaha	haha.rs
+RS|star	starchannelbalkans.rs
+RU|viasathistory	vijuhistory.ru
+SE|bloomberg	bloombergtv.us@
+SE|cartoon	cartoonnetworkwesterneurope.uk@
+SE|cgtn	cgtn.cn@
+SE|cgtndocumentary	cgtndocumentary.cn@
+SE|dwenglish	dw.de@
+SE|history2	history2nordic.us@
+SE|nickjunior	nickjrscandinavia.nl@
+SE|nicktoons	nicktoonsscandinavia.nl@
+SE|vfotboll	vsportfootball.se
+SE|vmotor	vsportmotor.se
+SE|vvinter	vsportvinter.se
+SG|animax	animaxasia.sg
+SO|kalsan	kalsantv.uk@
+SO|universal	universalsomalitv.uk@
+TH|cvahmongfresno	cvahmongfresno.us@
+TR|beinsport1	beinsports1turk.tr
+TR|beinsport2	beinsports2turk.tr
+TR|beinsport3	beinsports3turk.tr
+TR|beinsport4	beinsports4turk.tr
+TR|beinsport5	beinsports5turk.tr
+TR|discoveryscience	discoveryscienceeurope.uk@
+TR|nba	nbatvinternational.us@
+UG|ntv	ntvuganda.ug
+US|7newsboston	whdh71.us
+US|abc	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
+US|abc7chicago	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
+US|abc7sanfrancisco	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
+US|abcnews	abcnewslive.us
+US|baby	babytv.uk@
+US|bbcnews	bbcnews.uk@
+US|bbcworldnews	bbcnews.uk@
+US|cbs13baltimore	cbs.us@
+US|cbs21harrisburg	cbs.us@
+US|cbs3philadelphia	cbs.us@
+US|cbs4boston	cbs.us@
+US|cbs4neworleans	cbs.us@
+US|cbskcal	kcaltv91.us
+US|cbskthv ar	cbs.us@
+US|cbswlny	wlnytv551.us
+US|cbswway	cbs.us@
+US|daystar	daystartv.us	t:commons/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/960|p
+US|denvercoktvdmnt20a3denver	mnt.us@
+US|e	e.us
+US|euronews	euronewsenglish.fr@
+US|ewest	e.us@
+US|fox8cleveland	fox.us@
+US|foxnet	fox.us@
+US|foxwevv	fox.us@
+US|foxwsbt	fox.us@
+US|foxwtvc	fox.us@
+US|hbowest	hbo.us@
+US|inwonder	inwonder.nl@
+US|nbc10columbia	nbc.us@
+US|nbc4washington	nbc.us@
+US|nbc5memphis	nbc.us@
+US|nbc5saltlakecity	nbc.us@
+US|nbc5seattle	nbc.us@
+US|nbc6spokane	nbc.us@
+US|nbc8portland	nbc.us@
+US|nbcgolf	golfchannel.us
+US|nbcwgbc	nbc.us@
+US|nbcwpbi	nbc.us@
+US|nbcwpta	nbc.us@
+US|netmovie	hdnetmovies.us
+US|oxygen	oxygentruecrime.us
+US|oxygenwest	oxygentruecrime.us@
+US|telemundokbwf	telemundo.us@
+US|usawest	usanetwork.us@
+US|weather	theweatherchannel.us	i:PIaNjfa.png
+US|wildearth	wildearth.za@
+US|willowcricket	willow.us
+US|willowcricketextra	willowxtra.us
+ZA|russiatoday	rt.ru@
+ZA|traceafrica	traceafrica.fr@
 ARAB|2mmonde*plus1	2mmonde.ma@
 ARAB|alaoula*inter,middleeast	alaoula.ma@
 ARAB|alfaseries*plus2	alfaseries.ae@
@@ -4012,6 +4831,8 @@ BO|unitel*cochabamba,lapaz,oruro,pando,santacruz,tarija	unitel.bo@
 BO|unitepc*cochabamba,lapaz	unitepctv.bo@
 BY|belarus4*brest,gomel,grodno,minsk,mogilev,vitebsk	belarus4.by@
 BY|belarus5*internet	belarus5.by@
+CA|cartoon*west	cartoonnetwork.ca@
+CA|ctvcomedy*west	ctvcomedychannel.ca@
 CA|disney*west	disneychannel.ca@
 CA|fairchild1*west	fairchildtv1.ca@
 CA|nicktoons*fast	nicktoons.ca@
@@ -4088,16 +4909,14 @@ GB|greatmovie*uk,ukplus1	greatmovies.uk@
 GB|greatromance*uk,ukplus1	greatromance.uk@
 GB|horrorxtra*plus1	horrorxtra.uk@
 GB|investigationdiscovery*plus1	investigationdiscovery.uk@
-GB|itv1*anglia,angliaplus1,border,borderengland,borderplus1,borderscotland,central,centralplus1,granada,granadaplus1,london,londonplus1,meridian,meridianplus1,tynetees,tyneteesplus1,wales,walesplus1,west,westcountry,westcountryplus1,westplus1,yorkshire,yorkshireplus1	itv1.uk@
+GB|itv1*anglia,angliaplus1,border,borderengland,borderplus1,borderscotland,central,centralplus1,london,londonplus1,meridian,meridianplus1,tynetees,tyneteesplus1,wales,walesplus1,west,westcountry,westcountryplus1,westplus1,yorkshire,yorkshireplus1	itv1.uk@
 GB|itv2*plus1	itv2.uk@
 GB|itv3*plus1,plus1freeview	itv3.uk@
 GB|itv4*plus1	itv4.uk@
 GB|more4*plus1	more4.uk@
 GB|mosthaunted*uk	mosthaunted.uk@
-GB|mtvmusic*plus1	mtvmusic.uk@
 GB|pbsamerica*freeview	pbsamerica.uk@
 GB|pop*plus1	pop.uk@
-GB|popmax*plus1	popmax.uk@
 GB|quest*plus1	quest.uk@
 GB|questred*plus1	questred.uk@
 GB|qvc*plus1	qvc.uk@
@@ -4108,7 +4927,7 @@ GB|skywitness*plus1	skywitness.uk@
 GB|stv*plus1	stv.uk@
 GB|stvcentral*plus1	stvcentral.uk@
 GB|stvnorth*plus1	stvnorth.uk@
-GB|thats*aberdeen,ayrshire,belfast,cambridgeshire,cumbria,freeview,glasgow,hampshire,humber,lancashire,lothian,manchester,norfolk,northyorkshire,oxfordshire,solent,southyorkshire,surrey,swanseabay,tayside,thamesvalley,ukmanchester,wiltshire,york	thatstv.uk@	i:rmdfcyG.png
+GB|thats*freeview,ukmanchester,wiltshire	thatstv.uk@	i:rmdfcyG.png
 GB|thats2*mcrfreeview	thatstv2.uk@
 GB|thats20thcentury*mcrfreeview	thats20thcentury.uk@
 GB|thats60s*mcrfreeview	thats60s.uk@
@@ -4349,7 +5168,6 @@ US|bloomberg*liveevent,politicsliveevent,us	bloombergtv.us@
 US|bloombergoriginals*us	bloombergoriginals.us@
 US|cartoon*west	cartoonnetwork.us@
 US|cbs*kajj,kalbdt2,kauu,kauz,kbak,kbjrdt2,kbmydt2,kbnz,kboi,kbsd,kbsh,kbsl,kbtx,kbzk,kcbs,kcby,kcci,kccw,kcjo,kcnc,kctv,kdbc,kdka,kdlo,kelo,kens,kepr,keyc,keye,keytdt2,kfda,kfdm,kfmb,kfsm,kfvs,kgan,kgin,kgmb,kgpe,kgwc,kgwl,kgwn,kgwr,khou,khqa,khsl,kifidt2,kima,kimt,kion,kiro,kjnbdt2,kktv,klas,klbk,klew,klfy,klst,kmov,kmtv,kmvt,knoe,knpl,koam,koatdt4,koin,kold,koln,kolr,kosa,kotv,kovr,kpax,kpho,kpic,kpix,kplo,kpspdt2,kpthdt3,krcg,krem,krex,krey,krtv,ksla,kstf,kswl,ktab,kthv,ktvl,ktvn,ktvq,ktvt,kubd,kutv,kval,kveodt2,kviq,kwch,kwtv,kwtx,kxdf,kxii,kxip,kxjb,kxlf,kxlh,kxlj,kxts,kyes,kyex,kylx,kyma,kytx,kzbz,kztv,mountain,wabi,wafb,wagm,waka,wane,waptdt4,wbbjdt3,wbbm,wbkb,wbng,wbns,wbtv,wbtw,wcav,wcax,wcbi,wcbs,wcco,wcia,wcsc,wctv,wcvi,wdbj,wdef,wdjt,wdtv,wecp,wenydt2,west,wevv,wfmy,wfor,wfrv,wfsb,wgfl,wgme,whbf,whio,whlt,whnt,whsvdt5,wibw,wifr,wink,wisc,wivb,wiye,wjax,wjhl,wkbn,wkbt,wkmg,wkof,wkrc,wkrg,wkyt,wlfi,wlky,wlns,wloxdt2,wltx,wmaz,wmbd,wmdn,wncn,wnct,wnem,wnkydt2,wohldt2,woio,wowk,wpec,wpri,wrbl,wrdw,wreg,wrgb,wroc,wsaw,wsbt,wsee,wshm,wswg,wtaj,wthi,wtkr,wtoc,wtol,wtrf,wtsp,wttk,wttv,wtvf,wtvr,wtvy,wupa,wusa,wvlt,wvns,wvtmdt4,wwaydt2,wwmt,wwtv,wwup,wxvt,wyffdt3,wymt,wyou	cbs.us@
-US|cinemax*west	cinemax.us@	t:commons/6/66/Cinemax_2016.svg/960|p
 US|cinemaxaction*west	cinemaxaction.us@
 US|cinemaxhits*west	cinemaxhits.us@
 US|cineterror*us	cineterror.us@
@@ -4383,7 +5201,7 @@ US|filmrisetruecrime*us	filmrisetruecrime.us@
 US|filmrisewestern*us	filmrisewestern.us@
 US|flix*west	flix.us@
 US|food*west	foodnetwork.us@	t:commons/f/f9/Food_Network_New_Logo.png/960
-US|fox*kaas,kabb,kadn,kaefdt2,kaii,kard,kayu,kbfx,kbim,kbrr,kbsi,kcit,kcpq,kdfw,kdltdt2,kdsm,kdvr,kecy,keqi,kevn,kfbbdt2,kfct,kfjx,kfnb,kfne,kfnr,kfox,kfqx,kfta,kftc,kfxk,kfxl,kfxo,kfxv,kfyrdt2,kgandt2,khaw,khmt,khon,kidy,kidz,kiit,kimadt3,kjnb,kjne,kjrr,kjtl,kkfx,kkrp,kljb,klrt,klsr,klwy,kmbh,kmph,kmsb,kmsp,kmss,kmvu,kndx,knin,knpn,knrr,koamdt2,kocw,kokh,kpej,kpth,kptm,kptp,kptv,kqds,kqfx,krbk,krcrdt2,kriv,krqe,krxi,ksas,ksaz,kscc,kstu,ksvt,ktbc,ktby,ktmj,kttv,ktuldt2,ktvi,ktvu,ktxl,kubn,kvct,kvhp,kvrr,kvvu,kwkt,kwyf,kxiidt3,kxlt,kxnd,kxof,kxpidt2,kxrm,kxva,kyou,wach,waga,wala,wbff,wbrc,wccu,wchsdt2,wcov,wcybdt3,wdaf,wdbd,wdfx,wdky,wdrb,west,weux,wevvdt2,wfff,wfft,wfld,wflx,wfox,wfqx,wftx,wfup,wfvx,wfxb,wfxg,wfxl,wfxp,wfxr,wfxt,wfxv,wgbc,wggbdt2,wghp,wgmb,wgmedt2,wgxa,whbq,whizdt2,whns,whpm,wicz,witi,wjbk,wjkt,wjzy,wkefdt2,wlax,wluk,wmsn,wnac,wntz,wnyf,wnyw,wofl,wogx,wolf,wova,wpbi,wpgh,wpgx,wpmt,wqrf,wraz,wrlh,wrsp,wsbtdt2,wsfx,wsmh,wsvf,wsvn,wsym,wsyt,wsyxdt3,wtat,wtgs,wthidt2,wtic,wtnz,wtovdt2,wttg,wtvcdt2,wtvt,wtwcdt2,wtxf,wuhf,wupw,wutv,wvbt,wvfx,wvue,wwcp,wwtvdt2,wxin,wxix,wxmi,wxtx,wxxa,wxxv,wydc,wyfx,wyzz,wzaw,wzdx,wztv	fox.us@
+US|fox*kaas,kabb,kadn,kaefdt2,kaii,kard,kayu,kbfx,kbim,kbrr,kbsi,kcit,kcpq,kdfw,kdltdt2,kdsm,kdvr,kecy,keqi,kevn,kfbbdt2,kfct,kfjx,kfnb,kfne,kfnr,kfox,kfqx,kfta,kftc,kfxk,kfxl,kfxo,kfxv,kfyrdt2,kgandt2,khaw,khmt,khon,kidy,kidz,kiit,kimadt3,kjnb,kjne,kjrr,kjtl,kkfx,kkrp,kljb,klrt,klsr,klwy,kmbh,kmph,kmsb,kmsp,kmss,kmvu,kndx,knin,knpn,knrr,koamdt2,kocw,kokh,kpej,kpth,kptm,kptp,kptv,kqds,kqfx,krbk,krcrdt2,kriv,krqe,krxi,ksas,ksaz,kscc,kstu,ksvt,kswb,ktbc,ktby,ktmj,kttv,ktuldt2,ktvi,ktvu,ktxl,kubn,kvct,kvhp,kvrr,kvvu,kwkt,kwyf,kxiidt3,kxlt,kxnd,kxof,kxpidt2,kxrm,kxva,kyou,wach,waga,wala,wbff,wbrc,wccu,wchsdt2,wcov,wcybdt3,wdaf,wdbd,wdfx,wdky,wdrb,west,weux,wevvdt2,wfff,wfft,wfld,wflx,wfox,wfqx,wftx,wfup,wfvx,wfxb,wfxg,wfxl,wfxp,wfxr,wfxt,wfxv,wgbc,wggbdt2,wghp,wgmb,wgmedt2,wgxa,whbq,whizdt2,whns,whpm,wicz,witi,wjbk,wjkt,wjzy,wkefdt2,wlax,wluk,wmsn,wnac,wntz,wnyf,wnyw,wofl,wogx,wolf,wova,wpbi,wpgh,wpgx,wpmt,wqrf,wraz,wrlh,wrsp,wsbtdt2,wsfx,wsmh,wsvf,wsvn,wsym,wsyt,wsyxdt3,wtat,wtgs,wthidt2,wtic,wtnz,wtovdt2,wttg,wtvcdt2,wtvt,wtwcdt2,wtxf,wuhf,wupw,wutv,wvbt,wvfx,wvue,wwcp,wwtvdt2,wxin,wxix,wxmi,wxtx,wxxa,wxxv,wydc,wyfx,wyzz,wzaw,wzdx,wztv	fox.us@
 US|freeform*west	freeform.us@
 US|fuse*west	fuse.us@
 US|fx*west	fx.us@
@@ -4470,7 +5288,7 @@ US|ntd*west	ntdtv.us@
 US|onepiece*us	onepiece.us@
 US|oxygentruecrime*west	oxygentruecrime.us@
 US|paramount*west	paramountnetwork.us@
-US|pbs*kacv,kaet,kaft,kaid,kakm,kamu,kawb,kawe,kbab,kbdi,kbgs,kbhe,kbin,kbme,kbtc,kcdt,kcge,kcka,kcos,kcpt,kcsd,kcts,kcwc,kcwt,kdck,kdin,kdsd,kdse,kedt,keet,kemv,kenw,kepb,kesd,keta,ketc,ketg,kets,ketz,kfme,kfts,kgfe,kgtf,khet,khin,khne,kiin,kipt,kisu,kixe,kjhp,kjre,klcs,klne,klpa,klpb,klrn,klru,kltl,kltm,klts,klvx,kmde,kmeb,kmne,kmos,knme,knpb,koab,koac,koce,kodg,koed,koet,kood,kopb,kozj,kozk,kpbs,kpbt,kpne,kpsd,kpts,kptw,kqed,kqet,kqin,kqsd,krcb,krin,krma,krmj,krmu,krmz,krne,krwg,ksin,ksmn,ksmq,ksps,ksre,kswk,ksys,ktca,ktej,ktin,ktne,ktnw,ktoo,ktsc,ktsd,kttz,ktvr,ktwu,kuac,kuas,kuat,kued,kues,kuew,kufm,kugf,kuhm,kuht,kuid,kukl,kuon,kusd,kusm,kvcr,kvie,kvpt,kwcm,kwet,kwks,kwse,kwyp,kxgn,kxne,kyin,kyne,kyuk,kyus,kyve,wabe,wabw,wacs,waiq,wbgu,wbiq,wbra,wcbb,wces,wcet,wcfe,wciq,wcml,wcmu,wcmv,wcmw,wcny,wcpb,wcte,wcve,wcvn,wcvw,wdcq,wdiq,wdpb,wdse,weao,weba,wedh,wedn,wedu,wedw,weiq,wekw,wenh,west,weta,wetk,wetp,wfiq,wfpt,wfsg,wfsu,wfwa,wfyi,wgbh,wgbx,wgby,wgcu,wgiq,wgpt,wgte,wgtv,wgvk,wgvu,whiq,whla,whmc,whrm,whro,whtj,whwc,whyy,wiiq,will,wipb,witf,witv,wjct,wjpm,wjsp,wjwj,wkar,wkas,wkgb,wkha,wkle,wkma,wkmr,wkmu,wkno,wkoh,wkon,wkop,wkpc,wkpd,wkpi,wkso,wkyu,wkzt,wled,wlef,wliw,wljt,wlpb,wlrn,wlvt,wmab,wmae,wmah,wmao,wmau,wmav,wmaw,wmea,wmeb,wmec,wmed,wmem,wmht,wmpb,wmpn,wmpt,wmum,wmvs,wned,wneh,wneo,wnet,wngh,wnin,wnit,wnjb,wnjs,wnjt,wnmu,wnpb,wnpi,wnpt,wnsc,wntv,wosu,woub,wouc,wpan,wpbs,wpbt,wpne,wpsx,wptd,wpto,wqec,wqed,wqln,wqpt,wret,wrja,wrlk,wrpt,wsbe,wsec,wsiu,wska,wskg,wswp,wtci,wtiu,wtjx,wttw,wtvi,wtvp,wtvs,wucf,wuft,wund,wunf,wung,wunj,wunk,wunl,wunu,wusi,wvan,wver,wvia,wviz,wvpb,wvpt,wvpy,wvta,wvtb,wwpb,wxel,wxga,wxxi,wyes	pbs.us@
+US|pbs*kacv,kaet,kaft,kaid,kakm,kamu,kawb,kawe,kbab,kbdi,kbgs,kbhe,kbin,kbme,kbtc,kcdt,kcge,kcka,kcos,kcpt,kcsd,kcts,kcwc,kcwt,kdck,kdin,kdsd,kdse,kedt,keet,kemv,kenw,kepb,kera,kesd,keta,ketc,ketg,kets,ketz,kfme,kfts,kgfe,kgtf,khet,khin,khne,kiin,kipt,kisu,kixe,kjhp,kjre,klcs,klne,klpa,klpb,klrn,klru,kltl,kltm,klts,klvx,kmde,kmeb,kmne,kmos,knme,knpb,koab,koac,koce,kodg,koed,koet,kood,kopb,kozj,kozk,kpbs,kpbt,kpne,kpsd,kpts,kptw,kqed,kqet,kqin,kqsd,krin,krma,krmj,krmu,krmz,krne,krwg,ksin,ksmn,ksmq,ksps,ksre,kswk,ksys,ktca,ktej,ktin,ktne,ktnw,ktoo,ktsc,ktsd,kttz,ktvr,ktwu,kuac,kuas,kuat,kued,kues,kuew,kufm,kugf,kuhm,kuht,kuid,kukl,kuon,kusd,kusm,kvcr,kvie,kvpt,kwcm,kwet,kwks,kwse,kwyp,kxgn,kxne,kyin,kyne,kyuk,kyus,kyve,wabe,wabw,wacs,waiq,wbgu,wbiq,wbra,wcbb,wces,wcet,wcfe,wciq,wcml,wcmu,wcmv,wcmw,wcny,wcpb,wcte,wcve,wcvn,wcvw,wdcq,wdiq,wdpb,wdse,weao,weba,wedh,wedn,wedu,wedw,weiq,wekw,wenh,west,weta,wetk,wetp,wfiq,wfpt,wfsg,wfsu,wfwa,wfyi,wgbh,wgbx,wgby,wgcu,wgiq,wgpt,wgte,wgtv,wgvk,wgvu,whiq,whla,whmc,whrm,whro,whtj,whwc,whyy,wiiq,will,wipb,witf,witv,wjct,wjpm,wjsp,wjwj,wkar,wkas,wkgb,wkha,wkle,wkma,wkmr,wkmu,wkno,wkoh,wkon,wkop,wkpc,wkpd,wkpi,wkso,wkyu,wkzt,wled,wlef,wliw,wljt,wlpb,wlrn,wlvt,wmab,wmae,wmah,wmao,wmau,wmav,wmaw,wmea,wmeb,wmec,wmed,wmem,wmht,wmpb,wmpn,wmpt,wmum,wmvs,wned,wneh,wneo,wnet,wngh,wnin,wnit,wnjb,wnjs,wnjt,wnmu,wnpb,wnpi,wnpt,wnsc,wntv,wosu,woub,wouc,wpan,wpbs,wpbt,wpne,wpsx,wptd,wpto,wqec,wqed,wqln,wqpt,wret,wrja,wrlk,wrpt,wsbe,wsec,wsiu,wska,wskg,wswp,wtci,wtiu,wtjx,wttw,wtvi,wtvp,wtvs,wucf,wuft,wund,wunf,wung,wunj,wunk,wunl,wunu,wusi,wvan,wver,wvia,wviz,wvpb,wvpt,wvpy,wvta,wvtb,wwpb,wxel,wxga,wxxi,wyes	pbs.us@
 US|pbswisconsin*wisconsin	pbswisconsin.us@
 US|petcollective*us	thepetcollective.us@
 US|plutoaction*us	plutotvaction.us@
@@ -4563,7 +5381,7 @@ US|tvland*west	tvland.us@
 US|unimas*central,kajb,kbtf,kcor,kcrp,kdjt,kdtf,kelv,ketf,kevc,kfph,kfsf,kfth,kftr,kftu,kghb,kktf,knic,krns,kstr,ktfd,ktff,ktfk,ktfn,ktfo,ktfq,ktfv,ktsb,mountain,wami,west,wfpa,wfut,wrcf,wtnc,wutf,wuth,wxft	unimas.us@
 US|universalcrime*west	universalcrime.us@
 US|universalpremiere*west	universalpremiere.us@
-US|univision*kabe,kakw,kbnt,kbzo,kcec,kdcu,kdos,kdtv,keus,keuv,kezt,kftv,kinc,kint,kldo,klra,kluz,kmex,knvo,koro,kpmr,kren,ksms,ktvw,kukc,kunu,kunw,kuok,kupb,kuth,kutu,kuve,kuvn,kuvs,kver,kves,kvos,kvsn,kvvk,kvye,kwex,kwnl,kxlk,kxln,west,wfdc,wgbo,whmb,whme,whtx,wllc,wltv,wlze,wqhs,wumn,wuni,wuvc,wuvf,wuvg,wuvn,wuvp,wvea,wven,wxbu,wxtv	univision.us@
+US|univision*kabe,kakw,kbnt,kbzo,kcec,kdcu,kdos,kdtv,keus,keuv,kezt,kftv,kinc,kint,kldo,klra,kluz,kmex,knvo,koro,kpmr,kren,ksms,ktvw,kukc,kunu,kunw,kuok,kupb,kuth,kutu,kuve,kuvn,kuvs,kver,kves,kvos,kvsn,kvvk,kvye,kwex,kwhe,kwhm,kwnl,kxlk,kxln,west,wfdc,wgbo,whmb,whme,whtx,wllc,wltv,wlze,wqhs,wumn,wuni,wuvc,wuvf,wuvg,wuvn,wuvp,wvea,wven,wxbu,wxtv	univision.us@
 US|unsolvedmysteries*us	unsolvedmysteries.us@
 US|vh1*west	vh1.us@
 US|vietmedia*national	vietmediatv.us@
@@ -4606,7 +5424,7 @@ AFRICA=KE	3stones,akilikids,alhuda,aviation,baite,border,burudanibomba,capuchin,
 AFRICA=KM	ortc
 AFRICA=LR	ableejay,bosss,farbric,intelsport,jujuafrica,kmtvnews,pumah,spoon,tamma
 AFRICA=MG	amitie,anikristy,cbnplus,feomazavaatsinanana,frequenceplus,gasystar,gtvfianarantsoa,lebuffet,netpro,novegasy,radiotelenakay,rtcmmasova,rtvsoafia,rtvyahoshuah,sisseilradio,televizionakristiana,tvmantsiranana,tvplusmadagascar,tvrecordmadagascar,vivamadagascar
-AFRICA=ML	advance,africable,ambiance,bachir,balanzan,beledougou,benkouma,bouctou,cherifla,dambe,danaya,etvafrique,horonya,jiguiya,kayes,kene,liberte,mandeka,mousso,ndaar,nieta,ortm1,ortm2,pinal,renouveau,segou,tafing,tafouk,telefrequencesante
+AFRICA=ML	advance,africable,bachir,balanzan,beledougou,benkouma,bouctou,cherifla,dambe,danaya,etvafrique,horonya,jiguiya,kayes,kene,liberte,mandeka,mousso,ndaar,nieta,ortm1,ortm2,pinal,renouveau,segou,tafing,tafouk,telefrequencesante
 AFRICA=MU	mbc11,mbc16,mbcsat
 AFRICA=MW	angaliba,chanco,greatdominion,mibawa,mpira,mzati
 AFRICA=MZ	canal258,dual,focos,gungu,indiconews,mediamais,mindcast,noortelevisao,radiotelevisaoindico,rtvalfaeomega,stronglive,stvnoticias,televisaoacademica,tvaccao,tvgloria,tvmanamocambique,tvminternacional,tvmiramar,tvmtelescola,tvmuniga,tvrevolucao,tvzambezia24h,visaonovomocambique
@@ -4658,13 +5476,13 @@ ARAB=TR@	daawah,mekameleen
 ARAB=US@	alhurrairaq,elbesharagtv
 ASIA=AF	afghanistanyouth,arezo,atninternational,atnnational,atnus,bahar,barbudmusic,barya,begum,chekad,dunyanaw,eslah,helal,hewad,kayhan,khurshid,maarif,maawj,rahefarda,rtaeducation,rtasport,shamshad,solhsport,strnews,tamadon,tolonews,tuti,watan2,zhwandoon
 ASIA=AU	10bold,10peach,10shake,2gb,3aw,3tamil,4bc,6pr,7bravo,7flix,7mate,9gem,9go,9life,9rush,abcarts,abcaustralia,abcentertains,ausbiz,austamil,australiasnexttopmodel,bbcuk,c31melbourne,cnbcaustralia,cricketgold,darwin,dedebit,dgradio,firstnations,folkklub,fox8,foxcricket,foxfooty,foxleague,foxsport503,foxsport505,foxsport506,foxsportmoreplus,foxtel1,foxtelmovieaction,foxtelmoviecomedy,foxtelmoviedrama,foxtelmoviefamily,foxtelmoviegreats,foxtelmoviehits,foxtelmoviekids,foxtelmoviepremiere,foxtelmovieromance,foxtelmoviethriller,gecko,imparja,indooz,intvaustralia,jonmobhumi,lifestylefood,lifestylehome,m4 en,m4malayalam,missionasia,mistelevizija,mtvretro,muntazar,mynepal,news24weather,news24world,ngaarda,nicktoons90s,optussport10,optussport11,optussport12,optussport2,optussport3,optussport4,optussport5,optussport6,optussport7,optussport8,optussport9,pacificaus,parlview,racingcom,sbsfood,sbsviceland,sbsworldmovie,sbsworldwatch,skynewsextra1,skynewsextra2,skynewsextra3,skynewsregional,skyracing1,skyracing2,skythoroughbredcentral,sleuth,tickerdocos,tickernews,tvsnbeauty,tvsnjewellery,tvsnstyle
-ASIA=BD	aldawah,asiantv,atnislamic,atnmusic,b24c,bangla21,banglatv,banglavision,bayanno,bijoy,btvchattogram,btvchittagong,btvnational,btvworld,channel1news,channela1,channeli,channelt1,cnnbangla,dbcnews,deepto,duronto,ekattor,ekhon,ekushey,falguni,gaanbangla,hernet,jagonews24,jagoroni,jamuna,m3uworld,maasranga,makkahlive,matribhumi,medinalive,mohona,moviebangla,news21bangla,nexus,nokshi,panvision,qtvbangla,rajdhani,rtvmusic,rupashibangla,sangsad,somoynews,varendra,vokta
+ASIA=BD	aldawah,asiantv,atnislamic,b24c,bangla21,banglatv,banglavision,bayanno,bijoy,btvchattogram,btvchittagong,btvnational,btvworld,channel1news,channela1,channeli,channelt1,cnnbangla,dbcnews,deepto,duronto,ekattor,ekhon,ekushey,falguni,gaanbangla,hernet,jagonews24,jagoroni,jamuna,m3uworld,maasranga,makkahlive,matribhumi,medinalive,mohona,moviebangla,news21bangla,nexus,nokshi,panvision,qtvbangla,rajdhani,rtvmusic,rupashibangla,sangsad,somoynews,varendra,vokta
 ASIA=BT	bbs2
-ASIA=CN	anhuisatellite,baicheng,beijingsatellite,bingtuansatellite,bread,bstv1,bstv2,bstv3,cctv12,cctv13,cctv14,cctv15,cctv16,cctv17,cctv2,cctv3,cctv4america,cctv4asia,cctv4europe,cctv5plus,cctv6,cctv7,cctvbilliards,cctvcultureofquality,cctvgolftennis,cctvhealth,cctvnostalgiatheater,cctvopera,cctvplus1,cctvplus2,cctvstormfootball,cctvstormmusic,cctvstormtheater,cctvthefirsttheater,cctvweapontechnology,cctvwomensfashion,cctvworldgeography,cdtv1,cdtv2,cdtv3,cdtv4,cdtv5,cdtv6,cetv1,cetv2,cetv3,cetv4,cetvearlyeducation,cgtn ar,cgtn es,cgtn fr,cgtn ru,cgtnglobalbiz,channellaw,channelmax,channeltea,channelvchina,chcaction,chchometheater,chifengcomprehensivenewschanel,chinaenvivo,chinatravel,chinemerveille,chongqingsatellite,closeupchina,cncworld,combos,discoveringchina,doxbritish,doxcinema,doxmovie,doxnewart,doxnewknowledge,doxsurround,doxtheater,doxyaqu,doxyijia,dunhuang,ecologyenvironment,excellentshopping,fangshan,fujiansoutheast,fujianstraits,gansusatellite,gbasatellite,globalhomeshopping,goldeneaglecartoon,goldeneagledocumentary,goldenlife,greaterbaysatellite,greatwallelite,greatwallfresh,guangandistrict,guangdonglingnanopera,guangdongmoderneducation,guangdongpublic,guangdongrealestate,guangdongsatellite,guangdongsport,guangzhou,hainansatellite,happyfishing,hebei,heilongjiang,heyuangeneralist,heyuanpublic,hezheng,householdmanagement,huangshiintegratedmedialive,huayingcity,hubeifilm,hubeisatellite,hunanhappigo,hunanpingyu,innermongoliafootball,ipanda,iptv3plus,iqiyi,jiajiacartoon,jiangsuliangmakeup,jiayouhomeshopping,jilinsatellite,jingcaipy,kangba,katong,laughtertheater,liangshan,liaoning,lingtai,linshuicounty,liyuan,lytv1,lytv2,lytv3,lytv4,martialartsworld,nbtv1,nbtv2,nbtv3,nbtv4,nbtv5,nbtv6,neimonggolchinese,newsreeldocumentary,orientalcjshopping11,orientalfinancial,premiumboxoffice,pudong,pytv1,pytv2,qianfengdistrict,qinghai,qtv1,qtv3,qtv4,qtv5,qtv6,sansha,shaanxiagroforestrysatellite,shaanxisatelital,shaanxisatellite,shaghaieye,shandongeducation,shandongsatellite,shanxiagricultureforestrysatellite,shijiazhuangxueli,shoppinginthesouth,sichuankangbatibetan,sichuansatellite,sinovision,siping,stadepa,stafrica2,stbollywood,stbongo,stdadinkowa,stgospel,stguide fr,stkasimusic,stkids,stkungfu,stmovieplus,stnaija,stnollywoodf,stnollywoodplus,stnovelaeplus,stnovelaf1,stnovelafplus,stnovelap,strembo,strise,strnb,stsinodrama,stsport3,stsportarena,stsportfocus,stsportlife,stsportpremium,ststartriplep,stswahili,stvcity,stvnewsgeneral,stworldfootball,styoruba,stzone,tatv1,tatv2,tatv3,tianjin,tonghua,tongzhou,toonmax,tvbricschinese,tvs2southern,tvs4guangdong,ugoshop,wenzhoueconomiceducation,wftv1,wftv2,wftv3,wftv4,wujiang,wushengcounty,xianyang1,xianyang2,xingkongchina,xingkonginternational,xinhuanews,yanbiansatellite,yancheng1,yancheng2,yancheng3,yellowriver,yicai,yuechicounty,yulin1,yulin2,yunnansatellite,zhejiangminshengleisure,zhejiangsatellite,zhujiang,ztvworld
+ASIA=CN	anhuisatellite,baicheng,beijingsatellite,bingtuansatellite,bread,bstv1,bstv2,bstv3,cctv12,cctv13,cctv14,cctv15,cctv16,cctv17,cctv2,cctv3,cctv4america,cctv4asia,cctv4europe,cctv5plus,cctv6,cctv7,cctvbilliards,cctvcultureofquality,cctvgolftennis,cctvhealth,cctvnostalgiatheater,cctvopera,cctvplus1,cctvplus2,cctvstormfootball,cctvstormmusic,cctvstormtheater,cctvthefirsttheater,cctvweapontechnology,cctvwomensfashion,cctvworldgeography,cdtv1,cdtv2,cdtv3,cdtv4,cdtv5,cdtv6,cetv1,cetv2,cetv3,cetv4,cetvearlyeducation,cgtn ar,cgtn es,cgtn fr,cgtn ru,cgtnglobalbiz,channellaw,channelmax,channeltea,channelvchina,chcaction,chchometheater,chifengcomprehensivenewschanel,chinaenvivo,chinatravel,chinemerveille,chongqingsatellite,closeupchina,cncworld,combos,discoveringchina,doxbritish,doxcinema,doxmovie,doxnewart,doxnewknowledge,doxsurround,doxtheater,doxyaqu,doxyijia,dunhuang,ecologyenvironment,excellentshopping,fangshan,fujiansoutheast,fujianstraits,gansusatellite,gbasatellite,globalhomeshopping,goldeneaglecartoon,goldeneagledocumentary,goldenlife,greaterbaysatellite,greatwallelite,greatwallfresh,guangandistrict,guangdonglingnanopera,guangdongmoderneducation,guangdongpublic,guangdongrealestate,guangdongsatellite,guangdongsport,guangzhou,hainansatellite,happyfishing,hebei,heilongjiang,heyuangeneralist,heyuanpublic,hezheng,householdmanagement,huangshiintegratedmedialive,huayingcity,hubeifilm,hubeisatellite,hunanhappigo,hunanpingyu,innermongoliafootball,ipanda,iptv3plus,jiajiacartoon,jiangsuliangmakeup,jiayouhomeshopping,jilinsatellite,jingcaipy,kangba,katong,laughtertheater,liangshan,liaoning,lingtai,linshuicounty,liyuan,lytv1,lytv2,lytv3,lytv4,martialartsworld,nbtv1,nbtv2,nbtv3,nbtv4,nbtv5,nbtv6,neimonggolchinese,newsreeldocumentary,orientalcjshopping11,orientalfinancial,premiumboxoffice,pudong,pytv1,pytv2,qianfengdistrict,qinghai,qtv1,qtv3,qtv4,qtv5,qtv6,sansha,shaanxiagroforestrysatellite,shaanxisatelital,shaanxisatellite,shaghaieye,shandongeducation,shandongsatellite,shanxiagricultureforestrysatellite,shijiazhuangxueli,shoppinginthesouth,sichuankangbatibetan,sichuansatellite,sinovision,siping,stadepa,stafrica2,stbollywood,stbongo,stdadinkowa,stgospel,stguide fr,stkasimusic,stkids,stkungfu,stmovieplus,stnaija,stnollywoodf,stnollywoodplus,stnovelaeplus,stnovelaf1,stnovelafplus,stnovelap,strembo,strise,strnb,stsinodrama,stsport3,stsportarena,stsportfocus,stsportlife,stsportpremium,ststartriplep,stswahili,stvcity,stvnewsgeneral,stworldfootball,styoruba,stzone,tatv1,tatv2,tatv3,tianjin,tonghua,tongzhou,toonmax,tvbricschinese,tvs2southern,tvs4guangdong,ugoshop,wenzhoueconomiceducation,wftv1,wftv2,wftv3,wftv4,wujiang,wushengcounty,xianyang1,xianyang2,xingkongchina,xingkonginternational,xinhuanews,yanbiansatellite,yancheng1,yancheng2,yancheng3,yellowriver,yicai,yuechicounty,yulin1,yulin2,yunnansatellite,zhejiangminshengleisure,zhejiangsatellite,zhujiang,ztvworld
 ASIA=FJ	fbc2,fbcpop,fbcsport,fiji1,parliamentoffiji
 ASIA=HK	ani1,asiandrama,asianvariety,asiatravelsatellite,celestialclassicmovie,celestialmoviepinoy,creation,entertainmentnews,goldenjade,hks,hoy76,hoy77,hoy78,icable603,icablecablemovie,icablecinep,icablehorseracing1,icablehorseracing2,icablesportplus1,icablesportplus2,icablesportplus3,j2,kix,miaomi,mihk,moviemovie,mytvsuper18,mytvsuperlivesoccer1,mytvsuperlivesoccer2,mytvsuperlivesoccer3,mytvsuperlivesoccer4,mytvsuperlivesoccer5,now668,nowbaogumovie,nowbaogusuperstars,nowdata,nowdirect,nowgolf2,nowgolf3,nowinternational,nowjelli,nowsport3,nowsport4,nowsport5,nowsport616,nowsport617,nowsport618,nowsport619,nowsport650,nowsport651,nowsport681,nowsport7,nowsportplus,nowsportpremierleague1,nowsportpremierleague2,nowsportpremierleague3,nowsportpremierleague4,nowsportpremierleague5,nowsportpremierleague6,nowsportprime,nowvideoexpress,petclub,starxingkong,taoist,tvbchinesedrama,tvbclassicmovie,tvbxing he,tvnasia,tvnmovieasia,viutvsix
 ASIA=ID	afbtvkupang,agropolitan,ahsan,ainos,albahjah,albinaa,alfurqon,alwafatarim,arek,arraudhah,ashiil,astroblitar,aswaja,atambua,bakudapa,balikpapan,baliunited,bandung,banjar,batam,batik,berkahshop,besmart,bima,bioskopindonesia,biznetadventure,biznetkids,biznetlifestyle,bms,bungo,caruban,celebrities,cgntvindonesia,championsfight,championsgolf1,championsgolf2,channel4u,channeldangdutindonesia,channeljowo,citrabioskop,citraculinarytravel,citradangdut,citradramaplus,citramuslim,cnbcindonesia,cnnindonesia,dalwa,dangduttivi,davika,dayak,densknowledge,denslifestyle,densplay,densshowbiz,dhoho,digione,dmi,dtvi,duniaanak,duniagames,dunialain,eatngo,efarina,elkisi,elshinta,emphi1,emphi2,emphi3,emphi7,fajar,fatwa,flik,galaxypremium,gbi,gpr,haaridrama,haarikids,haarimovie,hanacaraka,hcbnindonesia,hiphiphoree,humabetang,iberkah,imc,inahealth,indosiar,insan,izzah,jambi,jawapos,jelita,jendela,jogjaistimewa,jpm,kawanua,kebumen,khazanah,kilisuci,kompas,kresna,lejelhomeshopping,lingkar,lombok,madu,maleo,matamilenialindonesia,max2u,maxeats,maxkids,maxreels,maxstreak,maxstream,mbg,mediasunnahaceh,mgi,mgs,mho,mimoza,mshopsignature,mshopsupersale,muadz,musikindonesia,mycinemaasia,myfamily,mykidz,naajiya,nadoocommerce,nadookorean,niaga,nickjuniorindonesia,nirwana,nsert,padang,palembang,pawagamindonesia,persada,persona,pijar,popmusik,prambors,psj,radarlampung,radartasikmalaya,radiokita,rakyatbengkulu,rasyaad,rbtvjogja,rcti,reformed21,riauraya,rinjani,rodja,rrinet,ruai,ruangtrampil,saburai,sakti,salingsapa,salira,sampit,samudera,sangaji,selaparang,semarang,siger,simpang5,sindonews,sinemaindonesiax,sinpo,situbondo,spacetoonindonesia,sportstars2,sportstars3,sportstars4,sriwijaya,suarasurabayavisualradio,sultra,sumut,sunnahjalanpasti,surabaya,surau,tanjungpinang,temanggung,trans7,tuanguru,tv9nusantara,tvdesa,tvedukasi,tvkesehatan,tvmui,tvrisport,tvriworld,tvrparlemen,tvtabalong,ubtvbrawijaya,ufa24,visionprime,voli,yoyinternational,zeebioskop
-ASIA=IN	1snews,1yesnews,22scopenews,24hrs,3 0,4sides,6telangana,7smusic,7xmusic,9plusnews,9xjalwa,9xjhakaas,9xm,9xtashan,a2znews,aadinath,aagaaztimes,aajkikhabar,aajtak,aakaashaath,aalamisamay,aamarbangla,aaryaa,aaseervatham,aasthabhajan,aasthagujarati,aasthainternational,aasthakannada,aasthaprime1,aasthaprime2,aasthatamil,aasthatelugu,abnandhrajyoti,abpananda,abpasmita,abpganga,abpmajha,abpnews,abstarnews,abzycool,abzydhakad,abzymovie,acvjukebox,acvnews,acvplus,acvutsav,adhyabhakti,adhyatm,adipoli,adithya,adityamusic,adngold,ahsas,airtelmovie1,airtelmovie2,airtelmovie3,ajnetnews,akaramkidz,akdcalcuttanews,akhonkolkataplus,alankar,alltimemovie,alright,amarujala,amn,amrita,amritgurbani,anaadi,anandabarta,anandham,anandpurlive,anandwari,anbnews,anbu,andpictures,andxplor,andyharyana,anjali,annnews,aradana,argusnews,arihant,arputharyesu,artistaloud,aruljothi,ashwaveeganews24x7,asianetcinema,asianetmiddleeast,asianetmovie,asianetnewsbangla,asianetnewskannada,asianetnewstamil,asianetplus,asianetsuvarnanews,asiannews,asomlive24,assamtalks,astroscience,atmadarshan,atnsamachar,atvindianews,awaazindia,awakening,b4ubhojpuriplus,b4uhitz,b4ukadak,badakhabar,balleballe,banglabhakti,banglahunt,banglajago,banglatalkies,bansalnews,bbcnewsgujarati,bbcnewshindi,bbcnewsmarathi,bestdeal,bflixmovie,bhagyam,bhakthisiri,bhaktidhara,bhaktiplay,bhaktisagar,bharatatoz,bharatexpress,bharatnation,bharattoday,bharatupdate,bhaskarnews,bhojpuricinema,bhojpurijunction,bhojpurimanoranjan,bhoomi24x7,bhpnewsgujarati,biggangatalkies,bigmagicpunjab,bigthrill,bollywoodmasala,bonus,booglebangla,booglebollywood,boxcinema,brknews,bs9news,buletinindia,business24x7,bvg,captainnews,careworld,ccnet,cctvkunnamkulam,cdnews,channel100gold,channel100platinum,channeldinraat,channeldivya,channelvision,channelwin,chardiklagurbaani,chaukas,chhayachitramtelugu,chintpurnilive,chintu,chithiram,cine21,cinejomjomat,cityvisionkannur,cnbc18prime,cnbcawaaz,cnbcbajar,cnewsbharat,cnnnews18,colorsasiapacific,colorsbanglacinema,colorscineplexbollywood,colorscineplexsuperhits,colorsgujaraticinema,colorsinfinity,colorskannadacinema,colorsmena,colorsrishteyamericas,colorsrishteyeurope,colorssuper,colorstamil,ctvnakdplus,cvr en,cvrhealth,cvrnews,cvromspiritual,cyberpeace,d2hcinema,d2hhollywood,d2hhome1,d2hhome2,d2hkids,d2hmovie1,d2hmovie2,d2hsajda,dabangg,daijiworld,dailypost,damdamasahib,danewsplus,dangal2,daplusnews,darshan24,ddarunprabha,ddassam,ddbangla,ddbihar,ddchandana,ddchhattisgarh,ddgirnar,ddgoa,ddhimachalpradesh,ddjammu,ddjharkhand,ddkashir,ddkisan,ddmadhyapradesh,ddmalayalam,ddmanipur,ddmeghalaya,ddmizoram,ddnagaland,ddnational,ddnewsgujarati,ddodia,ddpuducherry,ddpunjabi,ddrajasthan,ddretro,ddsahyadri,ddsaptagiri,ddsikkim,ddtamil,ddtripura,dduttarakhand,dduttarpradesh,ddyadagiri,deewana,dhamaal,dhamakamovieb4u,dharmgranth,dharmsandesh,dharsan,dheeran,dhool,dhoommusic,dicemedia,digishala,dillagi,dishbuzz2,dishum,disneyinternational,disneystories,divyabhajan,divyangnews,divyavani,djayretro,dk24x7news,dnn,doctorlive,docubay,dreamz,drisyanewspala,drshuddhi,dukhnivaranpatialalive,dukhniwaran,durgianalive,dy365,ekamrabharatodia,enews79,enlightnews,enterr10bangla,enterr10rangeela,epicbharat,epicbhojpuri,epiccrimes,epickids,epicmusic,epicparivar,erosuniversebollywoodcinema,etnowswadesh,etvandhrapradesh,etvbalabharatmalayalam,etvbalabharattamil,etvbalbharatgujarati,etvbalbharathindi,etvbalbharatkannada,etvbalbharatmarathi,etvbalbharatpunjabi,etvbalbharattelugu,etvbalyabharatassamese,etvbalyabharatbangla,etvbalyabharatodia,etvbeats,etvcinema,etvjosh,etvlife,etvtelangana,etvtelugu,evidya10,evidya11,evidya12,evidya2,evidya3,evidya4,evidya5,evidya6,evidya7,evidya8,evidya9,expressnewsbharat,ezmall,faktmarathi,fashionindia,fashiontvmumbai,fast1,fastwayfilmy,fastwaymusic,fateh,filmeraa,firangi,firstindianews,firstpost,fmnews,focushifi,focusplus,g18news,g94news,gabroo,gangaur,garvigujaratgujarati,gdnsludhiana,ghaintpunjab,globalindia,globalpunjab,globalsanjh,goa365,godlywoodstudios,goldminesaction,goldminesbollywood,goldminesmovie,gomantak,goodness,goodnewstoday,goodshepherd,gopalbhar,gosreevision,gracefamily,greenchillies,gregorian,growthnownews,gtcnews,gtcpunjabi,guaranteenews,gujaratfirst,gulistannews,gurkibani,gyandarshan,gyandasagar,gyandhara,harekrsnamusic,harekrsnapravachan,harkhabar,harvestworship,haryanabeats,haryanamusic,haryanvicomedy,haryanvihits,haryanvimastiii,haryanvimovie,haryanvimusic,haryanviragni,hathwayamritbani,hathwaybhakti,hathwayharyanvi,headlinestripura,herald,hflicks1,hflicks2,hflicksplus,hidost,highnews,hind24news,hindihits,hindikhabar,hindudharmam,history18,hmart2,hmart3,hmart4,hmart5,hmart6,hmart7,hmart8,hmart9,hnn24x7,hometheatre,hornbill,ibc24,icarussport,idtimes,imagineshowbiz,imayam,in24live,in24news,ind24,india24x7aaptak,indiaahead,indiadaily24x7,indiadailylive,indianewsgujarati,indianewsharyana,indianewsjoybangla,indianewsmadhyapradeshchhattisgarh,indianewspunjabhimachal,indianewsrajasthan,indianewsuttarpradesh,indiannews,indiascience,indiasuperfast,indiatalkies,indiatodayinternational,indiatv,indiavoice,indology,indradhanu,indywood,inh24x7,insync,ipnnews,isaiaruvi,ishwarbhakti,iskconbangalore,jaihind,jaimaharashtra,jalshamovie,janadeshnews,janapriyam,janasrinews,janoduniya,jansetunews,jantantra,jayamax,jayaplus,jayjagannath,jianews,jk24x7news,jksamacharnews24x7,jmovie,jonack,jtbsclassic,junglebook,jyotishduniya,kaatyayani,kabaddi24x7,kadakhits,kairaliarabia,kairalinews,kairaliwe,kalaignarmurasu,kalaignarseithigal,kalingabharat,kanaknews,kannadacinemaclub,kannadamanaranjane,kannadaretrocinema,kannur1,kannurvision,kappa,karnatakanewsbeat,kartavya,kasargodvision,kashishnews,kasthurinews24,kasutta,kaumudy,kbptimes,kcnkasargod,kcvmovie,keralabhumi,keralatoday,keralavisionnews,khabar24x7news,khabar70,khabarfast,khabharbharat360,khabrainabhitak,khushboobangla,kitevicters,kkdnews,knewsindia,knockbhakti,knocknews,kochu,kolkatanews,kripa,krishipitaara,ktvbangla,kushi,kutadri,lakshya,lamhemovie,lionsgateplay,liveindia,livesamacharbharat,livetimes,livingindianews,lokmatbharat,lokshahinews,lordbuddha,lotusnews,madha,madhimugam,mahaabhakti,mahaamax,mahaanews,mahamovie,mahapunjabi,mahimai,mahotsav,mahuaa,mahuakhabar,mahuaplay,maiboli,makkal,malabarplus,malabarvision,malaimurasu,malanadu,malappuramcablevision,malayalamcinemaclub,malnadu,manasbhakti,mandra,mangalmay,mangomobile,manjari,manoramanews,manoranjangrand,manoranjanmovie,manoranjanprime,mantavyanews,mantra,marathitalkies,mathrubhuminews,mayyazhi,mazhavilmanorama,me24tamil,media9,mediatodaynews,medibiz,mega24,mega9,megamusiq,meialai,merchantrecords,mh1dilse,mh1music,mh1news,mh1shraddha,mirrormedia,mirrornow,mk6,mknmarathi,mknnews,mktunes,mnadu,mnsnews,mnx,mojo,motupatlu,movieondemand1,movieondemand2,movieondemandnonstop,moviepunjab,moviesnowplus,mpnews,mptoday,msignmedia,mtunesplus,munsif,muodia,musicfatafati,musicindia,musiczone,myhathway,naaptolkannada,naaptolmalayalam,naaptoltamil,naaptoltelugu,nakshatra,nambikkai,namdhari,nammabangalore,nanaksarlive,nandighosha,narikaa,nation27,nationalnewssattaxpress,nationfirst,nationkhabar,nationmirror,nationnews,nationupdate,nationworldnews,nattuvartha,navsarjansanskrutinews,naxatranewshindi,nazranamusic,nbc24news,ncv,ndtv24x7,ndtvgoodtimes,ndtvindia,ndtvmadhyapradeshchhattisgarh,ndtvmarathi,ndtvprofit,ndtvrajasthan,nebharat24,neecinema,neoprime,nepal1,network10,networkpayyanur,news11,news18assamnortheast,news18bangla,news18biharjharkhand,news18delhincrjk,news18gujarati,news18india,news18kannada,news18kerala,news18madhyapradeshchhattisgarh,news18marathi,news18odia,news18punjabharyanahimachal,news18rajasthan,news18tamilnadu,news18urdu,news18uttarpradeshuttarakhand,news1india,news24mpchhattisgarh,news24tass,news360,news7tamil,news9live,newsadda,newsbartaman24x7,newscapitalgujarat,newscapitalmarket,newsdaily24,newsflash,newshour,newsindia24x7,newsj,newsleader,newslivebangla,newsmalayalam24x7,newsmarathi24x7,newsnation81,newsonly,newsplus24x7,newspost,newsstatemaharashtragoa,newsstatempchg,newsstateupuk,newstamil24x7,newstar,newstimebangla,newsworldindia,newsworldodisha,newsxworld,newzroomgujarat,nhbollyflix,nhbollygold,nhbollyraga,nhtamilgold,nimbark,nireekshana,nistha,nonstopbharat,northeastlive,nsc9news,ntc,ntvtelugu,omshanti,onepaschima,onkarnews,onkaronlytruth,onlybharat,orangebangla,oscarmoviebhojpuri,p18news,padharosa,pankh,parasgold,parvasi,pasand,patrikarajasthan,peacemusic,peaceofmind,peppers,periyarvision,pickleballnow,pitaaracomedy,pitaarainternational,planetmshopping,pmctelugu,pocketfilms,polimernews,poplilive,poppataka,powervision,powranmedia,prabhusandesh,prabhuvani,pradesh24gujarati,pragnews,prameyanews7,prarthanabhawan,prarthanalife,prasarbharatinewsservices,prathamkhabar24x7,prathamnews,pratidintime,pravahpicture,prime9news,primebharatnews,prnews,propex,prudentmedia,ptcchakde,ptcdhol,ptcmusic,ptcnews,ptcpunjabigold,ptcsimran,publicfirst,publicmovie,publicmusic,pudharinews,pulari,pulse24,punjabibeats,punjabihits,punjabimelodies,punjabimusic,punjabishorts,punjabitv,punjabizindabad,punjabplus,puthiyathalaimuraiexpress,puthuyugam,raatdinbangla,raftaarmedia,raftaarsamay,rajasia,rajmusixkannada,rajmusixmalayalam,rajmusixtamil,rajmusixtelugu,rajnews24x7,rajnewskannada,rajnewsmalayalam,rajnewstelugu,rajpariwar,rajplus,rajya24news,rakshana,ramdhenu,rashtram,rcmusic,rdxgoa,realnewskerala,rengoni,republicbangla,republicbharat,republicbusiness,republickannada,rojamovie,romedynow,rongeen,rosebowl,rozanaspokesman,rplusgold,rsbharat,rtindia,rupasibangla,saam,saang,sacchireport,sachbedhadak,sadhnanewsmadhyapradeshchhattisgarh,sadhnaplusnews,sadvidya,sahananews,sahara1,saileela,sakshi,samachar24,samacharnation,samacharplus24x7,samachartoday,samaybiharjharkhand,samaykolkata,samaymaharashtragujarat,sampoornanews24x7,samratnews,sanaplus,sanatanvedic,sandeshnews,sangamam,sangeetbangla,sangeetbhojpuri,sangeetmarathi,sanskaruk,sanskarusa,sanskarweb,sanskritganga,sanskruti,santhorashortflim,sarvdharmsangam,sathiyam,satsangweb,sbnews24x7,shaheedanlive,shaheedanshahib,shalini,sharnam,shemaroocomedy,shemaroofilmigaane,shemaroojosh,shemarookids,shemaroomarathibana,shemaroomovie,shemaroomusichits,shemarooumang,shiksha,shopcj,shreebachusahib,shreebangla,shreedishabhakti,shreehazursahibji,shreesalangpurdham,shreesanatan,shrinews,shrishyam,shubhcinema,shubhsandesh,sidharthbhakti,sidharthgold,sidharthutsav,sikhratnavali,sirikannadaalltime,sirippoli,siti24x7,sivantemple,skyindia,smritipatra,soham,sonarbangla,sonericinema,songdew,sonybbcearth,sonymarathi,sonymax1,sonymax2,sonypal,sonypixsouthasia,sonysport10 1,sonysport10 2,sonysport10 3hindi,sonysport10 4,sonysport10 5,sonyvizha,sonywah,sonyyay,soochnaindia,southstation,southvision,spondon,sportsquadharyana,srinagasaimandir,sristi,srk,stargold2,stargoldromance,stargoldselect,stargoldthrills,starkiran,starlifeafrica,starmaagold,starmaamovie,starmaamusic,starmovieselect,starnet,starsport1hindi,starsport1kannada,starsport1tamil,starsport1telugu,starsport2hindi,starsport2kannada,starsport2tamil,starsport2telugu,starsportkhel,starsportselect1,starsportselect2,starsuvarnaplus,starutsavmovie,starworldpremiere,steelbirdmusic,studio1plus,studio1yuva,studioyuva,stv24news,stvbangla,stvharyananews,stvsamachar,subhavaartha,subin,sudarshannews,suddigara,sunbangla,sundrani,sungeminicomedy,sungeminilife,sungeminimovie,sungeminimusic,sunlife,sunmarathi,sunmusic,sunneo,sunsuryacomedy,sunsuryamovie,sunsuryamusic,sunudayacomedy,sunudayamovie,sunudayamusic,superfinefilmshindi,superhitz,superhungama,suriyan,suryabhojpuri,suryacinema,suryasamachar,sv6news,svbc2,svbc3,svbc4,swadeshnews,swantham,swarajexpresssmbc,swarasagar,swastikstories,swatantra,swayamprabha10,swayamprabha11,swayamprabha12,swayamprabha13,swayamprabha14,swayamprabha15,swayamprabha16,swayamprabha17,swayamprabha18,swayamprabha19,swayamprabha20,swayamprabha21,swayamprabha22,swayamprabha3,swayamprabha4,swayamprabha5,swayamprabha6,swayamprabha7,swayamprabha8,swayamprabha9,taaza,tabbarhits,tamilan,tamilcinemaclub,tamiljanam,tarangmusic,tataplaybollywoodpremiere,tataplaytheatre,tatasky en,tataskyaradhana,tataskybanglacinema,tataskybeauty,tataskyclassiccinema,tataskyclassroom,tataskycomedy,tataskycooking,tataskydancestudio,tataskyfamilyhealth,tataskyfitness,tataskyfunlearn,tataskyibaadat,tataskykidscinema,tataskymarathicinema,tataskymusicplus,tataskyshorts,tataskyvideoshala,tcclinfo,tehzeeb,telebrandsindia,telugu1,telugucinemaclub,tennews,tflicksmusic,thalaa,thanima,thanthi1,thendral,timesnownavbharat,timesnowworld,timesofmaharashtra,timevisionnews,tni24,tniawaaz,tnpnews,today24newsupuk,todayindianews,toiglobal,topnewsmarathi,topper,totalbhakti,traveltrendz,travelxptamil,tsatnipuna,tsatvidya,ttn24,tuljabhavani,tunes6,tv100national,tv13gujarati,tv27news,tv30india,tv5kannada,tv7bharat,tv7national,tv9bangla,tv9bharatvarsh,tv9gujarati,tv9kannada,tv9marathi,tv9punjabhimachalpradesh,tv9tamil,tv9telugu,tvbrics en,tvnnews,tvnxtmarathi,twenty4news,ubangla,unite8sport1,unite8sport2,unmute,upnow,uthradammovie,utv24x7,utvpalakkad,vaamovie,vacc24news,vandebharatnews,vandegujarat10,vandegujarat11,vandegujarat12,vandegujarat13,vandegujarat14,vandegujarat15,vandegujarat16,vandegujarat2,vandegujarat3,vandegujarat4,vandegujarat5,vandegujarat6,vandegujarat7,vandegujarat8,vandegujarat9,vanitha,vbcnews,vcv,vedantras,velicham,venadnews,vendhar,viimedia,vijaysuper,vijaytakkar,visionbeats,vismayanews,vissa,vistaarnews,vnm,vrinda,vrlive,vtu,vtvnews,wahpunjabi,wayanadvisionmovie,wayanadvisionplus,we1kerala,wion,worldpunjabi,wowcinema1,wowkidz,yetmax,yoganadamnews,yolo,yrfmusic,yuppthirai,yupptvveda,z10,zbbhakti,zbcartoon,zbcinema,zbmusic,zee24ghanta,zee24kalak,zee24taas,zeeaction,zeebanglasonar,zeebharat,zeebiharjharkhand,zeebiskope,zeebollywood,zeebusiness,zeecineclassic,zeecinemalu,zeeclassic,zeecomedynation,zeedelhincrharyana,zeedilse,zeedunia,zeehorrornights,zeekannadanews,zeekeralam,zeemadhyapradeshchhattisgarh,zeemarathi,zeeplex,zeepower,zeepunjabharyanahimachal,zeepunjabi,zeerajasthan,zeesarthak,zeesouthflix,zeetalkies,zeetelugunews,zeethirai,zeeuttarpradeshuttarakhand,zeeyuva,zeezest,zillarbartanews,zingabad,zinghome
+ASIA=IN	1snews,1yesnews,22scopenews,24hrs,3 0,4sides,6telangana,7smusic,7xmusic,9plusnews,9xjalwa,9xjhakaas,9xm,9xtashan,a2znews,aadinath,aagaaztimes,aajkikhabar,aajtak,aakaashaath,aalamisamay,aamarbangla,aaryaa,aaseervatham,aasthabhajan,aasthagujarati,aasthainternational,aasthakannada,aasthaprime1,aasthaprime2,aasthatamil,aasthatelugu,abnandhrajyoti,abpananda,abpasmita,abpganga,abpmajha,abstarnews,abzycool,abzydhakad,abzymovie,acvjukebox,acvnews,acvplus,acvutsav,adhyabhakti,adhyatm,adipoli,adithya,adityamusic,adngold,ahsas,airtelmovie1,airtelmovie2,airtelmovie3,ajnetnews,akaramkidz,akdcalcuttanews,akhonkolkataplus,alankar,alltimemovie,alright,amarujala,amn,amrita,amritgurbani,anaadi,anandabarta,anandham,anandpurlive,anandwari,anbnews,anbu,andpictures,andxplor,andyharyana,anjali,annnews,aradana,argusnews,arihant,arputharyesu,artistaloud,aruljothi,ashwaveeganews24x7,asianetcinema,asianetmiddleeast,asianetmovie,asianetnewsbangla,asianetnewskannada,asianetnewstamil,asianetplus,asianetsuvarnanews,asiannews,asomlive24,assamtalks,astroscience,atmadarshan,atnsamachar,atvindianews,awaazindia,awakening,b4ubhojpuriplus,b4uhitz,b4ukadak,badakhabar,balleballe,banglabhakti,banglahunt,banglajago,banglatalkies,bansalnews,bbcnewsgujarati,bbcnewshindi,bbcnewsmarathi,bestdeal,bflixmovie,bhagyam,bhakthisiri,bhaktidhara,bhaktiplay,bhaktisagar,bharatatoz,bharatexpress,bharatnation,bharattoday,bharatupdate,bhaskarnews,bhojpuricinema,bhojpurijunction,bhojpurimanoranjan,bhoomi24x7,bhpnewsgujarati,biggangatalkies,bigmagicpunjab,bigthrill,bollywoodmasala,bonus,booglebangla,booglebollywood,boxcinema,brknews,bs9news,buletinindia,business24x7,bvg,captainnews,careworld,ccnet,cctvkunnamkulam,cdnews,channel100gold,channel100platinum,channeldinraat,channeldivya,channelvision,channelwin,chardiklagurbaani,chaukas,chhayachitramtelugu,chintpurnilive,chintu,chithiram,cine21,cinejomjomat,cityvisionkannur,cnbc18prime,cnbcawaaz,cnbcbajar,cnewsbharat,cnnnews18,colorsasiapacific,colorsbanglacinema,colorscineplexbollywood,colorscineplexsuperhits,colorsgujaraticinema,colorsinfinity,colorskannadacinema,colorsmena,colorsrishteyamericas,colorsrishteyeurope,colorssuper,colorstamil,ctvnakdplus,cvr en,cvrhealth,cvrnews,cvromspiritual,cyberpeace,d2hcinema,d2hhollywood,d2hhome1,d2hhome2,d2hkids,d2hmovie1,d2hmovie2,d2hsajda,dabangg,daijiworld,dailypost,damdamasahib,danewsplus,dangal2,daplusnews,darshan24,ddarunprabha,ddassam,ddbangla,ddbihar,ddchandana,ddchhattisgarh,ddgirnar,ddgoa,ddhimachalpradesh,ddjammu,ddjharkhand,ddkashir,ddkisan,ddmadhyapradesh,ddmalayalam,ddmanipur,ddmeghalaya,ddmizoram,ddnagaland,ddnational,ddnewsgujarati,ddodia,ddpuducherry,ddpunjabi,ddrajasthan,ddretro,ddsahyadri,ddsaptagiri,ddsikkim,ddtamil,ddtripura,dduttarakhand,dduttarpradesh,ddyadagiri,deewana,dhamaal,dhamakamovieb4u,dharmgranth,dharmsandesh,dharsan,dheeran,dhool,dhoommusic,dicemedia,digishala,dillagi,dishbuzz2,dishum,disneyinternational,disneystories,divyabhajan,divyangnews,divyavani,djayretro,dk24x7news,dnn,doctorlive,docubay,dreamz,drisyanewspala,drshuddhi,dukhnivaranpatialalive,dukhniwaran,durgianalive,dy365,ekamrabharatodia,enews79,enlightnews,enterr10bangla,enterr10rangeela,epicbharat,epicbhojpuri,epiccrimes,epickids,epicmusic,epicparivar,erosuniversebollywoodcinema,etnowswadesh,etvandhrapradesh,etvbalabharatmalayalam,etvbalabharattamil,etvbalbharatgujarati,etvbalbharathindi,etvbalbharatkannada,etvbalbharatmarathi,etvbalbharatpunjabi,etvbalbharattelugu,etvbalyabharatassamese,etvbalyabharatbangla,etvbalyabharatodia,etvbeats,etvcinema,etvjosh,etvlife,etvtelangana,etvtelugu,evidya10,evidya11,evidya12,evidya2,evidya3,evidya4,evidya5,evidya6,evidya7,evidya8,evidya9,expressnewsbharat,ezmall,faktmarathi,fashionindia,fashiontvmumbai,fast1,fastwayfilmy,fastwaymusic,fateh,filmeraa,firangi,firstindianews,firstpost,fmnews,focushifi,focusplus,g18news,g94news,gabroo,gangaur,garvigujaratgujarati,gdnsludhiana,ghaintpunjab,globalindia,globalpunjab,globalsanjh,goa365,godlywoodstudios,goldminesaction,goldminesbollywood,goldminesmovie,gomantak,goodness,goodnewstoday,goodshepherd,gopalbhar,gosreevision,gracefamily,greenchillies,gregorian,growthnownews,gtcnews,gtcpunjabi,guaranteenews,gujaratfirst,gulistannews,gurkibani,gyandarshan,gyandasagar,gyandhara,harekrsnamusic,harekrsnapravachan,harkhabar,harvestworship,haryanabeats,haryanamusic,haryanvicomedy,haryanvihits,haryanvimastiii,haryanvimovie,haryanvimusic,haryanviragni,hathwayamritbani,hathwaybhakti,hathwayharyanvi,headlinestripura,herald,hflicks1,hflicks2,hflicksplus,hidost,highnews,hind24news,hindihits,hindikhabar,hindudharmam,history18,hmart2,hmart3,hmart4,hmart5,hmart6,hmart7,hmart8,hmart9,hnn24x7,hometheatre,hornbill,ibc24,icarussport,idtimes,imagineshowbiz,imayam,in24live,in24news,ind24,india24x7aaptak,indiaahead,indiadaily24x7,indiadailylive,indianewsgujarati,indianewsharyana,indianewsjoybangla,indianewsmadhyapradeshchhattisgarh,indianewspunjabhimachal,indianewsrajasthan,indianewsuttarpradesh,indiannews,indiascience,indiasuperfast,indiatalkies,indiatodayinternational,indiatv,indiavoice,indology,indradhanu,indywood,inh24x7,insync,ipnnews,isaiaruvi,ishwarbhakti,iskconbangalore,jaihind,jaimaharashtra,jalshamovie,janadeshnews,janapriyam,janasrinews,janoduniya,jansetunews,jantantra,jayamax,jayaplus,jayjagannath,jianews,jk24x7news,jksamacharnews24x7,jmovie,jonack,jtbsclassic,junglebook,jyotishduniya,kaatyayani,kabaddi24x7,kadakhits,kairaliarabia,kairalinews,kairaliwe,kalaignarmurasu,kalaignarseithigal,kalingabharat,kanaknews,kannadacinemaclub,kannadamanaranjane,kannadaretrocinema,kannur1,kannurvision,kappa,karnatakanewsbeat,kartavya,kasargodvision,kashishnews,kasthurinews24,kasutta,kaumudy,kbptimes,kcnkasargod,kcvmovie,keralabhumi,keralatoday,keralavisionnews,khabar24x7news,khabar70,khabarfast,khabharbharat360,khabrainabhitak,khushboobangla,kitevicters,kkdnews,knewsindia,knockbhakti,knocknews,kochu,kolkatanews,kripa,krishipitaara,ktvbangla,kushi,kutadri,lakshya,lamhemovie,lionsgateplay,liveindia,livesamacharbharat,livetimes,livingindianews,lokmatbharat,lokshahinews,lordbuddha,lotusnews,madha,madhimugam,mahaabhakti,mahaamax,mahaanews,mahamovie,mahapunjabi,mahimai,mahotsav,mahuaa,mahuakhabar,mahuaplay,maiboli,makkal,malabarplus,malabarvision,malaimurasu,malanadu,malappuramcablevision,malayalamcinemaclub,malnadu,manasbhakti,mandra,mangalmay,mangomobile,manjari,manoramanews,manoranjangrand,manoranjanmovie,manoranjanprime,mantavyanews,mantra,marathitalkies,mathrubhuminews,mayyazhi,mazhavilmanorama,me24tamil,media9,mediatodaynews,medibiz,mega24,mega9,megamusiq,meialai,merchantrecords,mh1dilse,mh1music,mh1news,mh1shraddha,mirrormedia,mirrornow,mk6,mknmarathi,mknnews,mktunes,mnadu,mnsnews,mnx,mojo,motupatlu,movieondemand1,movieondemand2,movieondemandnonstop,moviepunjab,moviesnowplus,mpnews,mptoday,msignmedia,mtunesplus,munsif,muodia,musicfatafati,musicindia,musiczone,myhathway,naaptolkannada,naaptolmalayalam,naaptoltamil,naaptoltelugu,nakshatra,nambikkai,namdhari,nammabangalore,nanaksarlive,nandighosha,narikaa,nation27,nationalnewssattaxpress,nationfirst,nationkhabar,nationmirror,nationnews,nationupdate,nationworldnews,nattuvartha,navsarjansanskrutinews,naxatranewshindi,nazranamusic,nbc24news,ncv,ndtv24x7,ndtvgoodtimes,ndtvindia,ndtvmadhyapradeshchhattisgarh,ndtvmarathi,ndtvprofit,ndtvrajasthan,nebharat24,neecinema,neoprime,nepal1,network10,networkpayyanur,news11,news18assamnortheast,news18bangla,news18biharjharkhand,news18delhincrjk,news18gujarati,news18india,news18kannada,news18kerala,news18madhyapradeshchhattisgarh,news18marathi,news18odia,news18punjabharyanahimachal,news18rajasthan,news18tamilnadu,news18urdu,news18uttarpradeshuttarakhand,news1india,news24mpchhattisgarh,news24tass,news360,news7tamil,news9live,newsadda,newsbartaman24x7,newscapitalgujarat,newscapitalmarket,newsdaily24,newsflash,newshour,newsindia24x7,newsj,newsleader,newslivebangla,newsmalayalam24x7,newsmarathi24x7,newsnation81,newsonly,newsplus24x7,newspost,newsstatemaharashtragoa,newsstatempchg,newsstateupuk,newstamil24x7,newstar,newstimebangla,newsworldindia,newsworldodisha,newsxworld,newzroomgujarat,nhbollyflix,nhbollygold,nhbollyraga,nhtamilgold,nimbark,nireekshana,nistha,nonstopbharat,northeastlive,nsc9news,ntc,ntvtelugu,omshanti,onepaschima,onkarnews,onkaronlytruth,onlybharat,orangebangla,oscarmoviebhojpuri,p18news,padharosa,pankh,parasgold,parvasi,pasand,patrikarajasthan,peacemusic,peaceofmind,peppers,periyarvision,pickleballnow,pitaaracomedy,pitaarainternational,planetmshopping,pmctelugu,pocketfilms,polimernews,poplilive,poppataka,powervision,powranmedia,prabhusandesh,prabhuvani,pradesh24gujarati,pragnews,prameyanews7,prarthanabhawan,prarthanalife,prasarbharatinewsservices,prathamkhabar24x7,prathamnews,pratidintime,pravahpicture,prime9news,primebharatnews,prnews,propex,prudentmedia,ptcchakde,ptcdhol,ptcmusic,ptcnews,ptcpunjabigold,ptcsimran,publicfirst,publicmovie,publicmusic,pudharinews,pulari,pulse24,punjabibeats,punjabihits,punjabimelodies,punjabimusic,punjabishorts,punjabitv,punjabizindabad,punjabplus,puthiyathalaimuraiexpress,puthuyugam,raatdinbangla,raftaarmedia,raftaarsamay,rajasia,rajmusixkannada,rajmusixmalayalam,rajmusixtamil,rajmusixtelugu,rajnews24x7,rajnewskannada,rajnewsmalayalam,rajnewstelugu,rajpariwar,rajplus,rajya24news,rakshana,ramdhenu,rashtram,rcmusic,rdxgoa,realnewskerala,rengoni,republicbangla,republicbharat,republicbusiness,republickannada,rojamovie,romedynow,rongeen,rosebowl,rozanaspokesman,rplusgold,rsbharat,rtindia,rupasibangla,saam,saang,sacchireport,sachbedhadak,sadhnanewsmadhyapradeshchhattisgarh,sadhnaplusnews,sadvidya,sahananews,sahara1,saileela,sakshi,samachar24,samacharnation,samacharplus24x7,samachartoday,samaybiharjharkhand,samaykolkata,samaymaharashtragujarat,sampoornanews24x7,samratnews,sanaplus,sanatanvedic,sandeshnews,sangamam,sangeetbangla,sangeetbhojpuri,sangeetmarathi,sanskaruk,sanskarusa,sanskarweb,sanskritganga,sanskruti,santhorashortflim,sarvdharmsangam,sathiyam,satsangweb,sbnews24x7,shaheedanlive,shaheedanshahib,shalini,sharnam,shemaroocomedy,shemaroofilmigaane,shemaroojosh,shemarookids,shemaroomarathibana,shemaroomovie,shemaroomusichits,shemarooumang,shiksha,shopcj,shreebachusahib,shreebangla,shreedishabhakti,shreehazursahibji,shreesalangpurdham,shreesanatan,shrinews,shrishyam,shubhcinema,shubhsandesh,sidharthbhakti,sidharthgold,sidharthutsav,sikhratnavali,sirikannadaalltime,sirippoli,siti24x7,sivantemple,skyindia,smritipatra,soham,sonarbangla,sonericinema,songdew,sonybbcearth,sonymarathi,sonymax1,sonymax2,sonypal,sonypixsouthasia,sonysport10 1,sonysport10 2,sonysport10 3hindi,sonysport10 4,sonysport10 5,sonyvizha,sonywah,sonyyay,soochnaindia,southstation,southvision,spondon,sportsquadharyana,srinagasaimandir,sristi,srk,stargold2,stargoldromance,stargoldselect,stargoldthrills,starkiran,starlifeafrica,starmaagold,starmaamovie,starmaamusic,starmovieselect,starnet,starsport1hindi,starsport1kannada,starsport1tamil,starsport1telugu,starsport2hindi,starsport2kannada,starsport2tamil,starsport2telugu,starsportkhel,starsportselect1,starsportselect2,starsuvarnaplus,starutsavmovie,starworldpremiere,steelbirdmusic,studio1plus,studio1yuva,studioyuva,stv24news,stvbangla,stvharyananews,stvsamachar,subhavaartha,subin,sudarshannews,suddigara,sunbangla,sundrani,sungeminicomedy,sungeminilife,sungeminimovie,sungeminimusic,sunlife,sunmarathi,sunmusic,sunneo,sunsuryacomedy,sunsuryamovie,sunsuryamusic,sunudayacomedy,sunudayamovie,sunudayamusic,superfinefilmshindi,superhitz,superhungama,suriyan,suryabhojpuri,suryacinema,suryasamachar,sv6news,svbc2,svbc3,svbc4,swadeshnews,swantham,swarajexpresssmbc,swarasagar,swastikstories,swatantra,swayamprabha10,swayamprabha11,swayamprabha12,swayamprabha13,swayamprabha14,swayamprabha15,swayamprabha16,swayamprabha17,swayamprabha18,swayamprabha19,swayamprabha20,swayamprabha21,swayamprabha22,swayamprabha3,swayamprabha4,swayamprabha5,swayamprabha6,swayamprabha7,swayamprabha8,swayamprabha9,taaza,tabbarhits,tamilan,tamilcinemaclub,tamiljanam,tarangmusic,tataplaybollywoodpremiere,tataplaytheatre,tatasky en,tataskyaradhana,tataskybanglacinema,tataskybeauty,tataskyclassiccinema,tataskyclassroom,tataskycomedy,tataskycooking,tataskydancestudio,tataskyfamilyhealth,tataskyfitness,tataskyfunlearn,tataskyibaadat,tataskykidscinema,tataskymarathicinema,tataskymusicplus,tataskyshorts,tataskyvideoshala,tcclinfo,tehzeeb,telebrandsindia,telugu1,telugucinemaclub,tennews,tflicksmusic,thalaa,thanima,thanthi1,thendral,timesnownavbharat,timesnowworld,timesofmaharashtra,timevisionnews,tni24,tniawaaz,tnpnews,today24newsupuk,todayindianews,toiglobal,topnewsmarathi,topper,totalbhakti,traveltrendz,travelxptamil,tsatnipuna,tsatvidya,ttn24,tuljabhavani,tunes6,tv100national,tv13gujarati,tv27news,tv30india,tv5kannada,tv7bharat,tv7national,tv9bangla,tv9bharatvarsh,tv9gujarati,tv9kannada,tv9marathi,tv9punjabhimachalpradesh,tv9tamil,tv9telugu,tvbrics en,tvnnews,tvnxtmarathi,twenty4news,ubangla,unite8sport1,unite8sport2,unmute,upnow,uthradammovie,utv24x7,utvpalakkad,vaamovie,vacc24news,vandebharatnews,vandegujarat10,vandegujarat11,vandegujarat12,vandegujarat13,vandegujarat14,vandegujarat15,vandegujarat16,vandegujarat2,vandegujarat3,vandegujarat4,vandegujarat5,vandegujarat6,vandegujarat7,vandegujarat8,vandegujarat9,vanitha,vbcnews,vcv,vedantras,velicham,venadnews,vendhar,viimedia,vijaysuper,vijaytakkar,visionbeats,vismayanews,vissa,vistaarnews,vnm,vrinda,vrlive,vtu,vtvnews,wahpunjabi,wayanadvisionmovie,wayanadvisionplus,we1kerala,wion,worldpunjabi,wowcinema1,wowkidz,yetmax,yoganadamnews,yolo,yrfmusic,yuppthirai,yupptvveda,z10,zbbhakti,zbcartoon,zbcinema,zbmusic,zee24ghanta,zee24kalak,zee24taas,zeeaction,zeebanglasonar,zeebharat,zeebiharjharkhand,zeebiskope,zeebollywood,zeebusiness,zeecineclassic,zeecinemalu,zeeclassic,zeecomedynation,zeedelhincrharyana,zeedilse,zeedunia,zeehorrornights,zeekannadanews,zeekeralam,zeemadhyapradeshchhattisgarh,zeemarathi,zeeplex,zeepower,zeepunjabharyanahimachal,zeerajasthan,zeesarthak,zeesouthflix,zeetalkies,zeetelugunews,zeethirai,zeeuttarpradeshuttarakhand,zeeyuva,zeezest,zillarbartanews,zingabad,zinghome
 ASIA=JP	abemaanime2,abemaanime80s,abemaanime90s,abemacm,abemadrama2,abemafamilyanime,abemafighting,abemahiphop,abemakeirinautoracing,abemakoreanchinese2,abemakworld,abemamahjong,abemanewspressconference,abemaquestbydiscovery,abemashogi,abemaspecial2,abemasport,aomori,asahishimbun,asiadramatic,bs12,bsnyoutube,bsopenuniversitymain,bsopenuniversitysub,bsyoshimoto,businessbreakthrough,cgntvjapan,channelginga,channelnecointernational,cnnj,eiseigekijo,entermeitele,excitinggrandprix,familygekijyo,fishingvision,gaorasport,gtntyphome,gunma,happyscience,hbchokkaidonews24,hokkaidonewsuhb,homehiroshimanews,houseofcouncillors,houseofrepresentativesinternet,htbhokkaidonews24,ibc6boxyoutube,japanesegovernmentinternet,japanews24,jcomhigashikanto,jlc680,jlc681,jlc682,jlc683,jlc684,jsport1,jsport3,jsport4,kansainews24,kayopops,kbcnewslive24,kbskyoto,kbsworldjapan,kidsstation,localhorseracing9 701,localhorseracing9 702,localhorseracing9 703,localhorseracing9select,mbsnews,medekiku,metelenewslive24,mnetjapan,musicair,musicgraffiti,musicjapan,musicon,nbcnagasaki,newjapanprowrestlingworld,nhkbs8k,nhkbsp4k,nhkeducational,nhkgeneral,nhkkishousaigai,nhkworld es,nhkworldjapan,nhkworldpremium,nihonjidai,niigatanewsnst,nikkeicnbc,nittelegplus,nitteleplus,ntvnews24,pachinkopachislo,powerplats,rbcnewslink,rbcokinawanews24,rkbnews24,sakuranbo,satvnews24h,selectshopping,shigekistrong,shinnyo en,site777,skyperfectpromo599,speedplus1 695,sportliveplus,starbs10,stvnewshokkaido,sukachan12,sukachan2,sukachan5,sukachan6,sukachan7,superdrama,takarazukaskystage,tbsnewscs,tbsnewsdig,tokyomx1,tokyomx2,tosnews,tss,tsurivision,tuy6chyoutube,tvkanagawa,tvosaka,tvsaitama,tvshizuoka,tvuyamagata,vparadise,wakuwakujapansoutheastasia,wakuwakujapantaiwan,weathernews,worldmate,wowowcinema,wowowlive,wowowplus,wowowprime,yomiuri,ytsyamagata
 ASIA=KG	312kino,312muzyka,alatoo24,aprel,balastan,bilimilim,kyrgyzsport,lubimyi,nomad,oshpirim,semeinyi,utrk
 ASIA=KH	apsara11,ardb,bayon,eacnews,ebcgeneraleducation,ebclifelonglearning,freshnews,komsan,msj,rasmeyhangmeashd,sangkem,sastrafilm,sbmnews,tv5cambodia,wiki
@@ -4724,7 +5542,7 @@ BE=FR@	13emerue,rtfrance,tv5mondefrancebelgiumswitzerlandmonaco
 BE=GB@	cartooncee,dazn1,dazn2,dazn3,daznproleague1,daznproleague2,daznproleague3
 BE=NL@	fomix,pebble
 BF=CI@	brvm
-BF=ML@	aes,mandeka,tafouk
+BF=ML@	mandeka,tafouk
 BG=DE@	motorvisionplus,nationalgeographicwildeurope
 BG=ES@	axncee
 BG=FR@	eurosport1
@@ -4763,7 +5581,7 @@ CA=IT@	raiworldpremium
 CA=NL@	xitehits
 CA=PK@	geocanada
 CA=PL@	kinopolskainternational,kinopolskamuzykainternational
-CA=US@	48hours,alerteamalibu,americanheroes,americasnexttopmodel,andygriffithshow,animationplus,barrescue,bonanza,classicfamilies,cnbc,cnn,conners,degrassithenextgeneration,dynasty,filmriseaction,filmriseanime,filmriseclassic,filmrisefreemovie,filmrisescifi,filmrisetruecrime,filmrisewestern,foxbusiness,foxnews,foxsportracing,gameshow,germankinoplus,golfalternate,gunsmoke,happydays,hln,ifc,ilovelucy,inkmaster,loveboat,matlock,missionimpossible,moviesphere,msnow,mtvspankinnew,nashbridges,nashville,nickjuniorpluto,onepiece,outdoor,pbctapesh,pbstravel,perrymason,plutoadventure,plutocars,plutocrimedrama,plutohorror,plutoparanormal,plutotruecrime,plutowesterns,priceisright,rawhide,threescompany,totallyturtles,walkertexasranger,willowsport,xite90sthrowback,xitecelebrates,xitehiphopevolution,xitenuevolatino,xiterapgame,xiterbfeels,xitesiemprelatino,yomtv
+CA=US@	48hours,alerteamalibu,americanheroes,americasnexttopmodel,andygriffithshow,animationplus,barrescue,bonanza,classicfamilies,cnn,conners,degrassithenextgeneration,dynasty,filmriseaction,filmriseanime,filmriseclassic,filmrisefreemovie,filmrisescifi,filmrisetruecrime,filmrisewestern,foxbusiness,foxsportracing,gameshow,germankinoplus,golfalternate,gunsmoke,happydays,hln,ifc,ilovelucy,inkmaster,loveboat,matlock,missionimpossible,moviesphere,msnow,mtvspankinnew,nashbridges,nashville,nickjuniorpluto,onepiece,outdoor,pbctapesh,pbstravel,perrymason,plutoadventure,plutocars,plutocrimedrama,plutohorror,plutoparanormal,plutotruecrime,plutowesterns,priceisright,rawhide,threescompany,totallyturtles,walkertexasranger,willowsport,xite90sthrowback,xitecelebrates,xitehiphopevolution,xitenuevolatino,xiterapgame,xiterbfeels,xitesiemprelatino,yomtv
 CD=CG@	maboke
 CD=FR@	bazikhot,bazikrumba,bostra,cdirect
 CD=GB@	jkmchurch,zaire
@@ -4842,9 +5660,9 @@ EXYU=BA	adriaticsport1,adriaticsport2,adriaticsport3,alternativna,arenasport5bh,
 EXYU=HR	diadora,dmctelevizija,hrt1,hrt2,hrt3,hrt4,hrtinternational,ictbusiness,kanalri,klapeitambure,kreator,laudato,libertas,m1film,m1gold,narodni,nicktoonsadria,novaworld,osjecketelevizije,pickbox,plavavinkovacka,poljoprivredna,prvaskolskatelevizija,radiotelevizijabanovina,rtladria,rtlcroatiaworld,rtlkockica,saborska,samobor,shift,sportska,televizijadalmacija,televizijastudent,televizijazelina,tvjadran,tvnasice,tvzapad,vtvtelevizija
 EXYU=ME	euronewsmontenegro,gradskatelevizija,prvamontenegro,radiotelevizijarozaje,rtvbudva,srpska,televizija7,televizijae,tvboin,tvcg1,tvcg2,tvcg3,tvhercegnovi,tvniksic,tvpljevlja,tvteuta,tvvijesti,wowmontenegro
 EXYU=MK	arenasportpremiumm1,arenasportpremiumm2,arenasportpremiumm3,balkanmusic,kanal8,klanmacedonia,makedonskosonce,mnetinfo,mnetkids,mnetsport,mrt1sat,mrt2sat,mrt3,mrt4,mrt5,mrtsobraniskikanal,prvaskopska,skyfolk,starfolk,starplustelevizija,sutel,televizijakobra,televizijaprotel,televizijastar,telma,topestrada,tv2gostivar,tvedo,tvera,tvfesta,tvglobi,tvgurra,tviris,tvkaltrina,tvkanalvis,tvkissmenada,tvmtelevizija,tvnova12,tvorbis,tvpollogu,tvshenja,tvsonce,tvsvet,tvuskana,tvzdravkin
-EXYU=RS	arenasport1x2,arenasport2premium,arenasport3premium,arenasport4premium,arenasport5premium,arenasportadrenalin,arenasporttenis,b92,balkantrip,belleamie,bloombergadria,bravomusic,cafeclub,cinemania,cityplay,cn1,cnistok,cnjug,cnsever,cnzapad,dankosplus,decija,dexy,djak,dmsat,dunav,egmelody,ekovizija,elitalive1,elitalive2,elitalive3,elitalive4,eurocinema1,eurocinema2,eurocinema3,eurocinema4,euronewsserbia,exyumelody,folkmelody,gradskamtelevizija,grand2,grandnostalgija,happyreality1,happyreality2,hitsmelody,hype2,idjkids,informer,jeka,kazbuka,koreni,kurir,loviribolov,moba,mojahappymuzika,mojahappyzemlja,mojastrolog,mojehappydrustvo,mojhappyzivot,mostnet,mts,narodna,nisville,novaseries,pannon,pester,pikaboo,pinkaction,pinkclassic,pinkcomedy,pinkcrimemystery,pinkextra,pinkfamily,pinkfashion,pinkfilm,pinkfolk1,pinkfolk2,pinkhits2,pinkhorror,pinkkids,pinkkoncert,pinkkuvar,pinkmovie,pinkmusic2,pinknroll,pinkpedia,pinkplus,pinkpremium,pinkreality,pinkromance,pinkscififantasy,pinkserije,pinkshow,pinksoap,pinkstyle,pinksuperkids,pinkthriller,pinkwestern,pinkworldcinema,pinkzabava,popmelody,prvafiles,prvakick,prvalife,prvamax,prvaplus,prvaworld,radiohitfm,radiokarolina,radiolola,riviera,rockroll,rtsdrama,rtsklasika,rtskolo,rtsmuzika,rtsnauka,rtspoletarac,rtssvet,rtstrezor,rtszivot,rtvbap,rtvbosphorus,rtvbranicevo,rtvcityub,rtvgem,rtvnovipazar,rtvsp,rtvsrece,rtvsumadija,sandzak,seemuzzik,shoppster,slobodnatelevizija,soskanalplus,sremska,superdplus,supersat,superstar2,superstar3,tanjug,tdiradio,telebet,televizijafokus,televizijapruga,tesla,tiktak,tmstelevizijatelemark,toxicfolk,toxicrap,turizam,tv101,tv5uzice,tvapatin,tvbacka,tvbanat,tvbecej,tvbor,tvbujanovac,tvcaribrod,tvcentar,tvcink,tvdiskos,tvdr,tvdugaplus,tvforum,tvfruskagora,tvgalaksija32,tvgmplus,tvgolija,tvhitplusbatocina,tvhomolje,tvhram,tviks,tvinfo24plus,tvistok,tvjasenica,tvjefimija,tvk1,tvk23,tvkanal25,tvkanal9,tvkanalm,tvkcnk,tvkcnraska,tvkikinda,tvkladovo,tvkragujevac,tvkraljevo,tvkrusevac,tvkursumlija,tvlavplus,tvleskovac,tvlotelplus,tvmarsh,tvmelos,tvmlava,tvmost,tvmrezamost,tvnais,tvnovibecej,tvpalmaplus,tvpancevo,tvpanon,tvpartizan,tvpetrovec,tvpikanal,tvpirot,tvpozega,tvpriboj,tvprima,tvraca,tvras,tvritam,tvsabac,tvsaga,tvsantos,tvsezam,tvskay,tvsmederevo,tvsokobanja,tvsombor,tvsubotica,tvsunce,tvtrans,tvtrstenik,tvvaplus,tvvlasotince,tvvranje,tvvrnjackabanja,tvvujic,tvyueco,tvzlatar,ultrapuls,vranjskaplus,worldwidemuzzik,zico
+EXYU=RS	arenasport1x2,arenasport2premium,arenasport3premium,arenasport4premium,arenasport5premium,arenasportadrenalin,arenasporttenis,b92,balkantrip,belleamie,bloombergadria,bravomusic,cafeclub,cinemania,cityplay,cn1,cnistok,cnjug,cnsever,cnzapad,dankosplus,decija,dexy,djak,dmsat,dunav,egmelody,ekovizija,elitalive1,elitalive2,elitalive3,elitalive4,eurocinema1,eurocinema2,eurocinema3,eurocinema4,euronewsserbia,exyumelody,folkmelody,gradskamtelevizija,grand2,grandnostalgija,happyreality1,happyreality2,hitsmelody,hype2,idjkids,informer,jeka,kazbuka,koreni,kurir,loviribolov,moba,mojahappymuzika,mojahappyzemlja,mojastrolog,mojehappydrustvo,mojhappyzivot,mostnet,mts,narodna,nisville,novaseries,pannon,pester,pikaboo,pinkaction,pinkclassic,pinkcomedy,pinkcrimemystery,pinkextra,pinkfamily,pinkfashion,pinkfilm,pinkfolk1,pinkfolk2,pinkhits2,pinkhorror,pinkkids,pinkkoncert,pinkkuvar,pinkmovie,pinkmusic2,pinknroll,pinkpedia,pinkplus,pinkpremium,pinkreality,pinkromance,pinkscififantasy,pinkserije,pinkshow,pinksoap,pinkstyle,pinksuperkids,pinkthriller,pinkwestern,pinkworldcinema,pinkzabava,popmelody,prvafiles,prvakick,prvalife,prvamax,prvaplus,prvaworld,radiohitfm,radiokarolina,radiolola,riviera,rockroll,rtsdrama,rtsklasika,rtskolo,rtsmuzika,rtsnauka,rtspoletarac,rtssvet,rtstrezor,rtszivot,rtv21sat,rtvbap,rtvbosphorus,rtvbranicevo,rtvcityub,rtvgem,rtvnovipazar,rtvsp,rtvsrece,rtvsumadija,sandzak,seemuzzik,shoppster,slobodnatelevizija,soskanalplus,sremska,superdplus,supersat,superstar2,superstar3,tanjug,tdiradio,telebet,televizijafokus,televizijapruga,tesla,tiktak,tmstelevizijatelemark,toxicfolk,toxicrap,turizam,tv101,tv5uzice,tvapatin,tvbacka,tvbanat,tvbecej,tvbor,tvbujanovac,tvcaribrod,tvcentar,tvcink,tvdiskos,tvdr,tvdugaplus,tvforum,tvfruskagora,tvgalaksija32,tvgmplus,tvgolija,tvhitplusbatocina,tvhomolje,tvhram,tviks,tvinfo24plus,tvistok,tvjasenica,tvjefimija,tvk1,tvk23,tvkanal25,tvkanal9,tvkanalm,tvkcnk,tvkcnraska,tvkikinda,tvkladovo,tvkragujevac,tvkraljevo,tvkrusevac,tvkursumlija,tvlavplus,tvleskovac,tvlotelplus,tvmarsh,tvmelos,tvmlava,tvmost,tvmrezamost,tvnais,tvnovibecej,tvpalmaplus,tvpancevo,tvpanon,tvpartizan,tvpetrovec,tvpikanal,tvpirot,tvpozega,tvpriboj,tvprima,tvraca,tvras,tvritam,tvsabac,tvsaga,tvsantos,tvsezam,tvskay,tvsmederevo,tvsokobanja,tvsombor,tvsubotica,tvsunce,tvtrans,tvtrstenik,tvvaplus,tvvlasotince,tvvranje,tvvrnjackabanja,tvvujic,tvyueco,tvzlatar,ultrapuls,vranjskaplus,worldwidemuzzik,zico
 EXYU=SI	bled,eposavje,folxslovenija,kanalk3beltinci,koroska,kristal,ktvormoz,ljubljana,megafon,nova24 2,planeteva,radioaktual,rkanalplus,rtsmaribor,savinjska,t2info,televizijaurslja,trzic,tvcelje,tvgaleja,tvidea,tvkocevje,tvkomenda,tvkopercapodistria,tvmaribor,tvmedvode,tvmiklavz,tvnakupi,tvsehara,tvslo1,tvslo2,tvslo3,tvsrk11,tvveseljakgolica,tvzlatizvoki,vascom,vaskanal,veseljak
-EXYU=XK	21junior,21mix,21plus,21popullore,amol,antena1vushtrri,doku1,doku2,episode,klankosova,kohavision,ksport4,ksport5,rtk1sat,rtk2,rtk3,rtk4,rtv21,rtvbesa,rtvdukagjini,rtvfontana,rtviliria,rtvmir,rtvulpiana,rtvvizioni,supersportkosova1,supersportkosova2,supersportkosova3,syrivision,teve1,travelingo,tvarberia1,tvarberia2,tvarberia3femije,tvarberia4muzike,tvarberia5,tvarberiaarshiiallahut,tvarberiaretrohits,tvarberiashpresaeperendise,tvarta,tvdielli,tvfestina,tvllapi,tvmalisheva,tvmitrovica,tvopinion,tvopoja,tvprizreni,tvsyri
+EXYU=XK	21junior,21mix,21plus,21popullore,amol,antena1vushtrri,doku1,doku2,episode,klankosova,kohavision,ksport4,ksport5,rtk1sat,rtk2,rtk3,rtk4,rtvbesa,rtvdukagjini,rtvfontana,rtviliria,rtvmir,rtvulpiana,rtvvizioni,supersportkosova1,supersportkosova2,supersportkosova3,syrivision,teve1,travelingo,tvarberia1,tvarberia2,tvarberia3femije,tvarberia4muzike,tvarberia5,tvarberiaarshiiallahut,tvarberiaretrohits,tvarberiashpresaeperendise,tvarta,tvdielli,tvfestina,tvllapi,tvmalisheva,tvmitrovica,tvopinion,tvopoja,tvprizreni,tvsyri
 FI=ES@	rakutenactionmovie,rakutencomedymovie,rakutendramamovie,rakutenfamilymovie,rakutentopmovie
 FI=FR@	eurosport1,eurosport2
 FI=GB@	cartoonwesterneurope,disneyjuniorscandinavia
@@ -4877,6 +5695,7 @@ GD=US@	kg9blu,onecaribbean
 GF=FR@	teleantilles
 GF=GP@	demainoutremer
 GF=MQ@	esperanceinteramerique
+GG=GB@	itv1
 GH=DE@	ewenyigba
 GH=GB@	acts
 GH=NL@	ghtvholland
@@ -4920,6 +5739,7 @@ IE=DE@	5onpluto,cagneylacey,csicrimesceneinvestigation,howtousepluto,morecrime,m
 IE=GB@	ayozat,bbc3cbbc,bbc4cbeebies,cnbcuk,dazn1,greatromance,horrorxtra,horsecountry,legend,movies24plus,pbsamerica,skyhistory2,skysportplus,skysportracing,truecrimextra,ualibi,ueden,viaplayxtra
 IE=US@	48hours
 IL=RU@	rtgint
+IM=GB@	itv1
 IN=ARAB@	peacebangla,peaceurdu
 IN=CA@	gaundapunjab,hamdard,hulchulcanada,hyder,jhanjarmusic,qelloconcertsbystingray,stingrayclassicrock,stingraydjazz,stingrayeasylistening,stingraynaturescape,stingraythespa,stingraytodayskpop,stingrayy2k,tamilvision,tvpunjab
 IN=GB@	mrbeananimated
@@ -4941,6 +5761,7 @@ IT=FR@	eurosport1,mgg
 IT=GB@	discoveryscienceeurope,mrbeananimated
 IT=SM@	sanmarinortvsport
 IT=US@	andromeda,clubbing,failarmy,filmrisescifi,ign,justforlaughs,mutantx,petcollective,plutofamily,worldpokertour
+JE=GB@	itv1
 JM=BB@	rushlivelouder,rushprime,rushsport2
 JM=TT@	flowsport1,flowsport2,flowsportextra3,flowsportextra4,flowsportextra5,flowsportextra6,flowsportextra7,flowsportextra8
 JM=US@	onecaribbean
@@ -5037,7 +5858,7 @@ MZ=PT@	canalblast,canalq,odisseia,pandakids
 MZ=US@	24kitchen
 NE=ARAB@	storychannel
 NE=CI@	brvm
-NE=ML@	aes,tafouk
+NE=ML@	tafouk
 NE=NG@	africa3
 NG=CM@	hausa7
 NI=MX@	foxcentral
@@ -5051,7 +5872,6 @@ NO=NL@	nickelodeonscandinavia,nickjuniorscandinavia,nicktoonsscandinavia
 NO=SE@	7thheaven,areyouthe1,beavisbutthead,bestofmtv,britainsnexttopmodel,broadcity,bull,campkulinaris,carolineinthecity,chappellesshow,crazyexgirlfriend,dailyshow,dallascowboyscheerleaders,datingnakeduk,everybodyhateschris,houseoflies,jerseyshorefamilyvacation,keypeele,lword,manwithaplan,merrychristmasfromviafree,millers,mtvexonthebeach,mtvthehills,nonstopkungfu,paradisehotel,plutoharlequin,plutojohnwayne,plutojuniorklubben,plutokultfilmer,plutotegnefilm,plutoungdomsserier,plutoverdenskrigene,plutowildwest,reno911,southparkintothestars,southparkrockinout,startrekmovie,svampebobfirkant,svenskatruckers,ungamammor,viafreemovie,wildfire
 NO=US@	filmrisescifi,walkertexasranger
 NP=AU@	mynepal
-NP=GB@	nepali
 NP=IN@	nepal1,visionbeats,yrfmusic
 NZ=AU@	bbcuk,cnbcaustralia,mistelevizija,tvsnbeauty,tvsnjewellery,tvsnstyle
 NZ=DE@	adventureearth
@@ -5225,7 +6045,7 @@ VI=BB@	rushlivelouder,rushprime,rushsport2
 VI=US@	cozi,onecaribbean,pbskids
 VN=HK@	tvnasia,tvnmovieasia
 VN=SG@	axnasia,cartoonitoasia
-VN=US@	laothai,outdoor,set2
+VN=US@	laothai,outdoor
 WF=NC@	pacificplus
 YT=MG@	hopeoceanindien
 ZA=AO@	myafrica
@@ -5233,4 +6053,547 @@ ZA=IN@	tvbrics en
 ZA=NG@	loveworldsat
 ZA=US@	gospellife
 ZW=ZM@	nac28
+13c.cl|13cable,13cultura,canal13cable	CL?
+13maxtelevision.ar|13max	AR?	i:QvF4l2t.png
+6wisetv.us|wise	US?
+a3.it|a3	IT?
+abemaanimelive2.jp|abemaアニメlive2	JP?
+abemaglobalnews.jp|abema海外newsチャンネル	JP?
+actv.us|ac	US?	i:Z6lB0Ww.png
+adventuresportsnetwork.us|adventuresport	US?	i:11odMRJ.png
+adventuresportstv.us|adventuresport	US?	i:9oyc88J.png
+aflam.sa|aflam	ARAB?
+aflamtv.ma|aflam	ARAB?
+afroturktv.tr|afroturk	TR?	i:fWlLvRA.png
+alhaqeqaaldawlia.jo|نقاشالمستخدم	ARAB?
+alkofiyatv.eg|قناةالكوفية	ARAB?
+althania.sy|الثانية	ARAB?
+alyaumchannel.sy|alyaum	ARAB?
+alyaumtv.ae|alyaum	ARAB?	i:rBixF3P.png
+andaluciatelevision.es|andalucia	ES?	t:commons/a/a1/Andaluc%C3%ADa_TV_2018_logo.svg/960|p
+angelsbroadcasttelevision.us|angels	US?
+antennatre.it|antennatre	IT?
+art.gr|art	GR?
+artenetworkorlercanaleuno.it|canale123	IT?
+artntv.us|armenianrussian	US?
+artvkano.ng|abubakarrimi	NG?
+asylum.us|asylum	US?	i:APcdZfZ.png
+atv.kw|atv	ARAB?
+atv.lb|atv	ARAB?	i:fTqtLK7.png
+avafamily.ir|آوافامیلی	IR?
+ayvtv.sl|ayv	SL?
+ayvtventertainment.sl|ayv	SL?
+bartintv.tr|kanal74	TR?
+batvgovernmentchannel.us|batvgovernment	US?	i:4MdSstx.png
+batvgovernmenttv.us|batvgovernment	US?	i:VPGIfVh.png
+bctv.us|bc	US?	i:bcGky5h.png
+bebetotv.do|el75	DO?
+beinsports.qa|beinsport	ARAB?	i:RLrMBlm.png
+beinsports4khdr.qa|beinsport	ARAB?	https://assets.bein.com/mena/sites/3/2026/05/4K-HDR-200x200-1.png
+bellfibetv1.ca|tv1,tv1fibe	CA?
+beverlyhillbillies.us|beverlyhillbillies	US?	i:OV9hT93.png
+bharat24.in|bharat24	IN?	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Bharat-24-Transparent1.png
+bharatsamachar.in|bharatsamachar	IN?	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/9ff26e4cd19e2f6c3ad7de6b58c0326d.jpg
+bharatsamachartv.in|bharatsamachar	IN?
+bharattv24.in|bharat24	IN?	https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_TV24.png
+binhdinhtv.vn|binhđinh	VN?
+blutvplay1.tr|bluplay1	TR?
+blutvplay2.tr|bluplay2	TR?
+bogblagtv.us|богблагтв	US?
+bollywoodhd.ro|bollywood	RO?	i:scDKOLS.png
+bollywoodtv.ro|bollywood	RO?	i:YLQRnXt.png
+boomerang.uk|boomerang	GB?	t:commons/3/35/Boomerang_2014_logo.svg/960|p
+brainzhd.rs|brainz	RS?	i:kac4DQy.png
+brainztv.rs|brainz	RS?	https://static.wikia.nocookie.net/logopedia/images/c/c3/Brainz.svg/revision/latest/scale-to-width-down/500
+bridgesymphony.ru|bridgeсимфония	RU?
+bridgevostok.ru|bridgeвосток	RU?
+bsasahi.jp|bsasahi	JP?
+bsasahi4k.jp|bsasahi	JP?
+bsfuji.jp|bsfuji	JP?
+bsfuji4k.jp|bsfuji	JP?
+bsnippontv.jp|bsnippon	JP?	i:D8lhZCI.png
+bsnippontv4k.jp|bsnippon	JP?	i:cLZcGLE.png
+bstbs.jp|bstbs	JP?	i:h20eGKq.png
+bstbs4k.jp|bstbs	JP?	i:A7iPLrz.png
+bstvtokyo.jp|bstokyo	JP?	https://static.wikia.nocookie.net/logopedia/images/3/39/BSTVTokyo_2024logo-TeletoVer.svg/revision/latest/scale-to-width-down/512
+bstvtokyo4k.jp|bstokyo	JP?	https://static.wikia.nocookie.net/logopedia/images/e/e5/BS_TV_Tokyo_4K.svg/revision/latest/scale-to-width-down/512
+btv.id|btv	ID?	t:commons/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960|p
+byoblu.it|canale262	IT?
+canadachinesetelevision.ca|ccc	CA?
+canal44.mx|canal44	MX?	i:YDp8MlN.png
+canal51.hn|canal51	HN?	i:xhVEEA1.png
+canal6.mx|canal6	MX?	t:commons/f/fc/Multimedios_Canal_Seis_Logo.svg/500|p
+canal6tv.mx|canal6	MX?	i:xvzHuY3.jpg
+canaldelassemblee.ca|canaldelassemblee	CA?	i:jAtq0U8.png
+canale3toscana.it|c3t	IT?
+canale88.it|canale88	IT?	i:NYry3Kc.png
+canalsur.es|canalsur	ES?	t:commons/a/ad/Canal_Sur_Televisi%C3%B3n_2011-2017_logo.svg/960|p
+captain.in|captain	IN?
+captaintv.in|captain	IN?	i:nLRqcj1.png
+cartoonchannelph.ph|cartoon	PH?	https://static-cdn.jtvnw.net/jtv_user_pictures/af449718-cdf7-4357-b308-30edb3ac6eff-profile_image-300x300.png
+cartoonito.uk|cartoonito	GB?	i:B29D2s1.png
+cartoonnetwork.in|cartoon	IN?	t:commons/8/80/Cartoon_Network_2010_logo.svg/960|p
+cartoonnetwork.ph|cartoon	PH?	t:commons/8/80/Cartoon_Network_2010_logo.svg/960|p
+cartoonnetworkhdplus.in|cartoon	IN?
+cbn.ca|cbn	CA?	i:ct7TD3Q.png
+cbssportsgolazonetwork.us|cbssportgolazo	US?	i:eMjutHS.png
+cbtv.bz|colorblind	BZ?
+cchannel.in|c	IN?	https://www.hathway.com/digitaltv-images/HATHWAY-C-CHANNEL.jpg
+cchannel.kr|c	KR?	https://i.ibb.co/GC73Fxt/logo.png
+cctv.us|cc	US?
+cctv4k.cn|cc	CN?	i:fxusYlX.png
+cctv8.us|cctv8	US?	i:7XSIzq2.png
+cctv8k.cn|cc	CN?	i:fxVPMJF.png
+cctvchannel8.us|cctv8	US?	i:YzpmkCm.png
+cctventertainment.cn|cc	CN?
+cgtv.us|cg	US?
+ciitdt.ca|faith	CA?
+cineespanolpormovistarplusplus.es|dcine es,movistarcine es	ES?
+cinemax.us|cinemax	US?	t:commons/6/66/Cinemax_2016.svg/960|p
+cinepormovistarplusplus.es|canalplusestrenos,estrenospormovistarplusplus	ES?
+citraentertainment.id|citra	ID?	i:Q1N6ka8.png
+citratv.id|citra	ID?	i:kvgHcrf.png
+citychannel.us|city	US?	i:rxjyF81.png
+clasicospormovistarplusplus.es|movistarclasicos	ES?
+cnnbusinessarabic.ae|الاقتصاديةcnn	ARAB?
+comediapormovistarplusplus.es|canalpluscine2,canalpluscomedia	ES?
+comedycentralsouthpark.us|comedycentralsouthpark	US?	https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png
+copadelrey.kr|코파델레이	KR?
+csat.us|csat	US?	i:NQgWyO7.png
+csattv.us|csat	US?	i:fp2EaLJ.png
+ctientertainment.tw|cti	TW?
+ctitv.tw|cti	TW?
+cttv.us|ct	US?	i:SX9PxCM.png
+ctv.pe|ctv	PE?	i:O9GatVq.png
+ctv8hd.kh|ctv8	KH?	i:yrdr4Po.png
+daifuchannel.cn|中国テレビcctv大富,中国テレビ大富チャンネル,中国电视大富频道	CN?
+damascusradio.sy|إذاعةدمشق	ARAB?
+democraticvoiceofburmatv.mm|democraticvoiceofburma	MM?	i:NiLpVyJ.png
+deportes2pormovistarplus.es|movistardeportes2	ES?
+deportes3pormovistarplus.es|movistardeportes3	ES?
+deportes4pormovistarplus.es|movistardeportes4	ES?
+deportes5pormovistarplus.es|movistardeportes5	ES?
+deportes6pormovistarplus.es|movistardeportes6	ES?
+deportes7pormovistarplus.es|movistardeportes7	ES?
+deportes8pormovistarplus.es|movistardeportes8	ES?
+deportespormovistarplusplus.es|canalplusdeporte2,canalplusdeportes,movistardeportes1	ES?
+diemasport2.bg|diemasport2	BG?	i:Rtoc3ZX.png
+diemasport24k.bg|diemasport2	BG?	i:mi9SSM9.png
+diemasport3.bg|diemasport3	BG?	i:EQAoVRi.png
+diemasport34k.bg|diemasport3	BG?	i:JK2gCgz.png
+dijlahzaman.iq|قناةدجلةزمان	ARAB?
+disneychannel.de|disney	DE?	t:commons/3/3d/2022_Disney_Channel_logo.svg/500|p
+disneytv.de|disney	DE?	https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest/scale-to-width-down/500
+dlife.jp|ディーライフ	JP?
+dmtv.us|dm	US?	i:M1eQ1eZ.png
+doctors.us|doctors	US?	i:LiWLcnq.png
+domashniezhivotnye.ru|домашниеживотные	RU?
+dramapormovistarplusplus.es|canalpluscine3,canalplusdcine,movistardcine	ES?
+dstv.us|ds	US?	i:8IXwsxE.png
+dtv.hn|d	HN?
+dzbbtv71.ph|gma7	PH?
+echannel.id|e	ID?	i:ErenUPX.png
+echannel.kr|e	KR?
+elevensports1.pl|elevensport1	PL?	i:AOu4FXH.png
+elevensports14k.pl|elevensport1	PL?	i:7XLNdsk.png
+ellasvamospormovistarplusplus.es|ellasvpormovistarplusplus	ES?
+elsolnetworktv.ec|elsol	EC?	i:TIH3zlP.png
+elsoltv.ec|elsol	EC?	i:ToaQxon.png
+emcitvamerica.ca|emci,emciamerique	CA?
+enachannel.gr|ena	GR?	i:3g3yjAq.png
+enatv.gr|ena	GR?
+epsilontv.gr|epsilon	GR?
+eptvribeiraopretoeregiao.br|zyb860	BR?
+eskatv.pl|eska	PL?	i:N0eH0Cg.png
+ettvfinancial.tw|東森財經新聞台	TW?
+eurocom.bg|евроком	BG?
+extratv.it|canale194	IT?
+familyentertainmenttv.us|family	US?	i:EpDi2ry.png
+fanduelsportsnetworksocal.us|ballysportsocal,foxsportwest2	US?
+fcpstelevision.us|fcps	US?	i:jDfHxkn.png
+fctv.us|fc	US?	i:N5Canf3.png
+foodnetwork.us|food	US?	t:commons/f/f9/Food_Network_New_Logo.png/960
+foodtv.us|food	US?	i:WGUPTnL.png
+foxcrime.au|foxcrime	AU?	t:en/e/e4/FoxCrimeAU-Logo.svg/960|p
+foxlife.si|foxlife	SI?	i:O2miSLA.png
+foxsportsnews.au|foxsportnews	AU?	i:FhMQrJk.png
+gctv.us|gc	US?
+gementertainment.tr|gem	TR?	https://www.gemgroup.tv/assets/images/channels/icon_8.png
+gemtv.tr|gem	TR?	https://gemgroup.tv/assets/images/channels/icon_16.png
+geniusgogogo.tw|天才衝衝衝	TW?
+ghcanadatv.ca|ghaniancanadian	CA?
+gmmtv.us|የለውጥድምፅ	US?
+gmstv.ge|პირდაპირიეთერი	GE?
+golfpormovistarplusplus.es|canalplusgolf,golfplus	ES?
+graphite.us|graphite	US?	https://i.ibb.co/8DCQK8FW/ch32.png
+graphitehd.us|graphite	US?	https://i.ibb.co/v6Lgng1s/Graphite-HD-Logo.png
+gtv.us|gtv	US?	i:xN6WM3N.png
+hagiangtv.vn|hagiang	VN?	i:zXqjjUf.png
+halabtodaytv.sy|قناةحلباليوم	ARAB?
+hctv.us|hc	US?
+hctv22.us|hctv22	US?	i:FyWoqf9.png
+helwatv.tr|حلوة	TR?
+hikaritvchannel.jp|hikari	JP?
+hikaritvchannel4k.jp|hikari	JP?
+hmtv.ng|hausamusic	NG?
+hunanentertainmentchannel.cn|hunan	CN?
+hunaninternationalchannel.cn|hunaninternational	CN?
+hunantv.cn|hunan	CN?	https://parco-zh.github.io/demo/HNWS.png
+hunantvinternational.cn|hunaninternational	CN?	i:DEhKDUi.png
+ictv.us|ic	US?	i:2NM5HI0.png
+idtv.in|investigationdiscovery	IN?	https://jiotvimages.cdn.jio.com/dare_images/images/IDTV.png
+impactnetwork.us|impact	US?	i:57NH9sS.png
+impacttvnetwork.us|impact	US?	i:Pp0kYYi.png
+investigationdiscovery.in|investigationdiscovery	IN?	t:commons/3/35/InvestigationDiscoveryLogo2020.svg/960|p
+ioanninatv.gr|itv,ιωάννινα	GR?
+islamchannel.uk|islam	GB?	i:bJdFH7x.png
+islamtv.uk|islam	GB?	i:FpZMUTt.png
+italia2.it|italia2	IT?	t:commons/c/c5/Logo_Italia2.svg/960|p
+italia2tv.it|italia2	IT?	i:TDSgG28.png
+jayamovie.in|jayamovie	IN?	i:zjjNY9s.png
+jesussatellitetv.us|js	US?
+jewelrytv2.us|jtv2	US?
+jewishlifetelevision.us|jewishlife	US?	https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj
+jewishlifetv.us|jewishlife	US?	i:0eFt69c.png
+jiangsuinternationalchannel.cn|jiangsuinternational	CN?
+jiangsusatellitetv.cn|江苏卫视	CN?
+jiangsutvinternational.cn|jiangsuinternational	CN?	i:Fiq48U0.png
+joiasvip.br|joias	BR?
+jtv.kr|jtv	KR?	i:byss0Ld.png
+kagoshimanews24.jp|鹿児島ニュース24	JP?
+kanalhayatinternational.uk|kanalhayatuluslararası	GB?
+kgngld265.us|ctvlv	US?
+kinopokaz.ru|kinopokaz	RU?
+kinotv.ru|kino	RU?
+kinouhd.ru|kino	RU?
+kirantv.in|kiran	IN?
+kiss13.bg|кис13	BG?
+klrn.us|klrn	US?	i:6nRCVNM.png
+klrntv.us|klrn	US?	i:iJF2S7T.png
+knnchannel.iq|کەیئێنئێن	ARAB?
+kong161.us|kong	US?
+kongresstv.ru|конгресств	RU?
+kstvsport.ua|sport	UA?	i:OlED6mf.png
+kvqtld2110.us|nowm	US?
+kvqtld2114.us|music	US?
+kvqtld2116.us|ccn,cowboychristian	US?
+kvqtld219.us|voz	US?
+kymuld62.us|kymu2	US?
+laligahypermotion.es|laliga1 2 3,laliga2,laligasmartbank,ligaadelante,ligabbva	ES?
+laligatv2pormovistarplusplus.es|laliga2pormovistarplusplus	ES?
+laligatv3pormovistarplusplus.es|laliga3pormovistarplusplus	ES?
+laligatv4pormovistarplusplus.es|laliga4pormovistarplusplus,movistarlaliga4	ES?
+laligatv5pormovistarplusplus.es|laliga5pormovistarplusplus,movistarlaliga5	ES?
+laligatv6pormovistarplusplus.es|laliga6pormovistarplusplus,movistarlaliga6	ES?
+laligatv7pormovistarplusplus.es|laliga7pormovistarplusplus,movistarlaliga7	ES?
+laligatvpormovistarplusplus.es|laligatvpormovistarplusplus	ES?
+laligatvuhdpormovistarplusplus.es|laligatvpormovistarplusplus	ES?
+latinzone.us|latinzone	US?	i:duEDsne.png
+lavozdemaria.do|lavozdemaria	DO?	i:Zv8CxZX.png
+lctv.us|lc	US?	i:8MfpOex.png
+ligadecampeones10pormovistarplusplus.es|movistarligadecampeones10	ES?
+ligadecampeones11pormovistarplusplus.es|movistarligadecampeones11	ES?
+ligadecampeones12pormovistarplusplus.es|movistarligadecampeones12	ES?
+ligadecampeones2pormovistarplusplus.es|ligadecampeones2pormovistarplusplus,movistarligadecampeones2	ES?
+ligadecampeones2uhdpormovistarplusplus.es|ligadecampeones2pormovistarplusplus	ES?
+ligadecampeones3pormovistarplusplus.es|movistarligadecampeones3	ES?
+ligadecampeones4pormovistarplusplus.es|movistarligadecampeones4	ES?
+ligadecampeones5pormovistarplusplus.es|movistarligadecampeones5	ES?
+ligadecampeones6pormovistarplusplus.es|movistarligadecampeones6	ES?
+ligadecampeones7pormovistarplusplus.es|movistarligadecampeones7	ES?
+ligadecampeones8pormovistarplusplus.es|movistarligadecampeones8	ES?
+ligadecampeones9pormovistarplusplus.es|movistarligadecampeones9	ES?
+ligadecampeonespormovistarplusplus.es|ligadecampeonespormovistarplusplus	ES?
+ligadecampeonesuhdpormovistarplusplus.es|ligadecampeonespormovistarplusplus	ES?
+loupe.us|loupe	US?	i:Co54F0T.png
+loupe4k.us|loupe	US?
+loveandhiphop.us|lovehiphop	US?
+lovehiphop.us|lovehiphop	US?	i:rhGyebf.png
+lutv.us|lu	US?	i:1Iace5L.png
+lyubimoe.ru|lyubimoe	RU?
+lyubimoetv.ru|lyubimoe	RU?
+malabarchannel.in|malabar	IN?	i:Un2gxt4.png
+malltv.ge|მოლიტვ	GE?
+marutammusic.in|mntvmusic	IN?
+masalatv.pk|مصالحہ	PK?
+mbtv.us|mb	US?	i:LyqFr9E.png
+mceu.de|mceu	DE?	i:taZpcZt.png
+mchannel.id|m	ID?	i:pZ8acgI.png
+mchannel.mz|m	MZ?
+mchannel.th|m	TH?	i:vmETgay.png
+mctv.us|mc	US?	i:VXbHin6.png
+mentertainment.pk|m	PK?	i:0bOd6Tx.png
+mentertainmentchannel.mm|m	MM?	i:6PcdTZ2.png
+metro.ar|metro	AR?	i:D4nRp62.png
+metrotv.ar|metro	AR?	i:7f7M7zl.png
+mlbnetwork.us|mlb	US?	i:sA5V39D.png
+mmc.us|mmc	US?	i:O4NS2Ag.png
+mmctv.us|mmc	US?
+mnbsport.mn|mnbsport	MN?	i:z854PC3.png
+mnbsports.mn|mnbsport	MN?	i:LKxcTGD.png
+monumentalsportsnetwork.us|mnmt	US?
+monumentalsportsnetwork2.us|mnmt2	US?
+movistarplusplus.es|0,0pormovistarplusplus,canalplus,canalplus1	ES?
+mrtv.mm|mr	MM?	i:uyv7oJH.png
+mrtventertainment.mm|mr	MM?	i:c9q6oT0.png
+mtv.it|mtv	IT?
+mtvawkward.se|mtvawkward	SE?
+mtvclassic.us|mtvclassic	US?
+mtvgeordieshore.se|mtvgeordieshore	SE?
+mtvridiculousness.us|mtvridiculousness	US?
+musicapormovistarplusplus.es|festpormovistarplusplus,movistarfest	ES?
+myzentv.fr|myzen	FR?	i:fIi8o0C.png
+myzentv4k.fr|myzen	FR?	i:hjEKyR1.png
+nagoriktv.bd|নগরক	BD?
+nahaltv.ir|شبکهکودکونوجوان	IR?
+nashe.ru|nashe	RU?
+nashetv.ru|nashe	RU?
+nbcsportscaliforniaplus.us|nbcscaplus	US?
+nbntv.kr|내외경제	KR?
+nctv.us|nc	US?
+newfoundlandtv.ca|newfoundland	CA?	i:GXjWaOo.png
+newsindiatv.in|newsindia	IN?	https://jiotvimages.cdn.jio.com/dare_images/images/NewsIndiaTV.png
+newstvindia.in|newsindia	IN?	https://jiotvimages.cdn.jio.com/dare_images/images/News_TV_India.png
+nflchannel.us|nfl	US?	i:mPGtwAP.png
+nflnetwork.us|nfl	US?	t:en/8/8f/NFL_Network_logo.svg/960|p
+nickelodeon.de|nickelodeon	DE?
+noovo.ca|v	CA?
+noticias16.do|elcanaldelasnoticias	DO?
+nova.rs|nova	RS?
+novatv.rs|nova	RS?	i:hA9O8Bv.png
+novosadskatv.rs|novosadska	RS?
+nowsports1.hk|nowsport1	HK?	i:3BbhTQX.png
+nowsports2.hk|nowsport2	HK?	i:wkmjtNT.png
+nowsports4k1.hk|nowsport1	HK?	i:D0GgEQR.png
+nowsports4k2.hk|nowsport2	HK?	i:1R5HQUJ.png
+nrt.iq|nrt	ARAB?	i:4pNMVZB.png
+nrttv.iq|nrt	ARAB?	i:uGKGtbW.png
+nta.ng|nta	NG?	i:A6pw9hS.png
+ntaentertainment.ng|nta	NG?	i:DPuk6Vo.png
+ntv.ae|ntv	ARAB?	i:t59sqk1.png
+ntv.mn|ntv	MN?
+ntvsvoyaigra.ru|нтвсвояигра	RU?
+nueve.mx|nueve	MX?	t:commons/0/02/Nueve_%282018_logo%29.png/960
+nuevetv.mx|nueve	MX?
+o.id|o	ID?	https://s3cdn.panda-os.com/11261/upload/InShot_20260720_095112590.png
+o.ru|o,о	RU?	i:pDc665V.png
+one.eg|one	ARAB?
+onetv.dz|one	ARAB?	i:wluVKm3.png
+onetv.lb|one	ARAB?	i:O4DuR9G.png
+ontarioparliamentarynetwork.ca|ontarioparliamentary	CA?	i:xKXs6ER.png
+orangetelevisionnetwork.us|orange	US?
+orangetv.us|orange	US?	i:ANfTXIe.png
+pctv.us|pc	US?	i:jsW6MNL.png
+pervyyrespublikanskiy.ru|первыйреспубликанский	RU?
+phimhay.vn|hcatvphimhay	VN?
+pickleballtv.us|pb	US?
+pinkbh.ba|pinkbh	BA?	i:9gwqTbC.png
+plovdivorthodoxtv.bg|пловдивскаправославнателевизия,пптв	BG?
+plutotvserie.de|plutoserieplus	DE?
+prima4k.ro|prima	RO?
+primappv3.ro|looksportppv3	RO?
+primasportppv1.ro|looksportppv1	RO?
+primasportppv2.ro|looksportppv2	RO?
+primatv.ro|prima	RO?
+psikhologiya.ru|психология,психология21	RU?
+qbc.qa|كيوبيسي	ARAB?
+qtv.iq|qtv	ARAB?	i:GxrCIxz.png
+qub.ca|qubtele	CA?
+queretarofemeniltv.mx|qf	MX?
+radioparsifalradiovisione.it|canale98	IT?
+radioromaniaantenasatelor.ro|rras	RO?
+radioromaniaiasi.ro|rri	RO?
+radioromaniaresita.ro|rrr	RO?
+rbtv.us|rb	US?	i:yd4p1YW.png
+rchannel.th|r	TH?	https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/R%20Channel.png
+rctv.us|rc	US?	i:DWwequ0.png
+reallife.us|reallife	US?	i:tJdE3bc.png
+reallifenetwork.us|reallife	US?	i:spffjYg.png
+redeinternacionaldetv.br|redeinternacionalde	BR?	i:i2psU4x.png
+redemais.br|redemais	BR?	i:JSiZG2B.png
+redetvmais.br|redemais	BR?	https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png
+regionalnitelevizecz.cz|regionalnitelevize	CZ?
+rete8sport.it|ch75	IT?
+rmcafterfoottv.fr|afterfoot	FR?
+rockentertainmentsportsnetwork.us|resn	US?
+romatv.bg|роматв	BG?
+rpm.za|rpm	ZA?	i:gWJ1lN8.png
+rpmtv.za|rpm	ZA?	i:QIZoVv8.png
+rtelevision.do|r	DO?	https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg
+russianextreme.ru|rex,русскийэкстрим	RU?	i:hJK7mOW.png
+russkiyillusion.ru|русскийиллюзион	RU?
+russkiyillusioninternationalversion.ru|русскийиллюзионмеждународнаяверсия	RU?
+rvtv.us|rv	US?	i:pBBb0wx.png
+sadhna.in|sadhna	IN?
+sadhnatv.in|sadhna	IN?	https://dtil.tmsimg.com/assets/s143736_ld_h15_aa.png?lock=720x540
+sadsatellitechannel.sa|قناةصاد	ARAB?
+saigontv.us|saigon	US?	i:ORXmbok.png
+salamtv.ly|salam	ARAB?
+salamtv.ps|salam	ARAB?	i:Pabb5zd.jpg
+sanluisplus.ar|sanluisplus	AR?
+schannel.us|s	US?	i:YYXbCev.png
+schwarzrotgoldtv.de|srgt	DE?
+seilatv.it|seilatvcanale94	IT?
+seriespormovistarplusplus.es|canalplus2,canalplusazul,canalplusdos,canalplusrojo,canalplusseriesxtra,movistarseriesmania,movistarseriesxtra	ES?
+sgtv.us|sg	US?	i:rVyWa2A.png
+shanghaieducationtelevisionstation.cn|上海教育电视台	CN?
+shenzhensatellitetv.cn|深圳卫视	CN?
+shopping24h.vn|hcatv5shopping24h	VN?
+skat.bg|скат	BG?
+skycinemaspecial.de|skycinemamittelerde	DE?
+skycomedy.de|skycomedy	DE?	t:en/f/f0/Sky_Comedy_logo_2020.svg/960|p
+skymoviesclassics.nz|mgm	NZ?
+skysportaustria.at|skysportaustria	AT?	i:naccxPB.png
+smotrimchestnyydetektiv.ru|смотримчестныйдетектив	RU?
+sonymax.in|sonymax	IN?
+spacecityhomenetwork.us|schn	US?
+spacecoastgovernmenttelevision.us|scg	US?
+spedachannel.iq|speda	ARAB?	i:a5obr88.png
+spedatv.iq|speda	ARAB?	i:va3TVSd.jpg
+spiegeltv.de|spiegel	DE?
+sport.ua|sport	UA?	i:2ilV8af.png
+sportklub.nl|sportklub	NL?	i:W0XmUAm.png
+sportklub4k.nl|sportklub	NL?
+sportsnetpittsburgh.us|snp	US?
+sptv.us|sp	US?	i:fl8I3cg.png
+star4k.jp|star	JP?	i:9Me5cjz.png
+starchannel.jp|star	JP?
+starsports3.in|starsport3	IN?	https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_3/images/LOGO_HD/image.png
+stingraytiktokradio.ca|tiktokradioonstingraymusic	CA?
+sukachan1.jp|sukachan1	JP?	i:7IyVUoQ.png
+sukachan4k1.jp|sukachan1	JP?	i:P3PPRCc.png
+super.it|super	IT?	t:commons/2/2d/Super%21_logo_2021.svg/960|p
+supertv.it|super	IT?	i:hxF3yhw.png
+talkbirmingham.uk|birmingham,localbirmingham,madeinbirmingham	GB?
+talkbristol.uk|bristol,localbristol,madeinbristol	GB?
+talkcardiff.uk|cardiff,localcardiff,madeincardiff	GB?
+talkleeds.uk|leeds,localleeds,madeinleeds	GB?
+talkliverpool.uk|liverpool,localliverpool,madeinliverpool	GB?
+talknorthwales.uk|localnorthwales,madeinnorthwales,northwales	GB?
+talkteesside.uk|localteesside,madeinteesside,teesside	GB?
+talktynewear.uk|localtynewear,madeintynewear	GB?
+tamazighttv.ma|tamazight	ARAB?
+tbstv.jp|tbs	JP?
+tdmentertainment.mo|tdm	MO?
+tdmhd.mo|tdm	MO?
+teleiblea89.it|canale89	IT?
+teleradiofuturanissa.it|tfn	IT?
+teleregionelive.it|canale815	IT?
+televidaabundante.us|tva	US?
+tencricket.in|tencricket	IN?	i:K5XIFuW.png
+tenerifeplustv.es|tenerifeplusplus	ES?
+tentv.it|canale12	IT?
+thatsentertainment.uk|thats	GB?	https://img.freeviewplay.tv/s3ffbf797004c547005d202509369052c?w=160
+thatstv.uk|thats	GB?	i:rmdfcyG.png
+theasylum.us|asylum	US?	i:dx9tt1B.png
+thebeverlyhillbillies.us|beverlyhillbillies	US?
+thecitychannel.us|city	US?	i:fc70KO1.png
+thedoctors.us|doctors	US?	i:2sAz8dZ.png
+thefamilychannel.us|family	US?	u:en/5/5f/The_Family_Channel_Logo.png
+thelatinzonetv.us|latinzone	US?	https://www.vivalivetv.com/public/files/shows/0/1/2825-294x165-FFFFFF.jpg
+them.us|m	US?	t:commons/3/38/WMLW_2014_logo.svg/500|p
+timelesstelevision.us|timeless	US?	https://thetimeless.network/assets/img/work-timeless-tv.png
+timelesstv.us|timeless	US?	i:bjcpeVH.png
+tlc.fr|tlc	FR?
+tnchd.us|tnc	US?	i:wZm1mqa.png
+tnctv.us|tnc	US?
+tochkaotryva.ru|точкаотрыва	RU?
+toptv.rs|top	RS?	i:UJqbKEC.png
+tpa.es|tpa	ES?
+travelmix.ro|travelmix	RO?	i:4dMeEQO.png
+travelmix4k.ro|travelmix	RO?	i:Ga0bjZP.png
+tris.it|canale85	IT?
+tropictv.ml|tropic	ML?	i:vZkLcxc.jpeg
+trvmuji.ru|трвмужи	RU?
+tsentrkrasnoyarsk.ru|центркрасноярск	RU?
+tv1.it|tv1	IT?	https://massimoemanuelli.files.wordpress.com/2018/05/tv1-montevarchi.jpg
+tv5.ph|tv5	PH?	i:g3Q1qLK.png
+tv5monde.fr|tv5monde	FR?
+tv999.bg|тв999	BG?
+tvassembleiaparaiba.br|tvalpb	BR?
+tvbs.tw|tvbs	TW?	i:4RvCHWP.png
+tvbsentertainmentchannel.tw|tvbs	TW?	i:vRSyKo6.png
+tvbthai.th|tvbไทย	TH?
+tvcamara.br|tvcamara	BR?	i:Sdou1Ab.png
+tvcanalsur.do|tvcanalsur84	DO?
+tvificcao.pt|tvificcao	PT?	https://cdn.iol.pt/img/logostvi/branco/tvificcao.png
+tvme.ca|televisioncommunautairemonteregieestrie	CA?
+tvone.ba|tv1	BA?	i:aLtAPiX.png
+tvpresevo.rs|tvpresheva,твпрешево	RS?
+tvrodina.bg|твродина	BG?
+tvshumen.bg|телевизияшумен	BG?
+tvstarazagora.bg|твстаразагора,твстз	BG?
+tvstoychev.bg|твстойчев	BG?
+tvt.bg|tvtourism	BG?
+tvt.sk|tvt	SK?
+tytnetwork.us|tyt	US?	i:rZQWV08.png
+u.ru|u,ю	RU?	i:KDZvt0Q.png
+uamusic.ua|uamusic	UA?	u:commons/6/6c/UA_Music.png?_=20230223183537
+uchannel.id|u	ID?	i:qxkb0cy.png
+uhd1.lu|1	LU?	i:IMHoKTD.png
+uw.uk|w	GB?
+v2beattv.it|viib	IT?
+verba.ru|верба	RU?
+videotouring.it|canale87	IT?
+voapersian.us|voapersian	US?
+voatvpersian.us|voapersian	US?	i:TmqComb.png
+vptv.ro|valeaprahovei	RO?
+w.ie|w	IE?	t:commons/f/fd/W_%28UKTV%29_2022.svg/960|p
+wanzhousanxiayiminchannel.cn|三峡移民频道	CN?
+wciutv261.us|u	US?
+wctv.us|wc	US?
+wdvm251.us|wdvm25 1	US?	i:hhjSppw.png
+wdvmtv251.us|wdvm25 1	US?
+weqtld91.us|apg	US?
+wfnycd167.us|wfnycd	US?
+wggntv521.us|52wggn,wggn	US?
+wivmld391.us|wivm	US?
+wlyh491.us|wlyh49 1	US?
+wnetwork.ca|w	CA?	i:t7XdBh8.png
+wotftv261.us|wapa,wapaorlando	US?
+wpsg571.us|philly57,wpsg	US?
+wttv42.us|dot	US?
+wtv.iq|wtv	ARAB?
+wwxyld193.pr|maranatharadioministries	PR?
+xeipntdt.mx|xeipntdt	MX?	i:K0351vF.png
+xininglifestylechannel.cn|西宁生活频道	CN?
+xiningnewschannel.cn|西宁市广播电视台	CN?
+z.ca|z	CA?
+z.ua|z	UA?	i:E5aV5aa.png
+zafratv.es|zafra	ES?	https://i.ibb.co/BChc6HR/1293583425.jpg
+zal1.ru|шерлокхолмс	RU?
+zal11.ru|смешарики	RU?
+zal12.ru|комедии	RU?
+zal13.ru|жизньвдеревне	RU?
+zal14.ru|мажор	RU?
+zal15.ru|впоискахерша	RU?
+zal16.ru|знакисудьбы	RU?
+zal18.ru|простоквашино	RU?
+zal19.ru|ментвзаконе	RU?
+zal2.ru|постучисьвмоюдверь	RU?
+zal20.ru|исторический	RU?
+zal21.ru|склифосовский	RU?
+zal22.ru|сельскийдетектив	RU?
+zal23.ru|советскиефильмы	RU?
+zal24.ru|пополямпогорам	RU?
+zal25.ru|советскийдетектив	RU?
+zal27.ru|улицыразбитыхфонарей	RU?
+zal3.ru|ментовскиевойны	RU?
+zal4.ru|мелодрамы	RU?
+zal5.ru|солдаты	RU?
+zal6.ru|некрасиваяподружка	RU?
+zal7.ru|летающиезвери	RU?
+zal8.ru|агентнациональнойбезопасности	RU?
+zeetamilnews.in|zeenewstamil,zeeதமழnews,ஜநயஸதமழ	IN?
+zonatudn.us|tudnzona	US?
+zoopark.ru|zooпарк	RU?
+FR|recordnews	recordnews.br@
+GB|bbcworldnews	bbcnews.uk@
+GB|itv1granada	itv1.uk@
+GB|itv1granadaplus1	itv1.uk@
+GB|popmaxplus1	popmax.uk@
+IR|imamhussein1	imamhusseintv1.iq@
+PT|recordnews	recordnews.br@
+US|cinemaxwest	cinemax.us@
+ajmantv.ae|ajman	ARAB?	i:hVNIwgE.png
 # end

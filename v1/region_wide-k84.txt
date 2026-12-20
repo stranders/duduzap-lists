@@ -1,6 +1,6 @@
 # DuduZap: names of channels made for a whole region, from iptv-org's public channel database.
 # "REGION|name TAB the countries with a feed of their own (- none)". Lines that begin with # say nothing.
-# made 2026-12-18
+# made 2026-12-20
 AFRICA|abnafrica	US
 AFRICA|africa24	FR
 AFRICA|africa24 en	FR
@@ -11,7 +11,6 @@ AFRICA|africanewsen fr	-
 AFRICA|amani	SN
 AFRICA|bbcbrit	AU,DK,FI,IS,NO,PL,SE
 AFRICA|bbcnews	GB
-AFRICA|bbcworldnews	GB
 AFRICA|bblackafrica	-
 AFRICA|bloomberg	AU,US
 AFRICA|bloombergbusiness	AU,US
@@ -21,7 +20,7 @@ AFRICA|canaf54	GB
 AFRICA|canal2international	CM
 AFRICA|canal2movie	CM
 AFRICA|canalplusfamilyafrique	-
-AFRICA|canalplusmagic	-
+AFRICA|canalplusmagic	FR
 AFRICA|cartoonafrica	-
 AFRICA|cbeebiesafrica	-
 AFRICA|cbsjusticeafrica	-
@@ -134,7 +133,6 @@ ARAB|bahraininternational	-
 ARAB|bbc ar	-
 ARAB|bbclifestyle	GB,HK,MY,PH,PL,RO,SG
 ARAB|bbcnews	GB
-ARAB|bbcworldnews	GB
 ARAB|bebe	-
 ARAB|beindrama1	-
 ARAB|beingourmet	-
@@ -184,8 +182,7 @@ ARAB|duna2autonomia	AU,HU,NZ
 ARAB|dunaworld	AU,HU,NZ
 ARAB|dw	DE,PR,US
 ARAB|eclutch ar	-
-ARAB|eclutchaccess	-
-ARAB|eclutchlive1	-
+ARAB|eclutchlive2	-
 ARAB|eclutchعربي	-
 ARAB|emiddle	-
 ARAB|ertcosmos	GR
@@ -325,11 +322,11 @@ ASIA|b4umovie	CA,GB,IN,US
 ASIA|b4umusic	CA,GB,IN,US
 ASIA|balastan	-
 ASIA|bbcnews	GB
-ASIA|bbcworldnews	GB
 ASIA|bebe	-
 ASIA|bilimilim	-
 ASIA|bite	-
 ASIA|bjgtjmefreemovie	-
+ASIA|blippifriends	-
 ASIA|bloomberg	AU,US
 ASIA|bloombergbusiness	AU,US
 ASIA|btvworld	-
@@ -586,7 +583,6 @@ LATAM|azclic	-
 LATAM|azcorazon	ES
 LATAM|babyfirst	BR,US
 LATAM|bbcnews	GB
-LATAM|bbcworldnews	GB
 LATAM|bblackcaribbean	-
 LATAM|bblackclassik	-
 LATAM|bether	US

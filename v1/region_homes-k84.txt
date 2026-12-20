@@ -1,6 +1,6 @@
 # DuduZap: channels of the one Arab region that are one Arab state's own, from iptv-org's public channel database.
 # "key TAB state TAB id". Lines that begin with # say nothing.
-# made 2026-12-18
+# made 2026-12-20
 ARAB|1tv	IQ	alawlatv.iq
 ARAB|218	LY	218tv.ly
 ARAB|218news	LY	218news.ly
@@ -29,6 +29,7 @@ ARAB|aghaniaghani	LB	aghaniaghanitv.lb
 ARAB|ahlalquran	SA	ahlalqurantv.sa
 ARAB|ahlualquran	SA	ahlualqurantv.sa
 ARAB|aic	YE	aictv.ye
+ARAB|ajman	AE	ajmantv.ae
 ARAB|ajyal	PS	ajyaltv.ps
 ARAB|al24news	DZ	al24news.dz
 ARAB|al24newsinternational	DZ	al24newsinternational.dz
@@ -47,14 +48,17 @@ ARAB|alaqaria	DZ	alaqariatv.dz
 ARAB|alaqsa	PS	alaqsatv.ps
 ARAB|alassema	EG	alassematv.eg
 ARAB|alawla	IQ	alawlatv.iq
+ARAB|alawlairaq	IQ	alawlatv.iq
 ARAB|alayyam	IQ	alayyamtv.iq
 ARAB|albaghdadia1	IQ	albaghdadia1.iq
 ARAB|albaghdadia2	IQ	albaghdadia2.iq
+ARAB|albaraka	DZ	albarakatv.dz
 ARAB|albawadi	KW	albawaditv.kw
 ARAB|aldafrah	AE	aldafrahtv.ae
 ARAB|aldiwaniyah	IQ	aldiwaniyah.iq
 ARAB|alebaa	IQ	alebaatv.iq
 ARAB|alekhbariya	SA	alekhbariya.sa
+ARAB|alemarat	AE	abudhabiemirates.ae
 ARAB|alerthalnabawi	JO	alerthalnabawichannel.jo
 ARAB|aleshraq	IQ	aleshraqtv.iq
 ARAB|aletejah	IQ	aletejah.iq
@@ -92,6 +96,7 @@ ARAB|aljadeed	LB	aljadeed.lb
 ARAB|aljanoub	IQ	aljanoubtv.iq
 ARAB|aljanoubiya	TN	aljanoubiyatv.tn
 ARAB|aljawadain	IQ	aljawadaintv.iq
+ARAB|aljoumhouriya	YE	aljoumhouriyatv.ye
 ARAB|alkafeelbetweenthe2holyshrines	IQ	alkafeelbetweenthetwoholyshrines.iq
 ARAB|alkafeeltheentranceoftheholysanctuary	IQ	alkafeeltheentranceoftheholysanctuary.iq
 ARAB|alkafeeltheholytomb	IQ	alkafeeltheholytomb.iq
@@ -129,6 +134,7 @@ ARAB|almasar	LY	almasartv.ly
 ARAB|almasaraloulasatellite	IQ	almasaraloulasatellitechannel.iq
 ARAB|almasirah	YE	almasirah.ye
 ARAB|almasirahmubacher	YE	almasirahmubacher.ye
+ARAB|almasriya	EG	almasriyah.eg
 ARAB|almasriyah	EG	almasriyah.eg
 ARAB|almawsleya	IQ	almawsleyatv.iq
 ARAB|almergab	SA	almergabtv.sa
@@ -178,6 +184,7 @@ ARAB|alsumaria	IQ	alsumaria.iq
 ARAB|alsunnahalnabawiyah	SA	alsunnahalnabawiyahtv.sa
 ARAB|altaghier	JO	altaghiertv.jo
 ARAB|altaleaa	IQ	altaleaatv.iq
+ARAB|althania	SY	althania.sy
 ARAB|alwasat	LY	wasattv.ly
 ARAB|alwathaeqya	EG	alwathaeqya.eg
 ARAB|alwesam	SA	alwesamtv.sa
@@ -383,6 +390,7 @@ ARAB|inews	IQ	inews.iq
 ARAB|iraq24	IQ	iraq24.iq
 ARAB|iraqeducationalsat	IQ	iraqeducationalsat.iq
 ARAB|iraqfuture	IQ	iraqfuture.iq
+ARAB|iraqiasport	IQ	aliraqiasport.iq
 ARAB|iraqkids	IQ	iraqkids.iq
 ARAB|iraqnow	IQ	iraqnow.iq
 ARAB|ismaoona	JO	ismaoonatv.jo
@@ -460,6 +468,7 @@ ARAB|lpc	LY	libyapanoramachannel.ly
 ARAB|ltv	LB	lanatv.lb
 ARAB|ltvplus	LB	lanatvplus.lb
 ARAB|m24	MA	m24tv.ma
+ARAB|m24maroc	MA	m24tv.ma
 ARAB|maan	PS	maantv.ps
 ARAB|madrasetna1	EG	madrasetna1.eg
 ARAB|madrasetna2	EG	madrasetna2.eg
@@ -479,6 +488,7 @@ ARAB|mawwal	PS	mawwal.ps
 ARAB|mazzika	EG	mazzika.eg
 ARAB|mbciraq	IQ	mbciraq.iq
 ARAB|mbcmasr	EG	mbcmasr.eg
+ARAB|mbcmasr1	EG	mbcmasr.eg
 ARAB|mbcmasr2	EG	mbcmasr2.eg
 ARAB|mediaoffice	AE	mediaoffice.ae
 ARAB|mehwar	EG	elmehwarchannel.eg
@@ -486,8 +496,10 @@ ARAB|melodyclassic	EG	melodyclassic.eg
 ARAB|melodyfm	JO	melodyfm.jo
 ARAB|menhag	EG	menhagtv.eg
 ARAB|mfm	LB	mfm.lb
+ARAB|misksyria	SY	misksyria.sy
 ARAB|misralbalad	EG	misralbalad.eg
 ARAB|misralzeraya	EG	misralzeraya.eg
+ARAB|mix1	EG	mixone.eg
 ARAB|mixbelaraby	EG	mixbelaraby.eg
 ARAB|mixhollywood	EG	mixhollywood.eg
 ARAB|mixkurdy	IQ	mixkurdy.iq
@@ -536,6 +548,7 @@ ARAB|nubar	IQ	nubartv.iq
 ARAB|nubarplusplus	IQ	nubarplusplus.iq
 ARAB|oman	OM	omantv.om
 ARAB|omancultural	OM	omantvcultural.om
+ARAB|omanculture	OM	omantvcultural.om
 ARAB|omanmubashir	OM	omantvmubashir.om
 ARAB|omansport	OM	omansportstv.om
 ARAB|omg	EG	omgchannel.eg
@@ -628,6 +641,8 @@ ARAB|samarra	IQ	samarratv.iq
 ARAB|samira	DZ	samiratv.dz
 ARAB|saudi1	SA	alsaudiya.sa
 ARAB|saudiaradio	SA	saudiaradio.sa
+ARAB|saudiquran	SA	alquranalkareemtv.sa
+ARAB|saudisunnah	SA	alsunnahalnabawiyahtv.sa
 ARAB|saudithaqafiya	SA	saudithaqafiyatv.sa
 ARAB|sawtelmada	LB	sawtelmada.lb
 ARAB|sayedatalshasha	SA	sayedatalshasha.sa
@@ -648,6 +663,7 @@ ARAB|sharjah2	AE	sharjah2.ae
 ARAB|sharjahradio	AE	sharjahradio.ae
 ARAB|sharjahradioquran	AE	sharjahradioquran.ae
 ARAB|sharjahsport	AE	sharjahsports.ae
+ARAB|sharjahsport2	AE	sharjahsports2.ae
 ARAB|sharm	EG	3yoontv.eg
 ARAB|sheba	YE	shebatv.ye
 ARAB|sheikhyoussefftouni	LB	sheikhyoussefftounitv.lb
@@ -675,6 +691,7 @@ ARAB|sscextra1	SA	sscextra1.sa
 ARAB|sscextra2	SA	sscextra2.sa
 ARAB|sscextra3	SA	sscextra3.sa
 ARAB|suboro	LB	suborotv.lb
+ARAB|sudan	SD	sudantv.sd
 ARAB|suhail	YE	suhailtv.ye
 ARAB|sunna	SA	sunnatv.sa
 ARAB|sydatelshasha	SA	sayedatalshasha.sa
@@ -700,6 +717,8 @@ ARAB|thakafah	JO	thakafahtv.jo
 ARAB|thikrayat	SA	thikrayattv.sa
 ARAB|tishk	IQ	tishktv.iq
 ARAB|tt1	TN	tt1.tn
+ARAB|tunisianational1	TN	elwatania1.tn
+ARAB|tunisianational2	TN	elwatania2.tn
 ARAB|tunisiashop	TN	tunisiashoptv.tn
 ARAB|tunisie1	TN	tt1.tn
 ARAB|tunisieimmobilier	TN	tunisieimmobiliertv.tn
@@ -815,6 +834,7 @@ ARAB|السلامتيفي	DZ	essalamtv.dz
 ARAB|السورية	SY	alsouriyatv.sy
 ARAB|السومرية	IQ	alsumaria.iq
 ARAB|الشارقةالرياضية	AE	sharjahsports.ae
+ARAB|الشارقةالرياضية2	AE	sharjahsports2.ae
 ARAB|الشارقةتيفي	AE	sharjahtv.ae
 ARAB|الشارقةراديو	AE	sharjahradio.ae
 ARAB|الشباب	LB	nourelshabeb.lb
@@ -919,6 +939,7 @@ ARAB|قناةالاقصى	PS	serajtv.ps
 ARAB|قناةالانوار2	IQ	anwartv2.iq
 ARAB|قناةالاولىالعراقية	IQ	alawlatv.iq
 ARAB|قناةالباهية	DZ	bahiatv.dz
+ARAB|قناةالبركة	DZ	albarakatv.dz
 ARAB|قناةالبوادي	KW	albawaditv.kw
 ARAB|قناةالتغييرالفضائية	JO	altaghiertv.jo
 ARAB|قناةالتناصحالفضائية	LY	tanasuhtv.ly
@@ -927,6 +948,7 @@ ARAB|قناةالثانيةالفضائية	IQ	anwartv2.iq
 ARAB|قناةالثقافية	MA	athaqafia.ma
 ARAB|قناةالجامعةالمغربية	MA	campusmaroctv.ma
 ARAB|قناةالجزائرالدولية	DZ	al24news.dz
+ARAB|قناةالجمهورية	YE	aljoumhouriyatv.ye
 ARAB|قناةالجنوب	IQ	aljanoubtv.iq
 ARAB|قناةالجنوبية	TN	aljanoubiyatv.tn
 ARAB|قناةالحياة	DZ	elhayattv.dz
@@ -998,6 +1020,7 @@ ARAB|قناةولات	SY	welattv.sy
 ARAB|كويتالأخبار	KW	ktvnews.kw
 ARAB|ليبياالمستقبل	LY	libyamostakbal.ly
 ARAB|مزيكا	EG	mazzika.eg
+ARAB|مسكسوريا	SY	misksyria.sy
 ARAB|مطبخرؤيا	JO	royakitchen.jo
 ARAB|موسيقىرؤيا	JO	royamusic.jo
 ARAB|نايلدراما	EG	niledrama.eg
