@@ -34,8 +34,13 @@ PLACE|name.
   of either stands). Every entry is "key TAB address", the address after "!" (wrong), "~" (held), "+" (added) or none
   (right), written short or a whole https address; 100 entries at least, a key once; against the list published before
   no more than a tenth lost. OR the off switch, as for tv_logos.
+- name_spelling.txt (D-489): a channel's name in its own spelling. Every entry is "letters TAB spelling [TAB places]":
+  the letters are the spelling's own letters, figures, "+" and "&" in small letters without accents, the spelling 60
+  letters at most, the places two capital letters each with a space between; no address stands in it; 20 entries at
+  least; not half of the entries published before are lost.
 """
 import os
+import unicodedata
 import re
 import subprocess
 import sys
@@ -65,7 +70,15 @@ FEWEST_TV = 1_000
 TV_HEAD = re.compile(r"@[A-Z]{2,8}\t[a-z0-9-]+(/[a-z0-9-]+)?\t[a-z]{2,3}$")
 TV_WORD = re.compile(r"[^\s/\\#@]+$")
 OFF = "# off"
-NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS, TV, SHARED, MARKS = "not", "names", "logos", "homes", "wide", "channels", "tv", "shared", "marks"
+NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, SPELL = "not", "names", "logos", "homes", "wide", "channels", "tv", "shared", "marks", "spell"
+FEWEST_SPELL = 20
+PLACES = re.compile(r"[A-Z]{2}( [A-Z]{2})*$")
+
+
+def letters_of(s):
+    """The app's NameSpelling.lettersOf: letters, figures, '+' and '&', accents dropped, small."""
+    plain = s if s.isascii() else unicodedata.normalize("NFD", s)
+    return "".join(c.lower() for c in plain if unicodedata.category(c) != "Mn" and (c.isalnum() or c in "+&"))
 
 
 def kind_of(name):
@@ -73,6 +86,8 @@ def kind_of(name):
         return NOT
     if name == "shown_names.txt":
         return NAMES
+    if name == "name_spelling.txt":
+        return SPELL
     if HOMES_FILE.match(name):
         return HOMES
     if WIDE_FILE.match(name):
@@ -104,6 +119,19 @@ def entries(text, kind):
             continue
         parts = line.split("\t")
         key = parts[0]
+        if kind == SPELL:
+            ok = len(parts) in (2, 3) and parts[0] and parts[1] and parts[1] == parts[1].strip() and len(parts[1]) <= LONGEST_NAME \
+                and not any(ord(c) < 32 for c in parts[1]) and letters_of(parts[1]) == parts[0] \
+                and (len(parts) == 2 or PLACES.match(parts[2]))
+            if not ok:
+                faults.append(f"line {n}: not 'letters TAB spelling [TAB places]' with the spelling's own letters")
+                continue
+            key = parts[0] + ("\t" + parts[2] if len(parts) == 3 else "")
+            if key in out:
+                faults.append(f"line {n}: the letters stand twice for the same places")
+                continue
+            out[key] = parts[1]
+            continue
         if kind == CHANNELS:
             faults += channel_line(n, parts, out)
             continue
@@ -282,6 +310,8 @@ def main():
             faults.append(f"{len(now)} entries where {FEWEST_LOGOS} are the least")
         if kind == CHANNELS and len(now) < FEWEST_CHANNELS:
             faults.append(f"{len(now)} keys where {FEWEST_CHANNELS} are the least")
+        if kind == SPELL and len(now) < FEWEST_SPELL:
+            faults.append(f"{len(now)} entries where {FEWEST_SPELL} are the least")
         if kind == SHARED and not off and len(now) < FEWEST_SHARED:
             faults.append(f"{len(now)} entries where {FEWEST_SHARED} are the least")
         if kind == MARKS and not off and len(now) < FEWEST_MARKS:
