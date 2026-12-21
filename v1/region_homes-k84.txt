@@ -1,6 +1,6 @@
 # DuduZap: channels of the one Arab region that are one Arab state's own, from iptv-org's public channel database.
 # "key TAB state TAB id". Lines that begin with # say nothing.
-# made 2026-12-20
+# made 2026-12-21
 ARAB|1tv	IQ	alawlatv.iq
 ARAB|218	LY	218tv.ly
 ARAB|218news	LY	218news.ly
@@ -40,6 +40,7 @@ ARAB|alaimma	IQ	alaimmatv.iq
 ARAB|alalamalyawm	SA	alalamalyawm.sa
 ARAB|alalamnewssyria	SY	alalamnewschannelsyria.sy
 ARAB|alamaken	SA	alamakentv.sa
+ARAB|alanbar	IQ	anbartvchannel.iq
 ARAB|alanis	DZ	alanistv.dz
 ARAB|alanwar	KW	alanwartv.kw
 ARAB|alanwar2	IQ	anwartv2.iq
@@ -70,6 +71,7 @@ ARAB|alfathforkids	EG	alfathatfaltv.eg
 ARAB|alfathsonnah	EG	alfathsonnahtv.eg
 ARAB|algeria3	DZ	tv3.dz
 ARAB|algerian	DZ	tv1.dz
+ARAB|alghadalmushreq	YE	alghadye.ye
 ARAB|alghadeer	IQ	alghadeertv.iq
 ARAB|alghadye	YE	alghadye.ye
 ARAB|alghurfah	YE	alghurfahtv.ye
@@ -146,6 +148,7 @@ ARAB|alnaharalgadid	EG	alnaharalgadid.eg
 ARAB|alnahardrama	EG	alnahardrama.eg
 ARAB|alnaharnoor	EG	alnaharnoor.eg
 ARAB|alnajahnews	PS	alnajahnews.ps
+ARAB|alnojaba	IQ	alnujabatv.iq
 ARAB|alnujaba	IQ	alnujabatv.iq
 ARAB|alons	MA	alonstv.ma
 ARAB|aloula	EG	ertu1.eg
@@ -156,6 +159,7 @@ ARAB|alqudstoday	PS	alqudstodaytv.ps
 ARAB|alquran	IQ	alquran.iq
 ARAB|alquranalkareem	SA	alquranalkareemtv.sa
 ARAB|alrabiaa	IQ	alrabiaatv.iq
+ARAB|alrabiaairaq	IQ	alrabiaatv.iq
 ARAB|alrahma	EG	alrahma.eg
 ARAB|alrai	KW	alraitv.kw
 ARAB|alrasheed	IQ	alrasheedtv.iq
@@ -185,6 +189,7 @@ ARAB|alsunnahalnabawiyah	SA	alsunnahalnabawiyahtv.sa
 ARAB|altaghier	JO	altaghiertv.jo
 ARAB|altaleaa	IQ	altaleaatv.iq
 ARAB|althania	SY	althania.sy
+ARAB|althaqafeya	SA	saudithaqafiyatv.sa
 ARAB|alwasat	LY	wasattv.ly
 ARAB|alwathaeqya	EG	alwathaeqya.eg
 ARAB|alwesam	SA	alwesamtv.sa
@@ -281,6 +286,8 @@ ARAB|dzairtube	DZ	dzairtubetv.dz
 ARAB|dznews	DZ	dznewstv.dz
 ARAB|echorouk	DZ	echorouktv.dz
 ARAB|echorouknews	DZ	echorouknews.dz
+ARAB|echourouk	DZ	echorouktv.dz
+ARAB|echourouknews	DZ	echorouknews.dz
 ARAB|egyptian	EG	egyptiantv.eg
 ARAB|egyptqurankareem	EG	egyptqurankareem.eg
 ARAB|eladjwaa	DZ	eladjwaatv.dz
@@ -448,6 +455,8 @@ ARAB|kurdmaxshow	IQ	kurdmaxshow.iq
 ARAB|kurdmaxsorani	IQ	kurdmaxsorani.iq
 ARAB|kurdsat	IQ	kurdsat.iq
 ARAB|kurdsatnews	IQ	kurdsatnews.iq
+ARAB|kuwait1	KW	ktv1.kw
+ARAB|kuwaitsport	KW	ktvsport.kw
 ARAB|lana	LB	lanatv.lb
 ARAB|lanaplus	LB	lanatvplus.lb
 ARAB|libya1	LY	libyaone.ly
@@ -499,6 +508,7 @@ ARAB|mfm	LB	mfm.lb
 ARAB|misksyria	SY	misksyria.sy
 ARAB|misralbalad	EG	misralbalad.eg
 ARAB|misralzeraya	EG	misralzeraya.eg
+ARAB|misrqurankareem	EG	egyptqurankareem.eg
 ARAB|mix1	EG	mixone.eg
 ARAB|mixbelaraby	EG	mixbelaraby.eg
 ARAB|mixhollywood	EG	mixhollywood.eg
@@ -509,6 +519,7 @@ ARAB|nabaa	LB	nabaatv.lb
 ARAB|nablus	PS	nablustv.ps
 ARAB|nativity	PS	nativitytv.ps
 ARAB|nbn	LB	nbn.lb
+ARAB|nbnlebanon	LB	nbn.lb
 ARAB|nefzawa	TN	nefzawatv.tn
 ARAB|nessma	TN	nessmaeljadida.tn
 ARAB|nessmaeljadida	TN	nessmaeljadida.tn
@@ -640,6 +651,7 @@ ARAB|samadubai	AE	samadubai.ae
 ARAB|samarra	IQ	samarratv.iq
 ARAB|samira	DZ	samiratv.dz
 ARAB|saudi1	SA	alsaudiya.sa
+ARAB|saudiaalekhbariya	SA	alekhbariya.sa
 ARAB|saudiaradio	SA	saudiaradio.sa
 ARAB|saudiquran	SA	alquranalkareemtv.sa
 ARAB|saudisunnah	SA	alsunnahalnabawiyahtv.sa
@@ -692,6 +704,8 @@ ARAB|sscextra2	SA	sscextra2.sa
 ARAB|sscextra3	SA	sscextra3.sa
 ARAB|suboro	LB	suborotv.lb
 ARAB|sudan	SD	sudantv.sd
+ARAB|sudandrama	SD	sudandrama.sd
+ARAB|sudanmusic	SD	sudanmusic.sd
 ARAB|suhail	YE	suhailtv.ye
 ARAB|sunna	SA	sunnatv.sa
 ARAB|sydatelshasha	SA	sayedatalshasha.sa
@@ -706,6 +720,7 @@ ARAB|syriasport	SY	syriasportstv.sy
 ARAB|taha	LB	tahatv.lb
 ARAB|talakidsclub	JO	talakidsclub.jo
 ARAB|tanasuh	LY	tanasuhtv.ly
+ARAB|telelebanon	LB	teleliban.lb
 ARAB|teleliban	LB	teleliban.lb
 ARAB|telemaroc	MA	telemaroc.ma
 ARAB|televisiontunisienne1	TN	elwatania1.tn
@@ -742,6 +757,7 @@ ARAB|tvقناةعاد	YE	tv3ad.ye
 ARAB|ugarit	SY	ugarittv.sy
 ARAB|unews	LB	unews.lb
 ARAB|utv	IQ	utv.iq
+ARAB|utviraq	IQ	utv.iq
 ARAB|voiceoflebanon	LB	voiceoflebanon.lb
 ARAB|waadchannels	LY	waadchannelstv.ly
 ARAB|waar	IQ	waartv.iq

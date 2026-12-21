@@ -1,6 +1,6 @@
 # DuduZap: names more than one channel of iptv-org's public channel database carries (the part of a channel's key after
 # the bar), then "PLACE|name" where such a name is a run of words of another channel's name in that place.
-# made 2026-12-20
+# made 2026-12-21
 10
 11
 12канал
@@ -1041,6 +1041,7 @@ noresponse
 norte
 nortevision
 nostalgia
+not
 nour
 nova
 novasport
@@ -2511,7 +2512,6 @@ BS|island
 BS|onecaribbean
 BS|rushsport
 BS|sportextra
-BS|sunshine
 BS|talk
 BT|channel3
 BT|yasnae
@@ -2831,7 +2831,6 @@ CH|premium
 CH|prosieben
 CH|prosiebenmaxx
 CH|puls
-CH|radioticino
 CH|redbull
 CH|rts
 CH|sat1
@@ -4620,6 +4619,7 @@ IT|premium
 IT|primo
 IT|racing
 IT|radio2
+IT|radioticino
 IT|rds
 IT|report
 IT|san

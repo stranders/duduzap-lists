@@ -2,7 +2,7 @@
 # "key TAB id", and "TAB logo" where that list has no logo of the channel; "@" after the id: carried from abroad. Lines that begin with # say nothing.
 # "key*end,end TAB id": the keys key+end. "PLACE=COUNTRY TAB name,name": PLACE|name is the channel the logo list has as COUNTRY|name.
 # "id|name,name TAB PLACE? [TAB logo]": names of the channel a row's key may carry only with that id as its own guide ID.
-# made 2026-12-20
+# made 2026-12-21
 AD|cineespanolpormovistarplusplus	cineespanolpormovistarplusplus.es@
 AD|cinepormovistarplusplus	cinepormovistarplusplus.es@
 AD|clasicospormovistarplusplus	clasicospormovistarplusplus.es@
@@ -2081,6 +2081,7 @@ KR|kbs24news	kbs24news.kr	i:ObWsxCy.png
 KR|kbsnlife	kbsnlife.kr	i:ZIIb0kU.png
 KR|kbsprime	kbsprime.kr	i:j8esmss.png
 KR|kbsw	kbsw.kr	i:F50NjOw.png
+KR|kbsworld24	kbsworld24.kr	t:commons/9/94/KBS_World_24_logo.svg/500|p
 KR|km	kmtv.kr	i:eysZDoU.png
 KR|nationalgeographic	nationalgeographic.kr	t:commons/f/fc/Natgeologo.svg/960|p
 KR|nbn	nbntv.kr
@@ -3355,7 +3356,6 @@ US|dejaview	dejaview.ca@
 US|depeliculaclasico	depeliculaclasico.mx@
 US|directvsportfight	directvsportsfight.us	t:commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960
 US|discoverycivilizationlatinamerica	discoverycivilizationlatinamerica.us	i:FkRWEBQ.png
-US|discoveryscience	discoveryscience.us	t:commons/8/8b/Discovery_science_new_logo_2017.png/960
 US|disneyxdlatinamerica	disneyxdlatinamerica.us	t:commons/a/a8/2015_Disney_XD_logo.svg/500|p
 US|divineuk	divinetvuk.us
 US|divineusa	divinetvusa.us
@@ -3387,8 +3387,22 @@ US|euronews en	euronewsenglish.fr@
 US|euronews fr	euronewsfrench.fr@
 US|fairchild2	fairchildtv2.ca@
 US|fanatiz1	fanatiz1.us
+US|fanduelsportdetroit	fanduelsportsnetworkdetroit.us	t:commons/b/b2/FanDuel_Sports_Network_Detroit_logo.svg/500|p
+US|fanduelsportflorida	fanduelsportsnetworkflorida.us	i:V1XSgDr.png
 US|fanduelsportgreatlakes	fanduelsportsnetworkgreatlakes.us	i:OyZZ2J5.png
+US|fanduelsportindiana	fanduelsportsnetworkindiana.us	i:HrtNQLu.png
+US|fanduelsportkansascity	fanduelsportsnetworkkansascity.us	i:RKM4iKv.png
+US|fanduelsportmidwest	fanduelsportsnetworkmidwest.us	i:EjqmI1v.png
+US|fanduelsportnorth	fanduelsportsnetworknorth.us	i:VCy962a.png
+US|fanduelsportohio	fanduelsportsnetworkohio.us	i:dcNrFyg.png
+US|fanduelsportoklahoma	fanduelsportsnetworkoklahoma.us	i:iUZ7jIx.png
 US|fanduelsportsocal	fanduelsportsnetworksocal.us
+US|fanduelsportsouth	fanduelsportsnetworksouth.us	i:gU37xzJ.png
+US|fanduelsportsoutheast	fanduelsportsnetworksoutheast.us	i:BUmngwB.png
+US|fanduelsportsouthwest	fanduelsportsnetworksouthwest.us	i:fuGKMAP.png
+US|fanduelsportsun	fanduelsportsnetworksun.us	i:TvrHLaH.png
+US|fanduelsportwest	fanduelsportsnetworkwest.us	i:0s0Vc5X.png
+US|fanduelsportwisconsin	fanduelsportsnetworkwisconsin.us	i:w7pVHNW.png
 US|fave	favetv.us
 US|foxfamilymovie	foxfamilymovies.us	i:TnPN4nP.png
 US|foxlife	foxlife.us	i:O2miSLA.png
@@ -3958,40 +3972,107 @@ ZM|muvi2	muvitv2.zm
 ZM|muvisport	muvitvsports.zm
 ZM|prismafrica	prismafrica.zm
 ZW|zbc2	zbcchannel2.zw	i:akdeQKT.png
+4K|sportsnet360	sportsnet360.ca@
+AFRICA|ab1	ab1.fr
 AFRICA|africa24	africa24.fr
+AFRICA|africa24sport	africa24sport.fr
+AFRICA|aljazeera	aljazeera.qa
+AFRICA|aplusinternational	aplusinternational.fr
 AFRICA|b1	bonetv.cd
+AFRICA|bbclifestyle	bbclifestyle.uk
+AFRICA|bblackafrica	bblackafrica.fr
+AFRICA|bloomberg	bloombergtv.us@
+AFRICA|canalplusactioncentre	canalplusactioncentre.fr
+AFRICA|canalplusactionouest	canalplusactionouest.fr
+AFRICA|canalpluscinemacentre	canalpluscinemacentre.fr
+AFRICA|canalpluscinemaouest	canalpluscinemaouest.fr
+AFRICA|canalplusfamilycentre	canalplusfamilycentre.fr
+AFRICA|canalplusfamilyouest	canalplusfamilyouest.fr
+AFRICA|canalpluspremierecentre	canalpluspremierecentre.fr
+AFRICA|canalpluspremiereouest	canalpluspremiereouest.fr
+AFRICA|cnninternational	cnninternational.us
+AFRICA|comedycentral	comedycentralafrica.us
 AFRICA|congo	digitalcongotv.cd
+AFRICA|cuisines	cuisines.fr
 AFRICA|dr	drtvinternational.cg
+AFRICA|eextra	eextra.za
+AFRICA|erisat	erisat.us
+AFRICA|etele	etele.bj
+AFRICA|evasion	evasiontv.gn
+AFRICA|france24	france24.fr@
+AFRICA|gulliafrica	gulliafrica.fr
+AFRICA|impact	impacttv.bf
+AFRICA|ivoiremusic	ivoiretvmusic.ci
+AFRICA|ludikids	ludikids.fr
+AFRICA|m6international	m6international.fr
+AFRICA|melodydafrique	melodydafrique.fr
+AFRICA|mtvfrance	mtv.fr
 AFRICA|nollywood	nollywoodtv.fr
 AFRICA|nollywoodepic	nollywoodtvepic.fr
 AFRICA|novelas	novelastv.fr
+AFRICA|piwiplus	piwiplus.fr
+AFRICA|raiitalia	raiitalia.it
+AFRICA|realtime	realtimeafrica.us
 AFRICA|rtb	rtb.bf
+AFRICA|rtl9	rtl9.lu
 AFRICA|rtnb	rtnbtv.bi
 AFRICA|rtnc	rtnc.cd
+AFRICA|russiatoday	rt.ru
 AFRICA|rwanda	rwandatv.rw
 AFRICA|tf1	tf1.fr
+AFRICA|tfx	tfx.fr
+AFRICA|tiji	tiji.fr
+AFRICA|toutelhistoire	toutelhistoire.fr
 AFRICA|traceafrica	traceafrica.fr@
 AFRICA|tracecaribbean	tracecaribbean.fr
 AFRICA|tracegospel	tracegospel.fr
+AFRICA|tracekitoko	tracekitoko.fr
 AFRICA|tracelatina	tracelatina.fr
+AFRICA|tracemziki	tracemziki.fr
+AFRICA|tracenaija	tracenaija.fr
 AFRICA|tracetoca	tracetoca.fr
 AFRICA|traceurban	traceurban.fr@
+AFRICA|trek	trek.fr
+AFRICA|tv5	tv5mondeafrica.fr
+AFRICA|tvt	tvt.tg
 AFRICA|vox	voxtv.cg
+AFRICA|voxafrica	voxafrica.uk
+AFRICA|zbc2	zbc2.tz
+AF|infosportplus	infosportplus.fr@
+AF|mbcpersia	mbcpersia.ae@
+AF|sportenfrance	sportenfrance.fr@
+AF|wsport	wsport.za@
+AL|24kitchen	24kitchen.us@
+AL|360tunebox	360tunebox.nl@
 AL|albuk	albuktv.uk@
 AL|alsatm	alsat.mk@
+AL|amol	amoltv.xk@
 AL|artanews	tvarta.xk@
+AL|artkino1	kino1.xk@
+AL|artkino2	kino2.xk@
 AL|baby	babytv.uk@
+AL|docubox	docubox.nl@
 AL|duck	ducktv.sk@
+AL|episode	episode.xk@
 AL|eurofilm	digitalbeurofilm.al
+AL|euronews	euronewsalbania.al
 AL|eurosport1	eurosport1.fr@
 AL|eurosport2	eurosport2.fr@
+AL|exphistori	explorerhistori.al
+AL|expnatyra	explorernatyra.al
+AL|family	digitalbfamily.al
 AL|fightbox	fightbox.nl@
 AL|istogu	istoguchannel.xk@
 AL|kanal10	kanal10.xk@
 AL|klan	tvklan.al
 AL|klankosova	klankosova.xk@
 AL|klanmacedonia	klanmacedonia.mk@
+AL|ksport2	ksport2.xk@
+AL|ksport3	ksport3.xk@
+AL|ksport4	ksport4.xk@
 AL|ktv	kohavision.xk@
+AL|pikaboo	pikaboo.rs@
+AL|pro1	pro1tv.xk@
 AL|rtk1	rtk1.xk@
 AL|rtk2	rtk2.xk@
 AL|rtk3	rtk3.xk@
@@ -3999,32 +4080,60 @@ AL|rtk4	rtk4.xk@
 AL|rtv21	rtv21.xk@
 AL|rtv21junior	21junior.xk@
 AL|rtv21mix	21mix.xk@
+AL|rtv21mk	tv21.mk@
 AL|rtv21plus	21plus.xk@
 AL|rtv21popullore	21popullore.xk@
+AL|rtvdukagjini	rtvdukagjini.xk@
 AL|rtvfontana	rtvfontana.xk@
 AL|rtvpendimi	rtvpendimi.ch@
+AL|supersportkosova2	supersportkosova2.xk@
+AL|syrivision	syrivision.xk@
 AL|t	t.al	i:WwcQu03.png
 AL|t7	t7.xk@
 AL|teve1	teve1.xk@
+AL|travel	travelchannelemea.uk@
+AL|tringmuse	muse.al
+AL|tv2gostivar	tv2gostivar.mk@
 AL|tvdukagjini	rtvdukagjini.xk@
+AL|tvera	tvera.mk@
+AL|tvglobi	tvglobi.mk@
+AL|tvllapi	tvllapi.xk@
 AL|tvmitrovica	tvmitrovica.xk@
+AL|tvopoja	tvopoja.xk@
+AL|tvprizreni	tvprizreni.xk@
 AL|tvshenja	tvshenja.mk@
+AL|tvteuta	tvteuta.me@
+AL|tvuskana	tvuskana.mk@
 AL|zico	zicotv.rs@
+AM|h1	armenia1.am
+AM|shantmusic	shantmusic.ru@
+AM|shantserial	shantserial.ru@
+AM|usarmenia	kiiold101.us@
 ARAB|adsport3	abudhabisports3.ae
 ARAB|ajman	ajmantv.ae	i:hVNIwgE.png
 ARAB|alalamnews	alalam.ir
+ARAB|alanbar	anbartvchannel.iq
+ARAB|alarabiyahadath	alhadath.sa
 ARAB|alawlairaq	alawlatv.iq
 ARAB|alemarat	abudhabiemirates.ae
+ARAB|alfady	alfadytv.us
 ARAB|alghadalaraby	alghadtv.eg
+ARAB|alghadalmushreq	alghadye.ye
 ARAB|alhiwar	alhiwartv.uk
+ARAB|alhorreya	alhorreyatv.us
 ARAB|aljanoubia	aljanoubiyatv.tn
+ARAB|almajdquran	almajdholyquran.sa
 ARAB|almasriya	almasriyah.eg
 ARAB|almustakila	almustakillah.uk
+ARAB|alnojaba	alnujabatv.iq
 ARAB|alqanat9	alqanat9.tr
+ARAB|alrabiaairaq	alrabiaatv.iq
+ARAB|althaqafeya	saudithaqafiyatv.sa
 ARAB|animalplanet	animalplaneteurope.uk
 ARAB|arthekayat1	arthekayat.sa
 ARAB|bbcworldnews	bbcnews.uk
 ARAB|beindrama	beindrama1.qa
+ARAB|beinfatafeat	fatafeat.ae
 ARAB|beinjeem	jeemtv.qa
 ARAB|beinmovie1	beinmovies1premiere.qa
 ARAB|beinmovie2	beinmovies2action.qa
@@ -4035,37 +4144,137 @@ ARAB|beinsport1xtra	beinsportsxtra1.qa
 ARAB|beinsport2 fr	beinsportsfrench2.qa
 ARAB|beinsport2xtra	beinsportsxtra2.qa
 ARAB|beinstarmovie	starmoviesmiddleeast.ae
+ARAB|berbere	berberetv.fr
+ARAB|cartoonito	cartoonitomena.uk
+ARAB|cnarabic	cartoonnetworkarabic.ae
+ARAB|cnn	cnninternational.us
+ARAB|ctv	coptictv.eg
 ARAB|discovery	discoverychannelmiddleeastafrica.us
+ARAB|disney	disneychannelemea.uk
 ARAB|disneyjunior	disneyjuniormena.uk
+ARAB|docubox	docubox.nl
 ARAB|dubairacing1	dubairacing.ae
+ARAB|dwarabic	dw.de@
+ARAB|echourouk	echorouktv.dz
+ARAB|echourouknews	echorouknews.dz
+ARAB|elmahadra	elmahadra.mr
+ARAB|elmouritania2	elmouritania2.mr
 ARAB|elsharq	elsharqtv.tr
+ARAB|fightbox	fightbox.nl
 ARAB|france24	france24.fr
 ARAB|france24 ar	france24.fr@
+ARAB|france24 en	france24.fr@
+ARAB|hodhod	hodhodarabictv.ir
+ARAB|i24 ar	i24newsarabic.il
+ARAB|i24news ar	i24newsarabic.il
+ARAB|i24news en	i24newsenglishworld.il
+ARAB|i24news fr	i24newsfrench.il
+ARAB|i24newsfrance	i24newsfrench.il
 ARAB|iqraa	iqraaarabic.sa
 ARAB|iraqiasport	aliraqiasport.iq
+ARAB|kidszone	osnkidzone.ae
+ARAB|kuwait1	ktv1.kw
+ARAB|kuwaitsport	ktvsport.kw
+ARAB|logos	logostv.us
 ARAB|m24maroc	m24tv.ma
 ARAB|majidkids	majid.ae
 ARAB|mbcdramaplus	mbcplusdrama.sa
 ARAB|mbcmasr1	mbcmasr.eg
+ARAB|misrqurankareem	egyptqurankareem.eg
+ARAB|natgeoad	nationalgeographicabudhabi.ae
 ARAB|nationalgeographicwild	nationalgeographicwildmiddleeast.uk
+ARAB|nbnlebanon	nbn.lb
+ARAB|nicktoons	nicktoonsarabia.ae
 ARAB|omanculture	omantvcultural.om
+ARAB|reelpxaction	reelpxaction.us
+ARAB|reelpxunlimited	reelpxunlimited.us
+ARAB|rtdocumentary	rtdocumentary.ru
+ARAB|sat7kids	sat7kids.cy
+ARAB|saudiaalekhbariya	alekhbariya.sa
 ARAB|saudiquran	alquranalkareemtv.sa
 ARAB|saudisunnah	alsunnahalnabawiyahtv.sa
+ARAB|sharqiyafromkalba	alsharqiyaminkabla.ae
 ARAB|spacetoon	spacetoonarabic.ae
 ARAB|sudan	sudantv.sd
+ARAB|sudandrama	sudandrama.sd
+ARAB|sudanmusic	sudanmusic.sd
 ARAB|suroyo	suroyotv.se
+ARAB|suryoyosat	suryoyosat.se
+ARAB|telelebanon	teleliban.lb
 ARAB|tlc	tlcarabia.us
+ARAB|travel	travelchannelemea.uk
 ARAB|tunisianational1	elwatania1.tn
 ARAB|tunisianational2	elwatania2.tn
+ARAB|utviraq	utv.iq
+ARAB|yahalabilarabi	osnyahalabilarabi.ae
 ARAB|yassport	yastv.ae
+AR|cinear	cinear.ar
+AR|discoveryworld	discoveryworld.us@
 AR|espn2	espn2latinamerica.us@
+ASIA|aweplus	aweplus.us
 ASIA|baby	babytv.uk
+ASIA|bharat24	bharat24.in	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Bharat-24-Transparent1.png
+ASIA|defiancemedia	defiancemedia.pr
+ASIA|oanplus	oanplus.us
 ASIA|starsport2	starsports2.in
+ASIA|ten1	sonysportsten1.in
+ASIA|ten2	sonysportsten2.in
+ASIA|ten3	sonysportsten3hindi.in
+AT|13thstreet	13thstreetuniversal.de@
+AT|arte	arte.de@
+AT|automotorsport	automotorundsportchannel.de@
+AT|bbcnews	bbcnews.uk@
+AT|bergblick	bergblick.de@
+AT|bloomberg	bloombergtv.us@
+AT|brfernsehen	brfernsehen.de@
+AT|bvn	bvn.nl@
+AT|canalplusaction	canalplusactioneurope.nl@
+AT|cnninternational	cnninternational.us@
+AT|crimeinvestigation	crimeplusinvestigation.de@
+AT|daserste	daserste.de@
+AT|disney	disneychannel.de@	t:commons/3/3d/2022_Disney_Channel_logo.svg/500|p
 AT|dmax	dmax.de@
+AT|fixfoxi	fixfoxi.de@
+AT|france24	france24.fr@
+AT|gutelaune	gutelaunetv.de@
+AT|history	history.de@
+AT|hrfernsehen	hrfernsehen.de@
+AT|hseextra	hseextra.de@
+AT|hsetrend	hsetrend.de@
+AT|kabeleins	kabeleinsaustria.at
+AT|kabeleinsclassics	kabeleinsclassics.de@
+AT|kabeleinsdoku	kabeleinsdokuaustria.at
+AT|kinowelt	kinowelttv.de@
+AT|mdrfernsehen	mdrfernsehen.de@
+AT|mezzolive	mezzolive.fr@
+AT|motorvisionplus	motorvisionplus.de@
+AT|nationalgeographic	nationalgeographic.de@
+AT|nationalgeographicwild	nationalgeographicwild.de@
+AT|nickjunior	nickjr.de@
+AT|one	one.de@
+AT|orf2n	orf2no.at
+AT|orf2w	orf2wien.at
+AT|phoenix	phoenix.de@
+AT|prosiebenfun	prosiebenfun.de@
+AT|rai1	rai1.it@
+AT|rai2	rai2.it@
+AT|rai3	rai3.it@
+AT|rictoday	rictoday.de@
+AT|romance	romancetv.de@
 AT|rtl	rtl.de@
+AT|rtlliving	rtlliving.de@
+AT|rtlzwei	rtlzwei.de@
+AT|rtssvet	rtssvet.rs@
 AT|sat1	sat1austria.at
 AT|sat1gold	sat1goldaustria.at
 AT|sport1	sport1.de@
+AT|srfinfo	srfinfo.ch@
+AT|superrtl	rtlsuper.de@
+AT|syfy	syfy.de@
+AT|trtworld	trtworld.tr@
+AT|tv5mondeeurope	tv5mondeeurope.fr@
+AT|universal	universaltv.de@
+AT|wdrfernsehen	wdrfernsehen.de@
 AU|9now9	channel9.au@
 AU|9now9gem	9gem.au@
 AU|9now9go	9go.au@
@@ -4077,28 +4286,51 @@ AU|foxsport504	foxfooty.au
 AU|foxsport507	foxsportsmoreplus.au
 AU|redbull	redbulltv.at@
 BA|tvsarajevo	tvsa.ba
+BD|abpananda	abpananda.in@
+BD|atnbanglauk	atnbanglauk.uk@
 BD|colorsbangla	colorsbangla.in@
+BD|ddbangla	ddbangla.in@
+BD|dhoommusic	dhoommusic.in@
+BD|iqrabangla	iqrabangla.uk@
+BD|republicbangla	republicbangla.in@
+BD|sangeetbangla	sangeetbangla.in@
 BD|starjalsha	starjalsha.in@
 BD|starjalshamovie	jalshamovies.in@
+BD|sunbangla	sunbangla.in@
+BD|tv9bangla	tv9bangla.in@
+BD|zee24ghanta	zee24ghanta.in@
 BD|zeebangla	zeebangla.in@
 BE|ab1	ab1.fr@
 BE|baby	babytv.uk@
+BE|bbc1	bbcone.uk@
+BE|cineplusfamily	cineplusfamily.fr@
 BE|crimeinvestigation	crimeplusinvestigationbenelux.uk@
 BE|duck	ducktv.sk@
+BE|fightbox	fightbox.nl@
 BE|history	history.nl@
 BE|mezzo	mezzo.fr@
 BE|nicktoons	nicktoons.nl@
+BE|ockoblack	ockoblack.cz@
+BE|piwiplus	piwiplus.fr@
+BE|planeteplusaventure	planeteplusaventure.fr@
+BE|planetepluscrime	planetepluscrime.fr@
+BE|rtltelekids	rtltelekids.nl@
+BE|rtlzwee	rtlzwee.lu@
+BE|tvoranje	tvoranje.nl@
 BG|amc	amceurope.uk@
 BG|btvstory	btvlady.bg
 BG|cartoon	cartoonnetworkcee.uk@
 BG|diemasport1	diemasport.bg
+BG|dmsat	dmsat.rs@
 BG|docubox	docubox.nl@
 BG|evrokom	eurocom.bg
 BG|fightbox	fightbox.nl@
 BG|filmboxextra	filmboxplusemotion.pl@
+BG|gametoon	gametoon.nl@
 BG|planeta	planetatv.bg
 BG|rodina	tvrodina.bg
 BG|tracesportstars	tracesportstars.fr@
+BLUE|bluesport1	bluesport1.ch
 BR|ae	aelatinamerica.us@
 BR|amc	amclatinamerica.us@
 BR|boomerang	cartoonitolatinamerica.us@
@@ -4185,6 +4417,8 @@ CA|iciradiocanadateletoronto	iciradiocanadatele.ca@
 CA|iciteleacadie	iciradiocanadatele.ca@
 CA|iciteleestrie	iciradiocanadatele.ca@
 CA|icivancouver	iciradiocanadatele.ca@
+CA|ludikids	ludikids.fr@
+CA|mezzolive	mezzolive.fr@
 CA|nbc	nbc.us@
 CA|nbcwest	nbc.us@
 CA|paramount	paramountnetwork.us@
@@ -4192,13 +4426,20 @@ CA|sportsn	sportsnet.ca
 CA|sportsnontario	sportsnet.ca@
 CA|sportsnpacific	sportsnet.ca@
 CA|tlc	tlc.us@
+CA|tracemziki	tracemziki.fr@
+CA|tracenaija	tracenaija.fr@
 CA|traceurban	traceurban.fr@
+CA|tv5mondeinfo	tv5mondeinfo.fr@
+CA|tv5mondestyle	tv5mondestyle.fr@
 CA|tvamontreal	tva.ca@
 CA|unis	tv5unis.ca
 CA|wgn	wgntv91.us@
+CH|mysport1 fr	mysportsonefrench.ch
 CH|puls8	pulsacht.ch
 CH|srf2	srfzwei.ch
+CM|franceinfo	franceinfo.fr@
 CO|city	citytvbogota.co
+CO|winsportsplus	winplusfutbol.co
 CR|repretel11	canal11.cr
 CR|repretel6	canal6.cr
 CY|ant1	ant1cyprus.cy
@@ -4215,11 +4456,14 @@ CZ|filmboxpremium	filmboxplushits.pl@
 CZ|filmboxstars	filmboxpluslovecrime.pl@
 CZ|jednotka	jednotka.sk@
 CZ|nova	tvnova.cz
+CZ|premiersport1	premiersport1.sk@
+CZ|premiersport2	premiersport2.sk@
 CZ|tvjoj	tvjoj.sk@
 DE|anixe	anixehdserie.de
 DE|cartoon	cartoonnetworkcee.uk@
 DE|euronews	euronewsgerman.fr@
 DE|eurosport2	eurosport2.fr@
+DE|geotelevision	geotelevision.de
 DE|hse24	hse.de@
 DE|mdrsachsen	mdrfernsehen.de@
 DE|mlb	mlbnetwork.us@	i:sA5V39D.png
@@ -4236,6 +4480,9 @@ DE|skysportaustria5	skysportaustria5.at@
 DE|skysportaustria6	skysportaustria6.at@
 DE|skysportaustria7	skysportaustria7.at@
 DE|sportfussball	sportdigitalfussball.de
+DE|warnertvcomedy	warnertvcomedy.de
+DE|warnertvfilm	warnertvfilm.de
+DE|warnertvserie	warnertvserie.de
 DE|wdr	wdrfernsehen.de
 DK|animalplanet	animalplanetnordic.uk@
 DK|bbcworldnews	bbcnews.uk@
@@ -4253,15 +4500,19 @@ DK|tv4stars	tv4stars.se@
 DK|vfilmaction	vfilmaction.se@
 DK|vfilmfamily	vfilmfamily.se@
 DK|vfilmhits	vfilmhits.se@
+DK|vfilmpremiere	vfilmpremiere.se@
 DK|viasatnature	viasatnature.se@
 DK|viasatseries	vseries.se@
+DK|vsportgolf	vsportgolf.se@
 DO|microvision	microvision10.do
+DO|televisiondominicana	televisiondominicana.us@
 EG|one	one.eg
 ES|24htve	24horas.es
 ES|amc	amceurope.uk@
 ES|aragonint	aragontvinternacional.es
 ES|axnwhite	axnmovies.es@
 ES|canalmalaga	canalmalagartv.es
+ES|canalorbe21	canalorbe21.ar@
 ES|castillalamancha	cmmtv.es
 ES|clantve	clan.es
 ES|dbike	dbikechannel.us@
@@ -4286,6 +4537,7 @@ ES|mgolf	golfpormovistarplusplus.es
 ES|mgolf2	golf2pormovistarplusplus.es
 ES|mlaliga4	laligatv4pormovistarplusplus.es
 ES|moriginales	originalespormovistarplusplus.es
+ES|movistarclasicos	clasicospormovistarplusplus.es
 ES|movistarcomedia	comediapormovistarplusplus.es
 ES|movistardeportes	deportespormovistarplusplus.es
 ES|movistardrama	dramapormovistarplusplus.es
@@ -4297,6 +4549,7 @@ ES|movistarlaliga2	laligatv2pormovistarplusplus.es
 ES|movistarlaliga3	laligatv3pormovistarplusplus.es
 ES|movistaroriginales	originalespormovistarplusplus.es
 ES|movistarseries	seriespormovistarplusplus.es
+ES|mplus	movistarplusplus.es
 ES|mplusaccion	accionpormovistarplusplus.es
 ES|mpluscine es	cineespanolpormovistarplusplus.es
 ES|mplusclasicos	clasicospormovistarplusplus.es
@@ -4322,40 +4575,73 @@ ES|mplusplus	movistarplusplus.es
 ES|mplusvamos	vamospormovistarplusplus.es
 ES|rmadrid	realmadridtv.es
 ES|telesur	telesur.ve@
+ES|trtarabi	trtarabi.tr@
+ES|trtworld	trtworld.tr@
 ES|tvcanaria	televisioncanaria.es
 ES|vamos	vamospormovistarplusplus.es
 ET|ebs	ebs.us@
+EXYU|24kitchen	24kitchen.us
+EXYU|axnadria	axnadria.us
+EXYU|docubox	docubox.nl
+EXYU|fightbox	fightbox.nl
+EXYU|klasik	klasik.hr
+EXYU|sportklub1	sportklub1.nl
+EXYU|sportklub2	sportklub2.nl
+EXYU|sportklub3	sportklub3.nl
+EXYU|sportklub5	sportklub5.nl
+EXYU|sportklub6	sportklub6.nl
+EXYU|sportklubgolf	sportklubgolf.nl
 FI|animalplanet	animalplanetnordic.uk@
+FI|cnninternational	cnninternational.us@
 FI|history2	history2nordic.us@
 FI|sub	mtvsub.fi
 FI|tv7	taivastv7.fi
 FI|vsportpremium	vsportpremium.se@
+FI|vsportvinter	vsportvinter.se@
+FL|mtvurheilu1	mtvurheilu1.fi@
+FL|vsportfootball	vsportfootball.se@
+FL|vsportgolf	vsportgolf.se@
+FL|vsportmotor	vsportmotor.se@
+FL|vsportvinter	vsportvinter.se@
 FR|carac1	carac1.ch@
+FR|carac3	carac3.ch@
 FR|cartoon	cartoonnetworkcee.uk@
 FR|cstarhits	europe2poptv.fr
 FR|djazz	stingraydjazz.ca@
 FR|e	e.fr
 FR|equidialive	equidia.fr
 FR|es1	mggtv.fr
+FR|fightbox	fightbox.nl@
 FR|france3noa	france3.fr@
 FR|fusion	fusiontv.mq@
 FR|graphe	graphetv.mq@
 FR|guadeloupe1ere	guadeloupe1ere.gp@
+FR|guyane1ere	guyane1ere.gf@
 FR|i24news	i24newsfrench.il@
+FR|i24news ar	i24newsarabic.il@
+FR|i24news en	i24newsenglishworld.il@
+FR|i24news fr	i24newsfrench.il@
 FR|kourou	ktvguyane.gf@
 FR|lequipe21	lequipe.fr
 FR|luxe	luxetv.lu@
 FR|martinique1ere	martinique1ere.mq@
+FR|mayotte1ere	mayotte1ere.yt@
+FR|mbcsat	mbcsat.mu@
 FR|mtvfrance	mtv.fr
 FR|mycaraibes	mytvcaraibes.gp@
 FR|nautical	nauticalchannel.it@
 FR|nickelodeon4teen	nicktoons.fr@
+FR|novegasy	novegasy.mg@
 FR|novelasplus	novelastv.fr
+FR|passionnovelas	passionnovelas.ci@
 FR|planeteae	planeteplusaventure.fr
 FR|planeteci	planetepluscrime.fr
+FR|reunion1ere	reunion1ere.re@
 FR|tmcplus1	tmc.fr@
 FR|tracevanilla	tracevanillaislands.fr
 FR|tvm3	tvm3.ch@
+FR|viaatv	viaatv.mq@
+GB|astrofootball	astrofootball.my@
 GB|bbc1islands	bbcone.uk@
 GB|bbc1ni	bbcone.uk@
 GB|bbc1scot	bbcone.uk@
@@ -4366,10 +4652,24 @@ GB|beinsport1 en	beinsportsenglish1.qa@
 GB|beinsport2 en	beinsportsenglish2.qa@
 GB|cnn	cnninternational.us@
 GB|colors	colors.in@	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/Colors_Transparent_16069908-8494-4eb4-bd40-5afca3969088.png
+GB|comedycentralplus1	comedycentral.uk@
 GB|discoveryscience	discoveryscienceeurope.uk
 GB|euronews	euronewsenglish.fr@
+GB|gabon24	gabon24.ga@
 GB|history	skyhistory.uk
 GB|history2	skyhistory2.uk
+GB|hubpremier10	hubpremier10.sg@
+GB|hubpremier11	hubpremier11.sg@
+GB|hubpremier2	hubpremier2.sg@
+GB|hubpremier3	hubpremier3.sg@
+GB|hubpremier4	hubpremier4.sg@
+GB|hubpremier5	hubpremier5.sg@
+GB|hubpremier6	hubpremier6.sg@
+GB|hubpremier7	hubpremier7.sg@
+GB|hubpremier8	hubpremier8.sg@
+GB|hubpremier9	hubpremier9.sg@
+GB|i24news	i24newsenglishworld.il@
+GB|i24news en	i24newsenglishworld.il@
 GB|itvcentraleast	itv1.uk@
 GB|itvgranada	itv1.uk@
 GB|itvlondon	itv1.uk
@@ -4386,18 +4686,24 @@ GB|skygreats	skycinemagreats.uk
 GB|skynewslive	skynews.uk
 GB|skyscfihor	skycinemascifihorror.uk
 GB|skythriller	skycinemathriller.uk
+GB|traceurban	traceurban.fr@
 GB|viaplay1	premiersports1.ie@
 GB|viaplay2	premiersports2.ie@
+GB|wion	wion.in@
 GB|zee	zeetvuk.uk
+GH|3abninternational	3abninternational.us@
+GH|3abnkids	3abnkids.us@
 GR|animalplanet	animalplaneteurope.uk@
 GR|baby	babytv.uk@
 GR|creta	tvcreta.gr
 GR|discovery	discoverychanneleurope.uk@
 GR|e	e.us@
+GR|epicdrama	viasatepicdrama.uk@
 GR|ept1	ert1.gr
 GR|ept2	ert2.gr
 GR|ept3	ert3.gr
 GR|eptnews	ertnews.gr
+GR|euronewsgreek	euronewsgreek.fr@
 GR|magentasport1	cosmotesport1.gr
 GR|magentasport2	cosmotesport2.gr
 GR|magentasport3	cosmotesport3.gr
@@ -4406,6 +4712,7 @@ GR|magentasport5	cosmotesport5.gr
 GR|magentasport6	cosmotesport6.gr
 GR|magentasport7	cosmotesport7.gr
 GR|magentasport8	cosmotesport8.gr
+GR|nautical	nauticalchannel.it@
 GR|novasport1	novasports1.gr
 GR|novasport2	novasports2.gr
 GR|novasport3	novasports3.gr
@@ -4420,9 +4727,18 @@ GR|novasportnews	novasportsnews.gr
 GR|novasportpremierleague	novasportspremierleague.gr
 GR|novasportprime	novasportsprime.gr
 GR|novasportstart	novasportsstart.gr
+GR|odyssey	odyssey.ca@
 GR|travel	travelchannelemea.uk@
 HN|telesistema	tsi.hn
+HR|atglive	atglive.se@
 HR|osjecka	osjecketelevizije.hr
+HR|sportklubfight	sportklubfight.nl@
+HR|sportklubgolf	sportklubgolf.nl@
+HT|france24	france24.fr@
+HT|teleboston	teleboston.us@
+HT|tmacaraibes	tma.gp@
+HT|tracelatina	tracelatina.fr@
+HT|traceurban	traceurban.fr@
 HU|amc	amceurope.uk@
 HU|cartoon	cartoonnetworkcee.uk@
 HU|duck	ducktv.sk@
@@ -4430,33 +4746,56 @@ HU|filmboxextra	filmboxplusemotion.pl@
 HU|filmboxpremium	filmboxplushits.pl@
 HU|m4	m4sport.hu
 HU|rtlklub	rtl.hu@
+HU|supertv2	supertv2.hu
 ID|animax	animaxasia.sg@
 IE|rtejunior	rtejr.ie
 IL|e	e.il
 IL|eurosport2	eurosport2.fr@
+IL|i24 en	i24newsenglishworld.il
+IL|i24 fr	i24newsfrench.il
+IL|i24news en	i24newsenglishworld.il
 IL|keshet12	keshet12.il	i:fY3eakc.png
 IL|turkishdrama2	turkishdramas2.il
 IL|turkishdrama3	turkishdramas3.il
+IN|abnnews	abnandhrajyoti.in
 IN|akaal	akaalchannel.uk@
 IN|apnnews	apn.in
+IN|astrocricket	astrocricket.my@
+IN|channeli	channeli.bd@
 IN|colors	colors.in	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/Colors_Transparent_16069908-8494-4eb4-bd40-5afca3969088.png
 IN|colorskannadamovie	colorskannadacinema.in
 IN|etv	etvtelugu.in
+IN|ibcbakthi	ibcbakthi.uk@
+IN|ibccomedy	ibccomedy.uk@
 IN|indianewsgujarat	indianewsgujarati.in
 IN|indianewsup	indianewsuttarpradesh.in
 IN|primeasia	primeasiatv.ca@
 IN|sikh	sikhchannel.uk@
 IN|starvijay	starvijay.in
+IN|utsavbharat	starbharat.uk@
 IN|utsavplus	starplus.uk@
 IN|zeenewsbihar	zeebiharjharkhand.in
 IN|zeenewsmp	zeemadhyapradeshchhattisgarh.in
 IN|zeenewsup	zeeuttarpradeshuttarakhand.in
+IR|atnnews	atnnews.af@
+IR|bbcpersian	bbcpersian.uk@
+IR|damacpersian	damacpersian.ae@
+IR|didgah	didgahtv.us@
+IR|dunyanaw	dunyanawtv.af@
 IR|ganjehozour	ganjehozourtv.us@
 IR|gem	gemtv.tr@	https://gemgroup.tv/assets/images/channels/icon_16.png
+IR|hadi6	haditv6.iq@
+IR|icnet1	icnet1.ca@
+IR|iribalborz	alborztv.ir
+IR|iribamoozesh	amouzeshtv.ir
 IR|iribnamayesh	namayeshtv.ir
 IR|iribnasim	nasim.ir
+IR|iribofogh	ofoghtv.ir
+IR|iribsalamat	salamattv.ir
+IR|iribshoma	shomatv.ir
 IR|iribtamasha	tamasha.ir
 IR|iribvarzesh	varzeshtv.ir
+IR|israelpars	israelparstv.il@
 IR|khatereh	khaterehtv.de@
 IR|mbcpersia	mbcpersia.ae@
 IR|navahang	navahangtv.fi@
@@ -4468,6 +4807,7 @@ IR|tapesh	pbctapeshtv.us@
 IR|toosheh	tooshehtv.us@
 IT|canale20	20.it
 IT|deejay	deejaytv.it	i:YV27Chs.png
+IT|peopleareawesome	peopleareawesome.us@
 IT|rsila1	rsila1.ch@
 IT|rsila2	rsila2.ch@
 IT|skycalcio1	skysport251.it
@@ -4483,6 +4823,9 @@ IT|skyinter	intertv.it
 IT|skymilan	milantv.it
 IT|skynickelodeon	nickelodeon.it
 IT|skysportgolf	skysportgolf.it	t:commons/2/2b/Sky_Sport_Golf_Logo_2022.svg/960|p
+IT|telebimbi	telebimbi.ca@
+KURD|4kurd	4kurd.fr
+KURD|afarin	afarintv.iq
 KURD|cira	ciratv.de
 KURD|ishtar	ishtartv.iq
 KURD|jin	jintv.nl
@@ -4490,47 +4833,115 @@ KURD|k24	kurdistan24.iq
 KURD|kirkuk	kirkuktv.iq
 KURD|kurdistantv	kurdistantv.iq
 KURD|kurdsat	kurdsat.iq
+KURD|kurdsatnews	kurdsatnews.iq
 KURD|medyahaber	medyahaber.tr
+KURD|nrt	nrt.iq	i:4pNMVZB.png
 KURD|payam	payamtv.iq
 KURD|rojava	rojavatv.sy
 KURD|ronahi	ronahitv.sy
+KURD|saudisunnah	alsunnahalnabawiyahtv.sa
+KURD|spedadrama	spedadrama.iq
 KURD|zagros	zagrostv.iq
 KURD|zarok	zaroktv.tr
 LATAM|ae	aelatinamerica.us
 LATAM|amc	amclatinamerica.us
 LATAM|axn	axnlatinamerica.us
+LATAM|b4umusic	b4umusic.in
 LATAM|baby	babytv.uk
+LATAM|babyfirst	babyfirst.us
+LATAM|betgospel	betgospel.us
+LATAM|bether	bether.us
+LATAM|betjams	betjams.us
+LATAM|betsoul	betsoul.us
+LATAM|calaaction	calaaction.bs
+LATAM|calaweather	calaweather.bs
 LATAM|cartoon	cartoonnetworklatinamerica.us
+LATAM|cdminternacional	cdminternacional.pr
 LATAM|cinecanal	cinecanal.us
+LATAM|cinemadinamita	cinemadinamita.mx
+LATAM|cnc3	cnc3.tt
+LATAM|cnninternational	cnninternational.us
 LATAM|comedycentral	comedycentrallatinamerica.us
+LATAM|depeliculaplus	depeliculaplus.mx
 LATAM|discoveryhomehealth	discoveryhomehealthlatinamerica.mx
 LATAM|discoverykids	discoverykidslatinamerica.us
 LATAM|discoveryscience	discoverysciencelatinamerica.us
+LATAM|discoverytheater	discoverytheaterlatinamerica.us
 LATAM|discoveryturbo	discoveryturbolatinamerica.us
+LATAM|discoveryworld	discoveryworld.us
 LATAM|disney	disneychannellatinamerica.ar
+LATAM|elgourmet	elgourmet.ar
 LATAM|espn3	espn3latinamerica.us
+LATAM|flow1	flow1.uk
+LATAM|foxbusiness	foxbusinessnetwork.us
+LATAM|fyi	fyi.us
+LATAM|galavision	galavision.us
 LATAM|hbo	hbolatinamerica.us
 LATAM|hbofamily	hbofamilylatinamerica.us
 LATAM|hboplus	hbopluslatinamerica.us
+LATAM|hbosignature	hbosignaturelatinamerica.us
+LATAM|indieplex	indieplex.us
+LATAM|jnn	jnn.jm
+LATAM|msnbc	msnow.us
+LATAM|mtv2	mtv2.us
+LATAM|multimediosplus	multimediosplus.mx
+LATAM|natgeomundo	natgeomundo.us
 LATAM|nationalgeographic	nationalgeographiclatinamerica.us
+LATAM|nbcuniverso	nbcuniverso.us
 LATAM|nickelodeon	nickelodeonlatinamerica.us
+LATAM|nickjunior	nickjrlatinamerica.us
+LATAM|nospais	nospais.cw
+LATAM|own	own.us
+LATAM|pets	petstv.us
+LATAM|re	retv.jm
+LATAM|rtdocumentary	rtdocumentary.ru
 LATAM|space	space.ar
+LATAM|starzcomedy	starzcomedy.us
+LATAM|starzedge	starzedge.us
+LATAM|starzencoreaction	starzencoreaction.us
+LATAM|starzencoreblack	starzencoreblack.us
+LATAM|starzencoreclassic	starzencoreclassic.us
+LATAM|starzencorefamily	starzencorefamily.us
+LATAM|starzencoresuspense	starzencoresuspense.us
 LATAM|studiouniversal	studiouniversallatinamerica.us
 LATAM|tcm	tcmlatinamerica.us
 LATAM|telearuba	telearuba.aw
+LATAM|telecuracao	telecuracao.cw
+LATAM|telemicrointernacional	telemicrointernacional.do
+LATAM|telemundointernacional	telemundointernacional.us
 LATAM|tnt	tntlatinamerica.us
 LATAM|tntseries	tntserieslatinamerica.us
 LATAM|tooncast	tooncast.us
+LATAM|tvchile	tvchile.cl
+LATAM|tvdirect13	tvdirect13.cw
+LATAM|tvjaagriti	tvjaagriti.tt
 LATAM|tvjsport	tvjsportsnetwork.jm
+LATAM|unimas	unimas.us
 LATAM|universal	universaltvlatinamerica.us
 LATAM|univision	univision.us
 LATAM|univisiondeportes	tudn.us
+LATAM|viceland	vicetv.us
 LATAM|warner	warnerchannel.us
+LATAM|wipr	wiprtv61.pr
 LK|ibcbakthi	ibcbakthi.uk@
+LK|ibccomedy	ibccomedy.uk@
+LK|ibcmusic	ibcmusic.uk@
+LV|docubox	docubox.nl@
+LV|duo3	duo3.ee@
+LV|duo6	duo6.ee@
 LV|fightsport	fightsports.us@
+LV|filmuadrama	filmuadrama.ua@
+LV|smartzone	smartzone.ee@
 MA|tamazight	tamazighttv.ma
+ME|gradska	gradskatelevizija.me
+ME|tve	televizijae.me
 MK|24vesti	tv24.mk
+MK|m1film	m1film.hr@
 MK|tvpluskumanovo	tvplus.mk
+MT|mezzolive	mezzolive.fr@
+MT|tracesportstars	tracesportstars.fr@
+MT|tv5mondeeurope	tv5mondeeurope.fr@
+MU|stingrayrememberthe80s	stingrayrememberthe80s.ca@
 MX|a3series	atreseriesinternacional.es@
 MX|adrenalinasport	adrenalinasportsnetwork.us@
 MX|ae	aelatinamerica.us@
@@ -4542,6 +4953,7 @@ MX|canaldelcongreso	canaldelcongreso451.mx
 MX|cartoon	cartoonnetworklatinamerica.us@
 MX|cbs	cbs.us@
 MX|cbs8desandiego	cbs.us@
+MX|cnninternational	cnninternational.us@
 MX|comedycentral	comedycentrallatinamerica.us@
 MX|discovery	discoverychannellatinamerica.us@
 MX|discoverykids	discoverykidslatinamerica.us@
@@ -4557,6 +4969,7 @@ MX|elgourmet	elgourmet.ar@
 MX|espn	espnlatinamerica.us@
 MX|espn2	espn2latinamerica.us@
 MX|espn3	espn3latinamerica.us@
+MX|europaeuropa	europaeuropa.ar@
 MX|food	foodnetworklatinamerica.us@
 MX|foxnews	foxnewschannel.us@
 MX|hbomundi	hbomundilatinamerica.us@
@@ -4573,9 +4986,11 @@ MX|mtv	mtvlatinamerica.us@
 MX|nbc	nbc.us@
 MX|nickelodeon	nickelodeonlatinamerica.us@
 MX|nickjunior	nickjrlatinamerica.us@
+MX|ntn24	ntn24.co@
 MX|nu9ve	nueve.mx	t:commons/0/02/Nueve_%282018_logo%29.png/960
 MX|once	canalonce.mx
 MX|realmadrid	realmadridtv.es@
+MX|startve	tvestar.es@
 MX|studiouniversal	studiouniversallatinamerica.us@
 MX|tcm	tcmlatinamerica.us@
 MX|tlc	tlclatinamerica.us@
@@ -4584,19 +4999,31 @@ MX|tntnovelas	tntnovelas.us@
 MX|tntseries	tntserieslatinamerica.us@
 MX|uat	tvuat.mx
 MX|universal	universaltvlatinamerica.us@
+MX|universalcinema	universalcinema.us@
 MX|universalcomedy	universalcomedy.us@
 MX|universalcrime	universalcrime.us@
 MX|universalpremiere	universalpremiere.us@
 MX|universalreality	universalreality.us@
 MX|univision	univision.us@
+MX|wobi	wobi.ar@
+MY|abcaustralia	abcaustralia.au@
 MY|tvnmovie	tvnmoviesasia.hk@
+MY|wsport	wsport.za@
+NG|arisenews	arisenews.uk@
+NG|rtpinternacional	rtpmundo.pt@
+NG|tracenaija	tracenaija.fr@
+NG|voxafrica	voxafrica.uk@
 NL|aljazeera en	aljazeera.qa@
 NL|bbc1	bbcone.uk@
 NL|bbc2	bbctwo.uk@	t:commons/1/15/BBC_Two_logo_2021.svg/960|p
+NL|bbcworldnews	bbcnews.uk@
+NL|canalplusaction	canalplusactioneurope.nl
 NL|canvas	vrtcanvas.be@
 NL|cartoon	cartoonnetworkwesterneurope.uk@
 NL|cnn	cnninternational.us@
+NL|cnnturk	cnnturk.tr@
 NL|crimeinvestigation	crimeplusinvestigationbenelux.uk@
+NL|daserste	daserste.de@
 NL|discoveryscience	discoveryscienceeurope.uk@
 NL|duck	ducktv.sk@
 NL|euronews	euronewsenglish.fr@
@@ -4604,14 +5031,25 @@ NL|fashion	fashiontveurope.fr@
 NL|france24 en	france24.fr@
 NL|ketnet	ketnet.be@
 NL|myzen	myzentv.fr@	i:fIi8o0C.png
+NL|nautical	nauticalchannel.it@
 NL|njam	njam.be@
+NL|ockoblack	ockoblack.cz@
+NL|omroepfrysland	omropfryslan.nl
 NL|oost	rtvoost.nl
+NL|raiuno	rai1.it@
+NL|telecuracao	telecuracao.cw@
+NL|traceurban	traceurban.fr@
+NL|tv5monde	tv5mondeeurope.fr@
+NL|tvdirect13	tvdirect13.cw@
 NL|tvdrenthe	rtvdrenthe.nl
 NL|tvgelderland	omroepgelderland.nl
 NL|tvoost	rtvoost.nl
 NL|tvrijnmond	rtvrijnmond.nl
+NL|tvutrecht	rtvutrecht.nl
 NL|veronicadisneyxd	veronicadisneyjr.nl
+NL|wdr	wdrfernsehen.de@
 NO|cartoon	cartoonnetworkwesterneurope.uk@
+NO|cnninternational	cnninternational.us@
 NO|history2	history2nordic.us@
 NO|nickjunior	nickjrscandinavia.nl@
 NO|nicktoons	nicktoonsscandinavia.nl@
@@ -4624,10 +5062,15 @@ NO|nrk1rogaland	nrk1.no@
 NO|nrk1sørlandet	nrk1.no@
 NO|nrk1vestfoldogtelemark	nrk1.no@
 NO|tv2nyheter	tv2nyhetskanalen.no
+NO|tv4hits	tv4hits.se@
 NO|vfilmaction	vfilmaction.se@
+NO|vfilmfamily	vfilmfamily.se@
 NO|vfilmhits	vfilmhits.se@
 NO|vfilmpremiere	vfilmpremiere.se@
+NO|vseries	vseries.se@
+NO|vsportgolf	vsportgolf.se@
 NZ|tvsnshopping	tvsn.au@
+PH|arirangworld	arirangworld.kr@
 PK|geotezz	geotez.pk
 PK|hummasala	masalatv.pk
 PL|amc	amceurope.uk@
@@ -4652,6 +5095,7 @@ PL|filmboxpremium	filmboxplushits.pl
 PL|golf	golfzone.pl
 PL|kuchniaplus	canalpluskuchnia.pl
 PL|minimini	miniminiplus.pl
+PL|wpolscepl	wpolscepl.pl
 PT|amc	amceurope.uk@
 PT|axnwhite	axnwhite.us@
 PT|baby	babytv.uk@
@@ -4660,6 +5104,7 @@ PT|cancaonova	tvcancaonova.pt
 PT|cartoon	cartoonnetworkwesterneurope.uk@
 PT|crimeinvestigation	amccrime.pt
 PT|fight	fightnetwork.ca@
+PT|globonews	globonews.br@
 PT|hollywood	canalhollywood.pt@
 PT|investigationdiscovery	investigationdiscoveryeurope.us@
 PT|mcmtop	mcmtop.fr@
@@ -4674,43 +5119,67 @@ RO|axnblack	axnblack.us@
 RO|axnwhite	axnwhite.us@
 RO|cartoon	cartoonnetworkcee.uk@
 RO|cinemax	cinemax.cz@
+RO|cnbceurope	cnbceurope.uk@
 RO|cnn	cnninternational.us@
 RO|discoveryscience	discoveryscienceeurope.uk@
 RO|e	e.ro	https://static.wikia.nocookie.net/logopedia/images/e/ef/E%21_2022_%28Scarlet%29.svg/revision/latest/scale-to-width-down/500
 RO|epicdrama	viasatepicdrama.uk@
 RO|filmboxpremium	filmboxplushits.pl@
+RO|mtveurope	mtvglobal.uk@
+RO|stingraycmusic	stingraycmusic.ca@
 RO|tv5monde	tv5mondeeurope.fr@
 RS|pinkhaha	haha.rs
 RS|star	starchannelbalkans.rs
+RU|5kanal	channel5.ru
 RU|viasathistory	vijuhistory.ru
 SE|bloomberg	bloombergtv.us@
 SE|cartoon	cartoonnetworkwesterneurope.uk@
 SE|cgtn	cgtn.cn@
 SE|cgtndocumentary	cgtndocumentary.cn@
+SE|cnbceurope	cnbceurope.uk@
 SE|dwenglish	dw.de@
 SE|history2	history2nordic.us@
 SE|nickjunior	nickjrscandinavia.nl@
 SE|nicktoons	nicktoonsscandinavia.nl@
+SE|traceurban	traceurban.fr@
 SE|vfotboll	vsportfootball.se
 SE|vmotor	vsportmotor.se
 SE|vvinter	vsportvinter.se
 SG|animax	animaxasia.sg
+SG|colorstamil	colorstamil.in@
 SO|kalsan	kalsantv.uk@
 SO|universal	universalsomalitv.uk@
+SV|canal19	megavisioncanal19.sv
 TH|cvahmongfresno	cvahmongfresno.us@
+TH|daolanexang	daolanexangtv.la@
+TH|mvlao	mvlaotv.la@
 TR|beinsport1	beinsports1turk.tr
 TR|beinsport2	beinsports2turk.tr
 TR|beinsport3	beinsports3turk.tr
 TR|beinsport4	beinsports4turk.tr
 TR|beinsport5	beinsports5turk.tr
+TR|brt1	brt1.cy@
+TR|brt2	brt2.cy@
 TR|discoveryscience	discoveryscienceeurope.uk@
+TR|epicdrama	viasatepicdrama.uk@
+TR|fightbox	fightbox.nl@
 TR|nba	nbatvinternational.us@
+TR|ssport1	ssport.tr
+TR|tgrteu	tgrteurope.tr
+TR|trtdiyanet	diyanettv.tr
+UA|5kanal	channel5.ua
+UG|africamagicfamily	africamagicfamily.ng@
+UG|newzroomafrika	newzroomafrika.za@
 UG|ntv	ntvuganda.ug
+UG|tntafrica	tntafrica.uk@
+UG|tracegospel	tracegospel.fr@
+UG|tracenaija	tracenaija.fr@
 US|7newsboston	whdh71.us
 US|abc	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
 US|abc7chicago	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
 US|abc7sanfrancisco	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
 US|abcnews	abcnewslive.us
+US|antena3internacional	antena3internacional.es@
 US|baby	babytv.uk@
 US|bbcnews	bbcnews.uk@
 US|bbcworldnews	bbcnews.uk@
@@ -4723,9 +5192,11 @@ US|cbskcal	kcaltv91.us
 US|cbskthv ar	cbs.us@
 US|cbswlny	wlnytv551.us
 US|cbswway	cbs.us@
+US|cinemadinamita	cinemadinamita.mx@
 US|daystar	daystartv.us	t:commons/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/960|p
 US|denvercoktvdmnt20a3denver	mnt.us@
 US|e	e.us
+US|espn1	espn.us
 US|euronews	euronewsenglish.fr@
 US|ewest	e.us@
 US|fox8cleveland	fox.us@
@@ -4733,7 +5204,9 @@ US|foxnet	fox.us@
 US|foxwevv	fox.us@
 US|foxwsbt	fox.us@
 US|foxwtvc	fox.us@
+US|france24	france24.fr@
 US|hbowest	hbo.us@
+US|i24news	i24newsenglishworld.il@
 US|inwonder	inwonder.nl@
 US|nbc10columbia	nbc.us@
 US|nbc4washington	nbc.us@
@@ -4749,14 +5222,32 @@ US|nbcwpta	nbc.us@
 US|netmovie	hdnetmovies.us
 US|oxygen	oxygentruecrime.us
 US|oxygenwest	oxygentruecrime.us@
+US|rtdocumentary	rtdocumentary.ru@
+US|supersporttennis	supersporttennis.za@
 US|telemundokbwf	telemundo.us@
 US|usawest	usanetwork.us@
+US|wanteddeadoralive	wanteddeadoralive.us
 US|weather	theweatherchannel.us	i:PIaNjfa.png
 US|wildearth	wildearth.za@
 US|willowcricket	willow.us
 US|willowcricketextra	willowxtra.us
+VN|france24	france24.fr@
+ZA|africamagicepic	africamagicepic.ng@
+ZA|africamagicfamily	africamagicfamily.ng@
+ZA|africamagicshowcase	africamagicshowcase.ng@
+ZA|africamagicyoruba	africamagicyoruba.ng@
+ZA|bbcbrit	bbcbrit.uk@
+ZA|bbclifestyle	bbclifestyle.uk@
+ZA|bblackafrica	bblackafrica.fr@
+ZA|bblackclassik	bblackclassik.fr@
+ZA|raiitalia	raiitalia.it@
 ZA|russiatoday	rt.ru@
+ZA|tntafrica	tntafrica.uk@
 ZA|traceafrica	traceafrica.fr@
+ZA|tracegospel	tracegospel.fr@
+ZA|tracejama	tracejama.fr@
+ZA|tracekitoko	tracekitoko.fr@
+ZA|tracemziki	tracemziki.fr@
 ARAB|2mmonde*plus1	2mmonde.ma@
 ARAB|alaoula*inter,middleeast	alaoula.ma@
 ARAB|alfaseries*plus2	alfaseries.ae@
@@ -5288,7 +5779,7 @@ US|ntd*west	ntdtv.us@
 US|onepiece*us	onepiece.us@
 US|oxygentruecrime*west	oxygentruecrime.us@
 US|paramount*west	paramountnetwork.us@
-US|pbs*kacv,kaet,kaft,kaid,kakm,kamu,kawb,kawe,kbab,kbdi,kbgs,kbhe,kbin,kbme,kbtc,kcdt,kcge,kcka,kcos,kcpt,kcsd,kcts,kcwc,kcwt,kdck,kdin,kdsd,kdse,kedt,keet,kemv,kenw,kepb,kera,kesd,keta,ketc,ketg,kets,ketz,kfme,kfts,kgfe,kgtf,khet,khin,khne,kiin,kipt,kisu,kixe,kjhp,kjre,klcs,klne,klpa,klpb,klrn,klru,kltl,kltm,klts,klvx,kmde,kmeb,kmne,kmos,knme,knpb,koab,koac,koce,kodg,koed,koet,kood,kopb,kozj,kozk,kpbs,kpbt,kpne,kpsd,kpts,kptw,kqed,kqet,kqin,kqsd,krin,krma,krmj,krmu,krmz,krne,krwg,ksin,ksmn,ksmq,ksps,ksre,kswk,ksys,ktca,ktej,ktin,ktne,ktnw,ktoo,ktsc,ktsd,kttz,ktvr,ktwu,kuac,kuas,kuat,kued,kues,kuew,kufm,kugf,kuhm,kuht,kuid,kukl,kuon,kusd,kusm,kvcr,kvie,kvpt,kwcm,kwet,kwks,kwse,kwyp,kxgn,kxne,kyin,kyne,kyuk,kyus,kyve,wabe,wabw,wacs,waiq,wbgu,wbiq,wbra,wcbb,wces,wcet,wcfe,wciq,wcml,wcmu,wcmv,wcmw,wcny,wcpb,wcte,wcve,wcvn,wcvw,wdcq,wdiq,wdpb,wdse,weao,weba,wedh,wedn,wedu,wedw,weiq,wekw,wenh,west,weta,wetk,wetp,wfiq,wfpt,wfsg,wfsu,wfwa,wfyi,wgbh,wgbx,wgby,wgcu,wgiq,wgpt,wgte,wgtv,wgvk,wgvu,whiq,whla,whmc,whrm,whro,whtj,whwc,whyy,wiiq,will,wipb,witf,witv,wjct,wjpm,wjsp,wjwj,wkar,wkas,wkgb,wkha,wkle,wkma,wkmr,wkmu,wkno,wkoh,wkon,wkop,wkpc,wkpd,wkpi,wkso,wkyu,wkzt,wled,wlef,wliw,wljt,wlpb,wlrn,wlvt,wmab,wmae,wmah,wmao,wmau,wmav,wmaw,wmea,wmeb,wmec,wmed,wmem,wmht,wmpb,wmpn,wmpt,wmum,wmvs,wned,wneh,wneo,wnet,wngh,wnin,wnit,wnjb,wnjs,wnjt,wnmu,wnpb,wnpi,wnpt,wnsc,wntv,wosu,woub,wouc,wpan,wpbs,wpbt,wpne,wpsx,wptd,wpto,wqec,wqed,wqln,wqpt,wret,wrja,wrlk,wrpt,wsbe,wsec,wsiu,wska,wskg,wswp,wtci,wtiu,wtjx,wttw,wtvi,wtvp,wtvs,wucf,wuft,wund,wunf,wung,wunj,wunk,wunl,wunu,wusi,wvan,wver,wvia,wviz,wvpb,wvpt,wvpy,wvta,wvtb,wwpb,wxel,wxga,wxxi,wyes	pbs.us@
+US|pbs*kacv,kaet,kaft,kaid,kakm,kamu,kawb,kawe,kbab,kbgs,kbhe,kbin,kbme,kbtc,kcdt,kcge,kcka,kcos,kcpt,kcsd,kcts,kcwc,kcwt,kdck,kdin,kdsd,kdse,kedt,keet,kemv,kenw,kepb,kera,kesd,keta,ketc,ketg,kets,ketz,kfme,kfts,kgfe,kgtf,khet,khin,khne,kiin,kipt,kisu,kixe,kjhp,kjre,klcs,klne,klpa,klpb,klrn,klru,kltl,kltm,klts,klvx,kmde,kmeb,kmne,kmos,knme,knpb,koab,koac,koce,kodg,koed,koet,kood,kopb,kozj,kozk,kpbs,kpbt,kpne,kpsd,kpts,kptw,kqed,kqet,kqin,kqsd,krin,krma,krmj,krmu,krmz,krne,krwg,ksin,ksmn,ksmq,ksps,ksre,kswk,ksys,ktca,ktej,ktin,ktne,ktnw,ktoo,ktsc,ktsd,kttz,ktvr,ktwu,kuac,kuas,kuat,kued,kues,kuew,kufm,kugf,kuhm,kuht,kuid,kukl,kuon,kusd,kusm,kvcr,kvie,kvpt,kwcm,kwet,kwks,kwse,kwyp,kxgn,kxne,kyin,kyne,kyuk,kyus,kyve,wabe,wabw,wacs,waiq,wbgu,wbiq,wbra,wcbb,wces,wcet,wcfe,wciq,wcml,wcmu,wcmv,wcmw,wcny,wcpb,wcte,wcve,wcvn,wcvw,wdcq,wdiq,wdpb,wdse,weao,weba,wedh,wedn,wedu,wedw,weiq,wekw,wenh,west,weta,wetk,wetp,wfiq,wfpt,wfsg,wfsu,wfwa,wfyi,wgbh,wgby,wgcu,wgiq,wgpt,wgte,wgtv,wgvk,wgvu,whiq,whla,whmc,whrm,whro,whtj,whwc,whyy,wiiq,will,wipb,witf,witv,wjct,wjpm,wjsp,wjwj,wkar,wkas,wkgb,wkha,wkle,wkma,wkmr,wkmu,wkno,wkoh,wkon,wkop,wkpc,wkpd,wkpi,wkso,wkyu,wkzt,wled,wlef,wliw,wljt,wlpb,wlrn,wlvt,wmab,wmae,wmah,wmao,wmau,wmav,wmaw,wmea,wmeb,wmec,wmed,wmem,wmht,wmpb,wmpn,wmpt,wmum,wmvs,wned,wneh,wneo,wnet,wngh,wnin,wnit,wnjb,wnjs,wnjt,wnmu,wnpb,wnpi,wnpt,wnsc,wntv,wosu,woub,wouc,wpan,wpbs,wpbt,wpne,wpsx,wptd,wpto,wqec,wqed,wqln,wqpt,wret,wrja,wrlk,wrpt,wsbe,wsec,wsiu,wska,wskg,wswp,wtci,wtiu,wtjx,wttw,wtvi,wtvp,wtvs,wucf,wuft,wund,wunf,wung,wunj,wunk,wunl,wunu,wusi,wvan,wver,wvia,wviz,wvpb,wvpt,wvpy,wvta,wvtb,wwpb,wxel,wxga,wxxi,wyes	pbs.us@
 US|pbswisconsin*wisconsin	pbswisconsin.us@
 US|petcollective*us	thepetcollective.us@
 US|plutoaction*us	plutotvaction.us@
@@ -5590,7 +6081,7 @@ CH=DE@	3sat,90210,allehassenchris,bergblick,bigbrotherclassic,bild,ccpluto,cnbcd
 CH=ES@	rakutenactionmovie,rakutencomedymovie,rakutendramamovie,rakutenfamilymovie,rakutenspotlight,rakutentopmovie
 CH=FR@	13emerue,alsace20,cinenanar,emotionl,frequencenovelas,geneveregion,grandgeneve,intocrime,kto,lci,rtfrance,screamin,tv5mondefrancebelgiumswitzerlandmonaco,tv8montblanc
 CH=GB@	cartooncee,pbsamerica,zeeuk
-CH=IT@	7gold,espansione,gocanale163,ottofm,radioticino,telelombardia,telenova
+CH=IT@	7gold,espansione,gocanale163,ottofm,telelombardia,telenova
 CH=LU@	rtl9
 CH=US@	clubbing,cribsmaisonsdestars,failarmy,filmrisetruecrime,justepourrire,plutofemmesdeloi,plutokidscollection,plutoliveinconcert
 CI=CF@	globalafrica
@@ -5635,7 +6126,6 @@ DK=NL@	nickelodeonscandinavia,nickjuniorscandinavia,nicktoonsscandinavia
 DK=SE@	7thheaven,areyouthe1,beavisbutthead,bestofmtv,britainsnexttopmodel,broadcity,bull,carolineinthecity,chappellesshow,comedycentralroast,crazyexgirlfriend,dailyshow,dallascowboyscheerleaders,datingnakeduk,everybodyhateschris,houseoflies,jerseyshorefamilyvacation,keypeele,lword,manwithaplan,merrychristmasfromviafree,millers,mtvexonthebeach,mtvthehills,nonstopkungfu,plutodokumentar,plutoharlequin,plutojohnwayne,plutojuniorklubben,plutoromantik,plutotegnefilm,plutoungdomsserier,plutoverdenskrigene,plutowildwest,reno911,southparkintothestars,southparkrockinout,startrekmovie,svampebobfirkant,viafreemovie,wildfire
 DK=US@	filmrisescifi,walkertexasranger
 DM=BB@	rushlivelouder,rushprime,rushsport2
-DM=GP@	notfm
 DM=JM@	ceen
 DM=TT@	flowsport1,flowsport2,flowsportextra3,flowsportextra4,flowsportextra5,flowsportextra6,flowsportextra7,flowsportextra8
 DM=US@	onecaribbean
@@ -5755,6 +6245,7 @@ IR=TR@	4u
 IR=US@	avang,derakhtezendegi,farsi,highvision,omideiran,pars,payamjavan,pbctapesh,persianbazaar
 IS=GB@	cartoonwesterneurope,disneyjuniorscandinavia
 IS=NL@	nickjuniorscandinavia
+IT=CH@	radioticino
 IT=DE@	plutoteen,plutowestern
 IT=ES@	rakutenactionmovie,rakutencomedymovie,rakutendramamovie,rakutenfamilymovie,rakutenspotlight,rakutentopmovie
 IT=FR@	eurosport1,mgg
@@ -5789,7 +6280,6 @@ KY=US@	onecaribbean
 KZ=RU@	rtgint,vostok
 LA=US@	hmongstar,hmongusa,pn
 LC=BB@	rushlivelouder,rushprime,rushsport2
-LC=GP@	notfm
 LC=JM@	ceen
 LC=TT@	flowsport1,flowsport2,flowsportextra3,flowsportextra4,flowsportextra5,flowsportextra6,flowsportextra7,flowsportextra8
 LC=US@	onecaribbean
@@ -5832,7 +6322,7 @@ ML=CI@	brvm
 MN=FR@	tv5mondefrancebelgiumswitzerlandmonaco
 MN=SG@	axnasia
 MQ=FR@	teleantilles
-MQ=GP@	demainoutremer,notfm
+MQ=GP@	demainoutremer
 MR=ARAB@	storychannel
 MR=GB@	northafrica
 MS=BB@	rushlivelouder,rushprime,rushsport2
@@ -6154,7 +6644,6 @@ cinepormovistarplusplus.es|canalplusestrenos,estrenospormovistarplusplus	ES?
 citraentertainment.id|citra	ID?	i:Q1N6ka8.png
 citratv.id|citra	ID?	i:kvgHcrf.png
 citychannel.us|city	US?	i:rxjyF81.png
-clasicospormovistarplusplus.es|movistarclasicos	ES?
 cnnbusinessarabic.ae|الاقتصاديةcnn	ARAB?
 comediapormovistarplusplus.es|canalpluscine2,canalpluscomedia	ES?
 comedycentralsouthpark.us|comedycentralsouthpark	US?	https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png
@@ -6209,7 +6698,6 @@ ettvfinancial.tw|東森財經新聞台	TW?
 eurocom.bg|евроком	BG?
 extratv.it|canale194	IT?
 familyentertainmenttv.us|family	US?	i:EpDi2ry.png
-fanduelsportsnetworksocal.us|ballysportsocal,foxsportwest2	US?
 fcpstelevision.us|fcps	US?	i:jDfHxkn.png
 fctv.us|fc	US?	i:N5Canf3.png
 foodnetwork.us|food	US?	t:commons/f/f9/Food_Network_New_Logo.png/960
@@ -6595,5 +7083,7 @@ GB|popmaxplus1	popmax.uk@
 IR|imamhussein1	imamhusseintv1.iq@
 PT|recordnews	recordnews.br@
 US|cinemaxwest	cinemax.us@
+US|pbskbdi	pbs.us@
+US|pbswgbx	pbs.us@
 ajmantv.ae|ajman	ARAB?	i:hVNIwgE.png
 # end
