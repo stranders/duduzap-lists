@@ -36,7 +36,8 @@ PLACE|name.
   no more than a tenth lost. OR the off switch, as for tv_logos.
 - name_spelling.txt (D-489): a channel's name in its own spelling. Every entry is "letters TAB spelling [TAB places]":
   the letters are the spelling's own letters, figures, "+" and "&" in small letters without accents, the spelling 60
-  letters at most, the places two capital letters each with a space between; no address stands in it; 20 entries at
+  letters at most, the places two to eight capital letters each with a space between (a
+  country or a region of the app: ARAB, AFRICA, LATAM, EXYU); no address stands in it; 20 entries at
   least; not half of the entries published before are lost.
 """
 import os
@@ -72,7 +73,7 @@ TV_WORD = re.compile(r"[^\s/\\#@]+$")
 OFF = "# off"
 NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, SPELL = "not", "names", "logos", "homes", "wide", "channels", "tv", "shared", "marks", "spell"
 FEWEST_SPELL = 20
-PLACES = re.compile(r"[A-Z]{2}( [A-Z]{2})*$")
+PLACES = re.compile(r"[A-Z]{2,8}( [A-Z]{2,8})*$")
 
 
 def letters_of(s):
