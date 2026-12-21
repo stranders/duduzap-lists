@@ -229,4 +229,215 @@ warnertvserie	Warner TV Serie
 welt	WELT	AT CH DE
 zdfinfo	ZDFinfo
 zdfneo	ZDFneo
+13thstreet	13th Street	AT DE
+5gold	5GOLD	IL
+5live	5LIVE	IL
+5plus	5PLUS	IL
+5usa	5USA	GB UK
+acasa	Acasă	RO
+acasagold	Acasă Gold	RO
+africa24	Africa 24	AFRICA FR
+alarabiya	Al Arabiya	AE ARAB
+almanar	Al-Manar	ARAB LB
+alnahar	Al-Nahar	ARAB EG
+alshaaertv	Al-Shaaer TV	ARAB IQ
+amitv	AMI-tv	CA
+amitele	AMI-télé	CA
+americatv	América TV	AR
+antennereunion	Antenne Réunion	FR MU RE
+aragontv	Aragón TV	ES
+arena4	Arena4	HU
+aryqtv	ARY QTV	PK
+babytv	BabyTV	AL ASIA BE ES FR GB GR IT LATAM NL PT TR UK US
+bandnews	BandNews	BR
+berberetv	Berbère TV	ARAB FR
+bfmdicialpesdusud	BFM DICI Alpes du Sud	FR
+bfmdicihauteprovence	BFM DICI Haute-Provence	FR
+biznes24	BIZNES24	PL
+bridge	BRIDGE	RU
+bulgariaonair	Bulgaria ON AIR	BG
+canal+1	Canal+ 1	PL
+canal+360	Canal+ 360	PL
+channelwin	Channel WIN	ASIA IN
+chilevision	Chilevisión	CL LATAM
+cinemundo	Cinemundo	PT
+cine+ocs	Ciné+ OCS	FR
+cinepop	Cinépop	CA
+cnnturk	CNN Türk	TR
+crime+investigationpolsat	Crime+Investigation Polsat	PL
+cronicatv	Crónica TV	AR
+ctckids	CTC Kids	RU
+ctv2atlantic	CTV2 Atlantic	CA
+curiositynow	Curiosity Now	DE US
+dreamturk	Dream Türk	TR
+ert1	ERT1	GR
+ert3	ERT3	GR
+europe2poptv	Europe 2 Pop TV	FR
+facetv	Face TV	BA
+factoriadeficcion	Factoría de Ficción	ES
+fashiontv	FashionTV	FR NL
+fem	FEM	NO
+filmeurope+	Film Europe+	CZ
+filmmania	Film Mania	HU RO
+filmbox+comedy	FILMBOX+ Comedy	CZ HU PL
+filmbox+emotion	FILMBOX+ Emotion	BG CZ HU PL
+filmbox+hits	FILMBOX+ Hits	CZ HU PL RO
+filmbox+one	FILMBOX+ One	BG CZ HU NL PL
+fueltv	FUEL TV	BR PT
+gametv	GameTV	CA
+go3sport2	Go3 Sport 2	EE LT LV
+go3sport3	Go3 Sport 3	EE LV
+go3sportopen	Go3 Sport Open	EE LV
+greataction	Great! Action	GB UK
+greatmovies	Great! Movies	GB UK
+guatevision	Guatevisión	GT
+haarlem105tv	Haarlem105 TV	NL
+history2	History2	CA
+historia	História	PT
+hits	HITS	ID MM MY PH SG VN
+hot3	HOT3	IL
+hot8	HOT8	IL
+hrfernsehen	hr-fernsehen	AT DE
+hirtv	Hír TV	HU
+iciartv	ICI ARTV	CA
+iciexplora	ICI Explora	CA
+icirdi	ICI RDI	CA
+infast	INFAST	IN NL US
+inplus	INPLUS	NL
+inwonder	INWONDER	IN NL US
+ictimaitv	İctimai TV	AZ
+k2	K2	IT
+kabeleinsclassics	Kabel Eins CLASSICS	AT DE
+kyknet	kykNET	AFRICA ZA
+lachainemeteo	La Chaîne Météo	FR
+laseptima	La Séptima	ES
+la5	La5	IT
+markizainternational	Markíza International	CZ SK
+mileniotelevision	Milenio Televisión	MX
+msnow	MS NOW	LATAM US
+mtv	MTV	ES
+myzentv	MyZen TV	FR NL
+meteomedia	MétéoMédia	CA
+mnamtv	Mňam TV	CZ
+nationaltv	Național TV	RO
+news12brooklyn	News 12 Brooklyn	US
+news12hudsonvalley	News 12 Hudson Valley	US
+news12longisland	News 12 Long Island	US
+news12newyork	News 12 New York	US
+news18india	News18 India	IN
+nickmusic	NickMusic	PL US
+nosstudios	NOS Studios	PT
+novasportspremierleague	Novasports Premier League	GR
+novasportsprime	Novasports Prime	GR
+novasportsstart	Novasports Start	GR
+now	NOW	TR
+nowrock	Now Rock	GB UK
+omropfryslan	Omrop Fryslân	NL
+on4tv	On4 TV	TR
+ons	ONS	NL
+phoenix	phoenix	AT DE
+pickleballtv	PickleballTV	US
+polsatcafe	Polsat Café	PL
+poptv	POP TV	SI
+promartv	Promar TV	VE
+puthuyugamtv	Puthuyugam TV	IN
+raiyoyo	Rai Yoyo	IT
+recipetv	Recipe.TV	US
+redetv	RedeTV!	BR
+rfdtv	RFD-TV	US
+ring	RING	BG
+rockaction	ROCK Action	ID PH SG TH
+romaniatv	România TV	RO
+ronahitv	Ronahî TV	ARAB KURD SY
+rtpacores	RTP Açores	PT
+rtpmemoria	RTP Memória	PT
+rtpafrica	RTP África	AO PT
+rtshmuzike	RTSH Muzikë	AL
+rtv21	RTV21	AL XK
+rtenews	RTÉ News	GB IE
+rteone	RTÉ One	GB IE
+rudawtv	Rudaw TV	ARAB IQ KURD
+savoirmedia	Savoir média	CA
+senalcolombia	Señal Colombia	CO
+sfkanalen	SF-kanalen	SE
+shortstv	ShortsTV	GB NL UK
+slamtv	SLAM!TV	NL
+slagertv	Sláger TV	HU RO
+spiler1tv	Spíler1 TV	HU
+starplus	StarPlus	IN
+stingraydjazz	Stingray DJAZZ	CA FR IN NL PT
+stingraylitetv	Stingray LiteTV	CA NL
+sterktv	Stêrk TV	BE KURD
+sundancetv	SundanceTV	US
+superecran1	Super Écran 1	CA
+superecran2	Super Écran 2	CA FR
+superecran3	Super Écran 3	CA FR
+superecran4	Super Écran 4	CA FR
+superstartv	Superstar TV	RS
+svt2	SVT2	SE
+svt24	SVT24	SE
+syfy	SYFY	US
+seriesplus	Séries Plus	CA
+tctelevision	TC Televisión	EC
+telearuba	Telearuba	AW LATAM
+telebarn	TeleBärn	CH
+telehitmusica	Telehit Música	MX
+telemadridint	Telemadrid INT	ES
+telemedellin	Telemedellín	CO
+telepacifico	Telepacífico	CO
+teletoon+	Teletoon+	PL
+televisioncanaria	Televisión Canaria	ES
+todayallday	TODAY All Day	US
+tolonews	TOLOnews	AF
+trtkurdi	TRT Kurdî	ARAB KURD TR
+trtmuzik	TRT Müzik	TR
+trtturk	TRT Türk	NL TR
+trtcocuk	TRT Çocuk	TR
+tsn1	TSN1	CA
+tsn2	TSN2	CA
+tsn3	TSN3	CA
+tv2fyn	TV 2 Fyn	DK
+tv2sport1	TV 2 Sport 1	NO
+tv2sport2	TV 2 Sport 2	NO
+tvglobosaopaulo	TV Globo São Paulo	BR
+tvperu	TV Perú	PE
+tv3	TV-3	RU
+tv10	TV10	SE
+tv12	TV12	SE
+tv2	tv2	TR
+tv2sef	TV2 Séf	HU
+tvbsasia	TVBS Asia	MY TW
+tvificcao	TVI Ficção	PT
+tvm3	TVM3	CH FR
+tvn24	TVN24	PL
+tvnet	TVNET	TR
+tvp1	TVP1	PL
+tvp2	TVP2	PL
+telecongo	Télé Congo	AFRICA CG FR
+telemaroc	Télé Maroc	ARAB MA
+telesahel	Télé Sahel	AFRICA NE
+telequebec	Télé-Québec	CA
+telesambre	Télésambre	BE
+temoin	Témoin	CA
+teve1	Tëvë1	AL XK
+uptv	UPtv	US
+venevision	Venevisión	VE
+vgtv	VGTV	NO
+voxup	VOXup	DE
+wildearth	WildEarth	AFRICA US ZA ZM
+win+futbol	Win+ Fútbol	CO
+yahoofinance	Yahoo Finance	US
+apunt	À Punt	ES
+cufo	Çufo	AL
+evasion	Évasion	CA
+ockoblack	Óčko Black	CZ NL
+ockoexpres	Óčko Expres	CZ
+ulketv	Ülke TV	TR
+ctsport	ČT sport	CZ
+ct1	ČT1	CZ
+ct2	ČT2	CZ
+ct24	ČT24	CZ
+sporttv1	Šport TV 1	SI
+sporttv2	Šport TV 2	SI
+sporttv3	Šport TV 3	SI
 # end
