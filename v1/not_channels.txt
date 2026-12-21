@@ -1716,6 +1716,7 @@ TR|kagıtev	L
 TR|kahramanbabam	L
 TR|kalpyarası	L
 TR|kanunsuztopraklar	L
+TR|kemalsunal	L
 TR|kukuli	L
 TR|kusucusu	L
 TR|kırmızıoda	L
