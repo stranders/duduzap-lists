@@ -39,6 +39,14 @@ PLACE|name.
   letters at most, the places two to eight capital letters each with a space between (a
   country or a region of the app: ARAB, AFRICA, LATAM, EXYU); no address stands in it; 20 entries at
   least; not half of the entries published before are lost.
+- judged_homes-k<N>.txt (D-514): the region lists' channels judged one country's own. Every entry is "PLACE|name TAB XX",
+  the country two capital letters, or "PLACE|name TAB -": the key's answer taken back (read only by copies of the app
+  that know it). A key once; 100 answers at least; against the list published before no more than a tenth lost.
+- others_listings-k<N>.txt (D-514): guide IDs judged another channel's. Every entry is "PLACE|name TAB id", the id one
+  word, or "PLACE|name TAB -" (the key's pairs taken back); a pair once; 100 pairs at least; no more than a tenth lost.
+- wrong_logo_files-k<N>.txt (D-514): logo files judged by eye to draw another channel. Every entry is "PLACE|name TAB
+  file file ...", the files' names without a slash, or "PLACE|name TAB -" (taken back); a key may stand on two lines (its
+  files are joined); 200 keys at least; no more than a tenth lost.
 """
 import os
 import unicodedata
@@ -73,6 +81,14 @@ TV_WORD = re.compile(r"[^\s/\\#@]+$")
 OFF = "# off"
 NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, SPELL = "not", "names", "logos", "homes", "wide", "channels", "tv", "shared", "marks", "spell"
 FEWEST_SPELL = 20
+JUDGED_FILE = re.compile(r"judged_homes-k\d+\.txt$")
+OTHERS_FILE = re.compile(r"others_listings-k\d+\.txt$")
+WRONG_FILE = re.compile(r"wrong_logo_files-k\d+\.txt$")
+JUDGED, OTHERS, WRONG = "judged", "others", "wrong"
+TAKEN_BACK = "-"
+FEWEST_JUDGED, FEWEST_OTHERS, FEWEST_WRONG = 100, 100, 200
+ID_WORD = re.compile(r"[^\s/\\]+$")
+FILE_WORDS = re.compile(r"[^\s/\\]+( [^\s/\\]+)*$")
 PLACES = re.compile(r"[A-Z]{2,8}( [A-Z]{2,8})*$")
 
 
@@ -101,6 +117,12 @@ def kind_of(name):
         return SHARED
     if MARKS_FILE.match(name):
         return MARKS
+    if JUDGED_FILE.match(name):
+        return JUDGED
+    if OTHERS_FILE.match(name):
+        return OTHERS
+    if WRONG_FILE.match(name):
+        return WRONG
     return LOGO if LOGOS.match(name) else None
 
 
@@ -162,6 +184,24 @@ def entries(text, kind):
         elif kind == WIDE:
             if len(parts) != 2 or not COUNTRIES.match(parts[1]):
                 faults.append(f"line {n}: not 'REGION|name TAB countries'")
+                continue
+        elif kind == JUDGED:
+            if len(parts) != 2 or not (STATE.match(parts[1]) or parts[1] == TAKEN_BACK):
+                faults.append(f"line {n}: not 'PLACE|name TAB country' or 'PLACE|name TAB -'")
+                continue
+        elif kind == OTHERS:
+            if len(parts) != 2 or not ID_WORD.match(parts[1]):
+                faults.append(f"line {n}: not 'PLACE|name TAB id' or 'PLACE|name TAB -'")
+                continue
+            # (A key's pairs are one entry each; a key taken back and given pairs again after it is fine.)
+            key = key + "\t" + parts[1]
+        elif kind == WRONG:
+            if len(parts) != 2 or not FILE_WORDS.match(parts[1]):
+                faults.append(f"line {n}: not 'PLACE|name TAB files' or 'PLACE|name TAB -'")
+                continue
+            # (The made list's and the hand answers' lines of one key: its files joined, as the app reads them.)
+            if key in out:
+                out[key] = " ".join(sorted(set(out[key].split(" ")) | set(parts[1].split(" "))))
                 continue
         elif len(parts) != 2 or parts[1] not in LETTERS:
             faults.append(f"line {n}: not 'key TAB letter'")
@@ -319,6 +359,11 @@ def main():
             faults.append(f"{len(now)} entries where {FEWEST_MARKS} are the least")
         if kind in (HOMES, WIDE) and len(now) < FEWEST_REGION:
             faults.append(f"{len(now)} entries where {FEWEST_REGION} are the least")
+        fewest = {JUDGED: FEWEST_JUDGED, OTHERS: FEWEST_OTHERS, WRONG: FEWEST_WRONG}.get(kind)
+        if fewest is not None:
+            answers = sum(1 for k, v in now.items() if v != TAKEN_BACK and not k.endswith("\t" + TAKEN_BACK))
+            if answers < fewest:
+                faults.append(f"{answers} answers where {fewest} are the least")
         old = before(path, kind)
         if old and not off:
             lost = sum(1 for k in old if k not in now)
@@ -328,7 +373,7 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
-            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS):
+            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG):
                 if lost * 10 > len(old):
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
