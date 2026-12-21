@@ -40,6 +40,11 @@ ARAB|dubairacin1	Dubai Racing 1
 ARAB|dwarabia	DW Arabic
 ARAB|fatafeet	Fatafeat
 ARAB|huda	Huda TV
+ARAB|i24 ar	i24NEWS Arabic
+ARAB|i24news ar	i24NEWS Arabic
+ARAB|i24news en	i24NEWS English
+ARAB|i24news fr	i24NEWS French
+ARAB|i24newsfrance	i24NEWS French
 ARAB|jordonsport	Jordan Sport
 ARAB|kuweit2	Kuwait TV 2
 ARAB|kuweitethraa	Kuwait Ethraa
@@ -251,6 +256,10 @@ FR|f3poitouchar	France 3 Poitou-Charentes
 FR|f3provalpes	France 3 Provence-Alpes
 FR|franceinnfo	France Info
 FR|graphe	Graphé TV
+FR|i24news	i24NEWS French
+FR|i24news ar	i24NEWS Arabic
+FR|i24news en	i24NEWS English
+FR|i24news fr	i24NEWS French
 FR|lachanemeteo	La Chaîne Météo
 FR|mgg	MGG TV
 FR|novelas	Novelas+
@@ -291,6 +300,8 @@ GB|crimeinvestigation	Crime+Investigation
 GB|eurosports1	Eurosport 1
 GB|eurosports2	Eurosport 2
 GB|history	Sky History
+GB|i24news	i24NEWS English
+GB|i24news en	i24NEWS English
 GB|laliga	LaLigaTV
 GB|premiersport1	Premier Sports 1
 GB|premiersport2	Premier Sports 2
@@ -323,6 +334,12 @@ ID|asianfood	Asian Food Network
 ID|jawapos	Jawa Pos TV
 ID|kompas	KompasTV
 IE|rtejunior	RTÉ KIDSjr
+IL|i24 en	i24NEWS English
+IL|i24 fr	i24NEWS French
+IL|i24news	i24NEWS Hebrew
+IL|i24news ar	i24NEWS Arabic
+IL|i24news en	i24NEWS English
+IL|i24news fr	i24NEWS French
 IL|investigationdiscovery	Investigation Discovery
 IL|knesset	Knesset Channel
 IL|makan	Makan 33
@@ -607,6 +624,7 @@ US|fandual	FanDuel TV
 US|greatamericacountry	Great American Country
 US|haunt	HauntTV
 US|herosicons	Heroes & Icons
+US|i24news	i24NEWS English
 US|infowar	Infowars
 US|jewelery	Jewelry Television
 US|massn	MASN
