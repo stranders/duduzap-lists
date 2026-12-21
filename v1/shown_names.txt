@@ -29,12 +29,12 @@ ARAB|alshqrqiyanews	Al Sharqiya News
 ARAB|beinbaram	beIN Baraem
 ARAB|beinfatafeet	beIN Fatafeat
 ARAB|beinjeem	JeemTV
-ARAB|beinsport1 en	beIN Sports 1 English
-ARAB|beinsport1xstra	beIN Sports 1 Xtra
-ARAB|beinsport2 en	beIN Sports 2 English
-ARAB|beinsport2xstra	beIN Sports 2 Xtra
-ARAB|beinsport3xstra	beIN Sports 3 Xtra
-ARAB|beinsportxstra3	beIN Sports Xtra 3
+ARAB|beinsport1 en	beIN SPORTS 1 English
+ARAB|beinsport1xstra	beIN SPORTS 1 XTRA
+ARAB|beinsport2 en	beIN SPORTS 2 English
+ARAB|beinsport2xstra	beIN SPORTS 2 XTRA
+ARAB|beinsport3xstra	beIN SPORTS 3 XTRA
+ARAB|beinsportxstra3	beIN SPORTS XTRA 3
 ARAB|chiguit	Chinguit TV
 ARAB|dubairacin1	Dubai Racing 1
 ARAB|dwarabia	DW Arabic
@@ -79,6 +79,7 @@ BD|boisakshi	Boishakhi TV
 BD|depto	Deepto TV
 BD|desh	Desh TV
 BE|abexlore	ABXplore
+BE|canvas	VRT CANVAS
 BE|crimeinvestigation	Crime+Investigation
 BG|bgmusik	BG Music
 BG|suppertoons	Super Toons
@@ -291,10 +292,10 @@ GB|bbc1northenireland	BBC One Northern Ireland
 GB|bbc1scottland	BBC One Scotland
 GB|bbc2northenireland	BBC Two Northern Ireland
 GB|bbcparlament	BBC Parliament
-GB|beinsport1 en	beIN Sports 1 English
-GB|beinsport2 en	beIN Sports 2 English
-GB|beinsprts1 en	beIN Sports 1 English
-GB|beinsprts2 en	beIN Sports 2 English
+GB|beinsport1 en	beIN SPORTS 1 English
+GB|beinsport2 en	beIN SPORTS 2 English
+GB|beinsprts1 en	beIN SPORTS 1 English
+GB|beinsprts2 en	beIN SPORTS 2 English
 GB|cartonito	Cartoonito
 GB|crimeinvestigation	Crime+Investigation
 GB|eurosports1	Eurosport 1
@@ -473,6 +474,7 @@ MX|universalpremier	Universal Premiere
 MY|asianfood	Asian Food Network
 NG|tvcontintental	TV Continental
 NL|baby	BabyTV
+NL|canvas	VRT CANVAS
 NL|crimeinvestigation	Crime+Investigation
 NL|crimelnvestigation	Crime & Investigation
 NL|discoverscience	Discovery Science
