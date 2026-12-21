@@ -35,6 +35,7 @@ ARAB|al24news	DZ	al24news.dz
 ARAB|al24newsinternational	DZ	al24newsinternational.dz
 ARAB|alabbassia	IQ	alabbassiatv.iq
 ARAB|alahad	IQ	alahadtv.iq
+ARAB|alahd	IQ	alahadtv.iq
 ARAB|alahly	EG	alahlytv.eg
 ARAB|alaimma	IQ	alaimmatv.iq
 ARAB|alalamalyawm	SA	alalamalyawm.sa
@@ -139,6 +140,7 @@ ARAB|almasirahmubacher	YE	almasirahmubacher.ye
 ARAB|almasriya	EG	almasriyah.eg
 ARAB|almasriyah	EG	almasriyah.eg
 ARAB|almawsleya	IQ	almawsleyatv.iq
+ARAB|almawslya	IQ	almawsleyatv.iq
 ARAB|almergab	SA	almergabtv.sa
 ARAB|almustaqbal	LY	libyamostakbal.ly
 ARAB|alnada	EG	alnadatv.eg
@@ -270,6 +272,7 @@ ARAB|darsak1	JO	darsak1.jo
 ARAB|darsak2	JO	darsak2.jo
 ARAB|darsaktawjihi	JO	darsaktawjihi.jo
 ARAB|deretna	JO	deretna.jo
+ARAB|dijla	IQ	dijlahtv.iq
 ARAB|dijlah	IQ	dijlahtv.iq
 ARAB|dijlahtarab	IQ	dijlahtarab.iq
 ARAB|dijlahzaman	IQ	dijlahzaman.iq
@@ -277,6 +280,13 @@ ARAB|diwan	IQ	diwantv.iq
 ARAB|dmc	EG	dmc.eg
 ARAB|dmcdrama	EG	dmcdrama.eg
 ARAB|dohatalquran	QA	dohatalqurantv.qa
+ARAB|doros1	SA	iendoros1.sa
+ARAB|doros10	SA	iendoros10.sa
+ARAB|doros12	SA	iendoros12.sa
+ARAB|doros2	SA	iendoros2.sa
+ARAB|doros5	SA	iendoros5.sa
+ARAB|doros6	SA	iendoros6.sa
+ARAB|doros9	SA	iendoros9.sa
 ARAB|dramabadawia	SA	dramabadawia.sa
 ARAB|drpal	SA	drpaltv.sa
 ARAB|dua	IQ	duatv.iq
@@ -391,6 +401,7 @@ ARAB|ifm	TN	ifmtv.tn
 ARAB|imamali	IQ	imamalitv.iq
 ARAB|imamasr	IQ	imamasrtv.iq
 ARAB|imamhussein2	IQ	imamhusseintv2.iq
+ARAB|imamhussein2 ar	IQ	imamhusseintv2.iq
 ARAB|imamhussein3	IQ	imamhusseintv3.iq
 ARAB|imamhussein5	IQ	imamhusseintv5.iq
 ARAB|inews	IQ	inews.iq
@@ -496,6 +507,7 @@ ARAB|mawda	EG	mawdatv.eg
 ARAB|mawwal	PS	mawwal.ps
 ARAB|mazzika	EG	mazzika.eg
 ARAB|mbciraq	IQ	mbciraq.iq
+ARAB|mbcmaser2	EG	mbcmasr2.eg
 ARAB|mbcmasr	EG	mbcmasr.eg
 ARAB|mbcmasr1	EG	mbcmasr.eg
 ARAB|mbcmasr2	EG	mbcmasr2.eg
@@ -645,14 +657,17 @@ ARAB|safa	EG	safatv.eg
 ARAB|sahel	TN	saheltv.tn
 ARAB|sahra	DZ	sahratv.dz
 ARAB|salahalddin	IQ	salahalddintv.iq
+ARAB|salahden	IQ	salahalddintv.iq
 ARAB|sama	SY	samatv.sy
 ARAB|samaalkhaleej	QA	samaalkhaleejtv.qa
 ARAB|samadubai	AE	samadubai.ae
 ARAB|samarra	IQ	samarratv.iq
+ARAB|samarrae	IQ	samarratv.iq
 ARAB|samira	DZ	samiratv.dz
 ARAB|saudi1	SA	alsaudiya.sa
 ARAB|saudiaalekhbariya	SA	alekhbariya.sa
 ARAB|saudiaradio	SA	saudiaradio.sa
+ARAB|saudiasunnah	SA	alsunnahalnabawiyahtv.sa
 ARAB|saudiquran	SA	alquranalkareemtv.sa
 ARAB|saudisunnah	SA	alsunnahalnabawiyahtv.sa
 ARAB|saudithaqafiya	SA	saudithaqafiyatv.sa
@@ -718,6 +733,7 @@ ARAB|syriannews	SY	syriannewschannel.sy
 ARAB|syriansatellite	SY	alsouriyatv.sy
 ARAB|syriasport	SY	syriasportstv.sy
 ARAB|taha	LB	tahatv.lb
+ARAB|tahakids	LB	tahatv.lb
 ARAB|talakidsclub	JO	talakidsclub.jo
 ARAB|tanasuh	LY	tanasuhtv.ly
 ARAB|telelebanon	LB	teleliban.lb
