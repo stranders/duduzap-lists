@@ -8,10 +8,13 @@ AFRICA|tracetgropical	Trace Tropical
 AF|shamshad	Shamshad TV
 AF|shamshed	Shamshad TV
 AL|baby	BabyTV
+AL|carton	Cartoon Network
 AL|eprmiere2	E Premiere 2
 AL|eprmiere4	E Premiere 4
 AL|explorershkenc	Explorer Shkence
 AL|film24histori	Filma24 Histori
+AM|shantmusicam	Shant Music
+AM|shantserialam	Shant Serial
 AM|shoghakart	Shoghakat
 AM|shoghakt	Shoghakat
 ARAB|abudhaby	Abu Dhabi TV
@@ -26,7 +29,9 @@ ARAB|alkass3	Alkass Three
 ARAB|alkass4	Alkass Four
 ARAB|almaghribia	Al Maghribia
 ARAB|alshqrqiyanews	Al Sharqiya News
+ARAB|atessia	Attessia TV
 ARAB|beinbaram	beIN Baraem
+ARAB|beincartonito	beIN Cartoonito
 ARAB|beinfatafeet	beIN Fatafeat
 ARAB|beinjeem	JeemTV
 ARAB|beinsport1 en	beIN SPORTS 1 English
@@ -34,6 +39,7 @@ ARAB|beinsport1xstra	beIN SPORTS 1 XTRA
 ARAB|beinsport2 en	beIN SPORTS 2 English
 ARAB|beinsport2xstra	beIN SPORTS 2 XTRA
 ARAB|beinsport3xstra	beIN SPORTS 3 XTRA
+ARAB|beinsportafc720	beIN SPORTS AFC
 ARAB|beinsportxstra3	beIN SPORTS XTRA 3
 ARAB|chiguit	Chinguit TV
 ARAB|dubairacin1	Dubai Racing 1
@@ -54,6 +60,7 @@ ARAB|mbcmaser2	MBC Masr 2
 ARAB|mbcpersian	MBC Persia
 ARAB|meezze	Mezze
 ARAB|nationalgeograohic	National Geographic
+ARAB|nourkoddas	Nour Koddass
 ARAB|panaromafm	Panorama FM
 ARAB|skynewsarabiya	Sky News Arabia
 ARAB|skynewsarabya	Sky News Arabia
@@ -72,10 +79,12 @@ AT|kinowelt	KinoweltTV
 AT|plus4	Puls 4
 AT|rtlzwei	RTL Zwei
 AT|servus	ServusTV
+AT|syfy	Sky Sci-Fi
 AU|foxsport502	Fox League
 AU|foxsport504	Fox Footy
 BA|aljezzerabalkans	Al Jazeera Balkans
 BD|boisakshi	Boishakhi TV
+BD|colorsbangla1	Colors Bangla
 BD|depto	Deepto TV
 BD|desh	Desh TV
 BE|abexlore	ABXplore
@@ -159,6 +168,7 @@ DE|redbull	Red Bull TV
 DE|rtliizwei	RTL Zwei
 DE|schlagerdelux	Schlager Deluxe
 DE|servus	ServusTV
+DE|servustvdeutschland720	ServusTV Deutschland
 DE|skycinemafamily	Sky Cinema Feelgood
 DE|skycinemahighlights	Sky Cinema Blockbuster
 DE|skycinemapremieren	Sky Cinema Premiere
@@ -167,21 +177,29 @@ DE|skycrim	Sky Crime
 DE|skydocumentairs	Sky Documentaries
 DE|syfy	Sky Sci-Fi
 DE|tageschau24	Tagesschau 24
+DE|warnertvcomedy	Warner TV Comedy
+DE|warnertvfilm	Warner TV Film
+DE|warnertvserie	Warner TV Serie
 DK|bbcbrith	BBC Brit
 DK|cana9	Canal 9
 DK|disneyjunoir	Disney Junior
 DK|tv2midvest	TV 2 Midt-Vest
 DK|tv2ostjylland	TV 2 Østjylland
+DK|tv2østjyland	TV 2 Østjylland
 DO|altanto	Atlanto TV
 DO|televisondominicana	Televisión Dominicana
 EC|ecuador	Ecuador TV
 ES|aragon	Aragón TV
 ES|atresseries	Atreseries
+ES|axnmovies	AXN Movies
 ES|axnwhite	AXN Movies
 ES|betis	Betis TV
+ES|cazapesca	Caza y Pesca
+ES|cazaypesca	Caza y Pesca
 ES|cazypesca	Caza y Pesca
 ES|dazntlaliga1	DAZN LaLiga 1
 ES|dazntlaliga2	DAZN LaLiga 2
+ES|disneychannel	Disney Channel
 ES|disneyjunior	Disney Channel
 ES|elconfedencial	El Confidencial TV
 ES|enfamilla	Enfamilia
@@ -211,6 +229,8 @@ ES|tvcanaria	Televisión Canaria
 ES|vivirconperros	Vivir con perros
 ES|warner	Warner TV
 EXYU|pnkmovie	Pink Movies
+FI|cmoresport1	MTV Urheilu 1
+FI|mtvsport1	MTV Urheilu 1
 FI|viasatexplorer	Viasat Explore
 FR|baby	BabyTV
 FR|bfm	BFMTV
@@ -228,9 +248,11 @@ FR|cineplusfamilly	Cine+ Family
 FR|cstarhitsfrenance	CStar Hits France
 FR|disneyjuinior	Disney Junior
 FR|djazz	Stingray Djazz
+FR|e	Bravo
 FR|eeurosport1	Eurosport 1
 FR|elequipelive2	L'Équipe Live 2
 FR|englishclub	English Club TV
+FR|enquetesdechoc	Enquêtes de Choc
 FR|equida	Equidia
 FR|es1	MGG TV
 FR|f3alpes	France 3 Alpes
@@ -262,7 +284,20 @@ FR|i24news ar	i24NEWS Arabic
 FR|i24news en	i24NEWS English
 FR|i24news fr	i24NEWS French
 FR|lachanemeteo	La Chaîne Météo
+FR|ligue1plus	Ligue 1+
+FR|ligue1plus1	Ligue 1+ 1
+FR|ligue1plus10	Ligue 1+ 10
+FR|ligue1plus2	Ligue 1+ 2
+FR|ligue1plus3	Ligue 1+ 3
+FR|ligue1plus4	Ligue 1+ 4
+FR|ligue1plus5	Ligue 1+ 5
+FR|ligue1plus6	Ligue 1+ 6
+FR|ligue1plus7	Ligue 1+ 7
+FR|ligue1plus8	Ligue 1+ 8
+FR|ligue1plus9	Ligue 1+ 9
 FR|mgg	MGG TV
+FR|nickelodeonjunior	Nickelodeon Junior
+FR|nickjunior	Nickelodeon Junior
 FR|novelas	Novelas+
 FR|ol	OLPLAY
 FR|olplay	OLPLAY
@@ -272,6 +307,7 @@ FR|planeteci	Planète+ Crime
 FR|planeteplusaventur	Planète+ Aventure
 FR|rfm	RFM TV
 FR|rmcalertesecurs	RMC Alerte Secours
+FR|syfy	SciFi
 FR|techeco	Tech & Co
 FR|toutehistoire	Toute l'Histoire
 FR|toutelhistore	Toute l'Histoire
@@ -314,6 +350,7 @@ GB|skyscfihor	Sky Cinema Sci-Fi & Horror
 GB|skysportpremiereleague	Sky Sports Premier League
 GB|skysportpremierleauge	Sky Sports Premier League
 GB|skythriller	Sky Cinema Thriller
+GB|syfy	Sky Sci-Fi
 GB|viaplay1	Premier Sports 1
 GB|viaplay2	Premier Sports 2
 GH|adome	Adom TV
@@ -323,7 +360,11 @@ GR|eptnews	ERT News
 GR|eptsport1	ERT Sports 1
 GR|eptsport2	ERT Sports 2
 GR|eptworld	ERT World
+GR|grrovy	Groovy
 GR|novasportpremiereleague	Novasports Premier League
+GR|novasportpremierleague	Novasports Premier League
+GR|novasportprime	Novasports Prime
+GR|novasportstart	Novasports Start
 GR|zonepluskidspowerpuffgirl	Zone+ Kids Powerpuff Girls
 HR|baby	BabyTV
 HT|tmacarlibes	TMA Caraïbes
@@ -347,8 +388,12 @@ IL|makan	Makan 33
 IL|mezoo	Mezzo
 IL|mezoolive	Mezzo Live
 IL|realitychannell	Reality Channel
+IN|aakaashaathbengali	Aakaash Aath
+IN|abpmajhamarathi	ABP Majha
 IN|adhtiya	Adithya TV
+IN|alankarodia	Alankar TV
 IN|amritha	Amrita TV
+IN|ballebale	Balle Balle
 IN|bhakti	Bhakthi TV
 IN|cnbcaawaz	CNBC Awaaz
 IN|cnbcbazaar	CNBC Bajar
@@ -357,15 +402,20 @@ IN|colorsgujraticinema	Colors Gujarati Cinema
 IN|colorskannadamovie	Colors Kannada Cinema
 IN|darshana	Darshana TV
 IN|ddodiya	DD Odia
+IN|ddsaptagiritelugu	DD Saptagiri
 IN|ddsaptgiri	DD Saptagiri
 IN|ddsaptigiri	DD Saptagiri
 IN|enter10	Enterr10
 IN|enter10bangla	Enterr10 Bangla
+IN|enter10movie	Enterr10 Movies
 IN|enterr10bangla	Enterr10 Bangla
 IN|etvbangal	ETV Bangla
 IN|fakhtmarathi	Fakt Marathi
+IN|globalpunjabi	Global Punjab
 IN|gujratfirst	Gujarat First
 IN|hm	HMTV
+IN|hungamabolhadipa	Hungama Bol Hadippa
+IN|hungamabolhadippa	Hungama Bol Hadippa
 IN|kairal	Kairali TV
 IN|kairalnews	Kairali News
 IN|maa	Star Maa
@@ -377,6 +427,7 @@ IN|mh1shradha	MH One Shraddha
 IN|nationalgeographic	National Geographic
 IN|news18gujrati	News18 Gujarati
 IN|news18oriya	News18 Odia
+IN|ptcnewspunjabi	PTC News
 IN|putiyathalamurai	Puthiya Thalaimurai
 IN|rajmusictelegu	Raj Music Telugu
 IN|rajnewstelegu	Raj News Telugu
@@ -387,7 +438,9 @@ IN|starjhalsamovie	Star Jalsha Movies
 IN|starparvah	Star Pravah
 IN|studioonep	Studio One +
 IN|sun	Sun TV
+IN|sunlifetamil	Sun Life
 IN|suriya	Surya TV
+IN|tarangodia	Tarang TV
 IN|tataskytelegucinema	Tata Sky Telugu Cinema
 IN|vandegujarati1	Vande Gujarat 1
 IN|vandegujarati10	Vande Gujarat 10
@@ -408,11 +461,14 @@ IN|vandhar	Vendhar TV
 IN|zeebollwood	Zee Bollywood
 IN|zeemarthi	Zee Marathi
 IN|zeenewsbihar	Zee Bihar Jharkhand
+IN|zeesarthakodia	Zee Sarthak
 IN|zeetelegu	Zee Telugu
+IN|zeeyuvamarathi	Zee Yuva
 IR|iribiilam	IRIB Ilam TV
 IR|persianaanian	Persiana Iranian
 IR|simayazadi	Simaye Azadi
 IT|cartonito	Cartoonito
+IT|daznradioseriea	DAZN Radio TV Serie A
 IT|nasa	NASA TV
 IT|raiitaly	Rai Italia
 IT|realtme	Real Time
@@ -459,8 +515,10 @@ ME|arenasport7	Arena Sport 7
 ME|arenasport8	Arena Sport 8
 ME|arenasport9	Arena Sport 9
 MK|intvavsralija	INTV Avstralija
+MU|stingraynatureescape	Stingray Naturescape
 MX|adn40	ADN Noticias
 MX|aeteca7	Azteca 7
+MX|atresseries	Atreseries
 MX|depeliculaclassico	De Película Clásico
 MX|discoverytur	Discovery Turbo
 MX|discoverywor	Discovery World
@@ -530,9 +588,12 @@ PL|golf	Golf Zone
 PL|minimini	MiniMini+
 PL|paramount	Paramount Network
 PL|paramountpolska	Paramount Network
+PL|scifi	SciFi
+PL|scifiuniversal	SciFi
 PL|tvphistory	TVP Historia
 PL|tvrebublika	TV Republika
 PL|warner	Warner TV
+PT|axnblack	AXN Movies
 PT|baby	BabyTV
 PT|caaaepesca	Caça e Pesca
 PT|caaavision	Caçavision
@@ -565,11 +626,14 @@ RS|kurrir	Kurir TV
 RS|mojhappydrustvo	Moje Happy društvo
 RS|mojhappymuzika	Moja Happy muzika
 RS|mojhappyzemlja	Moja Happy zemlja
+RS|n1rs	N1
 RS|pinkcrimemistery	Pink Crime & Mystery
 RS|pinkcrimemysetry	Pink Crime & Mystery
 RS|pinkroll	Pink n Roll
 RS|pinkthriler	Pink Thriller
 RS|pinkwesteren	Pink Western
+RS|rtvojvodina1	RTV Vojvodina 1
+RS|rtvojvodina2	RTV Vojvodina 2
 RU|matchfootboal3	Match Football 3
 RU|matchfootbol1	Match Football 1
 RU|matchfootbol2	Match Football 2
@@ -586,6 +650,8 @@ SN|lampfall	Lamp Fall TV
 SN|sen	SenTV
 SO|putland	Puntland TV
 SO|rtddjbouti	RTD Djibouti
+TH|pbs	Thai PBS
+TH|thaipbs	Thai PBS
 TH|uniquelyai	Uniquely Thai
 TR|discowery	Discovery Channel
 TR|exxenspor3	Exxen Spor 3
@@ -644,6 +710,7 @@ US|players	PlayersTV
 US|realamericanvoice	Real America's Voice
 US|screambox	Screambox TV
 US|spectrumnew1madison	Spectrum News 1 Madison
+US|stingraynatureescape	Stingray Naturescape
 US|sundance	SundanceTV
 US|tru	truTV
 US|truewest	truTV West

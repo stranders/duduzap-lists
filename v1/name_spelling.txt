@@ -451,4 +451,7 @@ spiegelgeschichte	SPIEGEL Geschichte	AT DE
 xite	XITE	NL
 sport1	SPORT1	AT DE
 sportdigitalfussball	Sportdigital FUSSBALL	AT DE
+travelxp	Travelxp
+travelxphindi	Travelxp Hindi
+travelxptamil	Travelxp Tamil
 # end
