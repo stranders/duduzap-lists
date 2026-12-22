@@ -967,4 +967,5 @@ PL|scifiuniversal	+t:commons/d/d1/SciFi_2026.svg/500|p
 DE|syfy	+t:de/1/1c/Sky_Sci-Fi_Logo_2026.svg/960|p
 AT|syfy	+t:de/1/1c/Sky_Sci-Fi_Logo_2026.svg/960|p
 ES|disneyjunior	+t:commons/3/3d/2022_Disney_Channel_logo.svg/500|p
+LATAM|animalplanet	+t:commons/2/20/2018_Animal_Planet_logo.svg/960|p
 # end
