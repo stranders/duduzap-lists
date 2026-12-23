@@ -1,7 +1,6 @@
-# the real games of the coming days, made 2026-12-23T16:52Z
+# the real games of the coming days, made 2026-12-23T20:53Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
 nfl	2026-12-21T01:20:00Z	Minnesota Vikings	Detroit Lions	final	24	27
-premierleague	2026-12-21T20:00:00Z	Chelsea FC	Aston Villa	scheduled
 nba	2026-12-22T00:00:00Z	Charlotte Hornets	Philadelphia 76ers	final	107	96
 nba	2026-12-22T00:00:00Z	Cleveland Cavaliers	New York Knicks	final	107	100
 nba	2026-12-22T00:00:00Z	Orlando Magic	Sacramento Kings	final	136	103
@@ -29,10 +28,10 @@ nba	2026-12-23T03:30:00Z	Golden State Warriors	Dallas Mavericks	final	118	128
 del	2026-12-23T18:30:00Z	Adler Mannheim	Straubing Tigers	scheduled
 del	2026-12-23T18:30:00Z	Iserlohn Roosters	Eisbären Berlin	scheduled
 del	2026-12-23T18:30:00Z	Krefeld Pinguine	Grizzlys Wolfsburg	scheduled
-del	2026-12-23T18:30:00Z	Kölner Haie	Augsburger Panther	scheduled
-del	2026-12-23T18:30:00Z	Nürnberg Ice Tigers	Löwen Frankfurt	scheduled
+del	2026-12-23T18:30:00Z	Kölner Haie	Augsburger Panther	final	1	4
+del	2026-12-23T18:30:00Z	Nürnberg Ice Tigers	Löwen Frankfurt	final	5	1
 del	2026-12-23T18:30:00Z	Pinguins Bremerhaven	ERC Ingolstadt	scheduled
-del	2026-12-23T18:30:00Z	Red Bull München	Schwenninger Wild Wings	scheduled
+del	2026-12-23T18:30:00Z	Red Bull München	Schwenninger Wild Wings	final	4	2
 nba	2026-12-24T00:00:00Z	Atlanta Hawks	Detroit Pistons	scheduled
 nba	2026-12-24T00:00:00Z	Orlando Magic	Charlotte Hornets	scheduled
 nba	2026-12-24T00:00:00Z	Washington Wizards	Cleveland Cavaliers	scheduled
@@ -181,6 +180,7 @@ nba	2027-01-01T01:00:00Z	Oklahoma City Thunder	Miami Heat	scheduled
 nhl	2027-01-01T01:00:00Z	Calgary Flames	Winnipeg Jets	scheduled
 nfl	2027-01-01T01:15:00Z	Cincinnati Bengals	Baltimore Ravens	scheduled
 nba	2027-01-01T02:00:00Z	Phoenix Suns	New York Knicks	scheduled
+premierleague	2027-01-01T20:00:00Z	Leeds United	Everton FC	scheduled
 nba	2027-01-01T22:00:00Z	Washington Wizards	San Antonio Spurs	scheduled
 nba	2027-01-02T00:30:00Z	Detroit Pistons	Orlando Magic	scheduled
 nba	2027-01-02T00:30:00Z	Toronto Raptors	LA Clippers	scheduled
