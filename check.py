@@ -47,7 +47,12 @@ PLACE|name.
 - wrong_logo_files-k<N>.txt (D-514): logo files judged by eye to draw another channel. Every entry is "PLACE|name TAB
   file file ...", the files' names without a slash, or "PLACE|name TAB -" (taken back); a key may stand on two lines (its
   files are joined); 200 keys at least; no more than a tenth lost.
+- games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
+  credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
+  TAB team TAB state [TAB score TAB score]", the start in UTC, no more than three days before the list was made nor eleven
+  after; the state scheduled, live, final or postponed; a game once; no address; 5 games at least.
 """
+import datetime
 import os
 import unicodedata
 import re
@@ -57,6 +62,12 @@ import sys
 MAX_BYTES = 4 * 1024 * 1024
 END = "# end"
 LETTERS = {"L", "E", "R"}
+GAMES = "games"
+FEWEST_GAMES = 5
+MADE = re.compile(r"# .* made (\d{4}-\d\d-\d\dT\d\d:\d\d)Z\n")
+LEAGUE = re.compile(r"[a-z][a-z0-9]{1,19}$")
+START = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d:00Z$")
+STATES = {"scheduled", "live", "final", "postponed"}
 LOGOS = re.compile(r"known_logos-k\d+\.txt$")
 HOMES_FILE = re.compile(r"region_homes-k\d+\.txt$")
 WIDE_FILE = re.compile(r"region_wide-k\d+\.txt$")
@@ -101,6 +112,8 @@ def letters_of(s):
 def kind_of(name):
     if name == "not_channels.txt":
         return NOT
+    if name == "games.txt":
+        return GAMES
     if name == "shown_names.txt":
         return NAMES
     if name == "name_spelling.txt":
@@ -126,7 +139,43 @@ def kind_of(name):
     return LOGO if LOGOS.match(name) else None
 
 
+def game_lines(text):
+    """The real games: "league|start|team|team" -> state and score, the faults found."""
+    out = {}
+    head = MADE.match(text)
+    if not head:
+        return out, ["the first line does not say when it was made"]
+    made = datetime.datetime.strptime(head[1], "%Y-%m-%dT%H:%M")
+    faults = []
+    for n, line in enumerate(text.split("\n"), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        p = line.split("\t")
+        teams = p[2:4]
+        ok = len(p) in (5, 7) and LEAGUE.match(p[0]) and START.match(p[1]) and all(t and t == t.strip() and len(t) <= LONGEST_NAME for t in teams) \
+            and teams[0] != teams[1] and p[4] in STATES and all(re.fullmatch(r"\d{1,3}", s) for s in p[5:]) and (len(p) == 5 or p[4] != "scheduled")
+        if not ok:
+            faults.append(f"line {n}: not 'league TAB start TAB team TAB team TAB state [TAB score TAB score]'")
+            continue
+        try:
+            away = datetime.datetime.strptime(p[1], "%Y-%m-%dT%H:%M:00Z") - made
+        except ValueError:
+            faults.append(f"line {n}: no such day")
+            continue
+        if not datetime.timedelta(days=-3) <= away <= datetime.timedelta(days=11):
+            faults.append(f"line {n}: a game too far from the day the list was made")
+            continue
+        key = "|".join(p[:4])
+        if key in out:
+            faults.append(f"line {n}: the game stands twice")
+            continue
+        out[key] = "|".join(p[4:])
+    return out, faults
+
+
 def entries(text, kind):
+    if kind == GAMES:
+        return game_lines(text)
     if kind == TV:
         return tv_lines(text)
     # (D-484: the shared names and the looks have the tv-logos list's off switch too, and no entry may stand beside it.)
@@ -364,7 +413,10 @@ def main():
             answers = sum(1 for k, v in now.items() if v != TAKEN_BACK and not k.endswith("\t" + TAKEN_BACK))
             if answers < fewest:
                 faults.append(f"{answers} answers where {fewest} are the least")
-        old = before(path, kind)
+        if kind == GAMES and len(now) < FEWEST_GAMES:
+            faults.append(f"{len(now)} games where {FEWEST_GAMES} are the least")
+        # (The games change by the day: how many stood in the list before says nothing.)
+        old = None if kind == GAMES else before(path, kind)
         if old and not off:
             lost = sum(1 for k in old if k not in now)
             other = sum(1 for k in old if k in now and now[k] != old[k])

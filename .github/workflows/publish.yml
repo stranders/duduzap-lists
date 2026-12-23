@@ -24,7 +24,13 @@ jobs:
       - name: Check the lists
         run: python3 -I check.py
       - name: Gather the page
-        run: mkdir _site && cp -r v1 _site/ && cp index.html _site/
+        # (sums.txt: each list's own mark. The page marks every file anew whenever any of them is published, so an app that asks
+        # for the lists once a day would fetch them all again for nothing; it looks here first.)
+        run: |
+          mkdir _site && cp -r v1 _site/ && cp index.html _site/
+          cd _site/v1
+          { echo "# list TAB its SHA-256"; for f in *.txt; do printf '%s\t%s\n' "$f" "$(sha256sum "$f" | cut -d' ' -f1)"; done; echo "# end"; } > "$RUNNER_TEMP/sums.txt"
+          mv "$RUNNER_TEMP/sums.txt" sums.txt
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

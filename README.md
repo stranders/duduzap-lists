@@ -60,6 +60,20 @@ a "found not" of either stands.
 
 Both lists may hold the two lines `# off` and `# end` instead: every copy of the app then reads its own copy alone.
 
+## v1/games.txt
+
+The real games of the coming days, made several times a day from open data: NBA, NFL, MLB and WNBA from
+[BALLDONTLIE](https://www.balldontlie.io), German leagues, Premier League, Eredivisie and UEFA cups from
+[OpenLigaDB](https://www.openligadb.de) under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), Spain, Italy
+and France from [openfootball](https://github.com/openfootball) (public domain). Each line is `league TAB start TAB team TAB
+team TAB state`, the start in UTC, and the two scores where known. The rows taken from OpenLigaDB may be used under the same
+licence.
+
+## v1/sums.txt
+
+Written when the page is published: each list's name and its SHA-256, so that a copy of the app fetches only the lists that
+changed.
+
 ## Publishing
 
 Every change is checked by `check.py` before it goes to the public page. A list that fails the check is not
