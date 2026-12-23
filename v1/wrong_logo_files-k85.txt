@@ -646,4 +646,10 @@ IL|foody	1828828.png
 IL|hotcinema2	1163266.png f18976e8a3236dbdabbb35f73f6e8988.png
 IL|investigationdiscovery	1828714.png
 IL|yessport6	2004354.png
+US|atlantagawanfind46a3atlanta	atlantagawangind46a3hdatlanta.png
+US|abcwplg	abc.png
+US|miamiflwplgind10a3miamiftlauderdale	abc.png
+US|saltlakecityutkjzzind14a3philadelphia	fox.png
+US|saltlakecityutkupxind16a3philadelphia	fox.png
+US|seattlewakongind16a3seattle	fox.png
 # end

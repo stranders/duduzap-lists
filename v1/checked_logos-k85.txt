@@ -968,4 +968,10 @@ DE|syfy	+t:de/1/1c/Sky_Sci-Fi_Logo_2026.svg/960|p
 AT|syfy	+t:de/1/1c/Sky_Sci-Fi_Logo_2026.svg/960|p
 ES|disneyjunior	+t:commons/3/3d/2022_Disney_Channel_logo.svg/500|p
 LATAM|animalplanet	+t:commons/2/20/2018_Animal_Planet_logo.svg/960|p
+US|atlantagawanfind46a3atlanta	+t:commons/7/74/WANF_logo_%28stacked_version%29_2022.svg/500|p
+US|miamiflwplgind10a3miamiftlauderdale	+t:commons/d/dd/WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg/500|p
+US|abcwplg	+t:commons/d/dd/WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg/500|p
+US|saltlakecityutkjzzind14a3philadelphia	+t:commons/8/83/KJZZ_14_logo_2013.png/500
+US|saltlakecityutkupxind16a3philadelphia	+t:commons/2/28/KUPX_The_Spot_-_Utah_16_%282025%29.svg/500|p
+US|seattlewakongind16a3seattle	+t:commons/3/34/KONG_%28TV%29_Everett-Seattle_%282024%29.svg/500|p
 # end
