@@ -47,6 +47,9 @@ PLACE|name.
 - wrong_logo_files-k<N>.txt (D-514): logo files judged by eye to draw another channel. Every entry is "PLACE|name TAB
   file file ...", the files' names without a slash, or "PLACE|name TAB -" (taken back); a key may stand on two lines (its
   files are joined); 200 keys at least; no more than a tenth lost.
+- game_channels-k<N>.txt (D-536): channels seen while a game was on that their guide named. Every entry is "PLACE|name TAB
+  league TAB right" or "wrong", or "-" (taken back); "PLACE|name#1f0c93ab" is one copy of the channel alone; a channel or
+  a copy once per league; no address; not half of the entries published before are lost.
 - games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
   credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
   TAB team TAB state [TAB score TAB score]", the start in UTC, no more than three days before the list was made nor eleven
@@ -96,6 +99,10 @@ JUDGED_FILE = re.compile(r"judged_homes-k\d+\.txt$")
 OTHERS_FILE = re.compile(r"others_listings-k\d+\.txt$")
 WRONG_FILE = re.compile(r"wrong_logo_files-k\d+\.txt$")
 JUDGED, OTHERS, WRONG = "judged", "others", "wrong"
+SEEN_FILE = re.compile(r"game_channels-k\d+\.txt$")
+SEEN = "seen"
+SEEN_KEY = re.compile(r"[A-Z0-9]{2,8}\|[^#\s]([^#\t]*[^#\s])?(#[0-9a-f]{8})?$")
+SEEN_ANSWERS = {"right", "wrong", "-"}
 TAKEN_BACK = "-"
 FEWEST_JUDGED, FEWEST_OTHERS, FEWEST_WRONG = 100, 100, 200
 ID_WORD = re.compile(r"[^\s/\\]+$")
@@ -136,6 +143,8 @@ def kind_of(name):
         return OTHERS
     if WRONG_FILE.match(name):
         return WRONG
+    if SEEN_FILE.match(name):
+        return SEEN
     return LOGO if LOGOS.match(name) else None
 
 
@@ -244,6 +253,16 @@ def entries(text, kind):
                 continue
             # (A key's pairs are one entry each; a key taken back and given pairs again after it is fine.)
             key = key + "\t" + parts[1]
+        elif kind == SEEN:
+            if len(parts) != 3 or not SEEN_KEY.match(key) or not LEAGUE.match(parts[1]) or parts[2] not in SEEN_ANSWERS:
+                faults.append(f"line {n}: not 'PLACE|name[#copy] TAB league TAB right, wrong or -'")
+                continue
+            key = key + "\t" + parts[1]
+            if key in out:
+                faults.append(f"line {n}: the key stands twice for the same league")
+                continue
+            out[key] = parts[2]
+            continue
         elif kind == WRONG:
             if len(parts) != 2 or not FILE_WORDS.match(parts[1]):
                 faults.append(f"line {n}: not 'PLACE|name TAB files' or 'PLACE|name TAB -'")
