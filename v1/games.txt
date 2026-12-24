@@ -1,4 +1,4 @@
-# the real games of the coming days, made 2026-12-24T01:50Z
+# the real games of the coming days, made 2026-12-24T10:53Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
 nfl	2026-12-22T01:15:00Z	Kansas City Chiefs	New England Patriots	final	20	23
 nba	2026-12-23T00:00:00Z	Washington Wizards	Toronto Raptors	final	109	102
@@ -21,21 +21,21 @@ del	2026-12-23T18:30:00Z	Kölner Haie	Augsburger Panther	final	1	4
 del	2026-12-23T18:30:00Z	Nürnberg Ice Tigers	Löwen Frankfurt	final	5	1
 del	2026-12-23T18:30:00Z	Pinguins Bremerhaven	ERC Ingolstadt	final	4	4
 del	2026-12-23T18:30:00Z	Red Bull München	Schwenninger Wild Wings	final	4	2
-nba	2026-12-24T00:00:00Z	Atlanta Hawks	Detroit Pistons	live	108	84
-nba	2026-12-24T00:00:00Z	Orlando Magic	Charlotte Hornets	live	81	95
-nba	2026-12-24T00:00:00Z	Washington Wizards	Cleveland Cavaliers	live	89	96
-nba	2026-12-24T00:30:00Z	Boston Celtics	Portland Trail Blazers	live	40	51
-nba	2026-12-24T00:30:00Z	Brooklyn Nets	San Antonio Spurs	live	36	44
-nba	2026-12-24T00:30:00Z	Miami Heat	Chicago Bulls	live	55	64
-nba	2026-12-24T00:30:00Z	New York Knicks	Utah Jazz	live	59	67
-nba	2026-12-24T00:30:00Z	Philadelphia 76ers	Houston Rockets	live	47	65
-nba	2026-12-24T01:00:00Z	Memphis Grizzlies	Toronto Raptors	live	47	31
-nba	2026-12-24T01:00:00Z	Milwaukee Bucks	Minnesota Timberwolves	live	41	39
-nba	2026-12-24T01:00:00Z	New Orleans Pelicans	Oklahoma City Thunder	live	41	44
-nba	2026-12-24T02:00:00Z	Phoenix Suns	Indiana Pacers	scheduled
-nba	2026-12-24T03:00:00Z	Los Angeles Lakers	Denver Nuggets	scheduled
-nba	2026-12-24T03:00:00Z	Sacramento Kings	Dallas Mavericks	scheduled
-nba	2026-12-24T03:30:00Z	LA Clippers	Golden State Warriors	scheduled
+nba	2026-12-24T00:00:00Z	Atlanta Hawks	Detroit Pistons	final	129	102
+nba	2026-12-24T00:00:00Z	Orlando Magic	Charlotte Hornets	final	114	129
+nba	2026-12-24T00:00:00Z	Washington Wizards	Cleveland Cavaliers	final	112	125
+nba	2026-12-24T00:30:00Z	Boston Celtics	Portland Trail Blazers	final	107	104
+nba	2026-12-24T00:30:00Z	Brooklyn Nets	San Antonio Spurs	final	90	94
+nba	2026-12-24T00:30:00Z	Miami Heat	Chicago Bulls	final	110	143
+nba	2026-12-24T00:30:00Z	New York Knicks	Utah Jazz	final	114	127
+nba	2026-12-24T00:30:00Z	Philadelphia 76ers	Houston Rockets	final	97	124
+nba	2026-12-24T01:00:00Z	Memphis Grizzlies	Toronto Raptors	final	141	104
+nba	2026-12-24T01:00:00Z	Milwaukee Bucks	Minnesota Timberwolves	final	96	104
+nba	2026-12-24T01:00:00Z	New Orleans Pelicans	Oklahoma City Thunder	final	98	108
+nba	2026-12-24T02:00:00Z	Phoenix Suns	Indiana Pacers	final	82	111
+nba	2026-12-24T03:00:00Z	Los Angeles Lakers	Denver Nuggets	final	110	132
+nba	2026-12-24T03:00:00Z	Sacramento Kings	Dallas Mavericks	final	111	117
+nba	2026-12-24T03:30:00Z	LA Clippers	Golden State Warriors	final	114	109
 nfl	2026-12-25T01:15:00Z	Philadelphia Eagles	Houston Texans	scheduled
 nba	2026-12-25T17:00:00Z	New York Knicks	San Antonio Spurs	scheduled
 nfl	2026-12-25T18:00:00Z	Chicago Bears	Green Bay Packers	scheduled
