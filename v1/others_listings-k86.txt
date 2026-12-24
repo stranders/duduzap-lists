@@ -257,4 +257,22 @@ ZA|mzansimagicmusic	mzansi.magic.hd.za
 ZA|supersportfootballplus	1.kzn.za
 ZA|supersportfootballplus	supersportfootball.za
 ZA|supersportplay	supersportpsl.za
+US|nesn	necn.new.england.cable.news.us2
+US|big10 2	big.ten.network.hd.us2
+US|foxnewslivenow	fox.news.channel.hd.us2
+US|foxinternal	fox.news.channel.hd.us2
+US|americanhorrors	american.heroes.channel.hd.us2
+IL|i24 fr	עברית.i24.il
+IL|i24 en	עברית.i24.il
+IL|disneyjunior	דיסני.il
+IL|makan	כאן.11.il
+IL|makan33	כאן.11.il
+IL|sport5stares	5sport.hd.il
+NL|noordholland	rtv.noord.nl
+DE|orfeins	kabel.eins.de
+ES|mpluslaligatvbar	m+laligauhd.es
+HU|rtl	rtl.de.hu
+KR|ebs	ebs.english.kr
+MT|aljazeera en	al.jazeera.arabic.mt
+UA|культура	культура.(+2).[ru].ua
 # end
