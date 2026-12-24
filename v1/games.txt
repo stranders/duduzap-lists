@@ -1,17 +1,6 @@
-# the real games of the coming days, made 2026-12-23T23:22Z
+# the real games of the coming days, made 2026-12-24T01:50Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
-nfl	2026-12-21T01:20:00Z	Minnesota Vikings	Detroit Lions	final	24	27
-nba	2026-12-22T00:00:00Z	Charlotte Hornets	Philadelphia 76ers	final	107	96
-nba	2026-12-22T00:00:00Z	Cleveland Cavaliers	New York Knicks	final	107	100
-nba	2026-12-22T00:00:00Z	Orlando Magic	Sacramento Kings	final	136	103
-nba	2026-12-22T00:30:00Z	Brooklyn Nets	Portland Trail Blazers	final	112	95
-nba	2026-12-22T00:30:00Z	Miami Heat	Chicago Bulls	final	128	122
-nba	2026-12-22T01:00:00Z	Minnesota Timberwolves	Phoenix Suns	final	113	119
-nba	2026-12-22T01:00:00Z	New Orleans Pelicans	Memphis Grizzlies	final	90	102
-nba	2026-12-22T01:00:00Z	San Antonio Spurs	Milwaukee Bucks	final	118	103
 nfl	2026-12-22T01:15:00Z	Kansas City Chiefs	New England Patriots	final	20	23
-nba	2026-12-22T03:00:00Z	Los Angeles Lakers	Indiana Pacers	final	109	108
-nba	2026-12-22T03:30:00Z	LA Clippers	Denver Nuggets	final	88	126
 nba	2026-12-23T00:00:00Z	Washington Wizards	Toronto Raptors	final	109	102
 nhl	2026-12-23T00:00:00Z	Boston Bruins	New York Islanders	scheduled
 nhl	2026-12-23T00:00:00Z	Buffalo Sabres	Pittsburgh Penguins	scheduled
@@ -32,17 +21,17 @@ del	2026-12-23T18:30:00Z	Kölner Haie	Augsburger Panther	final	1	4
 del	2026-12-23T18:30:00Z	Nürnberg Ice Tigers	Löwen Frankfurt	final	5	1
 del	2026-12-23T18:30:00Z	Pinguins Bremerhaven	ERC Ingolstadt	final	4	4
 del	2026-12-23T18:30:00Z	Red Bull München	Schwenninger Wild Wings	final	4	2
-nba	2026-12-24T00:00:00Z	Atlanta Hawks	Detroit Pistons	scheduled
-nba	2026-12-24T00:00:00Z	Orlando Magic	Charlotte Hornets	scheduled
-nba	2026-12-24T00:00:00Z	Washington Wizards	Cleveland Cavaliers	scheduled
-nba	2026-12-24T00:30:00Z	Boston Celtics	Portland Trail Blazers	scheduled
-nba	2026-12-24T00:30:00Z	Brooklyn Nets	San Antonio Spurs	scheduled
-nba	2026-12-24T00:30:00Z	Miami Heat	Chicago Bulls	scheduled
-nba	2026-12-24T00:30:00Z	New York Knicks	Utah Jazz	scheduled
-nba	2026-12-24T00:30:00Z	Philadelphia 76ers	Houston Rockets	scheduled
-nba	2026-12-24T01:00:00Z	Memphis Grizzlies	Toronto Raptors	scheduled
-nba	2026-12-24T01:00:00Z	Milwaukee Bucks	Minnesota Timberwolves	scheduled
-nba	2026-12-24T01:00:00Z	New Orleans Pelicans	Oklahoma City Thunder	scheduled
+nba	2026-12-24T00:00:00Z	Atlanta Hawks	Detroit Pistons	live	108	84
+nba	2026-12-24T00:00:00Z	Orlando Magic	Charlotte Hornets	live	81	95
+nba	2026-12-24T00:00:00Z	Washington Wizards	Cleveland Cavaliers	live	89	96
+nba	2026-12-24T00:30:00Z	Boston Celtics	Portland Trail Blazers	live	40	51
+nba	2026-12-24T00:30:00Z	Brooklyn Nets	San Antonio Spurs	live	36	44
+nba	2026-12-24T00:30:00Z	Miami Heat	Chicago Bulls	live	55	64
+nba	2026-12-24T00:30:00Z	New York Knicks	Utah Jazz	live	59	67
+nba	2026-12-24T00:30:00Z	Philadelphia 76ers	Houston Rockets	live	47	65
+nba	2026-12-24T01:00:00Z	Memphis Grizzlies	Toronto Raptors	live	47	31
+nba	2026-12-24T01:00:00Z	Milwaukee Bucks	Minnesota Timberwolves	live	41	39
+nba	2026-12-24T01:00:00Z	New Orleans Pelicans	Oklahoma City Thunder	live	41	44
 nba	2026-12-24T02:00:00Z	Phoenix Suns	Indiana Pacers	scheduled
 nba	2026-12-24T03:00:00Z	Los Angeles Lakers	Denver Nuggets	scheduled
 nba	2026-12-24T03:00:00Z	Sacramento Kings	Dallas Mavericks	scheduled
@@ -187,4 +176,15 @@ nba	2027-01-02T00:30:00Z	Toronto Raptors	LA Clippers	scheduled
 nba	2027-01-02T01:00:00Z	Milwaukee Bucks	Philadelphia 76ers	scheduled
 nba	2027-01-02T01:30:00Z	Houston Rockets	Dallas Mavericks	scheduled
 nba	2027-01-02T02:30:00Z	Utah Jazz	Boston Celtics	scheduled
+nba	2027-01-02T18:00:00Z	Charlotte Hornets	Cleveland Cavaliers	scheduled
+nfl	2027-01-02T21:30:00Z	Jacksonville Jaguars	Washington Commanders	scheduled
+nba	2027-01-02T22:00:00Z	Denver Nuggets	New York Knicks	scheduled
+nba	2027-01-03T00:00:00Z	Indiana Pacers	Minnesota Timberwolves	scheduled
+nba	2027-01-03T00:00:00Z	New Orleans Pelicans	Miami Heat	scheduled
+nba	2027-01-03T00:30:00Z	Atlanta Hawks	Dallas Mavericks	scheduled
+nba	2027-01-03T01:00:00Z	Chicago Bulls	Los Angeles Lakers	scheduled
+nba	2027-01-03T01:00:00Z	Oklahoma City Thunder	Utah Jazz	scheduled
+nba	2027-01-03T01:30:00Z	Golden State Warriors	Brooklyn Nets	scheduled
+nba	2027-01-03T02:00:00Z	Phoenix Suns	Sacramento Kings	scheduled
+nba	2027-01-03T03:00:00Z	Portland Trail Blazers	Boston Celtics	scheduled
 # end
