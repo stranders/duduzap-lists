@@ -1,4 +1,4 @@
-# the real games of the coming days, made 2026-12-24T16:50Z
+# the real games of the coming days, made 2026-12-24T20:49Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
 nfl	2026-12-22T01:15:00Z	Kansas City Chiefs	New England Patriots	final	20	23
 nba	2026-12-23T00:00:00Z	Washington Wizards	Toronto Raptors	final	109	102
@@ -188,7 +188,11 @@ premierleague	2027-01-02T15:00:00Z	FC Arsenal	Ipswich Town	scheduled
 premierleague	2027-01-02T15:00:00Z	FC Liverpool	Coventry City	scheduled
 premierleague	2027-01-02T15:00:00Z	Nottingham Forest	Fulham FC	scheduled
 premierleague	2027-01-02T15:00:00Z	Sunderland	Hull City	scheduled
+del	2027-01-02T17:00:00Z	Iserlohn Roosters	Kölner Haie	scheduled
+premierleague	2027-01-02T17:30:00Z	AFC Bournemouth	Aston Villa	scheduled
 nba	2027-01-02T18:00:00Z	Charlotte Hornets	Cleveland Cavaliers	scheduled
+del	2027-01-02T19:00:00Z	Augsburger Panther	Schwenninger Wild Wings	scheduled
+del	2027-01-02T19:00:00Z	Eisbären Berlin	Krefeld Pinguine	scheduled
 nfl	2027-01-02T21:30:00Z	Jacksonville Jaguars	Washington Commanders	scheduled
 nba	2027-01-02T22:00:00Z	Denver Nuggets	New York Knicks	scheduled
 nba	2027-01-03T00:00:00Z	Indiana Pacers	Minnesota Timberwolves	scheduled
