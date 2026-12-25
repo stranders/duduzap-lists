@@ -1,4 +1,4 @@
-# the real games of the coming days, made 2026-12-25T01:44Z
+# the real games of the coming days, made 2026-12-25T11:01Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
 nhl	2026-12-23T00:00:00Z	Boston Bruins	New York Islanders	scheduled
 nhl	2026-12-23T00:00:00Z	Buffalo Sabres	Pittsburgh Penguins	scheduled
@@ -32,7 +32,7 @@ nba	2026-12-24T02:00:00Z	Phoenix Suns	Indiana Pacers	final	82	111
 nba	2026-12-24T03:00:00Z	Los Angeles Lakers	Denver Nuggets	final	110	132
 nba	2026-12-24T03:00:00Z	Sacramento Kings	Dallas Mavericks	final	111	117
 nba	2026-12-24T03:30:00Z	LA Clippers	Golden State Warriors	final	114	109
-nfl	2026-12-25T01:15:00Z	Philadelphia Eagles	Houston Texans	live	0	7
+nfl	2026-12-25T01:15:00Z	Philadelphia Eagles	Houston Texans	final	13	17
 nba	2026-12-25T17:00:00Z	New York Knicks	San Antonio Spurs	scheduled
 nfl	2026-12-25T18:00:00Z	Chicago Bears	Green Bay Packers	scheduled
 nba	2026-12-25T19:30:00Z	Boston Celtics	Miami Heat	scheduled
