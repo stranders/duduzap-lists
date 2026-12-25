@@ -781,6 +781,7 @@ US|foxweather	wofl-dt.us_locals1
 US|hgtvwest	hgtv.ca
 US|idinvestigationdiscoverywest	id.investigation.discovery.pt
 US|ionplus	ion.television.hd.us2
+US|me	vmetelevision.us
 US|news18	news18.lokmat.in
 US|premiere2	premiere.2.al
 US|premiere3	premiere.3.al
