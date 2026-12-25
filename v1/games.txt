@@ -1,12 +1,5 @@
-# the real games of the coming days, made 2026-12-25T16:50Z
+# the real games of the coming days, made 2026-12-25T20:50Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
-del	2026-12-23T18:30:00Z	Adler Mannheim	Straubing Tigers	final	4	1
-del	2026-12-23T18:30:00Z	Iserlohn Roosters	Eisbären Berlin	final	2	2
-del	2026-12-23T18:30:00Z	Krefeld Pinguine	Grizzlys Wolfsburg	final	5	5
-del	2026-12-23T18:30:00Z	Kölner Haie	Augsburger Panther	final	1	4
-del	2026-12-23T18:30:00Z	Nürnberg Ice Tigers	Löwen Frankfurt	final	5	1
-del	2026-12-23T18:30:00Z	Pinguins Bremerhaven	ERC Ingolstadt	final	4	4
-del	2026-12-23T18:30:00Z	Red Bull München	Schwenninger Wild Wings	final	4	2
 nba	2026-12-24T00:00:00Z	Atlanta Hawks	Detroit Pistons	final	129	102
 nba	2026-12-24T00:00:00Z	Orlando Magic	Charlotte Hornets	final	114	129
 nba	2026-12-24T00:00:00Z	Washington Wizards	Cleveland Cavaliers	final	112	125
@@ -23,9 +16,9 @@ nba	2026-12-24T03:00:00Z	Los Angeles Lakers	Denver Nuggets	final	110	132
 nba	2026-12-24T03:00:00Z	Sacramento Kings	Dallas Mavericks	final	111	117
 nba	2026-12-24T03:30:00Z	LA Clippers	Golden State Warriors	final	114	109
 nfl	2026-12-25T01:15:00Z	Philadelphia Eagles	Houston Texans	final	13	17
-nba	2026-12-25T17:00:00Z	New York Knicks	San Antonio Spurs	scheduled
-nfl	2026-12-25T18:00:00Z	Chicago Bears	Green Bay Packers	scheduled
-nba	2026-12-25T19:30:00Z	Boston Celtics	Miami Heat	scheduled
+nba	2026-12-25T17:00:00Z	New York Knicks	San Antonio Spurs	final	91	93
+nfl	2026-12-25T18:00:00Z	Chicago Bears	Green Bay Packers	live	21	13
+nba	2026-12-25T19:30:00Z	Boston Celtics	Miami Heat	live	60	41
 nhl	2026-12-25T20:00:00Z	Detroit Red Wings	Ottawa Senators	scheduled
 nfl	2026-12-25T21:30:00Z	Denver Broncos	Buffalo Bills	scheduled
 nba	2026-12-25T22:00:00Z	Los Angeles Lakers	Philadelphia 76ers	scheduled
@@ -216,6 +209,7 @@ premierleague	2027-01-03T14:00:00Z	Chelsea FC	Newcastle United FC	scheduled
 del	2027-01-03T15:30:00Z	Adler Mannheim	Pinguins Bremerhaven	scheduled
 del	2027-01-03T15:30:00Z	Löwen Frankfurt	ERC Ingolstadt	scheduled
 premierleague	2027-01-03T16:30:00Z	Manchester City	Tottenham Hotspur FC	scheduled
+del	2027-01-03T18:00:00Z	Grizzlys Wolfsburg	Nürnberg Ice Tigers	scheduled
 nfl	2027-01-03T18:00:00Z	Atlanta Falcons	New Orleans Saints	scheduled
 nfl	2027-01-03T18:00:00Z	Carolina Panthers	Seattle Seahawks	scheduled
 nfl	2027-01-03T18:00:00Z	Cleveland Browns	Indianapolis Colts	scheduled
