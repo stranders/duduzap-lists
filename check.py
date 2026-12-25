@@ -53,8 +53,9 @@ PLACE|name.
   a copy once per league; no address; not half of the entries published before are lost.
 - games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
   credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
-  TAB team TAB state [TAB score TAB score]", the start in UTC, no more than three days before the list was made nor eleven
-  after; the state scheduled, live, final or postponed; a game once; no address; 5 games at least.
+  TAB team TAB state [TAB score TAB score] [TAB record TAB record]", the start in UTC, no more than three days before the
+  list was made nor eleven after; the state scheduled, live, final or postponed; a record is what the team won and lost
+  before the game, "22-8" or "8-5-1", never of a game that is over; a game once; no address; 5 games at least.
 """
 import datetime
 import os
@@ -71,6 +72,7 @@ FEWEST_GAMES = 5
 MADE = re.compile(r"# .* made (\d{4}-\d\d-\d\dT\d\d:\d\d)Z\n")
 LEAGUE = re.compile(r"[a-z][a-z0-9]{1,19}$")
 START = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d:00Z$")
+RECORD = re.compile(r"\d{1,3}-\d{1,3}(-\d{1,2})?$")
 STATES = {"scheduled", "live", "final", "postponed"}
 LOGOS = re.compile(r"known_logos-k\d+\.txt$")
 HOMES_FILE = re.compile(r"region_homes-k\d+\.txt$")
@@ -164,6 +166,9 @@ def game_lines(text):
             continue
         p = line.split("\t")
         teams = p[2:4]
+        # (The two records are the last, if any: taken off, what is left is as it was before there were any.)
+        if len(p) >= 7 and p[4] in ("scheduled", "live") and all(RECORD.match(r) for r in p[-2:]):
+            p = p[:-2]
         ok = len(p) in (5, 7) and LEAGUE.match(p[0]) and START.match(p[1]) and all(t and t == t.strip() and len(t) <= LONGEST_NAME for t in teams) \
             and teams[0] != teams[1] and p[4] in STATES and all(re.fullmatch(r"\d{1,3}", s) for s in p[5:]) and (len(p) == 5 or p[4] != "scheduled")
         if not ok:
