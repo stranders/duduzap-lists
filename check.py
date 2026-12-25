@@ -44,6 +44,7 @@ PLACE|name.
   that know it). A key once; 100 answers at least; against the list published before no more than a tenth lost.
 - others_listings-k<N>.txt (D-514): guide IDs judged another channel's. Every entry is "PLACE|name TAB id", the id one
   word, or "PLACE|name TAB -" (the key's pairs taken back); a pair once; 100 pairs at least; no more than a tenth lost.
+- own_listings-k<N>.txt (D-600): guide listings known to be a channel's own under another name. As others_listings.
 - wrong_logo_files-k<N>.txt (D-514): logo files judged by eye to draw another channel. Every entry is "PLACE|name TAB
   file file ...", the files' names without a slash, or "PLACE|name TAB -" (taken back); a key may stand on two lines (its
   files are joined); 200 keys at least; no more than a tenth lost.
@@ -96,7 +97,7 @@ OFF = "# off"
 NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, SPELL = "not", "names", "logos", "homes", "wide", "channels", "tv", "shared", "marks", "spell"
 FEWEST_SPELL = 20
 JUDGED_FILE = re.compile(r"judged_homes-k\d+\.txt$")
-OTHERS_FILE = re.compile(r"others_listings-k\d+\.txt$")
+OTHERS_FILE = re.compile(r"(?:others_listings|own_listings)-k\d+\.txt$")
 WRONG_FILE = re.compile(r"wrong_logo_files-k\d+\.txt$")
 JUDGED, OTHERS, WRONG = "judged", "others", "wrong"
 SEEN_FILE = re.compile(r"game_channels-k\d+\.txt$")
