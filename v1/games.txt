@@ -1,19 +1,15 @@
-# the real games of the coming days, made 2026-12-24T20:49Z
+# the real games of the coming days, made 2026-12-25T01:44Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
-nfl	2026-12-22T01:15:00Z	Kansas City Chiefs	New England Patriots	final	20	23
-nba	2026-12-23T00:00:00Z	Washington Wizards	Toronto Raptors	final	109	102
 nhl	2026-12-23T00:00:00Z	Boston Bruins	New York Islanders	scheduled
 nhl	2026-12-23T00:00:00Z	Buffalo Sabres	Pittsburgh Penguins	scheduled
 nhl	2026-12-23T00:00:00Z	Columbus Blue Jackets	Montréal Canadiens	scheduled
 nhl	2026-12-23T00:00:00Z	Detroit Red Wings	Toronto Maple Leafs	scheduled
 nhl	2026-12-23T00:00:00Z	New Jersey Devils	New York Rangers	scheduled
-nba	2026-12-23T01:00:00Z	Oklahoma City Thunder	Detroit Pistons	final	117	127
 nhl	2026-12-23T01:00:00Z	Calgary Flames	Dallas Stars	scheduled
 nhl	2026-12-23T01:00:00Z	Los Angeles Kings	Minnesota Wild	scheduled
 nhl	2026-12-23T01:00:00Z	Nashville Predators	Winnipeg Jets	scheduled
 nhl	2026-12-23T02:30:00Z	Anaheim Ducks	Vegas Golden Knights	scheduled
 nhl	2026-12-23T02:45:00Z	San Jose Sharks	Seattle Kraken	scheduled
-nba	2026-12-23T03:30:00Z	Golden State Warriors	Dallas Mavericks	final	118	128
 del	2026-12-23T18:30:00Z	Adler Mannheim	Straubing Tigers	final	4	1
 del	2026-12-23T18:30:00Z	Iserlohn Roosters	Eisbären Berlin	final	2	2
 del	2026-12-23T18:30:00Z	Krefeld Pinguine	Grizzlys Wolfsburg	final	5	5
@@ -36,7 +32,7 @@ nba	2026-12-24T02:00:00Z	Phoenix Suns	Indiana Pacers	final	82	111
 nba	2026-12-24T03:00:00Z	Los Angeles Lakers	Denver Nuggets	final	110	132
 nba	2026-12-24T03:00:00Z	Sacramento Kings	Dallas Mavericks	final	111	117
 nba	2026-12-24T03:30:00Z	LA Clippers	Golden State Warriors	final	114	109
-nfl	2026-12-25T01:15:00Z	Philadelphia Eagles	Houston Texans	scheduled
+nfl	2026-12-25T01:15:00Z	Philadelphia Eagles	Houston Texans	live	0	7
 nba	2026-12-25T17:00:00Z	New York Knicks	San Antonio Spurs	scheduled
 nfl	2026-12-25T18:00:00Z	Chicago Bears	Green Bay Packers	scheduled
 nba	2026-12-25T19:30:00Z	Boston Celtics	Miami Heat	scheduled
@@ -200,7 +196,27 @@ nba	2027-01-03T00:00:00Z	New Orleans Pelicans	Miami Heat	scheduled
 nba	2027-01-03T00:30:00Z	Atlanta Hawks	Dallas Mavericks	scheduled
 nba	2027-01-03T01:00:00Z	Chicago Bulls	Los Angeles Lakers	scheduled
 nba	2027-01-03T01:00:00Z	Oklahoma City Thunder	Utah Jazz	scheduled
+nfl	2027-01-03T01:00:00Z	Los Angeles Chargers	Kansas City Chiefs	scheduled
 nba	2027-01-03T01:30:00Z	Golden State Warriors	Brooklyn Nets	scheduled
 nba	2027-01-03T02:00:00Z	Phoenix Suns	Sacramento Kings	scheduled
 nba	2027-01-03T03:00:00Z	Portland Trail Blazers	Boston Celtics	scheduled
+nfl	2027-01-03T18:00:00Z	Atlanta Falcons	New Orleans Saints	scheduled
+nfl	2027-01-03T18:00:00Z	Carolina Panthers	Seattle Seahawks	scheduled
+nfl	2027-01-03T18:00:00Z	Cleveland Browns	Indianapolis Colts	scheduled
+nfl	2027-01-03T18:00:00Z	Dallas Cowboys	New York Giants	scheduled
+nfl	2027-01-03T18:00:00Z	Miami Dolphins	Buffalo Bills	scheduled
+nfl	2027-01-03T18:00:00Z	New York Jets	Minnesota Vikings	scheduled
+nfl	2027-01-03T18:00:00Z	Tampa Bay Buccaneers	Los Angeles Rams	scheduled
+nfl	2027-01-03T18:00:00Z	Tennessee Titans	Pittsburgh Steelers	scheduled
+nfl	2027-01-03T21:05:00Z	Arizona Cardinals	Las Vegas Raiders	scheduled
+nfl	2027-01-03T21:25:00Z	Chicago Bears	Detroit Lions	scheduled
+nfl	2027-01-03T21:25:00Z	San Francisco 49ers	Philadelphia Eagles	scheduled
+nba	2027-01-03T22:00:00Z	Denver Nuggets	Detroit Pistons	scheduled
+nba	2027-01-03T22:30:00Z	Milwaukee Bucks	Charlotte Hornets	scheduled
+nba	2027-01-03T23:00:00Z	Orlando Magic	Memphis Grizzlies	scheduled
+nba	2027-01-04T00:00:00Z	Houston Rockets	Cleveland Cavaliers	scheduled
+nba	2027-01-04T00:00:00Z	Minnesota Timberwolves	San Antonio Spurs	scheduled
+nba	2027-01-04T00:00:00Z	Toronto Raptors	Los Angeles Lakers	scheduled
+nba	2027-01-04T00:00:00Z	Washington Wizards	LA Clippers	scheduled
+nba	2027-01-04T01:00:00Z	Oklahoma City Thunder	Sacramento Kings	scheduled
 # end
