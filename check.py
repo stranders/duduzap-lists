@@ -107,6 +107,8 @@ SEEN_ANSWERS = {"right", "wrong", "-"}
 TAKEN_BACK = "-"
 FEWEST_JUDGED, FEWEST_OTHERS, FEWEST_WRONG = 100, 100, 200
 ID_WORD = re.compile(r"[^\s/\\]+$")
+# A guide listing's ID may hold a slash or a space ("bbc.three./.cbbc.ch"), never an address.
+LISTING_ID = re.compile(r"(?!.*(?://|\\|www\.))\S(?:[^\t]*\S)?$")
 FILE_WORDS = re.compile(r"[^\s/\\]+( [^\s/\\]+)*$")
 PLACES = re.compile(r"[A-Z]{2,8}( [A-Z]{2,8})*$")
 
@@ -249,7 +251,7 @@ def entries(text, kind):
                 faults.append(f"line {n}: not 'PLACE|name TAB country' or 'PLACE|name TAB -'")
                 continue
         elif kind == OTHERS:
-            if len(parts) != 2 or not ID_WORD.match(parts[1]):
+            if len(parts) != 2 or not LISTING_ID.match(parts[1]):
                 faults.append(f"line {n}: not 'PLACE|name TAB id' or 'PLACE|name TAB -'")
                 continue
             # (A key's pairs are one entry each; a key taken back and given pairs again after it is fine.)
