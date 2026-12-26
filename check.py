@@ -49,7 +49,7 @@ PLACE|name.
   file file ...", the files' names without a slash, or "PLACE|name TAB -" (taken back); a key may stand on two lines (its
   files are joined); 200 keys at least; no more than a tenth lost.
 - game_channels-k<N>.txt (D-536): channels seen while a game was on that their guide named. Every entry is "PLACE|name TAB
-  league TAB right" or "wrong", or "-" (taken back); "PLACE|name#1f0c93ab" is one copy of the channel alone; a channel or
+  league TAB right" or "wrong", or "-" (taken back), and may end in "TAB 2026-12-26", the day it was last seen; "PLACE|name#1f0c93ab" is one copy of the channel alone; a channel or
   a copy once per league; no address; not half of the entries published before are lost.
 - games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
   credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
@@ -105,6 +105,7 @@ JUDGED, OTHERS, WRONG = "judged", "others", "wrong"
 SEEN_FILE = re.compile(r"game_channels-k\d+\.txt$")
 SEEN = "seen"
 SEEN_KEY = re.compile(r"[A-Z0-9]{2,8}\|[^#\s]([^#\t]*[^#\s])?(#[0-9a-f]{8})?$")
+SEEN_DAY = re.compile(r"20\d\d-[01]\d-[0-3]\d$")
 SEEN_ANSWERS = {"right", "wrong", "-"}
 TAKEN_BACK = "-"
 FEWEST_JUDGED, FEWEST_OTHERS, FEWEST_WRONG = 100, 100, 200
@@ -262,7 +263,7 @@ def entries(text, kind):
             # (A key's pairs are one entry each; a key taken back and given pairs again after it is fine.)
             key = key + "\t" + parts[1]
         elif kind == SEEN:
-            if len(parts) != 3 or not SEEN_KEY.match(key) or not LEAGUE.match(parts[1]) or parts[2] not in SEEN_ANSWERS:
+            if len(parts) not in (3, 4) or len(parts) == 4 and not SEEN_DAY.match(parts[3]) or not SEEN_KEY.match(key) or not LEAGUE.match(parts[1]) or parts[2] not in SEEN_ANSWERS:
                 faults.append(f"line {n}: not 'PLACE|name[#copy] TAB league TAB right, wrong or -'")
                 continue
             key = key + "\t" + parts[1]
