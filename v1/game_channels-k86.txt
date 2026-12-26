@@ -1,5 +1,5 @@
 # DuduZap: channels seen with one's own eyes while a game was on that their guide named. "key TAB league TAB
-# right" or "wrong"; "key#copy": one copy of that channel alone; "-": taken back.
+# right" or "wrong"; "key#copy": one copy of that channel alone; "-": taken back; and the day it was seen last.
 4K|espn	nba	right
 4K|espn#60a856f0	nba	right
 ARAB|beinsport1	nfl	wrong

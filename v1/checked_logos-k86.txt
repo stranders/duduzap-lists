@@ -824,7 +824,7 @@ CA|slice	~i:9UzQpum.png
 ES|canalluz	~i:H3JzQ1G.jpg
 ES|divinity	~t:commons/2/26/Divinity.svg/960|p
 ES|golplay	~t:commons/7/73/Gol.svg/960|p
-US|nbcsport	~i:EzNf2Yx.png
+US|nbcsport	i:EzNf2Yx.png
 CH|srf2	+i:887SKjm.png
 CZ|canalplussport	+i:Q3WjH1Q.png
 CZ|nova	+i:77ztmd9.png
