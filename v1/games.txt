@@ -1,4 +1,4 @@
-# the real games of the coming days, made 2026-12-26T15:53Z
+# the real games of the coming days, made 2026-12-26T19:40Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
 nfl	2026-12-25T01:15:00Z	Philadelphia Eagles	Houston Texans	final	13	17
 nba	2026-12-25T17:00:00Z	New York Knicks	San Antonio Spurs	final	91	93
@@ -10,12 +10,12 @@ nba	2026-12-26T01:00:00Z	Minnesota Timberwolves	Oklahoma City Thunder	final	107	
 nfl	2026-12-26T01:15:00Z	Seattle Seahawks	Los Angeles Rams	final	20	13
 nba	2026-12-26T03:30:00Z	Golden State Warriors	Denver Nuggets	final	108	116
 premierleague	2026-12-26T12:30:00Z	Aston Villa	Leeds United	final	2	0
-premierleague	2026-12-26T15:00:00Z	Everton FC	Sunderland	scheduled
-premierleague	2026-12-26T15:00:00Z	Fulham FC	Brighton & Hove Albion	scheduled
-premierleague	2026-12-26T15:00:00Z	Ipswich Town	Brentford F.C.	scheduled
-premierleague	2026-12-26T15:00:00Z	Tottenham Hotspur FC	AFC Bournemouth	scheduled
-premierleague	2026-12-26T17:30:00Z	Hull City	FC Liverpool	scheduled
-nba	2026-12-26T18:00:00Z	Washington Wizards	Portland Trail Blazers	scheduled	11-20	17-13
+premierleague	2026-12-26T15:00:00Z	Everton FC	Sunderland	final	0	2
+premierleague	2026-12-26T15:00:00Z	Fulham FC	Brighton & Hove Albion	final	0	4
+premierleague	2026-12-26T15:00:00Z	Ipswich Town	Brentford F.C.	final	0	0
+premierleague	2026-12-26T15:00:00Z	Tottenham Hotspur FC	AFC Bournemouth	final	1	0
+premierleague	2026-12-26T17:30:00Z	Hull City	FC Liverpool	final	1	1
+nba	2026-12-26T18:00:00Z	Washington Wizards	Portland Trail Blazers	live	72	62	11-20	17-13
 premierleague	2026-12-26T20:00:00Z	Newcastle United FC	Manchester City	scheduled
 nba	2026-12-26T20:30:00Z	Atlanta Hawks	Charlotte Hornets	scheduled	18-11	11-18
 nfl	2026-12-26T21:30:00Z	Indianapolis Colts	Cincinnati Bengals	scheduled	4-10	9-5
