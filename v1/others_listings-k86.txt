@@ -777,6 +777,7 @@ US|adultswimwest	adultswim.ca
 US|beinsport4	beinsports4.tr
 US|documentaryplus	documentary.canada.ca2
 US|foxweather	wfld-dt.us_locals1
+US|espnacc	espn.us
 US|foxweather	wofl-dt.us_locals1
 US|hgtvwest	hgtv.ca
 US|idinvestigationdiscoverywest	id.investigation.discovery.pt
