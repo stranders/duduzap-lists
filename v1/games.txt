@@ -1,4 +1,4 @@
-# the real games of the coming days, made 2026-12-26T06:24Z
+# the real games of the coming days, made 2026-12-26T10:33Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
 nfl	2026-12-25T01:15:00Z	Philadelphia Eagles	Houston Texans	final	13	17
 nba	2026-12-25T17:00:00Z	New York Knicks	San Antonio Spurs	final	91	93
