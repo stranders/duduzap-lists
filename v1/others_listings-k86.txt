@@ -802,4 +802,10 @@ ZA|nationalgeographicwild	national.geographic.wild.fi
 ZA|nickjunior	nick.jr..fi
 ZM|city	citytv.montreal.ca2
 EXYU|discovery	discoverychannel.mx
+US|csnwashington	monumental.sports.network.hd.us2
+US|csnwashington	nbcsportnwashington.us
+US|nbcsnwashington	monumental.sports.network.hd.us2
+US|nbcsnwashington	nbcsportnwashington.us
+US|nbcsportwashington	monumental.sports.network.hd.us2
+US|nbcsportwashington	nbcsportnwashington.us
 # end

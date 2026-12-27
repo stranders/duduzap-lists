@@ -3372,7 +3372,7 @@ US|csnboston	nbc.sports.boston.hd.us2
 US|csncalifornia	nbc.sports.california.sat.us2
 US|csnphiladelphia	nbc.sports.philadelphia.hd.us2
 US|csnphiladelphiaplus	nbc.sports.philadelphia.plus.us2
-US|csnwashington	monumental.sports.network.hd.us2
+US|csnwashington	-
 US|cspan1	cspan.us2
 US|daystar	daystar.television.network.hd.[charter].us2
 US|discoveryfamilia	discovery.familia.en.español.us2
@@ -3482,10 +3482,10 @@ US|nbcnewenglandcablenews	necn.new.england.cable.news.us2
 US|nbcsnbayarea	nbc.sports.bay.area.hd.us2
 US|nbcsnboston	nbc.sports.boston.hd.us2
 US|nbcsnphiladelphia	nbc.sports.philadelphia.hd.us2
-US|nbcsnwashington	monumental.sports.network.hd.us2
+US|nbcsnwashington	-
 US|nbcsportphiladelfia	nbc.sports.philadelphia.hd.us2
 US|nbcsportphilly	nbc.sports.philadelphia.hd.us2
-US|nbcsportwashington	monumental.sports.network.hd.us2
+US|nbcsportwashington	-
 US|nbcsyfy	syfy.hd.us2
 US|nbcuniverso	universo.hd.us2
 US|nbcusa	usa.network.hd.us2
