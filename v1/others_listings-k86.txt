@@ -1694,7 +1694,7 @@ US|unimas	andtv.us
 US|univisionwgbo	andtv.us
 US|worldfishing	360northanchorage.us
 ZA|supersportfootballplus	1kzn.za
-MX|espn2	espn.2.mx
+MX|espn2	=espn.2.mx
 BA|arenasport1	arenasport1.hr
 BA|arenasport1	arena.sport.1.hd.hr
 IT|skysport	skysport4k.it
