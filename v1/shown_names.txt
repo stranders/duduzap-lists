@@ -1,124 +1,781 @@
 # DuduZap: channels' names known one by one. "key TAB name": the name to show for the channel of that key,
 # where a playlist misspells it or no rule can know it. An entry touches the channels of exactly that key.
-# Lines that begin with # say nothing.
+# "#=key TAB key": one channel whose names are both right (two alphabets). Other lines that begin with # say nothing.
+AFRICA|almauritaniya	Al Mouritaniya
+AFRICA|canal2intecm	Canal 2 International
+AFRICA|canal2intercm	Canal 2 International
+AFRICA|canalpluscentr	Canal+ Centre
+AFRICA|cnbcafricaza	CNBC Africa
+AFRICA|cpluspremiereouest	Canal+ Premiere Ouest
 AFRICA|gnition	Ignition
+AFRICA|ignitionza	Ignition
+AFRICA|mauritaniaathagavia	Mauritania Athaqafia
+AFRICA|mojalove	Mojalove
+AFRICA|mojaloveza	Mojalove
+AFRICA|mouritaniaathagavia	Mauritania Athaqafia
+AFRICA|planetplus	Planète+
+AFRICA|sabc2za	SABC 2
+AFRICA|sabc3za	SABC 3
+AFRICA|sabcnewsza	SABC News
+AFRICA|sowetoza	Soweto TV
 AFRICA|toutlhistoire	Toute l'Histoire
+AFRICA|tracerafrica	Trace Africa
+AFRICA|tracerica	Trace Africa
 AFRICA|tracerkitoko	Trace Kitoko
 AFRICA|tracetgropical	Trace Tropical
+AFRICA|tshwaneza	Tshwane TV
+AFRICA|tv5	TV5 Monde Afrique
+AFRICA|tv5afrique	TV5 Monde Afrique
+AFRICA|tv5mondeafriqueza	TV5 Monde Afrique
+AFRICA|zasupersportrugby	SuperSport Rugby
 AF|shamshad	Shamshad TV
 AF|shamshed	Shamshad TV
+AL|21popullore	RTV21 Popullore
+AL|alsatm	Alsat
+AL|artdoku1	ART Doku 1
+AL|artdoku2	ART Doku 2
+AL|artepisode	ART Episode
+AL|artgurmania	ART Gurmania
+AL|artkino1	ART Kino 1
+AL|artkino2	ART Kino 2
+AL|artkino3	ART Kino 3
 AL|baby	BabyTV
 AL|carton	Cartoon Network
+AL|doku1	ART Doku 1
+AL|doku2	ART Doku 2
+AL|dukagjini	RTV Dukagjini
+AL|episode	ART Episode
 AL|eprmiere2	E Premiere 2
 AL|eprmiere4	E Premiere 4
+AL|exphistori	Explorer Histori
+AL|exphistory	Explorer Histori
 AL|explorershkenc	Explorer Shkence
+AL|expnatyra	Explorer Natyra
+AL|expshkenca	Explorer Shkence
+AL|expshkence	Explorer Shkence
 AL|film24histori	Filma24 Histori
+AL|fox	Star
+AL|foxlife	Star Life
+AL|foxmovie	Star Movies
+AL|gurmania	ART Gurmania
+AL|kanali10	Kanal 10
+AL|kino1	ART Kino 1
+AL|kino2	ART Kino 2
+AL|kino3	ART Kino 3
+AL|klan	TV Klan
+AL|ksport4	K Sport 4
+AL|kujtesasport4	K Sport 4
+AL|maxal	Max
+AL|premum	Premium Channel
+AL|rtk	RTK 1
+AL|rtk1	RTK 1
+AL|rtv21maqedonia	RTV 21 Maqedoni
+AL|rtv21mk	RTV 21 Maqedoni
+AL|rtv21popullore	RTV21 Popullore
+AL|rtvbesa	TV Besa
+AL|skyalaksion	Sky Aksion
+AL|skyaldrame	Sky Drame
+AL|skyalkomedi	Sky Komedi
+AL|skydrame	Sky Drame
+AL|star	Star
+AL|starmovie	Star Movies
+AL|syri	Syri TV
+AL|syritelevizion	Syri TV
+AL|syrivision	Syri Vision
+AL|tringaksion	Tring Action
+AL|tringclassic	Tring Classics
+AL|tringhistori	Tring History
+AL|turkishstories	Tring Turkish Stories
+AL|tvdukagjini	RTV Dukagjini
+AL|tvsyrivision	Syri Vision
+AL|tvzico	Zico TV
+AL|tvziko	Zico TV
+AM|armenia1	Armenia 1
+AM|armpublic	Armenia 1
+AM|erkir	Yerkir Media
+AM|h1	Armenia 1
+AM|h1am	Armenia 1
+AM|kentron	Kentron TV
+AM|kentronam	Kentron TV
 AM|shantmusicam	Shant Music
 AM|shantserialam	Shant Serial
 AM|shoghakart	Shoghakat
 AM|shoghakt	Shoghakat
+AM|yerkirmedia	Yerkir Media
+ARAB|abudhabinatgeo	National Geographic Abu Dhabi
+ARAB|abudhabinatioanlgeo	National Geographic Abu Dhabi
+ARAB|abudhabinationalgeo	National Geographic Abu Dhabi
+ARAB|abudhabisport1premium	AD Sports Premium 1
+ARAB|abudhabisport2	AD Sports 2
+ARAB|abudhabisport2premium	AD Sports Premium 2
+ARAB|abudhabisport3	AD Sports 3
 ARAB|abudhaby	Abu Dhabi TV
+ARAB|adnatgeo	National Geographic Abu Dhabi
+ARAB|adsport1	AD Sports 1
+ARAB|adsport1premium	AD Sports Premium 1
+ARAB|adsport2	AD Sports 2
+ARAB|adsport2premium	AD Sports Premium 2
+ARAB|adsport3	AD Sports 3
+ARAB|adsportasia1	AD Sports Asia 1
+ARAB|adsportasia2	AD Sports Asia 2
+ARAB|adsportpremium1	AD Sports Premium 1
+ARAB|adsportpremium2	AD Sports Premium 2
+ARAB|alahad	Al Ahad TV
+ARAB|alahd	Al Ahad TV
+ARAB|alaoulaint	Al Aoula International
+ARAB|alaoulainter	Al Aoula International
+ARAB|alaoulalaayoune	Laayoune TV
+ARAB|alarabiyaalhadath	Al Hadath
+ARAB|alarabiyahadath	Al Hadath
+ARAB|aldhafra	Al Dhafra TV
+ARAB|alekhbaria	Al Ekhbariya
+ARAB|alfujera	Fujairah TV
+ARAB|alghad	Al Ghad TV
+ARAB|alghadalaraby	Al Ghad TV
 ARAB|alhhayatdrama	Al Hayat Drama
 ARAB|alhiwarettounssi	Al Hiwar Ettounsi
 ARAB|alhura	Al Hurra
+ARAB|aliraqiasport	Al Iraqia Sport
+ARAB|aljadeed	Al Jadeed
+ARAB|aljadeedlebanon	Al Jadeed
 ARAB|aljazera	Al Jazeera
 ARAB|aljazeramubasher	Al Jazeera Mubasher
+ARAB|alkaherawaalnas	Al Kahera Wal Nas
+ARAB|alkaherawaalnas2	Al Kahera Wal Nas 2
+ARAB|alkaherawalnas	Al Kahera Wal Nas
+ARAB|alkaherawalnas2	Al Kahera Wal Nas 2
+ARAB|alkaherawealnass	Al Kahera Wal Nas
 ARAB|alkass1	Alkass One
 ARAB|alkass2	Alkass Two
 ARAB|alkass3	Alkass Three
 ARAB|alkass4	Alkass Four
+ARAB|alkass5	Alkass Five
+ARAB|alkasssport1	Alkass One
+ARAB|alkasssport2	Alkass Two
+ARAB|alkasssport4	Alkass Four
 ARAB|almaghribia	Al Maghribia
+ARAB|almaghribiatnt	Al Maghribia
+ARAB|almajdquran	Almajd Holy Quran
+ARAB|almasriya	Al Masriyah
+ARAB|almawslya	Al Mawsleya
+ARAB|almehwer	El Mehwar
+ARAB|almustakila	Al Mustakillah
+ARAB|aloulainter	Al Aoula International
+ARAB|alrabiaairaq	Al Rabiaa TV
+ARAB|alresala	Al Resalah
+ARAB|alresalah	Al Resalah
+ARAB|alsharjahsport	Sharjah Sports
+ARAB|alsharqiya	Al Sharqiya
+ARAB|alsharquia	Al Sharqiya
 ARAB|alshqrqiyanews	Al Sharqiya News
+ARAB|alsunnahalnabawiyah	Saudi Sunnah
+ARAB|alsunnahalnaboya	Saudi Sunnah
+ARAB|altaghier	Al Taghier
+ARAB|altaghir	Al Taghier
+ARAB|arrabiaa	Athaqafia
+ARAB|arrabiaatnt	Athaqafia
+ARAB|arriadiatnt	Arryadia TNT
+ARAB|arryadia	Arryadia
+ARAB|arryadiatnt	Arryadia TNT
+ARAB|artalkass1	Alkass One
+ARAB|artalkass2	Alkass Two
+ARAB|artalkass3	Alkass Three
+ARAB|artalkass4	Alkass Four
+ARAB|artalkass5	Alkass Five
+ARAB|assadissa	Assadissa
+ARAB|assadissatnt	Assadissa
 ARAB|atessia	Attessia TV
-ARAB|beinbaram	beIN Baraem
+ARAB|bbc ar	BBC News Arabic
+ARAB|bbcworldnews ar	BBC News Arabic
+ARAB|beinbaraeam	Baraem
+ARAB|beinbaraem	Baraem
+ARAB|beinbaram	Baraem
 ARAB|beincartonito	beIN Cartoonito
-ARAB|beinfatafeet	beIN Fatafeat
+ARAB|beinfatafeat	Fatafeat
+ARAB|beinfatafeet	Fatafeat
+ARAB|beinfoxmovie	Fox Movies
 ARAB|beinjeem	JeemTV
+ARAB|beinmovie2	beIN Movies 2 Action
+ARAB|beinmovie3	beIN Movies 3 Drama
+ARAB|beinmovie4	beIN Movies 4 Family
+ARAB|beinmovieaction2	beIN Movies 2 Action
+ARAB|beinmoviedrama3	beIN Movies 3 Drama
+ARAB|beinmoviefamily4	beIN Movies 4 Family
+ARAB|beinserie1	beIN Series 1
+ARAB|beinserie2	beIN Series 2
+ARAB|beinsport1	beIN SPORTS 1
 ARAB|beinsport1 en	beIN SPORTS 1 English
+ARAB|beinsport1 fr	beIN SPORTS French 1
+ARAB|beinsport1appel	beIN SPORTS 1
+ARAB|beinsport1bee	beIN SPORTS 1
+ARAB|beinsport1en	beIN SPORTS 1 English
+ARAB|beinsport1tod	beIN SPORTS 1
 ARAB|beinsport1xstra	beIN SPORTS 1 XTRA
+ARAB|beinsport2	beIN SPORTS 2
 ARAB|beinsport2 en	beIN SPORTS 2 English
+ARAB|beinsport2 fr	beIN SPORTS French 2
+ARAB|beinsport2appel	beIN SPORTS 2
+ARAB|beinsport2bee	beIN SPORTS 2
+ARAB|beinsport2en	beIN SPORTS 2 English
+ARAB|beinsport2tod	beIN SPORTS 2
 ARAB|beinsport2xstra	beIN SPORTS 2 XTRA
-ARAB|beinsport3xstra	beIN SPORTS 3 XTRA
+ARAB|beinsport3	beIN SPORTS 3
+ARAB|beinsport3appel	beIN SPORTS 3
+ARAB|beinsport3bee	beIN SPORTS 3
+ARAB|beinsport3beee	beIN SPORTS 3
+ARAB|beinsport3tod	beIN SPORTS 3
+ARAB|beinsport3xstra	beIN SPORTS XTRA 3
+ARAB|beinsport3xtra	beIN SPORTS XTRA 3
+ARAB|beinsport4	beIN SPORTS 4
+ARAB|beinsport4appel	beIN SPORTS 4
+ARAB|beinsport4bee	beIN SPORTS 4
+ARAB|beinsport4tod	beIN SPORTS 4
+ARAB|beinsport4xtra	beIN SPORTS XTRA 4
+ARAB|beinsport5	beIN SPORTS 5
+ARAB|beinsport5appel	beIN SPORTS 5
+ARAB|beinsport5bee	beIN SPORTS 5
+ARAB|beinsport5tod	beIN SPORTS 5
+ARAB|beinsport5xtra	beIN SPORTS XTRA 5
+ARAB|beinsport6	beIN SPORTS 6
+ARAB|beinsport6appel	beIN SPORTS 6
+ARAB|beinsport6bee	beIN SPORTS 6
+ARAB|beinsport6tod	beIN SPORTS 6
+ARAB|beinsport6xtra	beIN SPORTS XTRA 6
+ARAB|beinsport7	beIN SPORTS 7
+ARAB|beinsport7appel	beIN SPORTS 7
+ARAB|beinsport7bee	beIN SPORTS 7
+ARAB|beinsport7tod	beIN SPORTS 7
+ARAB|beinsport7xtra	beIN SPORTS XTRA 7
+ARAB|beinsport8	beIN SPORTS 8
+ARAB|beinsport8appel	beIN SPORTS 8
+ARAB|beinsport8bee	beIN SPORTS 8
+ARAB|beinsport8tod	beIN SPORTS 8
+ARAB|beinsport8xtra	beIN SPORTS XTRA 8
+ARAB|beinsport9	beIN SPORTS 9
+ARAB|beinsport9appel	beIN SPORTS 9
+ARAB|beinsport9bee	beIN SPORTS 9
+ARAB|beinsport9tod	beIN SPORTS 9
 ARAB|beinsportafc720	beIN SPORTS AFC
+ARAB|beinsportextra1	beIN SPORTS 1 XTRA
+ARAB|beinsportextra2	beIN SPORTS 2 XTRA
+ARAB|beinsportextra3	beIN SPORTS XTRA 3
+ARAB|beinsportextra4	beIN SPORTS XTRA 4
+ARAB|beinsportextra5	beIN SPORTS XTRA 5
+ARAB|beinsportextra6	beIN SPORTS XTRA 6
+ARAB|beinsportextra7	beIN SPORTS XTRA 7
+ARAB|beinsportextra8	beIN SPORTS XTRA 8
 ARAB|beinsportxstra3	beIN SPORTS XTRA 3
+ARAB|beinsportxtra1	beIN SPORTS 1 XTRA
+ARAB|beinsportxtra1bk	beIN SPORTS 1 XTRA
+ARAB|beinsportxtra2	beIN SPORTS 2 XTRA
+ARAB|beinsportxtra2bk	beIN SPORTS 2 XTRA
+ARAB|beinstarserires	beIN Star Series
+ARAB|cartoon ar	Cartoon Network Arabic
+ARAB|cartoonarabia	Cartoon Network Arabic
+ARAB|cbcextra	Extra News
+ARAB|cbcextranews	Extra News
+ARAB|cbcxtra	Extra News
 ARAB|chiguit	Chinguit TV
+ARAB|chourouk	Echourouk TV
+ARAB|chourouknews	Echourouk News
+ARAB|cnarabic	Cartoon Network Arabic
+ARAB|cnarabiccartoon ar	Cartoon Network Arabic
+ARAB|cnbc ar	CNBC Arabiya
+ARAB|cnbcarabia	CNBC Arabiya
+ARAB|dafrah	Al Dhafra TV
+ARAB|dahabmusalsalat	Dahab Mosalsalat
+ARAB|dijla	Dijlah TV
+ARAB|dijlah	Dijlah TV
+ARAB|doros1	iEN Doros 1
+ARAB|doros6	iEN Doros 6
 ARAB|dubairacin1	Dubai Racing 1
+ARAB|dubairacing1	Dubai Racing 1
+ARAB|dubaisport1	Dubai Sports 1
+ARAB|dubaisport2	Dubai Sports 2
+ARAB|dubaisport3	Dubai Sports 3
 ARAB|dwarabia	DW Arabic
+ARAB|echorouk	Echourouk TV
+ARAB|echoroukdz	Echourouk TV
+ARAB|echorouknews	Echourouk News
+ARAB|echourouk	Echourouk TV
+ARAB|egynilesport	Nile Sport
+ARAB|elhiwarettounsi	Al Hiwar Ettounsi
+ARAB|elhiwarettounsitnt	Al Hiwar Ettounsi
 ARAB|fatafeet	Fatafeat
+ARAB|gobxmbc1	MBC 1
+ARAB|gobxmbc2	MBC 2
+ARAB|gobxmbc3	MBC 3
+ARAB|gobxmbc4	MBC 4
+ARAB|gobxmbc5	MBC 5
+ARAB|gobxmbcaction	MBC Action
+ARAB|gobxmbcbollywood	MBC Bollywood
+ARAB|gobxmbcdrama	MBC Drama
+ARAB|gobxmbciraq	MBC Iraq
+ARAB|gobxmbcmasr1	MBC Masr
+ARAB|gobxmbcmasr2	MBC Masr 2
+ARAB|gobxmbcmax	MBC Max
 ARAB|huda	Huda TV
 ARAB|i24 ar	i24NEWS Arabic
 ARAB|i24news ar	i24NEWS Arabic
 ARAB|i24news en	i24NEWS English
 ARAB|i24news fr	i24NEWS French
 ARAB|i24newsfrance	i24NEWS French
+ARAB|imamhussein2	Imam Hussein TV2
+ARAB|imamhussein2 ar	Imam Hussein TV2
+ARAB|iraqianews	Al Iraqia News
+ARAB|iraqiasport	Al Iraqia Sport
 ARAB|jordonsport	Jordan Sport
+ARAB|jorjordansport	Jordan Sport
+ARAB|kidszone	OSN Kidzone
+ARAB|ksasport1	KSA Sports 1
+ARAB|ksasport2	KSA Sports 2
+ARAB|ksasport3	KSA Sports 3
+ARAB|ksasport4	KSA Sports 4
+ARAB|kuwait1	KTV 1
+ARAB|kuwaitsport	KTV Sport
 ARAB|kuweit2	Kuwait TV 2
 ARAB|kuweitethraa	Kuwait Ethraa
-ARAB|libyaalhrar	Libya Al Ahrar TV
+ARAB|lbciinternational	LBC International
+ARAB|libyaahrar	Libya Al Ahrar
+ARAB|libyaalahrar	Libya Al Ahrar
+ARAB|libyaalhrar	Libya Al Ahrar
+ARAB|libyaelahrar	Libya Al Ahrar
+ARAB|m24	M24
+ARAB|m24maroc	M24
+ARAB|maalaoulainter	Al Aoula International
+ARAB|maarryadia	Arryadia
+ARAB|maarryadiatnt	Arryadia TNT
+ARAB|mahmodalrifaiمحمودالرفاعي	Mahmoud Al Rifai
+ARAB|mahmoodalrifaiمحمودالرفاعي	Mahmoud Al Rifai
+ARAB|mbc3	MBC 3
+ARAB|mbc5	MBC 5
+ARAB|mbc5maroc	MBC 5
+ARAB|mbcdramamasr	MBC Masr Drama
+ARAB|mbcdramaplus	MBC Drama+
+ARAB|mbciraq	MBC Iraq
 ARAB|mbcmaser	MBC Masr
 ARAB|mbcmaser2	MBC Masr 2
+ARAB|mbcmasr1	MBC Masr
+ARAB|mbcmasr2	MBC Masr 2
 ARAB|mbcpersian	MBC Persia
-ARAB|meezze	Mezze
+ARAB|mbcplusdrama	MBC Drama+
+ARAB|meezze	OSN Mezze
+ARAB|mehwar	El Mehwar
+ARAB|mezze	OSN Mezze
+ARAB|moonbugkids	OSN Moonbug Kids
+ARAB|natgeoad	National Geographic Abu Dhabi
 ARAB|nationalgeograohic	National Geographic
 ARAB|nourkoddas	Nour Koddass
+ARAB|noursharq	Nour Al Sharq
+ARAB|omangeneral	Oman TV
+ARAB|omkalthoumأمكلثوم	Umm Kulthum
+ARAB|omkalthumأمكلثوم	Umm Kulthum
+ARAB|osnkidzone	OSN Kidzone
+ARAB|osnmezze	OSN Mezze
+ARAB|osnyahalabilarabi	OSN Yahala Bil Arabi
 ARAB|panaromafm	Panorama FM
+ARAB|rotanacinemaegypt	Rotana Cinema Masr
+ARAB|rotanakhalijah	Rotana Khalijia
+ARAB|rotanakhalijeah	Rotana Khalijia
+ARAB|rotanakhalijeya	Rotana Khalijia
+ARAB|rotanakhalijiah	Rotana Khalijia
+ARAB|rusiatoday ar	RT Arabic
+ARAB|russiatodayarab	RT Arabic
+ARAB|sadaalbalad	Sada el Balad
+ARAB|sadaalbaladdrama	Sada el Balad Drama
+ARAB|sadaelbalad	Sada el Balad
+ARAB|sadaelbaladdrama	Sada el Balad Drama
+ARAB|saudi1	Al Saudiya
+ARAB|saudia1	Al Saudiya
+ARAB|saudiaalekhbariya	Al Ekhbariya
+ARAB|saudiaquran	Saudi Quran
+ARAB|saudiasbc	SBC
+ARAB|saudiasport1	KSA Sports 1
+ARAB|saudiasport2	KSA Sports 2
+ARAB|saudiasport3	KSA Sports 3
+ARAB|saudiasport4	KSA Sports 4
+ARAB|saudiasunnah	Saudi Sunnah
+ARAB|saudiathekraya	Thikrayat
+ARAB|saudiathekrayat	Thikrayat
+ARAB|saudichforquran	Saudi Quran
+ARAB|saudichforsunnah	Saudi Sunnah
+ARAB|saudichquran	Saudi Quran
+ARAB|saudichsunna	Saudi Sunnah
+ARAB|saudiksasport1	KSA Sports 1
+ARAB|saudiksasport2	KSA Sports 2
+ARAB|saudiksasport3	KSA Sports 3
+ARAB|saudiksasport4	KSA Sports 4
+ARAB|saudiquran	Saudi Quran
+ARAB|saudisbc	SBC
+ARAB|saudisport1	KSA Sports 1
+ARAB|saudisport2	KSA Sports 2
+ARAB|saudisport3	KSA Sports 3
+ARAB|sauditv	Al Saudiya
+ARAB|sbc	SBC
+ARAB|shahidsport1	Shahid Sports 1
+ARAB|shahidsport1low	Shahid Sports 1
+ARAB|shahidsport2	Shahid Sports 2
+ARAB|shahidsport2low	Shahid Sports 2
+ARAB|shahidsport3	Shahid Sports 3
+ARAB|shahidsport3low	Shahid Sports 3
+ARAB|shahidsport4	Shahid Sports 4
+ARAB|shahidsport4low	Shahid Sports 4
+ARAB|sharqiya	Al Sharqiya from Kalba
+ARAB|sharqiyafromkalba	Al Sharqiya from Kalba
 ARAB|skynewsarabiya	Sky News Arabia
 ARAB|skynewsarabya	Sky News Arabia
+ARAB|solocomady	Solo Comedy
+ARAB|solocomdey	Solo Comedy
+ARAB|starzplayadsport2	AD Sports 2
+ARAB|starzplayadsport3	AD Sports 3
 ARAB|sudiaquran	Saudi Quran
+ARAB|sudiasport2	KSA Sports 2
 ARAB|suhall	Suhail TV
 ARAB|suroyosat	Suryoyo Sat
+ARAB|syriandrama	Syria Drama
+ARAB|taha	Taha TV
+ARAB|tahakids	Taha TV
 ARAB|tamazigh	Tamazight
+ARAB|telelebanon	Tele Liban
+ARAB|teleliban	Tele Liban
 ARAB|telemoroc	Tele Maroc
+ARAB|thekrayat	Thikrayat
+ARAB|thikrayat	Thikrayat
 ARAB|thmanayh1	Thmanyah 1
 ARAB|thmanayh2	Thmanyah 2
 ARAB|thmanayh3	Thmanyah 3
+ARAB|thmanyah1sport	Thmanyah 1
+ARAB|thmanyah2sport	Thmanyah 2
+ARAB|thmanyahblue1	Thmanyah 1 blue
+ARAB|thmanyahblue2	Thmanyah 2 blue
+ARAB|thmanyahblue3	Thmanyah 3 blue
+ARAB|thmanyahblue4	Thmanyah 4 blue
+ARAB|thmanyahblue5	Thmanyah 5 blue
+ARAB|thmanyahblue6	Thmanyah 6 blue
+ARAB|thmanyahblue7	Thmanyah 7 blue
+ARAB|thmanyahsport1	Thmanyah 1
+ARAB|thmanyahsport2	Thmanyah 2
+ARAB|tntalaoulalaayoune	Laayoune TV
+ARAB|tntaloulainter	Al Aoula International
+ARAB|tntarrabiaa	Athaqafia
+ARAB|trt ar	TRT Arabi
+ARAB|trtalarabia	TRT Arabi
+ARAB|tunisia1	El Watania 1
+ARAB|tunisianat1	El Watania 1
+ARAB|tunisianat2	El Watania 2
+ARAB|tunisianational1	El Watania 1
+ARAB|tunisianational2	El Watania 2
+ARAB|tunisietelevsion1	El Watania 1
+ARAB|tuntunisianational1	El Watania 1
+ARAB|tuntunisianational2	El Watania 2
+ARAB|uaeadsport1	AD Sports 1
+ARAB|uaeadsport2	AD Sports 2
+ARAB|uaeadsportasia1	AD Sports Asia 1
+ARAB|uaeadsportasia2	AD Sports Asia 2
+ARAB|uaealsharjahsport	Sharjah Sports
+ARAB|uaedubairacing1	Dubai Racing 1
+ARAB|uaedubairacing2	Dubai Racing 2
+ARAB|uaedubairacing3	Dubai Racing 3
+ARAB|uaedubaisport1	Dubai Sports 1
+ARAB|uaedubaisport2	Dubai Sports 2
+ARAB|uaedubaisport3	Dubai Sports 3
+ARAB|uaeyassport	Yas Sports
+ARAB|watanegypt	Watan TV
+ARAB|yahalabilarabi	OSN Yahala Bil Arabi
 ARAB|yamanshabab	Yemen Shabab
+ARAB|yassport	Yas Sports
+ARAB|راغبعلامه	راغب علامة
 ARAB|قصصالأياتفيالقرآن	قصص الآيات في القرآن
+AR|26	Canal 26
+AR|america24	A24
+AR|canal21	Orbe 21
+AR|canal26	Canal 26
+AR|canal9	El Nueve
+AR|canalorbe21	Orbe 21
+AR|direcsport1	DirecTV Sports 1
+AR|elnuevevivo	El Nueve
+AR|lanacion	LN+
+AR|lnmas	LN+
+AR|todonoticias	TN
+AR|tvp	TV Publica
+AR|tyc	TyC Sports
+ASIA|starsport1 en	Star Sports 1
+ASIA|starsporthindi1	Star Sports 1 Hindi
+AT|comedycentral	Comedy Central Austria
+AT|deluxemusicaustria	Deluxe Music
 AT|hitradiooe3	Hitradio Ö3
+AT|kabeleins	Kabel Eins Austria
+AT|kabeleinsdoku	Kabel Eins Doku Austria
 AT|kinowelt	KinoweltTV
+AT|mtv	MTV Austria
+AT|orf2b	ORF 2 Burgenland
+AT|orf2k	ORF 2 Kärnten
+AT|orf2n	ORF 2 Niederösterreich
+AT|orf2niederosterreich	ORF 2 Niederösterreich
+AT|orf2no	ORF 2 Niederösterreich
+AT|orf2o	ORF 2 Oberösterreich
+AT|orf2s	ORF 2 Salzburg
+AT|orf2st	ORF 2 Steiermark
+AT|orf2t	ORF 2 Tirol
+AT|orf2v	ORF 2 Vorarlberg
+AT|orf2w	ORF 2 Wien
 AT|plus4	Puls 4
+AT|prosieben	ProSieben Austria
+AT|prosiebenmaxx	ProSieben Maxx Austria
+AT|prosiebenmaxxaustria	ProSieben Maxx Austria
+AT|rtl	RTL Austria
+AT|rtlsuper	Super RTL
+AT|rtlsuperaustria	Super RTL
+AT|rtlup	RTL Up Austria
 AT|rtlzwei	RTL Zwei
+AT|rtlzweiaustria	RTL Zwei
 AT|servus	ServusTV
+AT|servustvoesterreich	ServusTV
 AT|syfy	Sky Sci-Fi
+AT|tele5	Tele 5 Austria
+AT|vox	VOX Austria
+AU|abcact	ABC TV Canberra
+AU|abcadelaide	ABC TV Adelaide
+AU|abcbrisbane	ABC TV Brisbane
+AU|abccanberra	ABC TV Canberra
+AU|abccomedysydney	ABC Family Sydney
+AU|abcdarwin	ABC TV Darwin
+AU|abchobart	ABC TV Hobart
+AU|abcmelbourne	ABC TV Melbourne
+AU|abcnt	ABC TV Darwin
+AU|abcperth	ABC TV Perth
+AU|abcplussydney	ABC Family Sydney
+AU|abcqld	ABC TV Brisbane
+AU|abcsa	ABC TV Adelaide
+AU|abctas	ABC TV Hobart
+AU|abcvic	ABC TV Melbourne
+AU|abcwa	ABC TV Perth
+AU|espn1	ESPN
+AU|foxsport501	Fox Cricket
 AU|foxsport502	Fox League
+AU|foxsport502nrl	Fox League
 AU|foxsport504	Fox Footy
+AU|foxsport504afl	Fox Footy
+AU|foxsport507	Fox Sports More
+AU|kayoespn1	ESPN
+AU|kayoespn2	ESPN2
+AU|kayofoxsport501cricket	Fox Cricket
+AU|kayofoxsport502leauge	Fox League
+AU|kayofoxsport503	Fox Sports 503
+AU|kayofoxsport504fotty	Fox Footy
+AU|kayofoxsport505	Fox Sports 505
+AU|kayofoxsport506	Fox Sports 506
+AU|kayofoxsport507	Fox Sports More
+AU|kayofoxsportnews	Fox Sports News
+AU|skyracingthoroughbredcentral	Sky Thoroughbred Central
 BA|aljezzerabalkans	Al Jazeera Balkans
+BA|arenasport1	Arena Sport 1 BiH
+BA|arenasportbih1	Arena Sport 1 BiH
+BA|bht	BHT 1
+BA|bht1	BHT 1
+BA|bn	BN TV
+BA|bntelevizija	BN TV
+BA|n1	N1 BiH
+BA|tvcazin	RTV Cazin
+BA|tvpodrinje	RTV Podrinje
+BA|tvsa	TVSA
+BA|tvsarajevo	TVSA
+BD|boisakhi	Boishakhi TV
 BD|boisakshi	Boishakhi TV
 BD|colorsbangla1	Colors Bangla
 BD|depto	Deepto TV
 BD|desh	Desh TV
+BD|starjalshamovie	Jalsha Movies
+BD|starjhalsamovie	Jalsha Movies
 BE|abexlore	ABXplore
+BE|abexplore	ABXplore
+BE|abxplore	ABXplore
+BE|bevrt1	VRT 1
+BE|bx1	BX1
+BE|bxl1	BX1
 BE|canvas	VRT CANVAS
+BE|canvas nl	VRT CANVAS
 BE|crimeinvestigation	Crime+Investigation
+BE|dazn1	DAZN 1
+BE|dazn1 nl	DAZN 1
+BE|daznproleague2 fr	DAZN Pro League 2 FR
+BE|daznproleague2 nl	DAZN Pro League 2 NL
+BE|daznproleagues2	DAZN Pro League 2 NL
+BE|daznproleagues2 fr	DAZN Pro League 2 FR
+BE|elevenproleagues3	Eleven Pro League 3
+BE|l1limburg	L1MBURG
+BE|ment nl	Ment TV
+BE|planetaventure	Planète+ Aventure
+BE|planeteplusae	Planète+ Aventure
+BE|planeteplusci	Planète+ Crime
+BE|tipikvision	Tipik Vision
+BE|tipikvizion	Tipik Vision
+BE|vier	Play4
+BE|vijf	Play5
+BE|vitaya	VTM 3
+BE|vtm nl	VTM
+BE|vtm1	VTM
+BE|vtm2 nl	VTM 2
+BG|balkanika	Balkanika
+BG|balkanikamusic	Balkanika
 BG|bgmusik	BG Music
+BG|bntword	BNT 4
+BG|bonair	Bulgaria ON AIR
+BG|btvlady	bTV Story
+BG|ci	Crime & Investigation
+BG|crimeinvestigation	Crime & Investigation
+BG|davincilearning	Da Vinci
+BG|diemasport1	Diema Sport
+BG|eurosport	Eurosport 1
 BG|suppertoons	Super Toons
 BG|viasatexplorer	Viasat Explore
 BR|canacaonova	Canção Nova
+BR|canalsony	Sony Channel
+BR|cartoon	Cartoon Network
+BR|cartoon pt	Cartoon Network
+BR|cartoonito pt	Cartoonito
+BR|discovery	Discovery Channel
+BR|discoverych	Discovery Channel
 BR|discoveryhh	Discovery Home & Health
 BR|discoverytheather	Discovery Theater
+BR|discoverytlc	TLC
 BR|globobrasila	Globo Brasília
 BR|globoeptvcampinas	EPTV Campinas
+BR|globoflorianopolis	NSC TV Florianópolis
+BR|globonscflorinopolis	NSC TV Florianópolis
+BR|globorbsportoalegre	RBS TV Porto Alegre
+BR|globorbsportoalgre	RBS TV Porto Alegre
 BR|globorj	TV Globo Rio de Janeiro
 BR|globosp	TV Globo São Paulo
+BR|globotribuna	TV Tribuna Santos
+BR|globotribunasantos	TV Tribuna Santos
+BR|gnt2	GNT
 BR|hboextreme	HBO Xtreme
 BR|history2	History 2
+BR|investigationdiscovery	Investigação Discovery
+BR|premier1	Premiere 1
+BR|premier2	Premiere 2
+BR|premier3	Premiere 3
+BR|premier4	Premiere 4
+BR|premier5	Premiere 5
+BR|premier7	Premiere 7
+BR|simcachoeiro	TV Sim Cachoeiro
+BR|sony	Sony Channel
 BR|sport3	SporTV 3
 BR|sportiv2	SporTV 2
+BR|sportv1	SporTV
+BR|tcaction	Telecine Action
+BR|tcpipoca	Telecine Pipoca
+BR|tcpremium	Telecine Premium
+BR|telecineactionmr	Telecine Action
+BR|tvmaismarica	TV Mais Marica
+BR|tvmaismarical	TV Mais Marica
+BR|woohooenc	WooHoo
+CA|assembleenationaleduquebec	Assemblée nationale du Québec
+CA|assembleenationalequebec	Assemblée nationale du Québec
+CA|bbcworld	BBC News
+CA|bbcworldnews	BBC News
+CA|bnn	BNN Bloomberg
+CA|businessnews	BNN Bloomberg
+CA|cabksportsnet	Sportsnet East
+CA|cabksportsnet1	Sportsnet One
+CA|cabksportsnet360	Sportsnet 360
+CA|cabksportsnetontario	Sportsnet Ontario
+CA|cabksportsnetpacific	Sportsnet Pacific
+CA|cabksportsnetwest	Sportsnet West
+CA|cabktsn2	TSN2
+CA|cabktsn3	TSN3
+CA|cabktsn4	TSN4
+CA|cabktsn5	TSN5
+CA|cafrmeteo	MétéoMédia
+CA|cafrrds2	RDS 2
+CA|cafrtvamontreal	TVA Montreal
+CA|cafrunis	Unis TV
+CA|cbccalgaryab	CBC Calgary
+CA|cbccharlottetownpe	CBC Charlottetown
+CA|cbcedmontonab	CBC Edmonton
+CA|cbcfrederictonnb	CBC Fredericton
 CA|cbchalifax	CBC Nova Scotia
+CA|cbcmontrealhd	CBC Montreal
+CA|cbcstjohns	CBC St Johns
+CA|cbcstjohns nl	CBC St Johns
+CA|cbctorontocblt	CBC Toronto
+CA|cbctorontoon	CBC Toronto
+CA|cbcvancouverbc	CBC Vancouver
+CA|cbcyellowknifent	CBC Yellowknife
+CA|cbncommonwealthbroadcasting	ATN CBN
+CA|citytoronto	City TV Toronto
+CA|citytvtoronto	City TV Toronto
+CA|crimeinvestigation	Crime & Investigation
+CA|crimeplusinverstigation	Crime & Investigation
+CA|ctv2vancouverisland	CTV2 Vancouver Island
+CA|ctv2victoria	CTV2 Vancouver Island
+CA|ctvsaskatoonsaskatchewan	CTV Saskatoon
+CA|disney	Disney Channel
+CA|disneycanada	Disney Channel
+CA|e	E! Canada
 CA|ellefiction	Elle Fictions
 CA|ellefictons	Elle Fictions
+CA|friciradiocanadatelemoncton	ICI Tele Acadie
+CA|fricirdi	ICI RDI
+CA|friciteleacadie	ICI Tele Acadie
+CA|fricitelecbyukon	ICI Télé Vancouver
+CA|frlassembleenationaleduquebec	Assemblée nationale du Québec
+CA|frnoovovtele	Noovo
+CA|frtvasport	TVA Sports
 CA|game	GameTV
 CA|gllobledmonton	Global Edmonton
 CA|globalcalagry	Global Calgary
 CA|globalvancouver	Global BC
+CA|globalvancouverbc	Global BC
 CA|historio	Historia
+CA|hollywoodsuite70	Hollywood Suite 70's
+CA|hollywoodsuite70s	Hollywood Suite 70's
+CA|hollywoodsuite90	Hollywood Suite 90s
+CA|hollywoodsuite90s	Hollywood Suite 90s
 CA|hpi	HPItv
 CA|iciexpora	ICI Explora
+CA|icimontreal	ICI Montreal
+CA|icimontreal fr	ICI Montreal
+CA|iciradiocanadatelemoncton	ICI Tele Acadie
+CA|iciradiocanadatelemontreal	ICI Tele Montreal
+CA|iciradiocanadateletoronto	ICI Télé Toronto
+CA|iciradioteletoronti	ICI Télé Toronto
+CA|icitelecbyukon	ICI Télé Vancouver
+CA|icitelemoncton	ICI Tele Acadie
 CA|icitelemonitoba	ICI Tele Manitoba
+CA|icitelemontreal	ICI Tele Montreal
 CA|iciteleotawagatineau	ICI Tele Ottawa-Gatineau
+CA|icitelevancouver	ICI Télé Vancouver
+CA|icivancouver	ICI Télé Vancouver
+CA|icivancouver fr	ICI Télé Vancouver
+CA|lassembleenationaleduquebec	Assemblée nationale du Québec
+CA|lecanaldelassemblee	Assemblée nationale du Québec
+CA|makful	Makeful
+CA|meteomedia fr	MétéoMédia
+CA|meteomediaqc	MétéoMédia
+CA|musicplus	Musique Plus
+CA|noovomontreal	Noovo Montreal
 CA|noovooquebec	Noovo Quebec
+CA|noovovtele	Noovo
+CA|noovovtele fr	Noovo
+CA|ntvnewfoundland	NTV
+CA|ntvsaintjohns	NTV
+CA|prise	Prise 2
+CA|rds	RDS
+CA|rds fr	RDS
+CA|rds1	RDS
+CA|seriesplus	Series+
+CA|seris	Series+
+CA|shopping	TSC
 CA|smithonian	Smithsonian Channel
 CA|sortsnet360	Sportsnet 360
+CA|space	CTV Sci-Fi Channel
+CA|sportnetpacific	Sportsnet Pacific
+CA|sportnetworld	Sportsnet World
+CA|sportsn	Sportsnet East
+CA|sportsnet	Sportsnet East
+CA|sportsnetpacific	Sportsnet Pacific
 CA|sportsnontario	Sportsnet Ontario
 CA|sportsnpacific	Sportsnet Pacific
 CA|sportsnwest	Sportsnet West
@@ -126,135 +783,635 @@ CA|sportsnworld	Sportsnet World
 CA|sportsnworldextra4	Sportsnet World Extra 4
 CA|stingrayeasylistenting	Stingray Easy Listening
 CA|tlc	TLC
+CA|tmn1	Crave 1
+CA|tmn1e	Crave 1
+CA|tmn2	Crave 2
+CA|tmn2e	Crave 2
+CA|tmn3	Crave 3
+CA|tmn3e	Crave 3
+CA|tmn4	Crave 4
+CA|tmn4e	Crave 4
+CA|travelescape	T+E
+CA|tsn4blackout	TSN4
+CA|tsn5blackout	TSN5
+CA|tvamontreal	TVA Montreal
 CA|tvatroisrevieres	TVA Trois-Rivières
-CA|unis	TV5 Unis
+CA|tvontario	TVO
+CA|tvoontario	TVO
+CA|unis	Unis TV
+CA|unis fr	Unis TV
+CA|vmontreal	Noovo Montreal
+CH|bluesport2	Blue Sport 2
+CH|bluezoom fr	blue Zoom F
+CH|bluezoomf	blue Zoom F
+CH|pulsacht	Puls 8
+CH|rsi2	RSI LA 2
+CH|rsila2	RSI LA 2
+CH|rtsun	RTS 1
+CH|sfr1	SRF 1
 CH|srf2	SRF zwei
+CH|tbluesport2	Blue Sport 2
 CH|telebaern	TeleBärn
 CH|telebiellingue	TeleBielingue
+CH|telezu	TeleZüri
 CH|telezueri	TeleZüri
 CH|telezuri	TeleZüri
 CI|lintelligent	L'Intelligent TV
+CL|antofagasta	Antofagasta TV
+CL|ch14chilevision	Chilevisión
+CL|chcanal57melipilla	Canal 57 Melipilla
+CL|chcaracola	Caracola TV
+CL|chcdopremium	CDO Premium
+CL|chchilevision	Chilevisión
+CL|chilevision	Chilevisión
+CL|chl14chilevision	Chilevisión
+CL|chlantofagasta	Antofagasta TV
+CL|chlcaracola	Caracola TV
+CL|chtntsport	TNT Sports
+CL|chzonalatina	Zona Latina
+CL|tntsport	TNT Sports
+CL|ucv	TV+
 CL|ues	UESTV
 CM|cr	CRTV
+CN|cgtn en	CGTN
 CO|canalinsitucional	Canal Institucional
 CO|caracolinternational	Caracol Internacional
 CO|city	Citytv
 CO|rcn	Canal RCN
 CO|rcnnovela	RCN Novelas
+CO|rcntelenovela	RCN Novelas
 CO|teleantoquia	Teleantioquia
+CO|trece	Canal Trece
+CO|tvagro	TV Agro
+CO|tvgro	TV Agro
+CR|canal11	Canal 11
+CR|canal6	Canal 6
+CR|canaltrece	Trece
+CR|extra	Extra TV 42
+CR|multimedios	Multimedios Canal 8
+CR|repretel11	Canal 11
+CR|repretel6	Canal 6
 CR|telefibes	Telefides
+CR|teletica	Teletica 7
+CR|trececostarica	Trece
+CR|willowcricket2	Willow Cricket
+CY|ant1	ANT1 Cyprus
 CY|cabelnetsport1	Cablenet Sport 1
 CY|cabelnetsport2	Cablenet Sport 2
+CY|cablenetsp1	Cablenet Sports 1
+CZ|barrandov	TV Barrandov
 CZ|bomeerang	Boomerang
 CZ|epicdrama	Viasat Epic Drama
 CZ|filmboxextra	FilmBox+ Emotion
 CZ|filmboxfamily	FilmBox+ Comedy
 CZ|filmboxpremium	FilmBox+ Hits
-CZ|filmboxpremuim	FilmBox Premium
+CZ|filmboxpremuim	FilmBox+ Hits
 CZ|novesport1	Nova Sport 1
 CZ|novesport2	Nova Sport 2
+CZ|paprika	TV Paprika
+CZ|tvpaprika	TV Paprika
+DE|ard	Das Erste
+DE|brfernsehensud	BR Fernsehen Süd
+DE|brnord	BR Fernsehen Nord
+DE|brsud	BR Fernsehen Süd
 DE|clipyhorse	ClipMyHorse.TV
+DE|curiositypoweredbyspiegel	Curiosity Channel
+DE|daserste	Das Erste
+DE|dazn1barr	DAZN 1 Bar
 DE|deutschmusikfernsehen	Deutsches Musik Fernsehen
 DE|dfb	DFB.TV
 DE|disney	Disney TV
 DE|espots1	eSports1
+DE|euronews de	Euronews Deutsch
+DE|euronewsgermany	Euronews Deutsch
+DE|eutschesmusikfernsehen	Deutsches Musik Fernsehen
+DE|geo	Geo Television
+DE|geotelevision	Geo Television
 DE|history	The History Channel
+DE|hr	hr-fernsehen
+DE|hse24	HSE
+DE|kabel1classic	Kabel Eins CLASSICS
 DE|kabeleinsdocu	Kabel Eins Doku
+DE|magentatvinfo	Magenta TV Info
+DE|mdrsanhalt	MDR Sachsen-Anhalt
+DE|mdrth	MDR Thüringen
+DE|mdrthoeringen	MDR Thüringen
 DE|mdrthueringen	MDR Thüringen
 DE|motorvison	Motorvision
+DE|n24	WELT
 DE|n24dokcu	N24 Doku
+DE|ndr	NDR Fernsehen
+DE|ndrfernsehennds	NDR Fernsehen Niedersachsen
+DE|ndrfernsehenschleswigholstein	NDR Fernsehen Schleswig-Holstein
+DE|ndrfernsehensh	NDR Fernsehen Schleswig-Holstein
+DE|ndrfersehen	NDR Fernsehen
+DE|ndrfsnds	NDR Fernsehen Niedersachsen
+DE|ndrsh	NDR Fernsehen Schleswig-Holstein
 DE|nicklodeon	Nickelodeon
+DE|orf1	ORF1
+DE|orfeins	ORF1
+DE|orfsport	ORF Sport+
+DE|orfsportplus	ORF Sport+
+DE|pro7maxx	ProSieben Maxx
+DE|prosiebenmaxx	ProSieben Maxx
+DE|qvc2	QVC 2
+DE|qvczwei	QVC 2
 DE|redbull	Red Bull TV
+DE|rtl2	RTLZwei
+DE|rtlii	RTLZwei
 DE|rtliizwei	RTL Zwei
+DE|rtlnitro	NITRO
 DE|schlagerdelux	Schlager Deluxe
 DE|servus	ServusTV
 DE|servustvdeutschland720	ServusTV Deutschland
+DE|skycinemaclassics	Sky Cinema Classics
 DE|skycinemafamily	Sky Cinema Feelgood
 DE|skycinemahighlights	Sky Cinema Blockbuster
 DE|skycinemapremieren	Sky Cinema Premiere
 DE|skycinemapremiereplus24	Sky Cinema Premieren +24
 DE|skycrim	Sky Crime
 DE|skydocumentairs	Sky Documentaries
+DE|skynostalgie	Sky Cinema Classics
+DE|skysportbundesliga10	Sky Sport Bundesliga 10
+DE|skysportbundesliga10events	Sky Sport Bundesliga 10
+DE|skysportbundesliga2	Sky Sport Bundesliga 2
+DE|skysportbundesliga2events	Sky Sport Bundesliga 2
+DE|skysportbundesliga3	Sky Sport Bundesliga 3
+DE|skysportbundesliga3events	Sky Sport Bundesliga 3
+DE|skysportbundesliga4	Sky Sport Bundesliga 4
+DE|skysportbundesliga4events	Sky Sport Bundesliga 4
+DE|skysportbundesliga5	Sky Sport Bundesliga 5
+DE|skysportbundesliga5events	Sky Sport Bundesliga 5
+DE|skysportbundesliga6	Sky Sport Bundesliga 6
+DE|skysportbundesliga6events	Sky Sport Bundesliga 6
+DE|skysportbundesliga7	Sky Sport Bundesliga 7
+DE|skysportbundesliga7events	Sky Sport Bundesliga 7
+DE|skysportbundesliga8	Sky Sport Bundesliga 8
+DE|skysportbundesliga8events	Sky Sport Bundesliga 8
+DE|skysportbundesliga9	Sky Sport Bundesliga 9
+DE|skysportbundesliga9events	Sky Sport Bundesliga 9
+DE|sport	Sportdigital FUSSBALL
+DE|sportdigital	Sportdigital FUSSBALL
+DE|sportfussball	Sportdigital FUSSBALL
+DE|swrbadenw	SWR Fernsehen BW
+DE|swrrheinlandpfalz	SWR Fernsehen RP
+DE|swrrp	SWR Fernsehen RP
 DE|syfy	Sky Sci-Fi
 DE|tageschau24	Tagesschau 24
+DE|utschesmusikfernsehen	Deutsches Musik Fernsehen
 DE|warnertvcomedy	Warner TV Comedy
 DE|warnertvfilm	Warner TV Film
 DE|warnertvserie	Warner TV Serie
+DE|wdr	WDR Fernsehen
+DE|wdrduisburg	WDR Duisburg
+DE|wdrfernsehenaachen	WDR Aachen
+DE|wdrfernsehenbielefeld	WDR Bielefeld
+DE|wdrfernsehendortmund	WDR Dortmund
+DE|wdrfernsehenduisburg	WDR Duisburg
+DE|wdrfernsehenessen	WDR Essen
+DE|wdrfernsehensiegen	WDR Siegen
+DE|wdrfernsehenwuppertal	WDR Wuppertal
+DE|wdrsiegen	WDR Siegen
+DE|wedomovie	WedoTV Movies
+DE|wedotvmovie	WedoTV Movies
 DK|bbcbrith	BBC Brit
+DK|bbcworld	BBC News
+DK|bbcworldnews	BBC News
 DK|cana9	Canal 9
 DK|disneyjunoir	Disney Junior
+DK|folketingskanalen	Folketinget
+DK|nickelodeonmulti	Nickelodeon
+DK|nicktoonsmulti	Nicktoons
+DK|tv2	TV 2
+DK|tv2echo	TV 2 Echo
+DK|tv2midtvest	TV 2 Midt-Vest
 DK|tv2midvest	TV 2 Midt-Vest
+DK|tv2oj	TV 2 Østjylland
 DK|tv2ostjylland	TV 2 Østjylland
+DK|tv2syd	TV Syd
+DK|tv2zulu	TV 2 Echo
+DK|tv2øst	TV 2 / Øst
 DK|tv2østjyland	TV 2 Østjylland
+DK|tv2østjylland	TV 2 Østjylland
+DK|tv3	TV3
+DK|tv3plus	TV3+
+DK|tvkosmopol	TV2 Kosmopol
+DK|tvmidtvest	TV 2 Midt-Vest
+DK|vexplore	Viasat Explore
+DK|vexploremultisub	Viasat Explore
+DK|vfilmactionmultisub	V Film Action
+DK|vfilmpremier	V Film Premiere
+DK|vhistory	Viasat History
+DK|vhistorymultisub	Viasat History
+DK|viaplay2	TV 2
+DK|viaplay2bornholm	TV 2/Bornholm
+DK|viaplay2fyn	TV 2 Fyn
+DK|viaplay2midtvest	TV 2 Midt-Vest
+DK|viaplay2nord	TV2 Nord
+DK|viaplay2ost	TV 2 / Øst
+DK|viaplay2ostjyl	TV 2 Østjylland
+DK|viaplay2syd	TV Syd
+DK|viaplay3	TV3
+DK|viaplay3max	TV3 Max
+DK|viaplay3plus	TV3+
+DK|viaplay3puls	TV3 Puls
+DK|viaplay3sport	TV3 Sport
+DK|viaplayfilmaction	V Film Action
+DK|viaplayfilmhits	V Film Hits
+DK|viaplayfilmseries	V Series
+DK|viaplaysee	See
+DK|viaplayvfilmaction	V Film Action
+DK|viaplayvfilmfamily	V Film Family
+DK|viaplayvfilmhits	V Film Hits
+DK|viaplayvfilmpremier	V Film Premiere
+DK|viaplayvseries	V Series
+DK|viaplayvsportgolf	V Sport Golf
+DK|viasatexplorer	Viasat Explore
+DK|viasatfilmaction	V Film Action
+DK|viasatfilmactionmultisub	V Film Action
+DK|viasatfilmfamily	V Film Family
+DK|viasatfilmhits	V Film Hits
+DK|viasatfilmpremiere	V Film Premiere
+DK|viasatfilmpremiume	V Film Premiere
+DK|viasatgolf	V Sport Golf
+DK|viasatseries	V Series
+DK|vnature	Viasat Nature
+DK|vnaturemultisub	Viasat Nature
+DK|vseries	V Series
+DK|vsportultra	V Sport Ultra
+DK|østjyland	TV 2 Østjylland
 DO|altanto	Atlanto TV
+DO|canal5	Telemicro
+DO|canalteleantillas	Tele Antillas
+DO|cdn	CDN 37
+DO|cdn37	CDN 37
+DO|cinevisioncanal19	Cine Vision Canal 19
+DO|digital15do	Digital 15
+DO|digital15rd	Digital 15
+DO|docanaldtv	Canal DTV
+DO|docinevisioncanal19	Cine Vision Canal 19
+DO|domegavision	Megavision
+DO|domicrovision	Microvision
+DO|dotelecanal12	Telecanal 12
+DO|dotelecibao	Tele Cibao
+DO|dotelenord12	Telenord 12
+DO|dotelenord8	Telenord 8
+DO|dotelenovisa43	Telenovisa43
+DO|doteleunion	Teleunion
+DO|lavozdemaria	La Voz de Maria
+DO|lavozdemariado	La Voz de Maria
+DO|megavision	Megavision
+DO|teleantillas	Tele Antillas
+DO|telecanal12	Telecanal 12
+DO|telecibao	Tele Cibao
+DO|telemicro5	Telemicro
+DO|telemicrocanal5	Telemicro
+DO|telenord12	Telenord 12
+DO|telenord8	Telenord 8
+DO|telenovisa43	Telenovisa43
+DO|telesistema	Telesistema 11
+DO|teleunion	Teleunion
+DO|teleuniverso	Teleuniverso 29
 DO|televisondominicana	Televisión Dominicana
 EC|ecuador	Ecuador TV
+ES|13	Trece
+ES|24htve	24 Horas
+ES|7regiondemurcia	La 7 Región de Murcia
+ES|7rm	La 7 Región de Murcia
+ES|amcselekt	Selekt
+ES|antena3	Antena 3
 ES|aragon	Aragón TV
 ES|atresseries	Atreseries
 ES|axnmovies	AXN Movies
 ES|axnwhite	AXN Movies
+ES|bbcworld	BBC News
+ES|bedmad	Be Mad
 ES|betis	Betis TV
+ES|canalodisea	Odisea
+ES|castillalamancha	CMM TV
 ES|cazapesca	Caza y Pesca
 ES|cazaypesca	Caza y Pesca
 ES|cazypesca	Caza y Pesca
+ES|clantve	Clan
+ES|cmm	CMM TV
+ES|cocinaultra	Canal Cocina
+ES|comedycentralhd	Comedy Central
+ES|crimeninves	AMC Crime
+ES|crimeninvestigacion	AMC Crime
+ES|crimenplusinves	AMC Crime
+ES|dazn1	DAZN 1
+ES|dazn1 es	DAZN 1
+ES|dazn2	DAZN 2
+ES|dazn2 es	DAZN 2
+ES|dazn3	DAZN 3
+ES|dazn3 es	DAZN 3
+ES|dazn4	DAZN 4
+ES|dazn4 es	DAZN 4
+ES|daznformula1	DAZN F1
+ES|daznlaliga	DAZN LaLiga 1
+ES|daznlaliga1	DAZN LaLiga 1
+ES|daznliga	DAZN LaLiga 1
+ES|daznliga1b	DAZN LaLiga 1
+ES|daznliga2	DAZN LaLiga 2
+ES|daznliga2b	DAZN LaLiga 2
+ES|dazntf1	DAZN F1
 ES|dazntlaliga1	DAZN LaLiga 1
 ES|dazntlaliga2	DAZN LaLiga 2
+ES|directoantena3	Antena 3
+ES|directoatreseries	Atreseries
+ES|directoflooxer	Flooxer
+ES|directokidz	Kidz
+ES|directolasexta	laSexta
+ES|directomega	Mega
+ES|directoneox	Neox
+ES|directonova	Nova
+ES|discoverychanel	Discovery Channel
+ES|disneych	Disney Channel
+ES|disneychanel	Disney Channel
 ES|disneychannel	Disney Channel
 ES|disneyjunior	Disney Channel
+ES|eitbbasque	ETB Basque
 ES|elconfedencial	El Confidencial TV
 ES|enfamilla	Enfamilia
+ES|esmpluslcampeon3	M+ Liga de Campeones 3
+ES|extremadurasat	Canal Extremadura Sat
 ES|factoradeficcin	Factoría de Ficción
+ES|fdf	Factoría de Ficción
+ES|gol	Gol Play
+ES|golplay	Gol Play
+ES|hollywood	Canal Hollywood
+ES|laliga2hypermotion	LaLiga TV Hypermotion 2
+ES|laliga3hypermotion	LaLiga TV Hypermotion 3
+ES|laligahypermotion	LaLiga TV Hypermotion
+ES|laligahypermotion2	LaLiga TV Hypermotion 2
+ES|laligahypermotion3	LaLiga TV Hypermotion 3
+ES|laligasmartbank1	LaLiga TV Hypermotion
+ES|laligatv1hypermotion	LaLiga TV Hypermotion
+ES|laligatv2hypermotion	LaLiga TV Hypermotion 2
+ES|laligatvbar	LaLiga TV Bar
+ES|laligatvhypermotion	LaLiga TV Hypermotion
+ES|laligatvhypermotion2	LaLiga TV Hypermotion 2
+ES|laligatvhypermotion3	LaLiga TV Hypermotion 3
+ES|lasexta	laSexta
 ES|lebrija	Lebrija TV
-ES|maccin	M. Acción
-ES|maccion	M. Acción
-ES|mclassicos	M. Clásicos
+ES|ligasmartbank	LaLiga TV Hypermotion
+ES|ligasmartbank1	LaLiga TV Hypermotion
+ES|ligasmartbank2	LaLiga TV Hypermotion 2
+ES|maccin	M+ Acción
+ES|maccion	M+ Acción
+ES|mbomcine	Bom Cine
+ES|mcinen	Cine Español por M+
+ES|mclasicos	M+ Clásicos
+ES|mclassicos	M+ Clásicos
+ES|mcomedia	M+ Comedia
+ES|mcopadelrey	M+ Copa del Rey
+ES|mdeportes	M+ Deportes
+ES|mdeportes1	M+ Deportes 1
+ES|mdeportes2	M+ Deportes 2
+ES|mdeportes3	M+ Deportes 3
+ES|mdeportes4	M+ Deportes 4
+ES|mdeportes5	M+ Deportes 5
+ES|mdeportes6	M+ Deportes 6
+ES|mdeportes7	M+ Deportes 7
+ES|mdocumentales	M+ Documentales
+ES|mdrama	M+ Drama
+ES|mellasvamos	M+ Ellas Vamos
+ES|mestrenos	M+ Estrenos
 ES|mezoolive	Mezzo Live
+ES|mgolf	M+ Golf
+ES|mgolf2	M+ Golf 2
+ES|mhits	M+ Hits
+ES|mindie	Indie por M+
+ES|mlaliga1	M+ LaLiga TV
+ES|mlaliga2	M+ LaLiga TV 2
+ES|mlaliga3	M+ LaLiga TV 3
+ES|mlaliga4	M+ LaLiga TV 4
+ES|mlaligadecampeones	M+ Liga de Campeones
+ES|mlaligadecampeones1	M+ Liga de Campeones
+ES|mlaligadecampeones2	M+ Liga de Campeones 2
+ES|mlaligadecampeones3	M+ Liga de Campeones 3
+ES|mlaligadecampeones4	M+ Liga de Campeones 4
+ES|mlaligadecampeones5	M+ Liga de Campeones 5
+ES|mlaligadecampeones6	M+ Liga de Campeones 6
+ES|mlaligadecampeones7	M+ Liga de Campeones 7
+ES|mlaligadecampeones8	M+ Liga de Campeones 8
+ES|mlaligatv2	M+ LaLiga TV 2
+ES|mlaligatv3	M+ LaLiga TV 3
+ES|mlaresistencia	La Resistencia
+ES|mlcampeones	M+ Liga de Campeones
+ES|mlcampeones2	M+ Liga de Campeones 2
+ES|mlcampeones3	M+ Liga de Campeones 3
+ES|mligacampeones	M+ Liga de Campeones
+ES|mligacampeones1	M+ Liga de Campeones
+ES|mligacampeones2	M+ Liga de Campeones 2
+ES|mligacampeones3	M+ Liga de Campeones 3
+ES|mligacampeones4	M+ Liga de Campeones 4
+ES|mligacampeones5	M+ Liga de Campeones 5
+ES|mligacampeones6	M+ Liga de Campeones 6
+ES|mligacampeones7	M+ Liga de Campeones 7
+ES|mligacampeones8	M+ Liga de Campeones 8
+ES|mligadecampeones1	M+ Liga de Campeones
+ES|moriginales	M+ Originales
+ES|movistarbomcine	Bom Cine
+ES|movistarcine es	Cine Español por M+
+ES|movistarclasicos	M+ Clásicos
+ES|movistardeportes	M+ Deportes
+ES|movistardeportes1	M+ Deportes 1
+ES|movistardeportes2	M+ Deportes 2
+ES|movistardeportes3	M+ Deportes 3
+ES|movistardrama	M+ Drama
+ES|movistarestrenos	M+ Estrenos
+ES|movistargolf	M+ Golf
+ES|movistargolf2	M+ Golf 2
 ES|movistarindie	Indie por M+
+ES|movistarlaliga	M+ LaLiga TV
+ES|movistarlaliga1	M+ LaLiga TV
+ES|movistarlaliga2	M+ LaLiga TV 2
+ES|movistarlaliga3	M+ LaLiga TV 3
+ES|movistarlaliga4	M+ LaLiga TV 4
+ES|movistaroriginales	M+ Originales
+ES|movistarplus	Movistar Plus+
+ES|movistarplusplus	Movistar Plus+
+ES|mplus	Movistar Plus+
 ES|mplusaccin	M+ Acción
 ES|mplusaccion	M+ Acción
 ES|mpluscine es	Cine Español por M+
+ES|mpluscineespaanol	Cine Español por M+
+ES|mplusclasicos	M+ Clásicos
+ES|mpluscopadelrey	M+ Copa del Rey
 ES|mplusdeporte	M+ Deportes
 ES|mplusdeporte1	M+ Deportes 1
 ES|mplusdeporte2	M+ Deportes 2
 ES|mplusdeporte3	M+ Deportes 3
 ES|mplusdeporte4	M+ Deportes 4
+ES|mplusellasv	M+ Ellas Vamos
+ES|mplusgolf2	M+ Golf 2
+ES|mplusindie	Indie por M+
+ES|mpluslaliga	M+ LaLiga TV
+ES|mpluslaliga2	M+ LaLiga TV 2
+ES|mpluslaliga3	M+ LaLiga TV 3
+ES|mpluslaliga4	M+ LaLiga TV 4
+ES|mpluslaligatv2	M+ LaLiga TV 2
+ES|mpluslcampeon3	M+ Liga de Campeones 3
+ES|mplusligadecampeones2	M+ Liga de Campeones 2
+ES|mplusligadecampeones3	M+ Liga de Campeones 3
+ES|mplusligadecampeones4	M+ Liga de Campeones 4
+ES|mplusligadecampeones5	M+ Liga de Campeones 5
+ES|mplusligadecampeones6	M+ Liga de Campeones 6
+ES|mplusligadecampeones7	M+ Liga de Campeones 7
+ES|mplusligadecampeoneslow	M+ Liga de Campeones
+ES|mplusligahypermotionv	LaLiga TV Hypermotion
+ES|mplusligahypermotionv2	LaLiga TV Hypermotion 2
+ES|mplusmovistargolf	M+ Golf
+ES|mplusmovistargolf2	M+ Golf 2
+ES|mplusplus	Movistar Plus+
+ES|mplusplus2	Movistar Plus+ 2
+ES|mplusvamos	M+ Vamos
+ES|mresistencia	La Resistencia
+ES|mtv	MTV Espana
+ES|mvamos	M+ Vamos
+ES|natgeogeographic	National Geographic
+ES|odiseaultra	Odisea
 ES|odsea	Odisea
 ES|paramaount	Paramount Network
 ES|paramountn	Paramount Network
+ES|plusbaloncesto	M+ Baloncesto
+ES|plusbaloncesto2	M+ Baloncesto 2
 ES|rmadrid	Real Madrid TV
+ES|runtimethrillerterror	Runtime Thriller + Terror
+ES|selekt	Selekt
 ES|syfy	SciFi
 ES|syfyvos	Syfy VOS
+ES|tdp	Teledeporte
 ES|teledeportes	Teledeporte
+ES|telemadridint	Tele Madrid Internacional
+ES|televisiondegaliciaeuropa	TVG Europa
+ES|test6vivircongatos	Vivir Con Gatos
+ES|tnt	Warner TV
 ES|tvcanaria	Televisión Canaria
+ES|tveint	TVE Internacional
+ES|tvg2	TVG 2
+ES|tvgalicia	TVG
+ES|tvgalicia2	TVG 2
+ES|vamos	M+ Vamos
+ES|vivircongatos	Vivir Con Gatos
 ES|vivirconperros	Vivir con perros
 ES|warner	Warner TV
 EXYU|pnkmovie	Pink Movies
+EXYU|rtvcg1	TVCG 1
+EXYU|tvsarajevo	TVSA
+EXYU|tvsasarajevo	TVSA
+EX|rtvcazinba	RTV Cazin
+EX|tvcazinba	RTV Cazin
+F1|skysportf1 it	Sky Sport F1 IT
+F1|skysportformula1 it	Sky Sport F1 IT
+FI|cmoremax	MTV Max
 FI|cmoresport1	MTV Urheilu 1
+FI|historymulti	History
 FI|mtvsport1	MTV Urheilu 1
+FI|sport1suomi	V Sport 1 Suomi
+FI|vexploremultisub	Viasat Explore
+FI|vfilmpremier	V Film Premiere
+FI|vhistorymultisub	Viasat History
 FI|viasatexplorer	Viasat Explore
+FI|viasatfilmfamily	V Film Family
+FI|viasatfilmpremiere	V Film Premiere
+FI|viasathistory	Viasat History
+FI|viasatsport1suomi	V Sport 1 Suomi
+FI|viasatsport2suomi	V Sport 2 Suomi
+FI|viasatsportpremium	V Sport Premium
+FI|vnaturemultisub	Viasat Nature
+FI|vsport	V Sport Ultra
+FI|vsportpremium	V Sport Premium
+FI|vsportultra	V Sport Ultra
+FR|8montblanc	8 Mont Blanc
+FR|abmoteur	Automoto la chaîne
+FR|abmoteurs	Automoto la chaîne
+FR|automotolachaine	Automoto la chaîne
 FR|baby	BabyTV
+FR|bblackafrica	BBLACK Africa
+FR|bblackrica	BBLACK Africa
+FR|beinmax10	beIN SPORTS MAX 10
+FR|beinmax4	beIN SPORTS MAX 4
+FR|beinmax5	beIN SPORTS MAX 5
+FR|beinmax6	beIN SPORTS MAX 6
+FR|beinmax7	beIN SPORTS MAX 7
+FR|beinmax8	beIN SPORTS MAX 8
+FR|beinmax9	beIN SPORTS MAX 9
+FR|beinsportmax10	beIN SPORTS MAX 10
+FR|beinsportmax4	beIN SPORTS MAX 4
+FR|beinsportmax5	beIN SPORTS MAX 5
+FR|beinsportmax6	beIN SPORTS MAX 6
+FR|beinsportmax7	beIN SPORTS MAX 7
+FR|beinsportmax8	beIN SPORTS MAX 8
+FR|beinsportmax9	beIN SPORTS MAX 9
 FR|bfm	BFMTV
 FR|bfmbusniss	BFM Business
 FR|bfmdcihauteprovence	BFM DiCi Haute-Provence
+FR|bfmdicialpes	BFM DICI Alpes du Sud
+FR|bfmdicihauteprovence	BFM DiCi Haute-Provence
 FR|bfmdicihautevsprovence	BFM DiCi Haute-Provence
 FR|bfmgrandlile	BFM Grand Lille
+FR|bfmhauteprovence	BFM DiCi Haute-Provence
+FR|bfmlille	BFM Grand Lille
+FR|bfmlyonmetropole	BFM Lyon
+FR|bfmmarseille	BFM Marseille Provence
+FR|bfmmarseilleprovence	BFM Marseille Provence
 FR|bfmnicecotedazur	BFM Nice Côte d'Azur
 FR|bfmnicecotedazure	BFM Nice Côte d'Azur
+FR|bfmparis	BFM Paris Ile-de-France
 FR|bfmtoulonv ar	BFM Toulon Var
+FR|boomerangboomerang	Boomerang
 FR|canalaplusdocs	Canal+ Docs
+FR|canalfoot	Canal+ Foot
+FR|canalpluscinema	Canal+ Cinema
+FR|canalpluscinemas	Canal+ Cinema
+FR|canalplusgrand	Canal+ Grand Ecran
+FR|canalpluskidsplus	Canal+ Kids
+FR|canalpluspl	Canal+ Premier League
 FR|canalpluspremiereleague	Canal+ Premier League
+FR|canalplussportbk	Canal+ Sport
+FR|canalsport	Canal+ Sport
 FR|carrac3	Carac 3
-FR|cineplusfamilly	Cine+ Family
+FR|cdisneyplus1	Disney Channel +1
+FR|cineclassic	Ciné+ Classic
+FR|cineclub	Cine+ Club
+FR|cineemotion	Ciné+ Émotion
+FR|cinefamily	Ciné+ Family
+FR|cinefamiz	Ciné+ Family
+FR|cinefestival	Ciné+ Festival
+FR|cinefrisson	Ciné+ Frisson
+FR|cineocs	Ciné+ OCS
+FR|cineplusclub	Cine+ Club
+FR|cineplusfamilly	Ciné+ Family
+FR|cineplusfamily	Ciné+ Family
+FR|cinepluspremier	Cine+ Premier
+FR|cinepluspremiere	Cine+ Premier
+FR|cinepremier	Cine+ Premier
+FR|cstarhit	CStar Hits France
+FR|cstarhits	CStar Hits France
+FR|cstarhitsfrance	CStar Hits France
 FR|cstarhitsfrenance	CStar Hits France
+FR|dazn1	DAZN 1
+FR|dazn1france	DAZN 1
+FR|discoveryinvestigations	Investigation Discovery
+FR|disneychannell	Disney Channel
 FR|disneyjuinior	Disney Junior
+FR|disneyplus1	Disney Channel +1
 FR|djazz	Stingray Djazz
 FR|e	Bravo
+FR|eentertainement	Bravo
 FR|eeurosport1	Eurosport 1
+FR|efrance	Bravo
 FR|elequipelive2	L'Équipe Live 2
 FR|englishclub	English Club TV
 FR|enquetesdechoc	Enquêtes de Choc
 FR|equida	Equidia
+FR|equidialive	Equidia
+FR|equipe21	L'Équipe
 FR|es1	MGG TV
+FR|eurosport	Eurosport 1
+FR|eurosport1	Eurosport 1
 FR|f3alpes	France 3 Alpes
 FR|f3alsace	France 3 Alsace
 FR|f3aquitaine	France 3 Aquitaine
@@ -277,13 +1434,28 @@ FR|f3paysdelaloire	France 3 Pays de la Loire
 FR|f3picardie	France 3 Picardie
 FR|f3poitouchar	France 3 Poitou-Charentes
 FR|f3provalpes	France 3 Provence-Alpes
+FR|f3rhonealpes	France 3 Rhone-Alpes
+FR|figaroidf	Le Figaro TV Ile-de-France
+FR|france3rhonealpes	France 3 Rhone-Alpes
 FR|franceinnfo	France Info
+FR|fridisneyplus1	Disney Channel +1
+FR|frirmcstory	RMC Story
+FR|friteva	Téva
+FR|grandlille	BFM Grand Lille
 FR|graphe	Graphé TV
 FR|i24news	i24NEWS French
 FR|i24news ar	i24NEWS Arabic
 FR|i24news en	i24NEWS English
 FR|i24news fr	i24NEWS French
+FR|infosportplus	Infosport+
+FR|infosportsplus	Infosport+
+FR|investigationdiscovery	Investigation Discovery
+FR|lachaineparlementaire	LCP
+FR|lachainsparlementaire	LCP
 FR|lachanemeteo	La Chaîne Météo
+FR|lcpassembleenationale	LCP
+FR|lefigaroiledefrance	Le Figaro TV Ile-de-France
+FR|lequipe21	L'Équipe
 FR|ligue1plus	Ligue 1+
 FR|ligue1plus1	Ligue 1+ 1
 FR|ligue1plus10	Ligue 1+ 10
@@ -295,20 +1467,48 @@ FR|ligue1plus6	Ligue 1+ 6
 FR|ligue1plus7	Ligue 1+ 7
 FR|ligue1plus8	Ligue 1+ 8
 FR|ligue1plus9	Ligue 1+ 9
+FR|m6musicv	M6 Music
 FR|mgg	MGG TV
+FR|multisport1	MultiSports 1
+FR|multisport2	MultiSports 2
+FR|multisport3	MultiSports 3
+FR|multisport4	MultiSports 4
+FR|multisport5	MultiSports 5
+FR|mycaraibes	My TV Caraïbes
+FR|mytvcaraibes	My TV Caraïbes
+FR|natinalgeo	National Geographic
+FR|nickelodeon4teen	Nickelodeon Teen
 FR|nickelodeonjunior	Nickelodeon Junior
+FR|nickelodeonteen	Nickelodeon Teen
 FR|nickjunior	Nickelodeon Junior
 FR|novelas	Novelas+
 FR|ol	OLPLAY
 FR|olplay	OLPLAY
 FR|olympia	Olympia TV
+FR|parisparisremiere	Paris Première
 FR|parisremiere	Paris Première
+FR|piwi	Piwi+
+FR|planetae	Planète+ Aventure
+FR|planete	Planète+
+FR|planeteae	Planète+ Aventure
+FR|planeteaventure	Planète+ Aventure
 FR|planeteci	Planète+ Crime
+FR|planeteplusae	Planète+ Aventure
 FR|planeteplusaventur	Planète+ Aventure
+FR|planeteplusci	Planète+ Crime
+FR|planetepluscrime	Planète+ Crime
+FR|planetplus	Planète+
+FR|polar	Polar+
 FR|rfm	RFM TV
 FR|rmcalertesecurs	RMC Alerte Secours
+FR|sciencesvie	Science & Vie TV
+FR|sciencevie	Science & Vie TV
 FR|syfy	SciFi
 FR|techeco	Tech & Co
+FR|teletoon	Télétoon+
+FR|tf1films	TF1 Séries Films
+FR|tf1seriesfilms	TF1 Séries Films
+FR|tf1sieres	TF1 Séries Films
 FR|toutehistoire	Toute l'Histoire
 FR|toutelhistore	Toute l'Histoire
 FR|tracecarrabean	Trace Caribbean
@@ -316,66 +1516,262 @@ FR|tracecarribbean	Trace Caribbean
 FR|tracecarribean	Trace Caribbean
 FR|tracemizki	Trace Mziki
 FR|tracerafrica	Trace Africa
+FR|tracerica	Trace Africa
+FR|tracetropical	Trace Caribbean
+FR|tv5mondemaghreb	TV5 Monde maghreb orient
+FR|tv5mondemaghreborient	TV5 Monde maghreb orient
 FR|tv5mondoinfo	TV5Monde Info
+FR|tv8montblanc	8 Mont Blanc
 FR|ushaia	Ushuaïa TV
 FR|ushuaia	Ushuaïa TV
 FR|ushuaiat	Ushuaïa TV
 FR|zouk	Zouk TV
+GB|aljazeera	Al Jazeera English
+GB|aljazeera en	Al Jazeera English
+GB|aljazeeranews	Al Jazeera English
 GB|animalplant	Animal Planet
 GB|baby	BabyTV
-GB|babytv	Baby TV
+GB|babytv	BabyTV
+GB|bbc1ni	BBC One Northern Ireland
 GB|bbc1northenireland	BBC One Northern Ireland
+GB|bbc1scot	BBC One Scotland
 GB|bbc1scottland	BBC One Scotland
+GB|bbc1wal	BBC One Wales
+GB|bbc1yorks	BBC One Yorkshire
+GB|bbc2england	BBC Two
+GB|bbc2ni	BBC Two Northern Ireland
 GB|bbc2northenireland	BBC Two Northern Ireland
+GB|bbc2northernireland	BBC Two Northern Ireland
+GB|bbc2wal	BBC Two Wales
+GB|bbccbbc	CBBC
 GB|bbcparlament	BBC Parliament
 GB|beinsport1 en	beIN SPORTS 1 English
 GB|beinsport2 en	beIN SPORTS 2 English
 GB|beinsprts1 en	beIN SPORTS 1 English
 GB|beinsprts2 en	beIN SPORTS 2 English
 GB|cartonito	Cartoonito
+GB|cartoonitonot24	Cartoonito
+GB|cartoonnet	Cartoon Network
+GB|cartoonnetwrk	Cartoon Network
+GB|cnbc	CNBC Europe
 GB|crimeinvestigation	Crime+Investigation
+GB|crimeplusinv	Crime+Investigation
+GB|euronews	Euronews
+GB|euronews en	Euronews
 GB|eurosports1	Eurosport 1
 GB|eurosports2	Eurosport 2
+GB|greatmovieaction	Great! Action
 GB|history	Sky History
+GB|history2	Sky History 2
+GB|horror	Legend
+GB|horrorxtra	Legend Xtra
 GB|i24news	i24NEWS English
 GB|i24news en	i24NEWS English
+GB|itvborderscotland	ITV1 Border Scotland
+GB|itvgranada	ITV 1 Granada
+GB|itvlondon	ITV1 London
+GB|jewelrymaker	Jewellery Maker
 GB|laliga	LaLigaTV
+GB|movies4men	Great! Action
+GB|musicchoicekidsonly	Music Choice Kidz Only
 GB|premiersport1	Premier Sports 1
+GB|premiersport1ireland	Premier Sports 1 Ireland
+GB|premiersport1uk	Premier Sports 1
 GB|premiersport2	Premier Sports 2
+GB|premiersport2ireland	Premier Sports 2 Ireland
+GB|premiersport2uk	Premier Sports 2
 GB|skyaction	Sky Cinema Action
+GB|skyarts1	Sky Arts
+GB|skycinemagreat	Sky Cinema Greats
+GB|skydocs	Sky Documentaries
 GB|skydocumentries	Sky Documentaries
 GB|skydrama	Sky Cinema Drama
 GB|skygreats	Sky Cinema Greats
+GB|skyhistory2	Sky History 2
+GB|skynewslive	Sky News
 GB|skyscfihor	Sky Cinema Sci-Fi & Horror
+GB|skysportactionnfl	Sky Sports NFL
+GB|skysportckreckt	Sky Sports Cricket
+GB|skysportcricket2	Sky Sports Cricket
+GB|skysportfootball2	Sky Sports Football
+GB|skysportmainevent2	Sky Sports Main Event
+GB|skysportnews	Sky Sports News
+GB|skysportnews2	Sky Sports News
 GB|skysportpremiereleague	Sky Sports Premier League
 GB|skysportpremierleauge	Sky Sports Premier League
+GB|skysportprimelige	Sky Sports Premier League
+GB|skysportracing2	Sky Sports Racing
+GB|skysporttennis2	Sky Sports Tennis
 GB|skythriller	Sky Cinema Thriller
+GB|sonymovie	Great! Movies
+GB|sonymovieaction	Great! Action
+GB|starbharat	Utsav Bharat
+GB|starplus	Utsav Plus
 GB|syfy	Sky Sci-Fi
+GB|ukbaby	BabyTV
+GB|ukfhdpremiersport1	Premier Sports 1 Ireland
+GB|ukfhdpremiersport1ukversion	Premier Sports 1
+GB|ukfhdpremiersport2ukversion	Premier Sports 2
+GB|ukhdpremiersport1	Premier Sports 1 Ireland
+GB|ukhdpremiersport2	Premier Sports 2 Ireland
+GB|uksdpremiersport1	Premier Sports 1 Ireland
+GB|uksdpremiersport2	Premier Sports 2 Ireland
+GB|ukskymoviepremiere	Sky Cinema Premiere
 GB|viaplay1	Premier Sports 1
 GB|viaplay2	Premier Sports 2
+GB|viaplaysport1	Premier Sports 1
+GB|viaplaysport2	Premier Sports 2
+GB|w	U&W
+GB|watch	U&W
+GB|wwatch	U&W
+GE|adjara	Ajara TV
+GE|ajara	Ajara TV
+GE|obiektivi	Obieqtivi TV
 GH|adome	Adom TV
+GR|alph	Alpha TV
+GR|alpha	Alpha TV
+GR|alphaqhd	Alpha TV
 GR|axeloos	Acheloos TV
+GR|cosmotecinema1	Magenta Cinema 1
+GR|cosmotecinema2	Magenta Cinema 2
+GR|cosmotecinema3	Magenta Cinema 3
+GR|cosmoteseries	Magenta Series
+GR|cosmotesport1	Magenta Sport 1
+GR|cosmotesport2	Magenta Sport 2
+GR|cosmotesport3	Magenta Sport 3
+GR|cosmotesport4	Magenta Sport 4
+GR|cosmotesport5	Magenta Sport 5
+GR|cosmotesport6	Magenta Sport 6
+GR|cosmotesport7	Magenta Sport 7
+GR|cosmotesport8	Magenta Sport 8
 GR|cosmotesporthighlight	Cosmote Sport Highlights
+GR|cosmotesportslpanathinaikospass	Cosmote Sport SL Pass Panathinaikos
+GR|ept1	ERT1
+GR|ept2	ERT 2
+GR|ept3	ERT3
 GR|eptnews	ERT News
 GR|eptsport1	ERT Sports 1
 GR|eptsport2	ERT Sports 2
 GR|eptworld	ERT World
 GR|grrovy	Groovy
+GR|magentagrsport1	Magenta Sport 1
+GR|magentagrsport2	Magenta Sport 2
+GR|magentagrsport3	Magenta Sport 3
+GR|magentagrsport4	Magenta Sport 4
+GR|magentagrsport5	Magenta Sport 5
+GR|magentagrsport6	Magenta Sport 6
+GR|magentagrsport7	Magenta Sport 7
+GR|magentagrsport8	Magenta Sport 8
+GR|makedoniagr	Makedonia TV
+GR|mega	Mega Channel
+GR|megagr	Mega Channel
+GR|megaqhd	Mega Channel
+GR|novaextrasport1	Nova Sports Extra 1
+GR|novaextrasport2	Nova Sports Extra 2
+GR|novaextrasport3	Nova Sports Extra 3
+GR|novaextrasport4	Nova Sports Extra 4
+GR|novasport1	Nova Sports 1
+GR|novasport2	Nova Sports 2
+GR|novasport3	Nova Sports 3
+GR|novasport4	Nova Sports 4
+GR|novasport5	Nova Sports 5
+GR|novasport6	Nova Sports 6
+GR|novasportextra1	Nova Sports Extra 1
+GR|novasportextra2	Nova Sports Extra 2
+GR|novasportextra3	Nova Sports Extra 3
+GR|novasportextra4	Nova Sports Extra 4
+GR|novasportnews	Nova Sports News
 GR|novasportpremiereleague	Novasports Premier League
 GR|novasportpremierleague	Novasports Premier League
 GR|novasportprime	Novasports Prime
+GR|novasportprime2	Novasports Prime
+GR|novasports1	Nova Sports 1
+GR|novasports2	Nova Sports 2
+GR|novasports3	Nova Sports 3
+GR|novasports4	Nova Sports 4
+GR|novasports5	Nova Sports 5
+GR|novasports6	Nova Sports 6
+GR|novasportsextra1	Nova Sports Extra 1
+GR|novasportsextra2	Nova Sports Extra 2
+GR|novasportsextra3	Nova Sports Extra 3
+GR|novasportsextra4	Nova Sports Extra 4
+GR|novasportsnews	Nova Sports News
 GR|novasportstart	Novasports Start
+GR|open	Open Beyond
+GR|openbeyond	Open Beyond
+GR|opengrbeyond	Open Beyond
+GR|otecinema1	Magenta Cinema 1
+GR|otecinema2	Magenta Cinema 2
+GR|otecinema3	Magenta Cinema 3
+GR|otehistory	Magenta History
+GR|oteseries	Magenta Series
+GR|otesport1	Magenta Sport 1
+GR|otesport2	Magenta Sport 2
+GR|otesport5	Magenta Sport 5
+GR|otesport6	Magenta Sport 6
+GR|otesport7	Magenta Sport 7
+GR|otesport8	Magenta Sport 8
+GR|otesport9	Cosmote Sport 9
+GR|otesports3	Magenta Sport 3
+GR|otesports4	Magenta Sport 4
+GR|skai	Skai TV
+GR|skaiqhd	Skai TV
+GR|star	Star Channel
+GR|starqhd	Star Channel
+GR|tv100	TV 100
+GR|tv100skg	TV 100
+GR|viasatexplorer	Viasat Explore
+GR|vouli	Vouli
+GR|vouligr	Vouli
+GR|voulitileorasi	Vouli
 GR|zonepluskidspowerpuffgirl	Zone+ Kids Powerpuff Girls
+GR|βουλη	Βουλή
+GT|tvaztecaguate	Azteca Guate
+HN|hontelesistema	Telesistema
+HN|telesistema	Telesistema
 HR|baby	BabyTV
+HR|hrtint	HRT International
+HR|jadran	TV Jadran
+HR|jugotontc	Jugoton TV
+HR|n1vatska	N1 Hrvatska
+HR|rtltelevizija	RTL
+HR|rtvbanovina	TV Banovina
+HR|sbtvslavonskobrodska	SBTV
+HR|slavonskobrodska	SBTV
+HR|viasatexplorer	Viasat Explore
 HT|tmacarlibes	TMA Caraïbes
+HU|duna	Duna
+HU|dunatelevizio	Duna
 HU|filmboxextra	FilmBox+ Emotion
+HU|m2	M2 / Petofi TV
 HU|m4	M4 Sport
-HU|spieler	Spíler TV
+HU|nickjuniorhungary	Nick Jr.
+HU|rtlklub	RTL
+HU|sorazatplus	Sorozat+
+HU|spieler	Spíler1 TV
 HU|spieler2	Spíler 2
+HU|spiler	Spíler1 TV
+HU|spiler1	Spíler1 TV
+HU|supertv2	Super TV2
 ID|asianfood	Asian Food Network
 ID|jawapos	Jawa Pos TV
 ID|kompas	KompasTV
 IE|rtejunior	RTÉ KIDSjr
+IE|virginmedia1	Virgin Media One
+IE|virginmedia2	Virgin Media Two
+IE|virginmedia3	Virgin Media Three
+IE|vm1	Virgin Media One
+IE|vm2	Virgin Media Two
+IE|vm3	Virgin Media Three
+IL|disneyjounir	Disney Junior
+IL|disneyjunior	Disney Junior
+IL|edu23	Kan Educational
+IL|eurosport	Eurosport 1
+IL|eurosport1	Eurosport 1
+IL|goodlife	Good Life
+IL|hadbroit	Hidabroot
+IL|hidabroot	Hidabroot
+IL|hidabrut	Hidabroot
 IL|i24 en	i24NEWS English
 IL|i24 fr	i24NEWS French
 IL|i24news	i24NEWS Hebrew
@@ -383,65 +1779,146 @@ IL|i24news ar	i24NEWS Arabic
 IL|i24news en	i24NEWS English
 IL|i24news fr	i24NEWS French
 IL|investigationdiscovery	Investigation Discovery
+IL|kaneducational	Kan Educational
 IL|knesset	Knesset Channel
+IL|logi	Logi
 IL|makan	Makan 33
 IL|mezoo	Mezzo
 IL|mezoolive	Mezzo Live
+IL|natgeowild	Nat Geo Wild
+IL|nationalgeographicwild	Nat Geo Wild
+IL|partner1doco	One Doco
 IL|realitychannell	Reality Channel
+IL|sport5live	5LIVE
+IL|sport5stares	5Stars
+IL|sport5stars	5Stars
+IL|sportlive5	5LIVE
+IL|starchannal	Stars Channel
+IL|tvfomo	Fomo
+IL|tvlogi	Logi
+IL|tvyalduti	Yalduti
+IL|tvyoyo	Yoyo
+IL|yaldut	Yalduti
+IL|yes1doco	One Doco
+IL|yesgoodlife	Good Life
+IL|yessport5star	5Stars
+IL|yesstars	Stars Channel
+IL|yoyo	Yoyo
+IL|yoyoisrael	Yoyo
+IN|9xmjalwa	9X Jalwa
 IN|aakaashaathbengali	Aakaash Aath
+IN|abnandhrajyothy	ABN Andhra Jyothi
+IN|abpanandabenagli	ABP Ananda
 IN|abpmajhamarathi	ABP Majha
 IN|adhtiya	Adithya TV
 IN|alankarodia	Alankar TV
 IN|amritha	Amrita TV
+IN|andexplorer	&xplor
+IN|andxplor	&xplor
 IN|ballebale	Balle Balle
 IN|bhakti	Bhakthi TV
+IN|cartoon en	Cartoon Network
+IN|chardikalahtimes	Chardikla Time TV
+IN|chardiklatimes	Chardikla Time TV
+IN|cnbc18news	CNBC TV18
+IN|cnbc18news en	CNBC TV18
+IN|cnbc18primenews	CNBC-TV18 Prime
 IN|cnbcaawaz	CNBC Awaaz
+IN|cnbcbajargujrat	CNBC Bajar
 IN|cnbcbazaar	CNBC Bajar
 IN|cnbcbazar	CNBC Bajar
+IN|cnbcprime18	CNBC-TV18 Prime
+IN|colorsgujrati	Colors Gujarati
 IN|colorsgujraticinema	Colors Gujarati Cinema
 IN|colorskannadamovie	Colors Kannada Cinema
+IN|colorsodiya	Colors Odia
+IN|colorsoriya	Colors Odia
 IN|darshana	Darshana TV
+IN|ddbharti	DD Bharati
 IN|ddodiya	DD Odia
 IN|ddsaptagiritelugu	DD Saptagiri
 IN|ddsaptgiri	DD Saptagiri
 IN|ddsaptigiri	DD Saptagiri
+IN|ddup	DD Uttar Pradesh
+IN|disneyinternational en	Disney International
+IN|divya	Divya TV
+IN|divyadevotional	Divya TV
 IN|enter10	Enterr10
 IN|enter10bangla	Enterr10 Bangla
 IN|enter10movie	Enterr10 Movies
 IN|enterr10bangla	Enterr10 Bangla
 IN|etvbangal	ETV Bangla
+IN|etvtelengana	ETV Telangana
 IN|fakhtmarathi	Fakt Marathi
 IN|globalpunjabi	Global Punjab
+IN|goodtimes	NDTV Good Times
+IN|goodtimesnd	NDTV Good Times
+IN|gstvnews	GS TV
 IN|gujratfirst	Gujarat First
+IN|hindi9bharatvarsh	TV9 Bharatvarsh
+IN|history18 en	History TV18
 IN|hm	HMTV
 IN|hungamabolhadipa	Hungama Bol Hadippa
 IN|hungamabolhadippa	Hungama Bol Hadippa
+IN|idnlokmat	News18 Lokmat
+IN|indianewsmp	India News MP CH
+IN|jalshamovie	Star Jalsha Movies
 IN|kairal	Kairali TV
+IN|kairaliwe	Kairali We
 IN|kairalnews	Kairali News
+IN|krishnavanidevotional	Krishna Vani
+IN|lakshayagujrati	Lakshya TV
+IN|livingindiapunjabinews	Living India News
 IN|maa	Star Maa
+IN|maagold	Star Maa Gold
+IN|maamovie	Star Maa Movies
 IN|madhimugham	Madhimugam TV
 IN|malaimurasuseithikal	Malai Murasu Seithigal
+IN|marathibana	Shemaroo Marathi Bana
 IN|mastii	Mastiii
 IN|mazavilmanorama	Mazhavil Manorama
+IN|mh1sharaddha	MH One Shraddha
+IN|mh1shraddhapunjabi	MH One Shraddha
 IN|mh1shradha	MH One Shraddha
 IN|nationalgeographic	National Geographic
 IN|news18gujrati	News18 Gujarati
+IN|news18keralamalaylam	News18 Kerala
+IN|news18lokmat	News18 Lokmat
 IN|news18oriya	News18 Odia
+IN|news18up	News18 Uttar Pradesh Uttarakhand
+IN|nicksonic	Sonic
 IN|ptcnewspunjabi	PTC News
+IN|puthiyathalimurai	Puthiya Thalaimurai
 IN|putiyathalamurai	Puthiya Thalaimurai
 IN|rajmusictelegu	Raj Music Telugu
 IN|rajnewstelegu	Raj News Telugu
+IN|sadhna	Sadhna TV
+IN|sadhnadevotional	Sadhna TV
+IN|sarthak	Zee Sarthak
+IN|shalom	Shalom TV
+IN|shemaroomarathibana	Shemaroo Marathi Bana
+IN|sholam	Shalom TV
+IN|sholammalayalam	Shalom TV
 IN|shubhavaarta	Subhavaartha TV
+IN|sonyaathmarathi	Sony Aath
 IN|starjalsa	Star Jalsha
 IN|starjalsamovie	Star Jalsha Movies
 IN|starjhalsamovie	Star Jalsha Movies
 IN|starparvah	Star Pravah
+IN|starsport1 en	Star Sports 1
+IN|starsport2 en	Star Sports 2
+IN|starsportselect1 en	Star Sports Select 1
+IN|starsportselect2 en	Star Sports Select 2
+IN|starsuvarnanews	Suvarna News
+IN|starvijay	Star Vijay
 IN|studioonep	Studio One +
 IN|sun	Sun TV
 IN|sunlifetamil	Sun Life
 IN|suriya	Surya TV
 IN|tarangodia	Tarang TV
 IN|tataskytelegucinema	Tata Sky Telugu Cinema
+IN|timesnownews	Times Now
+IN|tszeenewsmpchattisgarh	Zee Madhya Pradesh Chhattisgarh
 IN|vandegujarati1	Vande Gujarat 1
 IN|vandegujarati10	Vande Gujarat 10
 IN|vandegujarati11	Vande Gujarat 11
@@ -458,20 +1935,84 @@ IN|vandegujarati7	Vande Gujarat 7
 IN|vandegujarati8	Vande Gujarat 8
 IN|vandegujarati9	Vande Gujarat 9
 IN|vandhar	Vendhar TV
+IN|vijay	Star Vijay
+IN|vtvgujrati	VTV Gujarati
+IN|we	Kairali We
+IN|wionnews	WION
 IN|zeebollwood	Zee Bollywood
+IN|zeeclassics	Zee Classic
+IN|zeehindustan	Zee Bharat
+IN|zeehindustannews	Zee Bharat
 IN|zeemarthi	Zee Marathi
 IN|zeenewsbihar	Zee Bihar Jharkhand
+IN|zeenewsmp	Zee Madhya Pradesh Chhattisgarh
+IN|zeenewsmpch	Zee Madhya Pradesh Chhattisgarh
+IN|zeenewsmpchattisgarh	Zee Madhya Pradesh Chhattisgarh
+IN|zeenewsup	Zee Uttar Pradesh Uttarakhand
 IN|zeesarthakodia	Zee Sarthak
 IN|zeetelegu	Zee Telugu
+IN|zeeuttarpradeshuttarakhand	Zee Uttar Pradesh Uttarakhand
 IN|zeeyuvamarathi	Zee Yuva
+IR|bbcpersianbk	BBC Persian
+IR|ganjehozoor	Ganje Hozour
+IR|ganjehozour	Ganje Hozour
+IR|iranaryaee	Iran Aryaee
+IR|iranaryaei	Iran Aryaee
+IR|iribazarbajangharbi	IRIB Azarbayjan-e Gharbi
+IR|iribazarbayjanegharbi	IRIB Azarbayjan-e Gharbi
 IR|iribiilam	IRIB Ilam TV
+IR|iribnamayesh	IRIB Namayesh
+IR|iribnasim	IRIB Nasim
+IR|iribofogh	IRIB Ofogh
+IR|iribsalamat	IRIB Salamat
+IR|iribshoma	IRIB Shoma
+IR|namayesh	IRIB Namayesh
+IR|nasim	IRIB Nasim
+IR|ofogh	IRIB Ofogh
+IR|pbctapesh	Tapesh TV
 IR|persianaanian	Persiana Iranian
+IR|radiojavan	RJ TV
+IR|rj	RJ TV
+IR|salamat	IRIB Salamat
+IR|shoma	IRIB Shoma
 IR|simayazadi	Simaye Azadi
+IR|tamasha	IRIB Tamasha
+IR|tapesh	Tapesh TV
+IR|varzesh	IRIB Varzesh
+IT|27mediaset	27 Twentyseven
+IT|27twentyseven	27 Twentyseven
 IT|cartonito	Cartoonito
+IT|cicrimeinvestigation	Crime Investigation
+IT|classhorse	Horse TV
+IT|crimeinvestigation	Crime Investigation
+IT|dazneurosport1	Eurosport 1
+IT|dazneurosport1 it	Eurosport 1
+IT|dazneurosport2	Eurosport 2
+IT|dazneurosport2 it	Eurosport 2
+IT|daznintermilan it	Inter TV
+IT|daznmilan it	Milan TV
 IT|daznradioseriea	DAZN Radio TV Serie A
+IT|daznzona	Zona DAZN
+IT|deakids	DeA Kids
+IT|discoverydmax	DMAX
+IT|discoveryfrisbee	Frisbee
+IT|discoverymotortrend	Motor Trend
+IT|irismediaset	Iris
+IT|italia2	Italia 2
+IT|italia2mediaset	Italia 2
+IT|italiauno	Italia 1
+IT|la5mediaset	La5
+IT|mediaextra	Mediaset Extra
+IT|mediasetiris	Iris
+IT|mediasetitalia2	Italia 2
+IT|mediasetitaliadue	Italia 2
+IT|milan it	Milan TV
 IT|nasa	NASA TV
 IT|raiitaly	Rai Italia
+IT|raisportplus	Rai Sport
 IT|realtme	Real Time
+IT|skybaby	BabyTV
+IT|skyboomerang	Boomerang
 IT|skycalcio1	Sky Sport 251
 IT|skycalcio2	Sky Sport 252
 IT|skycalcio3	Sky Sport 253
@@ -479,149 +2020,480 @@ IT|skycalcio4	Sky Sport 254
 IT|skycalcio5	Sky Sport 255
 IT|skycalcio6	Sky Sport 256
 IT|skycalcio7	Sky Sport 257
+IT|skycartoon	Cartoon Network
+IT|skycielo	Cielo
 IT|skycinemaactrion	Sky Cinema Action
 IT|skycinemaduoplus24	Sky Cinema Due +24
 IT|skycinemasuspance	Sky Cinema Suspense
 IT|skycinemasuspanse	Sky Cinema Suspense
+IT|skycinemasuspence	Sky Cinema Suspense
+IT|skycrimeinvest	Crime+Investigation
+IT|skycrimeinvestigation	Crime+Investigation
+IT|skydeajunior	DeA Junior
+IT|skydeakids	DeA Kids
 IT|skydocumentari	Sky Documentaries
+IT|skyhorse	Horse TV
+IT|skyinter	Inter TV
+IT|skymilan	Milan TV
+IT|skymtv	MTV
+IT|skynickelodeon	Nickelodeon
+IT|skynickjr	Nick Jr.
+IT|skynickjunior	Nick Jr.
+IT|skyprimafila1	Sky Primafila Premiere 1
+IT|skyprimafila2	Sky Primafila Premiere 2
+IT|skyprimafila3	Sky Primafila Premiere 3
+IT|skyprimafila4	Sky Primafila Premiere 4
+IT|skyprimafila5	Sky Primafila Premiere 5
+IT|skyrealtime	Real Time
+IT|skysportfoot	Sky Sport Football
 IT|skysportmmotogp	Sky Sport MotoGP
+IT|skysportnba	Sky Sport Basket
+IT|skysportnbabasket	Sky Sport Basket
+IT|skysupertennis	SuperTennis
+IT|skytg	Sky TG24
+IT|skytg24	Sky TG24
+IT|vh1italia	VH1
 IT|wine	Wine-TV
+JP|nhkworld	NHK World Japan
+JP|nhkworldjapan	NHK World Japan
 KR|bbs	BBS TV
 KR|good	GOODTV
+KURD|amozhgary	Amozhgary TV
+KURD|amozhgaryku	Amozhgary TV
+KURD|galikurdistan	Gali Kurdistan
+KURD|gelikurdistan	Gali Kurdistan
+KURD|iraqiakurd	Al Iraqiya Kurdish
+KURD|iraqiakurdi	Al Iraqiya Kurdish
+KURD|iraqiakurdish	Al Iraqiya Kurdish
+KURD|iraqiyakurdish	Al Iraqiya Kurdish
+KURD|jojomama	JoJo MaMa
+KURD|jojomamaku	JoJo MaMa
 KURD|k24	Kurdistan24
+KURD|kurdistan	Kurdistan TV
+KURD|kurdistanku	Kurdistan TV
 KURD|minhrab	Mihrab TV
+KURD|nrt3kids	NRT 3 Kids
+KURD|nrt3kidsku	NRT 3 Kids
+KURD|rengdocument	Reng Documentary
 KURD|rudwa	Rudaw
+KURD|saharkurdi	Sahar Kurdish
 KZ|atamekenbusines	Atameken Business
+LATAM|13cable	13C
 LATAM|animalplannet	Animal Planet
 LATAM|axs	AXS TV
+LATAM|bbcworld	BBC News
+LATAM|bbcworldnews	BBC News
+LATAM|calaclassic	Cala Classics
+LATAM|canal13	Canal 13
+LATAM|canal13chile	Canal 13
+LATAM|caribcnninternational	CNN International
+LATAM|caribsportmax2	SportsMax 2
+LATAM|caribsportsmax2	SportsMax 2
+LATAM|costaricateletica7	Teletica 7
 LATAM|cvm	CVM TV
+LATAM|directsport1	DirecTV Sports 1
 LATAM|directsport2	DirecTV Sports 2
 LATAM|directtvsport	DirecTV Sports
 LATAM|directtvsport2	DirecTV Sports 2
+LATAM|flowsport	Flow Sports
+LATAM|flowsports	Flow Sports
 LATAM|hbosignatures	HBO Signature
+LATAM|lifetime	Lifetime
+LATAM|lifetimela	Lifetime
 LATAM|lifetimerealwoman	Lifetime Real Women
 LATAM|mello	Mello TV
 LATAM|nationalgeographic	National Geographic
+LATAM|nosbonaire	NOS TV Bonaire
+LATAM|nostvbonaire	NOS TV Bonaire
+LATAM|parliament	Parliament Channel
+LATAM|parliamenttt	Parliament Channel
 LATAM|re	RETV
+LATAM|sportmax1	SportsMax 1
+LATAM|sportmax2	SportsMax 2
+LATAM|sportsmax1	SportsMax 1
+LATAM|sportsmax2	SportsMax 2
 LATAM|telemundofrenso	Telemundo Fresno
+LATAM|telesur	Tele Sur
+LATAM|telesur es	Tele Sur
 LATAM|tru	truTV
+LATAM|tv4tt	TV4
+LATAM|tv4tto	TV4
+LATAM|tvdirect13	TV direct 13
+LATAM|tvdirect13cw	TV direct 13
 LATAM|univisiondeportes	TUDN
+LATAM|vamvidsmore	VAM Vid's & More
+LATAM|vamvidsmorecw	VAM Vid's & More
 LATAM|zeewrld	Zee World
+LT|mtvhitseurope	MTV Hits
 LT|seimastiesiogia	Seimas Tiesiogiai
+LU|rtlluxemburg	RTL Télé Lëtzebuerg
+LU|rtlluxenburg	RTL Télé Lëtzebuerg
 ME|arenasport10	Arena Sport 10
 ME|arenasport1x2	Arena Sport 1x2
 ME|arenasport6	Arena Sport 6
 ME|arenasport7	Arena Sport 7
 ME|arenasport8	Arena Sport 8
 ME|arenasport9	Arena Sport 9
-MK|intvavsralija	INTV Avstralija
+ME|rtcg1	TVCG 1
+ME|rtcg2	TVCG 2
+ME|rtcgsat	TVCG MNE
+ME|rtvcg1	TVCG 1
+ME|rtvcg2	TVCG 2
+ME|tvcgsat	TVCG MNE
+ME|vijesti	TV Vijesti
+MK|24vesti	TV 24
+MK|hugo2	Hugo 2
+MK|intvavsralija	In TV Australia
+MK|intvavstralija	In TV Australia
+MK|mptsobraniski	MRT Sobraniski Kanal
+MK|nasa	Nasha TV
+MK|sitel	Sitel
+MK|sitel1	Sitel
+MK|sobraniskikanal	MRT Sobraniski Kanal
+MK|sutel	Shutel TV
+MR|elmouritania	Al Mouritaniya
+MT|parlementlamalta	Parliament TV
+MT|parliamentlamalta	Parliament TV
+MT|tvm1	TVM
 MU|stingraynatureescape	Stingray Naturescape
+MX|a3series	Atreseries
 MX|adn40	ADN Noticias
 MX|aeteca7	Azteca 7
 MX|atresseries	Atreseries
+MX|azcorazon	Az Corazon
+MX|azmundo	Az Mundo
+MX|azteca1	Azteca Uno
+MX|aztecacinema	Az Cinema
+MX|aztecaclic	Az Clic
+MX|aztecaclicb1	Az Clic
+MX|aztecaclick	Az Clic
+MX|aztecacorazon	Az Corazon
+MX|aztecamundo	Az Mundo
+MX|aztecauno	Azteca Uno
+MX|canaldelasestrellas	Las Estrellas
+MX|canaljudicial	Justicia TV
+MX|canallasestrellas	Las Estrellas
+MX|canalonceint	Canal Once Internacional
+MX|canalonceintnl	Canal Once Internacional
+MX|cnn es	CNN en Español
 MX|depeliculaclassico	De Película Clásico
+MX|discoverytlc	TLC
 MX|discoverytur	Discovery Turbo
 MX|discoverywor	Discovery World
+MX|filmandarts	Film & Arts
+MX|filmarts	Film & Arts
 MX|foro	N+ FORO
+MX|justicia	Justicia TV
+MX|lasestrellas	Las Estrellas
+MX|mexiquense	TV Méxiquense
 MX|milenio	Milenio Televisión
 MX|nplusforo	N+ FORO
+MX|paramount	Paramount Network
+MX|peliculaclasico	De Película Clásico
+MX|spparamount	Paramount Network
 MX|teleforumla	TeleFormula
 MX|televisamonterey	Televisa Monterrey
+MX|tvmexiquense	TV Méxiquense
 MX|tvunam	TV UNAM
 MX|universalpremier	Universal Premiere
+MY|alhijrah	TV Alhijrah
 MY|asianfood	Asian Food Network
+MY|bbcworldnews	BBC News
+NG|channels24nigeria	Channels 24
 NG|tvcontintental	TV Continental
+NL|at5	AT5
+NL|at5amsterdam	AT5
 NL|baby	BabyTV
+NL|bbcworldnews	BBC News
 NL|canvas	VRT CANVAS
+NL|cicrimeinvestigation	Crime+Investigation
+NL|cicrimeinvestogation	Crime+Investigation
 NL|crimeinvestigation	Crime+Investigation
-NL|crimelnvestigation	Crime & Investigation
+NL|crimelnvestigation	Crime+Investigation
+NL|dancetelevision	Dance Television
 NL|discoverscience	Discovery Science
+NL|discoveryinvestigation	ID
+NL|disneychanne	Disney Channel
+NL|een	VRT 1
+NL|eentertainement	E! Entertainment
+NL|enl	E! Entertainment
+NL|espn1	ESPN
+NL|espn1ziggo	ESPN
+NL|espn2ziggo	ESPN 2
+NL|espn3ziggo	ESPN 3
+NL|espn4ziggo	ESPN 4
+NL|espnziggo	ESPN
 NL|fashion	FashionTV
+NL|fox	STAR Channel
 NL|ideolanddaargaanzeweer	Videoland Daar Gaan Ze Weer
-NL|l1murg	L1mburg
+NL|idnl	ID
+NL|investigationdiscovery	ID
+NL|l1limburg	L1 TV
+NL|l1mburg	L1 TV
+NL|l1murg	L1 TV
+NL|nhnieuws	NH
+NL|nhnoordholand	NH
+NL|nhnoordholland	NH
+NL|noord	RTV Noord
+NL|noordholland	NH
+NL|omroepbrabanttelevisie	Omroep Brabant
+NL|omroepfriesland	Omrop Fryslân
+NL|omroepfryslan	Omrop Fryslân
+NL|omroepfrysland	Omrop Fryslân
 NL|omroeppim	Omroep P&M
+NL|omropfrysland	Omrop Fryslân
+NL|omropfryslanregionalepubliekeomroep	Omrop Fryslân
+NL|oost	RTV Oost
 NL|out	OUTtv
 NL|paramout	Paramount Network
 NL|rtlnoord	RTV Noord
 NL|rtloost	RTV Oost
 NL|rtlrijnmond	RTV Rijnmond
 NL|rtlutrecht	RTV Utrecht
-NL|rtlwest	RTV West
-NL|veronicadinseyxd	Veronica / Disney XD
+NL|rtlwest	Omroep West
+NL|rtvdrentheregionalepubliekeomroep	RTV Drenthe
+NL|rtvnoordholland	NH
+NL|rtvwest	Omroep West
+NL|slamfm	SLAM!TV
+NL|sport1voetbal	Ziggo Sport Voetbal
+NL|telekids	RTL Telekids
+NL|tvdrenthe	RTV Drenthe
+NL|tvgelderland	Omroep Gelderland
+NL|tvoost	RTV Oost
+NL|tvrijnmond	RTV Rijnmond
+NL|tvutrecht	RTV Utrecht
+NL|tvwest	Omroep West
+NL|veronicadinseyxd	Veronica / Disney Jr.
 NL|veronicadisneyxd	Veronica / Disney Jr.
+NL|ziggosport1	Ziggo Sport 1
+NL|ziggosport1plus	Ziggo Sport 1
 NL|ziggosporttottal	Ziggo Sport Totaal
+NL|ziggosportvoetbal	Ziggo Sport Voetbal
 NL|ziziggosport4	Ziggo Sport 4
 NL|zziggosport2	Ziggo Sport 2
+NO|balkanalenautomotorsport	Bilkanalen Auto Motor og Sport TV
+NO|bbcworldnews	BBC News
+NO|eurosport	Eurosport 1
+NO|natur1kanal	Naturkanal1
 NO|naturekanal1	Naturkanal1
 NO|naturkanal1	Naturkanal1
 NO|nrk1moreogromsdal	NRK1 Møre og Romsdal
+NO|nrk1moreogrosmdal	NRK1 Møre og Romsdal
+NO|nrk1møreogromsdal	NRK1 Møre og Romsdal
+NO|nrk1rogaland	NRK1 Rogaland
+NO|nrk1rogland	NRK1 Rogaland
+NO|nrk1sorlandet	NRK1 Sørlandet
+NO|nrk1sørlandet	NRK1 Sørlandet
+NO|nrk3super	NRK3 / NRK Super
+NO|nrksupernrk3	NRK3 / NRK Super
 NO|rikstotodirekt	Rikstoto Direkte
+NO|tvnfem	FEM
+NO|tvnmax	Max
+NO|vexplore	Viasat Explore
+NO|vexploremultisub	Viasat Explore
+NO|vhistory	Viasat History
+NO|vhistorymultisub	Viasat History
+NO|viasatexplorer	Viasat Explore
+NO|viasatexplorermultisub	Viasat Explore
+NO|viasportplus	V Sport+
+NO|vnature	Viasat Nature
+NO|vnaturemultisub	Viasat Nature
+PA|telemetro13	Telemetro
 PE|sanjuanera	Sanjuanera TV
 PH|abcaustrailia	ABC Australia
+PH|abscbnnews	ANC
 PH|asianfood	Asian Food Network
 PH|cnnilippines	CNN Philippines
 PH|kapamily	Kapamilya Channel
 PH|nbaphilipnes	NBA TV Philippines
+PH|pinoyboxoffice	PBO
+PH|rushpba	PBA Rush
 PH|teleradio	TeleRadyo
+PH|uaapvarsitych	UAAP Varsity Channel
 PK|ajjnews	Aaj News
 PK|arymusic	ARY Musik
 PK|arymuzik	ARY Musik
 PK|aryq	ARY QTV
+PK|asport	A Sports
+PK|asports	A Sports
 PK|filamx	Filmax
 PK|geotezz	Geo Tez
 PK|kohenoor	Kohinoor TV
 PK|kohenoornews	Kohinoor News
 PK|lahorerung	Lahore Rang
 PK|noor	Noor TV
+PL|alakino	Ale Kino
 PL|alleinoplus	Ale Kino+
+PL|amcpolska	AMC
 PL|animalplane	Animal Planet
+PL|axnblackpoland	AXN Black
+PL|axnwhitepoland	AXN White
 PL|bbccbeebiespolska	BBC CBeebies
 PL|canalpluskuchinia	Canal+ Kuchnia
+PL|canalplusseriale	Canal+ Seriale
+PL|canalplussport2	Canal+ Sport 2
+PL|canalplussport5polska	Canal+ Sport 5
+PL|canalseriale	Canal+ Seriale
+PL|canalsport	Canal+ Sport
+PL|canalsport2	Canal+ Sport 2
 PL|cbeebies	BBC CBeebies
 PL|cbsrrality	CBS Reality
 PL|crimeinvestigation	Crime+Investigation Polsat
+PL|discoveyid	ID
+PL|domoplus	Canal+ Domo
 PL|epicdrama	Viasat Epic Drama
 PL|filmboxextra	FilmBox+ Emotion
 PL|filmboxfamily	FilmBox+ Comedy
 PL|filmboxpremium	FilmBox+ Hits
+PL|foxcomedy	FX Comedy
 PL|golf	Golf Zone
+PL|investigationdiscovery	ID
 PL|minimini	MiniMini+
+PL|mtv	MTV Polska
+PL|nickjuniorpolska	Nick Jr.
 PL|paramount	Paramount Network
 PL|paramountpolska	Paramount Network
+PL|sciencepoland	Discovery Science
 PL|scifi	SciFi
 PL|scifiuniversal	SciFi
+PL|teletoon	Teletoon+
+PL|tnt	Warner TV
 PL|tvphistory	TVP Historia
 PL|tvrebublika	TV Republika
+PL|viasatexplorepolsat	Polsat Viasat Explore
+PL|viasatexplorer	Polsat Viasat Explore
+PL|viasathistory	Polsat Viasat History
+PL|viasatnaturepolsat	Polsat Viasat Nature
+PL|visatnature	Polsat Viasat Nature
+PL|vnature	Polsat Viasat Nature
 PL|warner	Warner TV
+PL|warnerpolska	Warner TV
+PSL|starsporthindi1	Star Sports 1 Hindi
+PT|11	Canal 11
 PT|axnblack	AXN Movies
 PT|baby	BabyTV
+PT|bbcworld	BBC News
+PT|bbcworldnews	BBC News
+PT|benfica	Benfica TV
+PT|benfica1	Benfica TV
+PT|bloombregeurope	Bloomberg
+PT|btv	Benfica TV
 PT|caaaepesca	Caça e Pesca
 PT|caaavision	Caçavision
 PT|cacaepesca	Caça e Pesca
 PT|cacavision	Caçavision
 PT|caceaepesca	Caça e Pesca
 PT|canacaonova	Canção Nova
+PT|canalporto	Porto Canal
 PT|cancoanova	Canção Nova
+PT|casacozinha	Casa e Cozinha
 PT|cm	CMTV
+PT|cnbc	CNBC Europe
+PT|cnn	CNN Portugal
+PT|dazn1	DAZN 1
+PT|dazn2	DAZN 2
+PT|dazn3	DAZN 3
+PT|dazn4	DAZN 4
+PT|dazn6	DAZN 6
+PT|dazneleven5	DAZN 5
+PT|dazneleven6	DAZN 6
+PT|daznsport1	DAZN 1
+PT|daznsport2	DAZN 2
+PT|daznsport3	DAZN 3
+PT|daznsport4	DAZN 4
+PT|daznsport5	DAZN 5
+PT|elevensport1	DAZN 1
+PT|elevensport2	DAZN 2
+PT|elevensport3	DAZN 3
+PT|elevensport4	DAZN 4
+PT|elevensport5	DAZN 5
+PT|elevensport6	DAZN 6
+PT|elevensportdazn1	DAZN 1
+PT|elevensportdazn2	DAZN 2
+PT|elevensportdazn3	DAZN 3
+PT|elevensportdazn4	DAZN 4
+PT|elevensportdazn5	DAZN 5
+PT|eurosport	Eurosport 1
+PT|foodnetwoork	Food Network
+PT|fox	Star Channel
+PT|foxcomedy	Star Comedy
+PT|foxcrime	Star Crime
+PT|foxlife	Star Life
+PT|foxmovie	Star Movies
+PT|ftv	Fashion TV
+PT|globomeo	Globo
 PT|hollywood	Canal Hollywood
+PT|homegarden	HGTV
+PT|iconcerts	Stingray iConcerts
+PT|ksic	SIC K
+PT|latinbenfica	Benfica TV
+PT|mtv	MTV Portugal
+PT|natgeogeographic	National Geographic
+PT|newsnow	Now
+PT|pandabiggs	Biggs
+PT|q	Canal Q
+PT|rtp3	RTP Notícias
+PT|rtpint	RTP Internacional
+PT|rtpinternacional	RTP Internacional
+PT|rtpinternational	RTP Internacional
 PT|sicinternational	SIC Internacional
+PT|sickids	SIC K
+PT|sport1nos	Sport TV1
+PT|sport6	Sport TV 6
+PT|sport6low	Sport TV 6
+PT|sportvplus	Sport TV+
+PT|studios	NOS Studios
 PT|syfy	SciFi
+PT|travelchanel	Travel Channel
 PT|tvcalicia	TV Galicia
+PT|tve24	TVE 24H
+PT|tvedition	TVCine Edition
 PT|tveinternational	TVE Internacional
+PT|tvgloboportugal	Globo
+PT|tvificcao	V+ TVI
+PT|tviint	TVI Internacional
 PT|tviinternational	TVI Internacional
 PT|tvireallity	TVI Reality
+PT|tvivplus	V+ TVI
+PT|vplus	V+ TVI
+RO|axnromania	AXN
+RO|boomerang	Cartoonito
+RO|cinemax	Cinemax
+RO|cinemax1	Cinemax
+RO|comedycentralromania	Comedy Central
 RO|digiaanimalworld	Digi Animal World
+RO|disneyjuniorromania	Disney Junior
 RO|disny	Disney Channel
+RO|e	E! Entertainment
+RO|eentertaiment	E! Entertainment
 RO|epicdrama	Viasat Epic Drama
+RO|eurosport	Eurosport 1
 RO|filmboxpremium	FilmBox+ Hits
+RO|hboromania	HBO
+RO|historyromania	History
+RO|iasilife	IasiTV Life
+RO|n24	Naţional 24 Plus
+RO|n24plus	Naţional 24 Plus
+RO|national24	Naţional 24 Plus
+RO|national24plus	Naţional 24 Plus
 RO|nickolodeon	Nickelodeon
+RO|nickolodeonromania	Nickelodeon
+RO|petofi	M2 / Petofi
 RO|prima	Prima TV
 RO|pro	PRO TV
 RO|tarfa	Taraf TV
 RO|viasatexplorer	Viasat Explore
 RO|zu	ZU TV
+RS|arenasport1premium	Arena Premium 1
+RS|arenasport2premium	Arena Premium 2
+RS|arenasport3premium	Arena Premium 3
 RS|belleami	Belle Amie
 RS|happyrealitu1	Happy Reality 1
+RS|hbo	HBO
+RS|hbo1	HBO
+RS|history2	History 2
+RS|historyh2	History 2
+RS|hram	TV Hram
 RS|kurrir	Kurir TV
 RS|mojhappydrustvo	Moje Happy društvo
 RS|mojhappymuzika	Moja Happy muzika
@@ -630,39 +2502,331 @@ RS|n1rs	N1
 RS|pinkcrimemistery	Pink Crime & Mystery
 RS|pinkcrimemysetry	Pink Crime & Mystery
 RS|pinkroll	Pink n Roll
+RS|pinkscifi	Pink Sci-Fi & Fantasy
 RS|pinkthriler	Pink Thriller
 RS|pinkwesteren	Pink Western
 RS|rtvojvodina1	RTV Vojvodina 1
 RS|rtvojvodina2	RTV Vojvodina 2
-RU|matchfootboal3	Match Football 3
-RU|matchfootbol1	Match Football 1
-RU|matchfootbol2	Match Football 2
-RU|matchpremer	Match Premier
-RU|matchpremiere	Match Premier
-RU|matchpremyer	Match Premier
+RS|tvbelleamie	Belle Amie
+RS|tvnovipazar	RTV Novi Pazar
+RU|1000ruskino	viju TV1000 Russkoe
+RU|5канал	Пятый канал
+RU|auto24	Avto 24
+RU|avtoplus	Auto Plus
+RU|channel1	Perviy Kanal
+RU|che	Che!
+RU|comedy	viju+ Comedy
+RU|ctc	СТС
+RU|ctckids	СТС Kids
+RU|ctclove	СТС Love
+RU|discoveryidextra	ID Xtra
+RU|discoveryidxtra	ID Xtra
+RU|dojd	Dozhd
+RU|domashniejivotnie	Domashnie Zhivotnye
+RU|domashnii	Domashniy
+RU|domashniy	Domashniy
+RU|dozd	Dozhd
+RU|dozhd	Dozhd
+RU|euronews	Euronews
+RU|euronews ru	Euronews
+RU|eurosport	Eurosport 1
+RU|eврокино	Еврокино
+RU|fenikspluskino	Fenix+ Kino
+RU|friday	Pyatnitsa!
+RU|gostiahuskazki	V Gostyakh u Skazki
+RU|htb	НТВ
+RU|idxtra	ID Xtra
+RU|karusel	Carousel
+RU|kinohit	Kinohit
+RU|kinokhit	Kinohit
+RU|kinokomedija	Kinokomedia
+RU|kinomiks	Kinomix
+RU|kinomix	Kinomix
+RU|kinopremera	Kinopremiera
+RU|kinosvidanie	Kinosvidanie
+RU|kinoxit	Kinohit
+RU|komedija	Komedia
+RU|krasnaialiniia	Krasnaya Liniya
+RU|kuchnia	Kuhnya TV
+RU|match	Match TV
+RU|matcharena	Match! Arena
+RU|matchboec	Match! Boets
+RU|matchboets	Match! Boets
+RU|matchboyets	Match! Boets
+RU|matchfootball1	Match! Futbol 1
+RU|matchfootball2	Match! Futbol 2
+RU|matchfootball3	Match! Futbol 3
+RU|matchfootboal3	Match! Futbol 3
+RU|matchfootbol1	Match! Futbol 1
+RU|matchfootbol2	Match! Futbol 2
+RU|matchfootbol3	Match! Futbol 3
+RU|matchfutbol1	Match! Futbol 1
+RU|matchfutbol2	Match! Futbol 2
+RU|matchfutbol3	Match! Futbol 3
+RU|matchgame	Match! Igra
+RU|matchigra	Match! Igra
+RU|matchnashsport	Match! Nash Sport
+RU|matchplanet	Match! Planeta
+RU|matchplaneta	Match! Planeta
+RU|matchpremer	Match! Premier
+RU|matchpremier	Match! Premier
+RU|matchpremiere	Match! Premier
+RU|matchpremyer	Match! Premier
+RU|matchstrana	Match! Strana
+RU|megahit	viju+ Megahit
+RU|mult	Mult
+RU|mulyt	Mult
+RU|mulytimaniya	Multimania
+RU|musicboxrussia	Russian MusicBox
+RU|muz	Muz TV
+RU|muzhskoekino	Muzhskoe Kino
+RU|muzikapervogo	Muzyka Pervogo
+RU|mатчпремьер	Матч! Премьер
+RU|ntv	NTV
+RU|ntvstyl	NTV Stil
+RU|pehtb	РЕН ТВ
+RU|perviy	Perviy Kanal
+RU|perviykanal	Perviy Kanal
+RU|pervyjkanal	Perviy Kanal
+RU|premiere	viju+ Premiere
+RU|pyatitkanal	5 Kanal
+RU|pyatnica	Pyatnitsa!
+RU|pyatnitsa	Pyatnitsa!
+RU|ren	REN TV
+RU|rossiya1	Russia 1
+RU|russia1	Russia 1
+RU|russia24	Russia 24
+RU|russiak	Russia K
+RU|russianmusicbox	Russian MusicBox
+RU|russkijroman	Russkiy Roman
+RU|russkiyroman	Russkiy Roman
 RU|sskiybestseller	Russkiy Bestseller
 RU|sskiydetektiv	Russkiy Detektiv
 RU|sskiyroman	Russkiy Roman
+RU|sts	STS
+RU|stskids	СТС Kids
+RU|stslove	СТС Love
+RU|tht	ТНТ
+RU|tht4	ТНТ4
+RU|thtmusic	ТНТ Музыка
+RU|tnt4	TNT4
+RU|tntrussia	TNT
+RU|tv	RU.TV
+RU|tv1000comedy	viju+ Comedy
+RU|tv1000megahit	viju+ Megahit
+RU|tv1000premium	viju+ Premiere
+RU|tv1000ruskino	viju TV1000 Russkoe
+RU|tv1000ruskoekino	viju TV1000 Russkoe
+RU|tv1000russkojekino	viju TV1000 Russkoe
+RU|tv1000русское	viju TV1000 Русское
+RU|tv1000русскоекино	viju TV1000 Русское
+RU|tv21	TV XXI
+RU|tv3	TV3
+RU|tvc	TV Center
+RU|tvcentr	TV Center
+RU|tvxxi	TV XXI
+RU|vgostiakhuskazki	V Gostyakh u Skazki
+RU|viasat1000action	viju TV1000 Action
+RU|viasat1000russkoekino	viju TV1000 Russkoe
+RU|viasatexplorer	viju Explore
 RU|viasathistory	viju History
+RU|viju1000action	viju TV1000 Action
+RU|viju1000russkoe	viju TV1000 Russkoe
+RU|vijupluscomedy	viju+ Comedy
+RU|vijuplusmegahit	viju+ Megahit
+RU|vijupluspremiere	viju+ Premiere
+RU|zagorodnaiazhizn	Zagorodnaya Zhizn
+RU|zagorodnojajizn	Zagorodnaya Zhizn
+RU|zvezda	Zvezda
+RU|вгостяхусказкитв	В гостях у сказки
+RU|дождьтв	Дождь
+RU|домашниеживотные	Домашние животные
+RU|домашниеживотныетв	Домашние животные
+RU|загороднаяжизньтв	Загородная жизнь
+RU|известиятв	Известия
+RU|историятв	История
+RU|карусельтв	Карусель
+RU|кинокомедиятв	Кинокомедия
+RU|кинохиттв	Кинохит
+RU|кухняtb	Кухня ТВ
+RU|кхлtb	КХЛ ТВ
+RU|маtch	Матч ТВ
+RU|матч	Матч ТВ
+RU|матчарена	Матч! Арена
+RU|матчаренатв	Матч! Арена
+RU|матчбоецтв	Матч! Боец
+RU|матчигра	Матч! Игра
+RU|матчнашспорттв	Матч! Наш Спорт
+RU|матчпремьера	Матч! Премьер
+RU|матчстранатв	Матч! Страна
+RU|матчфутбол1	Матч! Футбол 1
+RU|матчфутбол2	Матч! Футбол 2
+RU|матчфутбол3	Матч! Футбол 3
+RU|мирбаскетболатв	Мир Баскетбола
+RU|мояпланета	Моя планета
+RU|мужскоекино	Мужское кино
+RU|музтв	Муз-ТВ
+RU|мультиманиятв	Мультимания
+RU|пятница	Пятница!
+RU|рентв	РЕН ТВ
+RU|русскийбестселлер	Русский Бестселлер
+RU|русскийдетектив	Русский Детектив
+RU|русскийроман	Русский Роман
+RU|стс	СТС
+RU|тв3	ТВ3
+RU|твц	ТВ Центр
+RU|тнтмузыкатв	ТНТ Музыка
+RU|феникскино	Феникс+ Кино
+RU|че	ЧЕ!
+SE|bbcworld	BBC News
+SE|bbcworldnew	BBC News
+SE|bbcworldnews	BBC News
+SE|cnbc	CNBC Europe
+SE|cnn	CNN International
+SE|h2se	History 2
+SE|history2	History 2
 SE|kanale5	Kanal 5
 SE|knal5	Kanal 5
+SE|mtvmulti	MTV
+SE|nickelodeonmulti	Nickelodeon
+SE|nicktoons	Nicktoons
+SE|nicktoonsmulti	Nicktoons
+SE|nicktoonsscandinavia	Nicktoons
+SE|stvbarnsvt24	SVT Barn SVT24
+SE|svtkunskapskanalen	Kunskapskanalen
+SE|tv3	TV3
+SE|tv3sverige	TV3
+SE|tv4football	TV4 Fotboll
+SE|tv4fotboll	TV4 Fotboll
+SE|tv4sportkanalen	Sportkanalen
+SE|tv6	TV6
+SE|tv8	TV8
+SE|vexplore	Viasat Explore
+SE|vexploremultisub	Viasat Explore
+SE|vfilmaction	V Film Action
+SE|vfilmfamily	V Film Family
+SE|vfilmhits	V Film Hits
+SE|vfilmpremiere	V Film Premiere
+SE|vfotboll	V Sport Fotboll
+SE|vfotbool	V Sport Fotboll
+SE|vgolf	V Sport Golf
+SE|vhistory	Viasat History
+SE|vhistorymultisub	Viasat History
+SE|viaplay10	TV10
+SE|viaplay3	TV3
+SE|viaplay6	TV6
+SE|viaplay8	TV8
+SE|viaplayfilmaction	V Film Action
+SE|viaplayfilmfamily	V Film Family
+SE|viaplayfilmhits	V Film Hits
+SE|viaplayfilmpremier	V Film Premiere
+SE|viaplayfilmpremiere	V Film Premiere
+SE|viaplayfotboll	V Sport Fotboll
+SE|viaplayhistory	Viasat History
+SE|viaplaymotor	V Sport Motor
+SE|viaplaynature	Viasat Nature
+SE|viaplayseries	V Series
+SE|viaplaysport1	V Sport 1
+SE|viaplaysportgolf	V Sport Golf
+SE|viaplaysportpremium	V Sport Premium
+SE|viaplayvinter	V Sport Vinter
+SE|viasatexplorer	Viasat Explore
+SE|viasatfilmaction	V Film Action
+SE|viasatfilmfamilly	V Film Family
+SE|viasatfilmhits	V Film Hits
+SE|viasatfilmpremiera	V Film Premiere
+SE|viasatfilmpremiere	V Film Premiere
+SE|viasatfotboll	V Sport Fotboll
+SE|viasatgolf	V Sport Golf
+SE|viasatmotor	V Sport Motor
+SE|viasatseries	V Series
+SE|viasatsport	V Sport 1
+SE|viasatsportfotboll	V Sport Fotboll
+SE|viasatsportgolf	V Sport Golf
+SE|viasatsportmotor	V Sport Motor
+SE|viasatsportpremium	V Sport Premium
+SE|viasatsportvinter	V Sport Vinter
+SE|visasatsport	V Sport 1
+SE|vmotor	V Sport Motor
+SE|vnature	Viasat Nature
+SE|vnaturemultisub	Viasat Nature
+SE|vseries	V Series
+SE|vsportfootball	V Sport Fotboll
+SE|vvinter	V Sport Vinter
+SI|otoslo	Oto
+SN|a2imusic	A2ITV Music
+SN|asfiyah	Asfiyahi TV
+SN|bichrti	Bichri TV
 SN|lampfall	Lamp Fall TV
 SN|sen	SenTV
 SO|putland	Puntland TV
 SO|rtddjbouti	RTD Djibouti
+SV|canal19	Megavision Canal 19
+TH|ch8	Channel 8
+TH|channel5	TV5
+TH|dreamsworks	DreamWorks
+TH|dreamworks	DreamWorks
 TH|pbs	Thai PBS
+TH|premierfootball1	Premier Football 1
+TH|premierfootballth1	Premier Football 1
+TH|thai5	TV5
+TH|thaiparliament	Thai Parliament TV
 TH|thaipbs	Thai PBS
+TH|tp	Thai Parliament TV
+TH|tv5thai	TV5
 TH|uniquelyai	Uniquely Thai
+TR|24haber	24 TV
+TR|24haberplus	24 TV
+TR|akitplus	Akit TV
+TR|anewsplus	A News
+TR|aspor	A Spor
+TR|aspor2k	A Spor
+TR|asporplus	A Spor
+TR|atvplus	ATV
+TR|beinmoviepremier	beIN Movies Premiere
+TR|beinmoviespremier2	beIN Movies Premiere 2
+TR|beyazplus	Beyaz TV
+TR|bloomberg	Bloomberg HT
+TR|discoveryplus	Discovery Channel
 TR|discowery	Discovery Channel
+TR|dmax	DMAX
+TR|dmaxplus	DMAX
+TR|exxenspor1	Exxen Spor 1
+TR|exxenspor2	Exxen Spor 2
 TR|exxenspor3	Exxen Spor 3
 TR|exxenspor4	Exxen Spor 4
 TR|exxenspor5	Exxen Spor 5
 TR|exxenspor6	Exxen Spor 6
 TR|exxenspor7	Exxen Spor 7
 TR|exxenspor8	Exxen Spor 8
+TR|exxensport1	Exxen Spor 1
+TR|exxensport1s	Exxen Spor 1
+TR|exxensport2	Exxen Spor 2
+TR|exxensport3	Exxen Spor 3
+TR|exxensport4	Exxen Spor 4
+TR|exxensport5	Exxen Spor 5
+TR|exxensport6	Exxen Spor 6
+TR|exxensport7	Exxen Spor 7
+TR|fbtrplus	FB TV
+TR|globalhaber	Haber Global
+TR|haberturk	Haberturk TV
+TR|haberturkplus	Haberturk TV
+TR|historyviasat	Viasat History
+TR|kanal360	360
+TR|kanal7plus	Kanal 7
 TR|kanalaavrupa	Kanal Avrupa
 TR|minicago	Minika Go
+TR|ntvhaber	NTV
+TR|powerturk	PowerTurk TV
+TR|powerturkplus	PowerTurk TV
+TR|sinemaaction	Sinema TV Aksiyon
+TR|sinemaaction2	Sinema TV Aksiyon 2
+TR|sinemaaksiyon	Sinema TV Aksiyon
+TR|sinemaaksiyon2	Sinema TV Aksiyon 2
+TR|smarsport1	Spor Smart
+TR|smartspor1	Spor Smart
 TR|sportsmart2	Spor Smart 2
+TR|ssport1	S Sport
 TR|tabiisport	Tabii Spor
 TR|tabiisport1	Tabii Spor 1
 TR|tabiisport2	Tabii Spor 2
@@ -674,57 +2838,502 @@ TR|tivibusport	Tivibu Spor
 TR|tivibusport1	Tivibu Spor 1
 TR|tivibusport2	Tivibu Spor 2
 TR|tivibusport3	Tivibu Spor 3
-TR|trtdiyanat	TRT Diyanet
-TR|trtsport2	TRT Spor 2
+TR|tlcplus	TLC
+TR|trtavazplus	TRT Avaz
+TR|trtbelgelel	TRT Belgesel
+TR|trtbelgelelplus6h	TRT Belgesel +6
+TR|trtbelgeselplus	TRT Belgesel
+TR|trtbelgeselplus6h	TRT Belgesel +6
+TR|trtdiyanat	Diyanet TV
+TR|trtdiyanet	Diyanet TV
+TR|trtmusik	TRT Müzik
+TR|trtmuzik	TRT Müzik
+TR|trtmuzikplus	TRT Müzik
+TR|trtspor	TRT Spor
+TR|trtspor2	TRT Spor Yildiz
+TR|trtsport	TRT Spor
+TR|trtsport2	TRT Spor Yildiz
+TR|trtsporyıldız	TRT Spor Yildiz
+TR|trtworldplus	TRT World
+TR|tv8plus	TV8
+TR|viasathistory	Viasat History
 TW|etfinacialnews	ET Financial News
+UA|avers	Avers
+UA|suspilnekultura	Suspilne Kultura
+UA|апостроф	Апостроф TV
+UA|апострофsd	Апостроф TV
+UA|культура	Суспільне Культура
+UA|настоящеевремя	Настоящее время
+US|3abndaretodream	3ABN Dare to Dream Network
+US|3abninternational	3ABN International Network
+US|3abnkids	3ABN Kids Network
 US|abc5westdesmoine	ABC 5 West Des Moines IA (WOI)
+US|abc7chicago	ABC 7 (WLS) Chicago
+US|abc7sanfrancisco	ABC 7 (KGO) San Francisco
+US|abc7wlschicago	ABC 7 (WLS) Chicago
+US|abcchicagowls	ABC 7 (WLS) Chicago
+US|abckatv	ABC 7 (KATV) Little Rock
+US|abckatv ar	ABC 7 (KATV) Little Rock
 US|abcnews	ABC News Live
+US|abcsanfranciscocalifornia	ABC 7 (KGO) San Francisco
+US|abcwls	ABC 7 (WLS) Chicago
+US|abcwplg	Local 10 (WPLG) Miami
+US|accnetwork	ACC Network
+US|albanycapitalregion	Spectrum News 1 Albany
 US|allrealitywe	All Reality by WE tv
+US|americaheroes	American Heroes Channel
+US|americasvoice	Real America's Voice
+US|americasvoicenews	Real America's Voice
+US|attsportsnetsouthwest	Space City Home Network
+US|austin	Spectrum News Austin
 US|baby	BabyTV
+US|ballysportdetroit	FanDuel Sports Network Detroit
+US|ballysportflorida	FanDuel Sports Network Florida
+US|ballysportindianaplus	FanDuel Sports Network Indiana Plus
+US|ballysportmidwest	FanDuel Sports Network Midwest
+US|ballysportmidwestplus	FanDuel Sports Network Midwest Plus
+US|ballysportohio	FanDuel Sports Network Ohio
+US|ballysportohioplus	FanDuel Sports Network Ohio Plus
+US|ballysportsouthwest	FanDuel Sports Network Southwest
+US|ballysportsun	FanDuel Sports Network Sun
+US|ballysportwest	FanDuel Sports Network West
+US|beinsportenespaaol	beIN SPORTS en Español
 US|bloobmerg	Bloomberg
+US|bostonmawbzcbs4a3boston	CBS 4 (WBZ) Boston
 US|bounce	Bounce
+US|buffalo	Spectrum News 1 Buffalo
+US|cartoon	Cartoon Network
+US|cartoonadultswim	Cartoon Network
+US|cbs12eprovidence	CBS 12 (WPRI) Providence
+US|cbs12providence	CBS 12 (WPRI) Providence
+US|cbs13baltimore	CBS 13 (WJZ) Baltimore
+US|cbs13wjzbaltimore	CBS 13 (WJZ) Baltimore
+US|cbs3philadelphia	CBS 3 (KYW) Philadelphia
+US|cbs4boston	CBS 4 (WBZ) Boston
+US|cbs4neworleans	CBS 4 (WWL) New Orleans
+US|cbs4wbzboston	CBS 4 (WBZ) Boston
+US|cbs4wwl	CBS 4 (WWL) New Orleans
+US|cbs4wwlneworleans	CBS 4 (WWL) New Orleans
+US|cbs62detroit	CBS 62 (WWJ) Detroit
+US|cbs62wwjdetroit	CBS 62 (WWJ) Detroit
+US|cbsbaltimorewjz	CBS 13 (WJZ) Baltimore
+US|cbsbostonwbz	CBS 4 (WBZ) Boston
+US|cbsdetroitwwj	CBS 62 (WWJ) Detroit
+US|cbskthv	CBS 11 (KTHV) Little Rock
+US|cbskthv ar	CBS 11 (KTHV) Little Rock
+US|cbsktxa	TXA21 (KTXA) Dallas
+US|cbskyw	CBS 3 (KYW) Philadelphia
+US|cbsneworleanswwl	CBS 4 (WWL) New Orleans
+US|cbsnewsbay	CBS News Bay Area
+US|cbspop	Pop
 US|cbssportgalazo	CBS Sports Golazo Network
+US|cbswbz	CBS 4 (WBZ) Boston
+US|cbswjz	CBS 13 (WJZ) Baltimore
+US|cbswohl	CBS 35 (WOHL-CD2) Lima
+US|cbswohldt2	CBS 35 (WOHL-CD2) Lima
+US|cbswsbk	TV38 (WSBK) Boston
+US|cbswway	CBS 3 (WWAY-DT2) Wilmington
+US|cbswwaydt2	CBS 3 (WWAY-DT2) Wilmington
+US|cbswwj	CBS 62 (WWJ) Detroit
+US|cbswwl	CBS 4 (WWL) New Orleans
+US|centralny	Spectrum News 1 Central NY
+US|chicagoilwlsabc7a3chicago	ABC 7 (WLS) Chicago
 US|cineestrella	Cine EstrellaTV
+US|cinemaxmoremaxhdar	Cinemax Hits
+US|cinesony	Sony Cine
+US|circle	Circle Country
 US|craftsy	CraftsyTV
+US|csnbayarea	NBC Sports Bay Area
+US|csnboston	NBC Sports Boston
+US|csncalifornia	NBC Sports California
+US|csnphiladelphia	NBC Sports Philadelphia
+US|csnphiladelphiaplus	NBC Sports Philadelphia Plus
+US|cspan1	C-SPAN
+US|discovery es	Discovery en Español
+US|discoveryinvestigation	Investigation Discovery
+US|discoveryscience	Science Channel
+US|discoveryvelocity	MotorTrend
+US|e	E!
+US|ebony	Ebony TV by Lionsgate
+US|ebonybylionsgate	Ebony TV by Lionsgate
+US|encoreaction	Starz Encore Action
+US|epix2	MGM+ Hits
+US|epixdrivein	MGM+ Drive-In
+US|epixhits	MGM+ Marquee
+US|espn	ESPN
+US|espn1	ESPN
+US|espnacc	ACC Network
 US|espnnews	ESPNews
+US|espnplayespndeportes	ESPN Deportes
+US|espnplayespnews	ESPNews
+US|espnplayespnu	ESPNU
+US|espnusa	ESPN
 US|estrella	EstrellaTV
+US|family	FETV
+US|familymovieclassics	FMC Family Movie Classics
 US|fandual	FanDuel TV
-US|greatamericacountry	Great American Country
+US|fanduelsportwest	FanDuel Sports Network West
+US|fe	FETV
+US|fox56wilkesbarre	FOX 56 (WOLF) Wilkes-Barre
+US|fox56wolfhazleton	FOX 56 (WOLF) Wilkes-Barre
+US|foxclevelandwjw	Fox 8 WJW Cleveland
+US|foxklrt	FOX 16 (KLRT) Little Rock
+US|foxklrt ar	FOX 16 (KLRT) Little Rock
+US|foxsportdeportes	Fox Deportes
+US|foxsportdetroit	FanDuel Sports Network Detroit
+US|foxsporten es	Fox Deportes
+US|foxsportflorida	FanDuel Sports Network Florida
+US|foxsportmidwest	FanDuel Sports Network Midwest
+US|foxsportohio	FanDuel Sports Network Ohio
+US|foxsportsouthwest	FanDuel Sports Network Southwest
+US|foxsportsun	FanDuel Sports Network Sun
+US|foxsportyes	Yes Network
+US|foxwilkesbarre	FOX 56 (WOLF) Wilkes-Barre
+US|foxwolf	FOX 56 (WOLF) Wilkes-Barre
+US|foxwtvc	Fox Chattanooga
+US|foxwtvcdt2	Fox Chattanooga
+US|fxm	FX Movie Channel
+US|gacfamily	Great American Family
+US|gala	Galavision
+US|golf	Golf Channel
+US|greatamericacountry	Great American Family
+US|greatamericancountry	Great American Family
+US|greatamericanfaithliving	Great American Faith & Living
+US|greatamericanfamily	Great American Family
+US|greatamericanliving	Great American Faith & Living
+US|greenwoodgreenvillemswnbdlpnbc33a3tampa	NBC 33 (WNBD) Greenwood
+US|grio	The Grio
+US|hallmarkdrama	Hallmark Family
+US|hallmarkmm	Hallmark Mystery
+US|hallmarkmoviemysteries	Hallmark Mystery
+US|harrisburgcbswhp	CBS 21 WHP Harrisburg
 US|haunt	HauntTV
 US|herosicons	Heroes & Icons
+US|hersphere	HerSphere by Lionsgate
+US|historymilitary	Military History
+US|homeshopping	HSN
+US|hudsonvalley	Spectrum News 1 Hudson Valley
 US|i24news	i24NEWS English
+US|idwest	Investigation Discovery West
 US|infowar	Infowars
-US|jewelery	Jewelry Television
+US|investigationdiscovery	Investigation Discovery
+US|isanoticiastelemundoahora	Noticias Telemundo Ahora
+US|jewelery	JTV
+US|jewelry	JTV
+US|jtv	JTV
+US|ketlexington	KET (WKLE) Lexington
+US|latinbeinsporten es	beIN SPORTS en Español
+US|latindiscovery es	Discovery en Español
+US|latindiscoveryen es	Discovery en Español
+US|latindiscoveryfamilia	Discovery Familia
+US|latinespndeportes	ESPN Deportes
+US|latinmtvtr3s	TR3S
+US|latinnbcuniverso	Universo
+US|latinnoticiastelemundoahora	Noticias Telemundo Ahora
+US|latinntn24	NTN24
+US|latinnuestratelenoticias24	NTN24
+US|latinpasiones	Pasiones
+US|latinracingamerica	Racing America
+US|latinunimas	UniMás
+US|latinuniverso	Universo
+US|latinunivision	Univision
+US|latinunivisiontlnovelas	Univision TLNovelas
+US|luraynbc4wrc	NBC 4 (WRC) Washington
+US|madisonpbswha	PBS Wisconsin
+US|madisonsquaregarden	MSG
 US|massn	MASN
 US|massn2	MASN 2
+US|mav	Racer Network
+US|mavtvmotorsports	Racer Network
+US|miamiflwplgind10a3miamiftlauderdale	Local 10 (WPLG) Miami
+US|motortrend	MotorTrend
+US|movieextra	The Movie Channel Xtra
+US|moviesphere	MovieSphere by Lionsgate
+US|moviextra	The Movie Channel Xtra
+US|msg	MSG
+US|msnow	MS NOW
+US|my30nashville	MyTV 30 (WUXP) Nashville
+US|my30wuxpnashville	MyTV 30 (WUXP) Nashville
+US|my33fortlauderdale	MY33 (WBFS) Miami
+US|my33miami	MY33 (WBFS) Miami
+US|my33wbfsmiami	MY33 (WBFS) Miami
+US|my38boston	TV38 (WSBK) Boston
+US|my38wsbkboston	TV38 (WSBK) Boston
+US|my48greensboro	MY48 (WMYV) Greensboro
+US|my48wmyvgreensboro	MY48 (WMYV) Greensboro
+US|my49paducah	MY49 (WDKA) Paducah
+US|my49wdkapaducah	MY49 (WDKA) Paducah
+US|my50chicago	My 50 (WPWR) Chicago
+US|my50wpwrchicago	My 50 (WPWR) Chicago
+US|my53williamsport	MY53 (WQMY) Williamsport
+US|my53wqmywilliamsport	MY53 (WQMY) Williamsport
+US|my62kansascity	MY62 (KSMO) Kansas City
+US|my62ksmokansascity	MY62 (KSMO) Kansas City
+US|mytvwsbk	TV38 (WSBK) Boston
+US|mytvwuxp	MyTV 30 (WUXP) Nashville
+US|nbc10columbia	NBC 10 (WIS) Columbia
+US|nbc10wiscolumbia	NBC 10 (WIS) Columbia
+US|nbc13desmoines	NBC 13 (WHO) Des Moines
+US|nbc24chico	NBC 24 (KNVN) Chico-Redding
+US|nbc24chicoredding	NBC 24 (KNVN) Chico-Redding
+US|nbc4albuquerque	NBC 4 (KOB) Albuquerque
+US|nbc4albuquerquesantafe	NBC 4 (KOB) Albuquerque
+US|nbc4leesburg	NBC 4 (WRC) Washington
+US|nbc4washington	NBC 4 (WRC) Washington
+US|nbc4wrc	NBC 4 (WRC) Washington
+US|nbc4wrcwashington	NBC 4 (WRC) Washington
+US|nbc5saltlakecity	NBC 5 (KSL) Salt Lake City
+US|nbc5seattle	NBC 5 (KING) Seattle
+US|nbc6khqspokane	NBC 6 (KHQ) Spokane
+US|nbc6spokane	NBC 6 (KHQ) Spokane
+US|nbc8kgwportland	NBC 8 (KGW) Portland
+US|nbc8portland	NBC 8 (KGW) Portland
+US|nbcalbuquerquenewmexico	NBC 4 (KOB) Albuquerque
+US|nbcalbuquerquenm	NBC 4 (KOB) Albuquerque
+US|nbcbravo	Bravo
+US|nbccnbc	CNBC
+US|nbccolumbiasc	NBC 10 (WIS) Columbia
+US|nbcdesmoines	NBC 13 (WHO) Des Moines
+US|nbce	E!
+US|nbcgolf	Golf Channel
+US|nbckark	NBC 4 (KARK) Little Rock
+US|nbckark ar	NBC 4 (KARK) Little Rock
+US|nbckbmt	NBC 12 (KBMT-DT2) Beaumont
+US|nbckbmtdt2	NBC 12 (KBMT-DT2) Beaumont
+US|nbckden	Telemundo Denver
+US|nbcking	NBC 5 (KING) Seattle
+US|nbcknwa	NBC51 (KNWA) Fort Smith
+US|nbcknwa ar	NBC51 (KNWA) Fort Smith
+US|nbcksts	Telemundo 48 (KSTS) San Francisco
+US|nbcktmd	Telemundo Houston
+US|nbckuan	Telemundo (KUAN) San Diego
+US|nbckvda	Telemundo San Antonio
+US|nbckvea	Telemundo 52 (KVEA) Los Angeles
 US|nbclosanglesnews	NBC Los Angeles News
+US|nbcmsnow	MS NOW
+US|nbcnewenglandcablenews	NECN
 US|nbcphiledelphianews	NBC Philadelphia News
+US|nbcportlandkgw	NBC 8 (KGW) Portland
+US|nbcsaltlakecity	NBC 5 (KSL) Salt Lake City
+US|nbcseattlewa	NBC 5 (KING) Seattle
+US|nbcsnbayarea	NBC Sports Bay Area
+US|nbcsnboston	NBC Sports Boston
+US|nbcsnphiladelphia	NBC Sports Philadelphia
+US|nbcsnwashington	NBC Sports Washington
+US|nbcspokanewa	NBC 6 (KHQ) Spokane
 US|nbcsportphiladelfia	NBC Sports Philadelphia
+US|nbcsportphiladelphia	NBC Sports Philadelphia
+US|nbcsportphilly	NBC Sports Philadelphia
+US|nbcsyfy	SYFY
+US|nbcuniverso	Universo
+US|nbcusa	USA Network
+US|nbcwashingtondc	NBC 4 (WRC) Washington
+US|nbcwashingtonwrc	NBC 4 (WRC) Washington
+US|nbcweek	NBC 25 Week Peoria
+US|nbcwgbc	NBC 30 (WGBC-DT2) Meridian
+US|nbcwgbcdt2	NBC 30 (WGBC-DT2) Meridian
+US|nbcwnbd	NBC 33 (WNBD) Greenwood
+US|nbcwneu	Telemundo Boston
+US|nbcwnju	Telemundo 47 (WNJU) New York
+US|nbcwpbi	NBC 16 (WPBI-LD2) Lafayette
+US|nbcwpbidt2	NBC 16 (WPBI-LD2) Lafayette
+US|nbcwrc	NBC 4 (WRC) Washington
+US|nbcwrdm	Telemundo Hartford
+US|nbcwsns	Telemundo Chicago
+US|nbcwtmo	Telemundo 31 (WTMO) Orlando
+US|nbcwwdt	Telemundo (WWDT) Fort Myers
+US|nbcwwsi	Telemundo (WWSI) Philadelphia
+US|nbcwzdc	Telemundo (WZDC) Washington
+US|nesnboston	NESN
+US|netmovie	HDNet Movies
 US|newenglandcablenews	NECN
+US|neworleanscbswwl	CBS 4 (WWL) New Orleans
 US|news12conneticut	News 12 Connecticut
+US|newyork	PBS 13 (WNET) New York
+US|nflredzone	NFL RedZone
+US|nflredzonebk	NFL RedZone
+US|ny1	Spectrum News NY1
 US|oneamericannews	One America News Network
 US|oxygen	Oxygen True Crime
+US|paramount	Paramount Network
+US|pbskets	PBS (KETS) Little Rock
+US|pbskets ar	PBS (KETS) Little Rock
+US|pbswkle	KET (WKLE) Lexington
+US|pbswnet	PBS 13 (WNET) New York
 US|pickle	PickleTV
 US|pickleball	PickleballTV
 US|players	PlayersTV
+US|portlandorkgwnbc8	NBC 8 (KGW) Portland
 US|realamericanvoice	Real America's Voice
+US|reelzchannel	Reelz
+US|religious3abn	3ABN
+US|religious3abndaretodream	3ABN Dare to Dream Network
+US|religious3abninternational	3ABN International Network
+US|religious3abnkids	3ABN Kids Network
+US|religious3abnlatino	3ABN Latino
+US|rochester	Spectrum News 1 Rochester
+US|saltlakecityutkslnbc5a3philadelphia	NBC 5 (KSL) Salt Lake City
+US|science	Science Channel
 US|screambox	Screambox TV
+US|secespn	SEC Network
+US|spacecity	Space City Home Network
+US|spacecityhome	Space City Home Network
 US|spectrumnew1madison	Spectrum News 1 Madison
+US|spectrumnews1albany	Spectrum News 1 Albany
+US|spectrumnews1dallas	Spectrum News 1 Dallas-Fort Worth
+US|spectrumnews1dallasftworth	Spectrum News 1 Dallas-Fort Worth
+US|spectrumnews1elpasotexas	Spectrum News 1 El Paso
+US|spectrumnews1mountain	Spectrum News 1 Carolinas Mountain
+US|spectrumnewsalbanycapitalregion	Spectrum News 1 Albany
+US|spectrumnewsaustin	Spectrum News Austin
+US|spectrumnewsbuffalo	Spectrum News 1 Buffalo
+US|spectrumnewscentral	Spectrum News 1 Central NY
+US|spectrumnewshudsonvalley	Spectrum News 1 Hudson Valley
+US|spectrumnewsmostlouis	Spectrum News St Louis
+US|spectrumnewsmostlouisip	Spectrum News St Louis
+US|spectrumnewsrochester	Spectrum News 1 Rochester
+US|spectrumnewssanantonio	Spectrum News 1 San Antonio
+US|spectrumsportsnetladodgers	Spectrum SportsNet LA
+US|spikeparamount	Paramount Network
+US|spokanenbckhq	NBC 6 (KHQ) Spokane
+US|spokanewakhqnbc6	NBC 6 (KHQ) Spokane
+US|sportgrid	SportsGrid
+US|sportnbccalifornia	NBC Sports California
+US|sportsnetnewyork	SNY
+US|sportsnetsouthwest	Space City Home Network
+US|starzblack	Starz in Black
+US|starzinblack	Starz in Black
+US|stingrayhotcountry	Stingray HOT Country
+US|stingrayhotcounty	Stingray HOT Country
 US|stingraynatureescape	Stingray Naturescape
 US|sundance	SundanceTV
+US|syfyhd	SYFY
+US|telemundokden	Telemundo Denver
+US|telemundoksts	Telemundo 48 (KSTS) San Francisco
+US|telemundoktmd	Telemundo Houston
+US|telemundokuan	Telemundo (KUAN) San Diego
+US|telemundokvda	Telemundo San Antonio
+US|telemundokvea	Telemundo 52 (KVEA) Los Angeles
+US|telemundowneu	Telemundo Boston
+US|telemundownju	Telemundo 47 (WNJU) New York
+US|telemundowrdm	Telemundo Hartford
+US|telemundowsns	Telemundo Chicago
+US|telemundowtmo	Telemundo 31 (WTMO) Orlando
+US|telemundowwdt	Telemundo (WWDT) Fort Myers
+US|telemundowwsi	Telemundo (WWSI) Philadelphia
+US|telemundowzdc	Telemundo (WZDC) Washington
+US|thegrio	The Grio
+US|travelch	Travel Channel
 US|tru	truTV
 US|truewest	truTV West
+US|tvg	FanDuel TV
 US|tvg2	FanDuel Racing
+US|univision	Univision
+US|univisiontelenovelas	Univision TLNovelas
+US|univisiontlnovelas	Univision TLNovelas
 US|univison	Univision
 US|up	UPtv
+US|usa	USA Network
+US|vice	Vice TV
+US|viceland	Vice TV
+US|washingtonnbc4wrc	NBC 4 (WRC) Washington
+US|washingtonnbcwrc	NBC 4 (WRC) Washington
+US|wgnamerica	NewsNation
+US|willow	Willow
+US|willowcricket	Willow
 US|willowcricketextra	Willow Xtra
+US|willowextra	Willow Xtra
+US|wisconsinpbswha	PBS Wisconsin
+US|wpix11newyork	PIX11 (WPIX) New York
 UY|canal11treintratres	Canal 11 Treinta y Tres
 UY|tvciuda	TV Ciudad
 UZ|dunyobolab	Dunyo bo'ylab
 UZ|ozbekoiston24	O'zbekiston 24
-VE|venesionplus	Venevision Plus
+VE|vefamilia	TV Familia
+VE|venesionplus	Ve Plus
+VE|venevisionplus	Ve Plus
+VN|dongnai1	Đồng Nai 1
+VN|dongnai2	Đồng Nai 2
+VN|htv2	HTV2 VieChannel
 VN|htvcgiadinh	HTVC Gia Đình
+ZA|dsssmaximo1champions	SuperSport Maximo 1
+ZA|maximo1champions	SuperSport Maximo 1
+ZA|sscricket	SuperSport Cricket
+ZA|ssgrandstand	SuperSport Grandstand
+ZA|ssmotorsport	SuperSport Motorsport
+ZA|sstennis	SuperSport Tennis
 ZA|supersportmotosport	SuperSport Motorsport
 ZA|supersportsaction	SuperSport Action
 ZA|supersportsmaximo1	SuperSport Maximo 1
+ZA|zasupersportrugby	SuperSport Rugby
+#=AT|nickelodeon	AT|nickelodeonaustria
+#=GR|vouli	GR|vouligr	GR|voulitileorasi	GR|βουλη
+#=JP|shop	JP|ショップチャンネル
+#=MK|hugo2	MK|хуго2
+#=RU|1000ruskino	RU|tv1000ruskino	RU|tv1000ruskoekino	RU|tv1000russkojekino	RU|tv1000русское	RU|tv1000русскоекино	RU|viasat1000russkoekino	RU|viju1000russkoe
+#=RU|5kanal	RU|5канал	RU|pyatitkanal	RU|пятыйканал
+#=RU|auto24	RU|авто24
+#=RU|channel1	RU|perviy	RU|perviykanal	RU|pervyjkanal	RU|первыйканал
+#=RU|che	RU|че
+#=RU|ctc	RU|sts	RU|стс
+#=RU|dojd	RU|dozd	RU|dozhd	RU|дождь	RU|дождьтв
+#=RU|domashniejivotnie	RU|domashniezhivotnye	RU|домашниеживотные	RU|домашниеживотныетв
+#=RU|domashnii	RU|domashniy	RU|домашний
+#=RU|dorama	RU|дорама
+#=RU|fenikspluskino	RU|fenixpluskino	RU|феникскино
+#=RU|friday	RU|pyatnica	RU|pyatnitsa	RU|пятница
+#=RU|gostiahuskazki	RU|vgostiakhuskazki	RU|вгостяхусказки	RU|вгостяхусказкитв
+#=RU|htb	RU|ntv
+#=RU|istoriya	RU|история	RU|историятв
+#=RU|karusel	RU|карусель	RU|карусельтв
+#=RU|khl	RU|кхлtb	RU|кхлтв
+#=RU|kineko	RU|кинеко
+#=RU|kino	RU|кинотв
+#=RU|kinohit	RU|kinokhit	RU|kinoxit	RU|кинохит	RU|кинохиттв
+#=RU|kinokomedia	RU|kinokomedija	RU|кинокомедия	RU|кинокомедиятв
+#=RU|kinomiks	RU|kinomix	RU|киномикс
+#=RU|kinopremera	RU|kinopremiera	RU|кинопремьера
+#=RU|kinosvidanie	RU|киносвидание
+#=RU|kinouzhas	RU|киноужас
+#=RU|komedia	RU|komedija	RU|комедия
+#=RU|krasnaialiniia	RU|краснаялиния
+#=RU|kuchnia	RU|kuhnya	RU|кухняtb	RU|кухнятв
+#=RU|match	RU|маtch	RU|матч	RU|матчтв
+#=RU|matcharena	RU|матчарена	RU|матчаренатв
+#=RU|matchboec	RU|matchboets	RU|matchboyets	RU|матчбоец	RU|матчбоецтв
+#=RU|matchfootball1	RU|matchfootbol1	RU|matchfutbol1	RU|матчфутбол1
+#=RU|matchfootball2	RU|matchfootbol2	RU|matchfutbol2	RU|матчфутбол2
+#=RU|matchfootball3	RU|matchfootboal3	RU|matchfootbol3	RU|matchfutbol3	RU|матчфутбол3
+#=RU|matchgame	RU|matchigra	RU|матчигра
+#=RU|matchnashsport	RU|матчнашспорттв
+#=RU|matchpremer	RU|matchpremier	RU|matchpremiere	RU|matchpremyer	RU|mатчпремьер	RU|матчпремьер	RU|матчпремьера
+#=RU|matchstrana	RU|матчстрана	RU|матчстранатв
+#=RU|mir	RU|мир
+#=RU|moyaplaneta	RU|мояпланета
+#=RU|mult	RU|mulyt	RU|мульт
+#=RU|multimania	RU|mulytimaniya	RU|мультиманиятв
+#=RU|muz	RU|музтв
+#=RU|muzhskoekino	RU|мужскоекино
+#=RU|muzikapervogo	RU|muzykapervogo	RU|музыкапервого
+#=RU|ntvserial	RU|нтвсериал
+#=RU|ntvstyl	RU|нтвстиль
+#=RU|pehtb	RU|ren	RU|рентв
+#=RU|rossiya1	RU|russia1	RU|россия1
+#=RU|russia24	RU|россия24
+#=RU|russiak	RU|россияк
+#=RU|russkijroman	RU|russkiyroman	RU|русскийроман
+#=RU|russkiybestseller	RU|русскийбестселлер
+#=RU|russkiydetektiv	RU|русскийдетектив
+#=RU|sarafan	RU|сарафан
+#=RU|subbota	RU|суббота
+#=RU|tht	RU|tnt	RU|tntrussia	RU|тнт
+#=RU|tht4	RU|tnt4	RU|тнт4
+#=RU|tv3	RU|тв3
+#=RU|tvc	RU|tvcenter	RU|tvcentr	RU|твц
+#=RU|zagorodnaiazhizn	RU|zagorodnayazhizn	RU|zagorodnojajizn	RU|загороднаяжизньтв
+#=RU|zvezda	RU|звезда
+#=UA|avers	UA|аверс
+#=UA|nastoyashcheyevremya	UA|настоящеевремя
+#=UA|suspilnekultura	UA|культура
+#=UA|ternopil1	UA|тернопіль1
 # end
