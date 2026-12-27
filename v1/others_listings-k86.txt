@@ -1743,4 +1743,5 @@ US|ufc24 7	espnplus.1
 TR|adanakoza	sporttv2.pt
 MX|nfl	canal.nfl.network.mx
 MX|nfl	canal.nfl.network.cr
+MT|rtl	rtl.mt
 # end
