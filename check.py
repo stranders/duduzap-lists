@@ -44,6 +44,8 @@ PLACE|name.
   that know it). A key once; 100 answers at least; against the list published before no more than a tenth lost.
 - others_listings-k<N>.txt (D-514): guide IDs judged another channel's. Every entry is "PLACE|name TAB id", the id one
   word, or "PLACE|name TAB -" (the key's pairs taken back); a pair once; 100 pairs at least; no more than a tenth lost.
+  And (D-660) "* TAB id TAB TAB words": an ID sellers fill in on every channel, its own channel's other names (none, or some
+  with commas between), or "* TAB id TAB -" (taken back).
 - own_listings-k<N>.txt (D-600): guide listings known to be a channel's own under another name. As others_listings.
 - wrong_logo_files-k<N>.txt (D-514): logo files judged by eye to draw another channel. Every entry is "PLACE|name TAB
   file file ...", the files' names without a slash, or "PLACE|name TAB -" (taken back); a key may stand on two lines (its
@@ -224,6 +226,18 @@ def entries(text, kind):
             continue
         if kind == CHANNELS:
             faults += channel_line(n, parts, out)
+            continue
+        if kind == OTHERS and key == "*":
+            words = parts[3].split(",") if len(parts) == 4 and parts[3] else []
+            ok = len(parts) in (3, 4) and LISTING_ID.match(parts[1]) and (parts[2] == TAKEN_BACK if len(parts) == 3 else parts[2] == "") \
+                and all(w and w == w.strip() and len(w) <= LONGEST_NAME and LISTING_ID.match(w) for w in words)
+            if not ok:
+                faults.append(f"line {n}: not '* TAB id TAB TAB words' or '* TAB id TAB -'")
+                continue
+            if key + "\t" + parts[1] in out:
+                faults.append(f"line {n}: the ID stands twice")
+                continue
+            out[key + "\t" + parts[1]] = parts[-1]
             continue
         bar = key.find("|")
         if bar <= 0 or key.endswith("|") or key != key.strip():
