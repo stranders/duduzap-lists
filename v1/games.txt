@@ -1,4 +1,4 @@
-# the real games of the coming days, made 2026-12-27T16:34Z
+# the real games of the coming days, made 2026-12-27T19:58Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
 nfl	2026-12-25T01:15:00Z	Philadelphia Eagles	Houston Texans	final	13	17
 nba	2026-12-25T17:00:00Z	New York Knicks	San Antonio Spurs	final	91	93
@@ -40,17 +40,17 @@ nba	2026-12-27T03:30:00Z	LA Clippers	Memphis Grizzlies	final	100	122
 del	2026-12-27T13:00:00Z	Augsburger Panther	Nürnberg Ice Tigers	final	4	5
 del	2026-12-27T13:00:00Z	Grizzlys Wolfsburg	Eisbären Berlin	final	5	7
 premierleague	2026-12-27T14:00:00Z	Coventry City	Chelsea FC	final	1	3
-del	2026-12-27T15:30:00Z	ERC Ingolstadt	Red Bull München	scheduled
-del	2026-12-27T15:30:00Z	Pinguins Bremerhaven	Iserlohn Roosters	scheduled
-del	2026-12-27T15:30:00Z	Straubing Tigers	Krefeld Pinguine	scheduled
-premierleague	2026-12-27T16:30:00Z	Manchester United FC	Nottingham Forest	scheduled
+del	2026-12-27T15:30:00Z	ERC Ingolstadt	Red Bull München	final	2	5
+del	2026-12-27T15:30:00Z	Pinguins Bremerhaven	Iserlohn Roosters	final	2	2
+del	2026-12-27T15:30:00Z	Straubing Tigers	Krefeld Pinguine	final	7	2
+premierleague	2026-12-27T16:30:00Z	Manchester United FC	Nottingham Forest	final	2	0
 del	2026-12-27T18:00:00Z	Löwen Frankfurt	Kölner Haie	scheduled
-nfl	2026-12-27T18:00:00Z	Atlanta Falcons	Tampa Bay Buccaneers	scheduled	4-10	5-9
-nfl	2026-12-27T18:00:00Z	Baltimore Ravens	Cleveland Browns	scheduled	4-9-1	8-6
-nfl	2026-12-27T18:00:00Z	Miami Dolphins	Los Angeles Chargers	scheduled	1-13	2-12
-nfl	2026-12-27T18:00:00Z	New Orleans Saints	Arizona Cardinals	scheduled	4-10	4-10
-nfl	2026-12-27T18:00:00Z	New York Jets	New England Patriots	scheduled	5-9	8-6
-nfl	2026-12-27T18:00:00Z	Pittsburgh Steelers	Carolina Panthers	scheduled	8-5-1	8-6
+nfl	2026-12-27T18:00:00Z	Atlanta Falcons	Tampa Bay Buccaneers	live	6	23	4-10	5-9
+nfl	2026-12-27T18:00:00Z	Baltimore Ravens	Cleveland Browns	live	13	6	4-9-1	8-6
+nfl	2026-12-27T18:00:00Z	Miami Dolphins	Los Angeles Chargers	live	7	12	1-13	2-12
+nfl	2026-12-27T18:00:00Z	New Orleans Saints	Arizona Cardinals	live	21	16	4-10	4-10
+nfl	2026-12-27T18:00:00Z	New York Jets	New England Patriots	live	24	0	5-9	8-6
+nfl	2026-12-27T18:00:00Z	Pittsburgh Steelers	Carolina Panthers	live	0	7	8-5-1	8-6
 premierleague	2026-12-27T19:00:00Z	Crystal Palace FC	FC Arsenal	scheduled
 nhl	2026-12-27T20:00:00Z	Chicago Blackhawks	Philadelphia Flyers	scheduled
 nba	2026-12-27T20:30:00Z	Houston Rockets	Oklahoma City Thunder	scheduled	22-8	17-14
@@ -235,6 +235,18 @@ nba	2027-01-05T02:00:00Z	Phoenix Suns	Boston Celtics	scheduled	15-16	23-8
 nba	2027-01-05T02:00:00Z	Utah Jazz	Brooklyn Nets	scheduled	8-24	12-19
 nba	2027-01-05T03:00:00Z	Portland Trail Blazers	New York Knicks	scheduled	17-14	15-16
 nhl	2027-01-05T03:00:00Z	Los Angeles Kings	Philadelphia Flyers	scheduled
+del	2027-01-05T18:30:00Z	Augsburger Panther	Red Bull München	scheduled
+del	2027-01-05T18:30:00Z	Grizzlys Wolfsburg	Iserlohn Roosters	scheduled
+del	2027-01-05T18:30:00Z	Krefeld Pinguine	Adler Mannheim	scheduled
+del	2027-01-05T18:30:00Z	Kölner Haie	Straubing Tigers	scheduled
+del	2027-01-05T18:30:00Z	Löwen Frankfurt	Eisbären Berlin	scheduled
+del	2027-01-05T18:30:00Z	Pinguins Bremerhaven	Nürnberg Ice Tigers	scheduled
+del	2027-01-05T18:30:00Z	Red Bull München	Adler Mannheim	scheduled
+del	2027-01-05T18:30:00Z	Schwenninger Wild Wings	ERC Ingolstadt	scheduled
+premierleague	2027-01-05T19:30:00Z	Brighton & Hove Albion	AFC Bournemouth	scheduled
+premierleague	2027-01-05T19:30:00Z	Everton FC	Aston Villa	scheduled
+premierleague	2027-01-05T19:30:00Z	FC Arsenal	Brentford F.C.	scheduled
+premierleague	2027-01-05T19:30:00Z	Nottingham Forest	Hull City	scheduled
 nba	2027-01-06T00:00:00Z	Charlotte Hornets	Atlanta Hawks	scheduled	12-18	18-12
 nba	2027-01-06T00:00:00Z	Cleveland Cavaliers	Toronto Raptors	scheduled	14-17	12-19
 nba	2027-01-06T00:00:00Z	Orlando Magic	LA Clippers	scheduled	16-14	6-24
