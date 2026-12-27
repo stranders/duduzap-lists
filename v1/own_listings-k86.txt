@@ -3573,4 +3573,6 @@ US|willowcricketextra	willow.2.xtra.us2
 US|willowextra	willow.2.xtra.us2
 US|willowxtra	willow.2.xtra.us2
 US|xumowesterns	xumo.free.westerns.us2
+MX|nfl	nflnetwork.us
+MX|nfl	nfl.network.hd.us2
 # end
