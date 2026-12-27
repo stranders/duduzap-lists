@@ -2924,6 +2924,35 @@ US|cbskthv ar	CBS 11 (KTHV) Little Rock
 US|cbsktxa	TXA21 (KTXA) Dallas
 US|cbskyw	CBS 3 (KYW) Philadelphia
 US|cbsneworleanswwl	CBS 4 (WWL) New Orleans
+US|cbsnbayarea	CBS News Bay Area
+US|cbsnboston	CBS News Boston
+US|cbsncbsnews	CBS News 24/7
+US|cbsncbsnewsbayarea	CBS News Bay Area
+US|cbsncbsnewsboston	CBS News Boston
+US|cbsncbsnewschicago	CBS News Chicago
+US|cbsncbsnewsdallas	CBS News Texas
+US|cbsncbsnewsdenver	CBS News Colorado
+US|cbsncbsnewsdetroit	CBS News Detroit
+US|cbsncbsnewslosangeles	CBS News Los Angeles
+US|cbsncbsnewsminnesota	CBS News Minnesota
+US|cbsncbsnewsnewyork	CBS News New York
+US|cbsncbsnewsphiladelphia	CBS News Philadelphia
+US|cbsncbsnewspittsburgh	CBS News Pittsburgh
+US|cbsnchicago	CBS News Chicago
+US|cbsndallas	CBS News Texas
+US|cbsndenver	CBS News Colorado
+US|cbsndetroit	CBS News Detroit
+US|cbsnews	CBS News 24/7
+US|cbsnewsdallas	CBS News Texas
+US|cbsnewsdenver	CBS News Colorado
+US|cbsnewsdfw	CBS News Texas
+US|cbsnewsphilly	CBS News Philadelphia
+US|cbsnlosangeles	CBS News Los Angeles
+US|cbsnmiami	CBS News Miami
+US|cbsnminnesota	CBS News Minnesota
+US|cbsnnewyork	CBS News New York
+US|cbsnphiladelphia	CBS News Philadelphia
+US|cbsnpittsburgh	CBS News Pittsburgh
 US|cbsnewsbay	CBS News Bay Area
 US|cbspop	Pop
 US|cbssportgalazo	CBS Sports Golazo Network

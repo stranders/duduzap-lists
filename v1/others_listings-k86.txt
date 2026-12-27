@@ -1698,4 +1698,46 @@ MX|espn2	=espn.2.mx
 BA|arenasport1	arenasport1.hr
 BA|arenasport1	arena.sport.1.hd.hr
 IT|skysport	skysport4k.it
+US|cbsnboston	cbswbz.us
+US|cbsnboston	cbs4wbz.us
+US|cbsnchicago	cbswbbm.us
+US|cbsnchicago	cbs2wbbm.us
+US|cbsndallas	abc8wfaa.us
+US|cbsndenver	cbs4kcnc.us
+US|cbsnlosangeles	pac12losangeles.us
+US|cbsnbayarea	pac12bayarea.us
+US|cbsnmiami	wfor.us
+US|cbsnnewyork	cbs2wcbs.us
+US|cbsnphiladelphia	cbs3kyw.us
+US|cbsnpittsburgh	cbs2kdka.us
+US|cbsnpittsburgh	cbskdka.us
+US|cbsnewsdetroit	cbs62wwj.us
+US|cbsnewsdetroit	cbsnewscolorado.us
+US|cbsnewscolorado	cbsnewstexas.us
+US|cbsnewsdenver	cbskcnc.us
+US|cbsnewsnewyork	nbcnewyorknews.peacocktv
+US|cbsnews	wcbs.us
+US|cbsnews	bigtennetwork.us
+US|cbsnews24 7	cbsnewslosangeles.us
+US|nbcchicagonews	nbc5wmaq.us
+US|nbclosangelesnews	nbc4knbc.us
+US|nbcwashingtondcnews	nbcwrc.us
+US|abcnews	abc4wciv.us
+US|7newsboston	kplc.us
+ARAB|alkass10	beinsports4.qa
+AT|canalplusaction	beinsports7.qa
+BD|biggbossbangla2026 24x7	beinsports2fr.qa
+CA|studiocanal	beinsports7.qa
+ES|daznbaloncesto2	beinsports1en.qa
+ES|daznbaloncesto3	beinsports1.qa
+IN|biggboss24x7	beinsports1fr.qa
+IN|biggboss24x7	beinsports2en.qa
+IN|biggbossott24x7	beinsports2en.qa
+DE|magentasport8	skysport1.de
+DE|magentasport9	skysport2.de
+DE|magentasport10	skysport3.de
+DE|magentasport11	skysport4.de
+IT|topcalcio24	skysportcalcio.it
+NL|travelxpbnl	foxsport1.nl
+US|ufc24 7	espnplus.1
 # end
