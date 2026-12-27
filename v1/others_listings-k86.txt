@@ -808,4 +808,13 @@ US|nbcsnwashington	monumental.sports.network.hd.us2
 US|nbcsnwashington	nbcsportnwashington.us
 US|nbcsportwashington	monumental.sports.network.hd.us2
 US|nbcsportwashington	nbcsportnwashington.us
+ARAB|beinsport8	beinsports1fr.qa
+CA|city2	cfpl.ca
+CA|ctv2halifax	cjch.ca
+CA|globalnewshalifax	ca.ctv (cjch) halifax
+IT|skydazn1	dazn.it
+LATAM|telemundo11pendleton	kffx-dt.us_locals1
+LATAM|telemundointernacional	telemundo.us
+US|nbcsnboston	nbc10wbts.us
+US|telemundokffx	kffx-dt.us_locals1
 # end
