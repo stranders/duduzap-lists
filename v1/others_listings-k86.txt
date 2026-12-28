@@ -1786,4 +1786,6 @@ ES|televisioncanaria	televisióncanaria.es
 DK|viasathistory	history.dk
 DK|vhistory	history.dk
 ES|paramount	paramountchannel.es
+FR|france5	france.5..fr
+BE|france5	france.5..fr
 # end
