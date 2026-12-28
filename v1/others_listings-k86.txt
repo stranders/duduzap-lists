@@ -1765,4 +1765,5 @@ US|showtimewest	us-showtime west
 FR|13emerue	13emerue.mu
 PT|mezzo	mezzo.mu
 CA|wsbk	ca.wsbk (tv-38) boston hd
+US|tcmwest	tmc-us-pacific
 # end

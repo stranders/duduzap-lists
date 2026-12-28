@@ -3504,6 +3504,8 @@ US|ocho	espn8.the.ocho.us2
 US|oncemexico	once.us2
 US|oneamericannews	one.america.news.network.hd.us2
 US|oxygen	oxygen.true.crime.hd.us2
+US|oxygentruecrimewest	oxygen.true.crime.hd.us2
+US|oxygenwest	oxygen.true.crime.hd.us2
 US|pasiones	pasiones.tv.us.us2
 US|qvc1	qvc.hd.us2
 US|realamericanvoice	real.americas.voice.us2
