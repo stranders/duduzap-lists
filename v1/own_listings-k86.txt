@@ -3333,6 +3333,7 @@ US|a3series	atreseries.us2
 US|abclocalish	localish.eastern.us2
 US|abcnews	abc.news.live.us2
 US|accdn	acc.digital.network.us2
+US|adultswimwest	cartoon.network.(pacific).us2
 US|americaheroes	american.heroes.channel.hd.us2
 US|americasvoice	real.americas.voice.us2
 US|americasvoicenews	real.americas.voice.us2
