@@ -56,6 +56,9 @@ PLACE|name.
 - renames-k<N>.txt (D-688): channels that got another name, found each week by the public channel database and a free guide of
   their country. Every entry is "PLACE|name TAB name of today TAB logo TAB name before TAB 2025-09-04", the logo an address
   written short or a whole https address, or "-"; a key once; not half of the entries published before are lost.
+- moved_listings-k<N>.txt (D-717): listings of the free guide files that got another ID, found each week by their letters or name
+  and their programmes. Every entry is "ID before TAB ID of today TAB 2026-12-28", both as the guide files write them, no
+  address; a pair once; not half of the entries published before are lost.
 - games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
   credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
   TAB team TAB state [TAB score TAB score] [TAB record TAB record]", the start in UTC, no more than three days before the
@@ -111,6 +114,8 @@ SEEN_FILE = re.compile(r"game_channels-k\d+\.txt$")
 SEEN = "seen"
 RENAMES_FILE = re.compile(r"renames-k\d+\.txt$")
 RENAMES = "renames"
+MOVED_FILE = re.compile(r"moved_listings-k\d+\.txt$")
+MOVED = "moved"
 SEEN_KEY = re.compile(r"[A-Z0-9]{2,8}\|[^#\s]([^#\t]*[^#\s])?(#[0-9a-f]{8})?$")
 SEEN_DAY = re.compile(r"20\d\d-[01]\d-[0-3]\d$")
 SEEN_ANSWERS = {"right", "wrong", "doubt", "-"}
@@ -158,6 +163,8 @@ def kind_of(name):
         return WRONG
     if RENAMES_FILE.match(name):
         return RENAMES
+    if MOVED_FILE.match(name):
+        return MOVED
     if SEEN_FILE.match(name):
         return SEEN
     return LOGO if LOGOS.match(name) else None
@@ -245,6 +252,14 @@ def entries(text, kind):
                 faults.append(f"line {n}: the ID stands twice")
                 continue
             out[key + "\t" + parts[1]] = parts[-1]
+            continue
+        if kind == MOVED:
+            if len(parts) != 3 or not LISTING_ID.match(key) or not LISTING_ID.match(parts[1]) or key == parts[1] or not SEEN_DAY.match(parts[2]):
+                faults.append(f"line {n}: not 'ID before TAB ID of today TAB day'")
+            elif key + "\t" + parts[1] in out:
+                faults.append(f"line {n}: the pair stands twice")
+            else:
+                out[key + "\t" + parts[1]] = parts[2]
             continue
         bar = key.find("|")
         if bar <= 0 or key.endswith("|") or key != key.strip():
