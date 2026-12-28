@@ -1,6 +1,6 @@
 # DuduZap: channels of the one Arab region that are one Arab state's own, from iptv-org's public channel database.
 # "key TAB state TAB id". Lines that begin with # say nothing.
-# made 2026-12-24
+# made 2026-12-28
 ARAB|1tv	IQ	alawlatv.iq
 ARAB|218	LY	218tv.ly
 ARAB|218news	LY	218news.ly
@@ -289,6 +289,7 @@ ARAB|doros2	SA	iendoros2.sa
 ARAB|doros5	SA	iendoros5.sa
 ARAB|doros6	SA	iendoros6.sa
 ARAB|doros9	SA	iendoros9.sa
+ARAB|dotlebanon	LB	dottvlebanon.lb
 ARAB|dramabadawia	SA	dramabadawia.sa
 ARAB|drpal	SA	drpaltv.sa
 ARAB|dua	IQ	duatv.iq
@@ -402,9 +403,6 @@ ARAB|iendoros9	SA	iendoros9.sa
 ARAB|ifm	TN	ifmtv.tn
 ARAB|imamali	IQ	imamalitv.iq
 ARAB|imamasr	IQ	imamasrtv.iq
-ARAB|imamhussein2	IQ	imamhusseintv2.iq
-ARAB|imamhussein2 ar	IQ	imamhusseintv2.iq
-ARAB|imamhussein3	IQ	imamhusseintv3.iq
 ARAB|imamhussein5	IQ	imamhusseintv5.iq
 ARAB|inews	IQ	inews.iq
 ARAB|iraq24	IQ	iraq24.iq
@@ -570,8 +568,11 @@ ARAB|nrt2	IQ	nrt2.iq
 ARAB|nrt3kids	IQ	nrt3kids.iq
 ARAB|nrt4	IQ	nrt4.iq
 ARAB|nrtsport	IQ	nrtsport.iq
+ARAB|nu	SY	nucetv.sy
 ARAB|nubar	IQ	nubartv.iq
 ARAB|nubarplusplus	IQ	nubarplusplus.iq
+ARAB|nuce	SY	nucetv.sy
+ARAB|nucekurdish	SY	nucetv.sy
 ARAB|oman	OM	omantv.om
 ARAB|omancultural	OM	omantvcultural.om
 ARAB|omanculture	OM	omantvcultural.om
@@ -636,6 +637,7 @@ ARAB|raya3	PS	raya3.ps
 ARAB|rbc	AE	rbctv.ae
 ARAB|redbreeze	TN	nessmaeljadida.tn
 ARAB|redlebanon	LB	redtvlebanon.lb
+ARAB|reefalyemen	YE	reefalyemen.ye
 ARAB|ritmu	KW	ritmutv.kw
 ARAB|rojava	SY	rojavatv.sy
 ARAB|ronahi	SY	ronahitv.sy
@@ -807,6 +809,7 @@ ARAB|yementoday	YE	yementodaytv.ye
 ARAB|youth	DZ	tv6.dz
 ARAB|zad	SA	zadtv.sa
 ARAB|zagros	IQ	zagrostv.iq
+ARAB|zagros24	IQ	zagros24.iq
 ARAB|zahra	DZ	zahratv.dz
 ARAB|zamalek	EG	zamalektv.eg
 ARAB|zilzalclassic	EG	zilzalclassic.eg
@@ -1074,4 +1077,6 @@ ARAB|يمنشباب	YE	yemenshababchannel.ye
 ARAB|ٱلديوانية	IQ	aldiwaniyah.iq
 ARAB|کوردستانتیڤی	IQ	kurdistantv.iq
 ARAB|کەناڵیئامۆژگاری	IQ	amozhgarytv.iq
+ARAB|imamhussein2	IQ	imamhusseintv2.iq
+ARAB|imamhussein3	IQ	imamhusseintv3.iq
 # end

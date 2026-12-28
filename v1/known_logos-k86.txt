@@ -1,6 +1,9 @@
 # DuduZap: channels' own logos, from iptv-org's public channel database. "key TAB logo TAB id": the channel's key as the
 # app writes it, its logo's address written short, and the channel's id in that database. Lines that begin with # say nothing.
-# made 2026-12-24
+# made 2026-12-28
+#carried imamhusseintv2arabic.iq ARAB|imamhussein2
+#carried imamhusseintv3english.iq ARAB|imamhussein3
+#carried imamhusseintv4urdu.iq ARAB|imamhussein4
 #carried tvcajuipiaui.br BR|tvcajui
 #carried 12tvalicante.es ES|12
 #carried 28kanalatolosa.es ES|28kanala
@@ -646,6 +649,7 @@ ARAB|anb	i:8aH3fJq.png	anb.jo
 ARAB|anbar	i:xQOZIGt.png	anbartvchannel.iq
 ARAB|anime	https://shahid.mbc.net/mediaObject/a5893f8d-8488-4c21-ab97-a627f99c7676?height=auto&width=512&croppingPoint=&version=1&type=png	anime.sa
 ARAB|anwar2	i:yHZXPcn.png	anwartv2.iq
+ARAB|arabi	https://pbs.twimg.com/profile_images/2114798118050902016/AU-bDt2g_400x400.jpg	arabi.lb
 ARAB|arabica	i:sTOoDy1.png	arabicatv.lb
 ARAB|arrabiaa	https://freebox.cdn.scw.iliad.fr/medium_Athaqafia_fdc90e055e.png	athaqafia.ma
 ARAB|arryadia	i:XjzK3gZ.png	arryadia.ma
@@ -817,6 +821,7 @@ ARAB|diwan	i:oJBQCGJ.png	diwantv.iq
 ARAB|dmc	i:iy70Xxr.png	dmc.eg
 ARAB|dmcdrama	i:OOXylJI.png	dmcdrama.eg
 ARAB|dohatalquran	i:optCo86.png	dohatalqurantv.qa
+ARAB|dotlebanon	https://pbs.twimg.com/media/HZ_xS1uWsAAypSs?format=jpg&name=large	dottvlebanon.lb
 ARAB|dramabadawia	i:LU1Szx6.png	dramabadawia.sa
 ARAB|drpal	https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg	drpaltv.sa
 ARAB|dua	i:sFm9FMS.png	duatv.iq
@@ -864,6 +869,7 @@ ARAB|eman	i:QmgaPSi.png	emantv.iq
 ARAB|en	i:KnKTjev.png	entv.sa
 ARAB|ennahar	i:C0TCA1s.png	ennahartv.dz
 ARAB|ertu1	i:uuIqiAy.png	ertu1.eg
+ARAB|ertu2	u:ar/2/2e/%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9.png?utm_source=ar.wikipedia.org&utm_campaign=index&utm_content=original	ertu2.eg
 ARAB|ertu4alkanal	i:cfgcZCn.png	ertu4alkanal.eg
 ARAB|ertu5alaskandria	i:cw4oJkF.png	ertu5alaskandria.eg
 ARAB|ertu6aldelta	i:MUyGmfr.png	ertu6aldelta.eg
@@ -923,9 +929,9 @@ ARAB|iendoros10	i:boqakNi.png	iendoros10.sa
 ARAB|ifm	i:9oEaZ9Y.png	ifmtv.tn
 ARAB|imamali	i:3ljuok7.png	imamalitv.iq
 ARAB|imamasr	i:SLoSBTh.png	imamasrtv.iq
-ARAB|imamhussein2	i:IXVSPdJ.png	imamhusseintv2.iq
-ARAB|imamhussein3	i:emQRHQZ.png	imamhusseintv3.iq
-ARAB|imamhussein4	i:0UYcylY.png	imamhusseintv4.iq
+ARAB|imamhussein2 ar	i:IXVSPdJ.png	imamhusseintv2arabic.iq
+ARAB|imamhussein3 en	i:emQRHQZ.png	imamhusseintv3english.iq
+ARAB|imamhussein4urdu	i:0UYcylY.png	imamhusseintv4urdu.iq
 ARAB|imamhussein5	i:Oq2Ve7C.png	imamhusseintv5.iq
 ARAB|imamhussein6	i:lqhU0PY.png	imamhusseintv6.iq
 ARAB|inews	i:9lOuzHQ.png	inews.iq
@@ -1146,8 +1152,11 @@ ARAB|nrt2	i:MG0wdg7.png	nrt2.iq
 ARAB|nrt3kids	i:hSEQUXy.png	nrt3kids.iq
 ARAB|nrtsport	https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png	nrtsport.iq
 ARAB|ntvuae	https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE	ntvuaehd.ae
+ARAB|nu	https://nucetv.net/uploads/logo/logo_68ecf57b34eac2-88884691.png	nucetv.sy
 ARAB|nubar	i:h4LWHr5.png	nubartv.iq
 ARAB|nubarplusplus	https://i.ibb.co/XpgWb6B/IMG-20230628-140407.jpg	nubarplusplus.iq
+ARAB|nuce	https://nucetv.net/uploads/logo/logo_68ecf57b34eac2-88884691.png	nucetv.sy
+ARAB|nucekurdish	https://nucetv.net/uploads/logo/logo_68ecf57b34eac2-88884691.png	nucetv.sy
 ARAB|oman	i:rBftT9x.png	omantv.om
 ARAB|omancultural	i:b38wNPK.png	omantvcultural.om
 ARAB|omanmubashir	i:UkQTR5b.png	omantvmubashir.om
@@ -1240,6 +1249,7 @@ ARAB|raya3	https://www.rayatv.ps/images/logo_tv.png	raya3.ps
 ARAB|rbc	i:an0ZrVM.png	rbctv.ae
 ARAB|redbreeze	i:66CJtdz.png	nessmaeljadida.tn
 ARAB|redlebanon	i:bWwY885.png	redtvlebanon.lb
+ARAB|reefalyemen	https://yt3.googleusercontent.com/dzzKQtc-Oe8OsJZKcZDV_hXpMn2Zh9WbaolbCQvmmkmsWHadc_79usOpSpFT3JiLVUCjORnzsA=s900-c-k-c0x00ffffff-no-rj	reefalyemen.ye
 ARAB|ritmu	https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10	ritmutv.kw
 ARAB|rojava	i:42noysO.png	rojavatv.sy
 ARAB|romance	i:Qh3QRtN.png	romance.sa
@@ -1435,6 +1445,7 @@ ARAB|yementoday	i:8TzcJu5.png	yementodaytv.ye
 ARAB|youth	i:nu0CpJn.png	tv6.dz
 ARAB|zad	i:GqTAMwt.png	zadtv.sa
 ARAB|zagros	i:9Mspf32.png	zagrostv.iq
+ARAB|zagros24	https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png	zagros24.iq
 ARAB|zahra	i:mzCrpqj.png	zahratv.dz
 ARAB|zamalek	i:yrLeg9k.png	zamalektv.eg
 ARAB|zeeaflam	i:ZxknutA.png	zeeaflam.ae
@@ -2285,6 +2296,7 @@ AR|tiv	i:gsgXGEj.png	tivtelevision.ar
 AR|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
 AR|tn	i:vFwPhPS.png	tn.ar
 AR|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
+AR|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
 AR|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 AR|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 AR|tooncast	i:3yXRbQy.png	tooncast.us
@@ -2672,6 +2684,9 @@ AU|muntazar	i:JcWkcqu.png	muntazartv.au
 AU|mynepal	i:XgXqAqQ.png	mynepaltv.au
 AU|naturetime	https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png	naturetime.ca
 AU|news24	https://cf-images.ap-southeast-2.prod.boltdns.net/v1/static/5647924203001/8e3eba6d-3ed7-4687-8793-ce06bebb0f37/4f567b79-c56c-426c-91c3-0b277e41879e/1920x1080/match/image.jpg	news24.au
+AU|news24onlinelivestream1	i:yRni2rT.png	news24onlinelivestream1.au
+AU|news24onlinelivestream2	i:yRni2rT.png	news24onlinelivestream2.au
+AU|news24onlinelivestream3	i:yRni2rT.png	news24onlinelivestream3.au
 AU|news24weather	i:HkBec1e.png	news24weather.au
 AU|news24world	i:mzc1nJS.png	news24world.au
 AU|ngaarda	i:HmGCcLr.png	ngaardatv.au
@@ -3327,6 +3342,7 @@ BG|b1bbox	i:MKoB3bW.png	b1bbox.bg
 BG|b1bsport	i:OMUnNQl.png	b1bsport.bg
 BG|balkanika	i:ak4jyZu.png	balkanikatv.bg
 BG|balkanikamusic	i:ak4jyZu.png	balkanikatv.bg
+BG|balkanmusic	https://balkanmusictv.com/wp-content/uploads/2026/11/BBalkan-Music-logo-so-televison2-posvetlo2.png	balkanmusictv.bg
 BG|bch	i:a96iXGL.png	bhtv.bg
 BG|bgdnes	i:Q4Yomel.jpeg	bgdnestv.bg
 BG|bgmusic	i:rBNiebL.png	bgmusicchannel.bg
@@ -3663,6 +3679,7 @@ BO|agendaminera	i:hg2PiIn.png	agendamineratv.bo
 BO|agro	i:rCLjvGj.jpg	agrotv.bo
 BO|aiquilenaradio	i:uJy75i0.png	aiquilenaradioytelevision.bo
 BO|alegria	i:MIBZ2pZ.png	alegriatv.bo
+BO|amc	t:commons/3/34/AMC_logo_2019.svg/960|p	amc.bo
 BO|americagigavisiontarija	i:wo1Az2r.jpeg	americatvgigavisiontarija.bo
 BO|amitel	https://amiteltv.com/wp-content/uploads/2026/01/LOGO-SIN-FONDO-WEB.png	amiteltv.bo
 BO|an	i:RNs3KM1.png	antv.bo
@@ -4082,7 +4099,6 @@ BR|cbnrio	https://i.ibb.co/dkCfz7B/l7d-Eil-R-400x400.jpg	cbnrio.br
 BR|cbnriodejaneiro	https://i.ibb.co/dkCfz7B/l7d-Eil-R-400x400.jpg	cbnrio.br
 BR|cbnsaopaulo	https://i.ibb.co/MgPD8sF/5d2ceea1b6df0.png	cbnsp.br
 BR|cbnsp	https://i.ibb.co/MgPD8sF/5d2ceea1b6df0.png	cbnsp.br
-BR|cc	https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png	comedycentralbrasil.br
 BR|central	i:22jXTu4.png	centraltv.br
 BR|channel11	i:LP1tlVV.png	intertvcabugi.br
 BR|chef	i:UYksTee.png	cheftv.br
@@ -4102,14 +4118,12 @@ BR|cnnbrasil	t:commons/5/5f/CNN_Brasil.svg/960|p	cnnbrasil.br
 BR|cnnbrasilmoney	u:pt/c/cb/CNN_Brasil_Money.jpg	cnnbrasilmoney.br
 BR|combate	i:ZPYK5jr.png	combate.br
 BR|combrasil	i:GrjGwKM.png	combrasil.br
-BR|comedycentralbrasil	https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png	comedycentralbrasil.br
 BR|comedycentrallatinamerica	t:commons/a/aa/Comedy_Central_2018.svg/960|p	comedycentrallatinamerica.us
 BR|comedycentralpluto	https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png	comedycentralplutotv.us
 BR|comedycentralsouthparkcolecaocartman	https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png	southparkcolecaocartman.us
 BR|comedycentralsouthparkcolecaokenny	https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png	southparkcolecaokenny.us
 BR|comedycentralsouthparkcolecaokyle	https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png	southparkcolecaokyle.us
 BR|comedycentralsouthparkcolecaostan	https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png	southparkcolecaostan.us
-BR|comedycentralweb	https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png	comedycentralbrasil.br
 BR|conectamais	i:qHwTWlz.png	conectamaistv.br
 BR|conectaplus	i:qHwTWlz.png	conectamaistv.br
 BR|conectvbrasil	i:XN6jjMR.png	conectvbrasil.br
@@ -4576,6 +4590,7 @@ BR|tiktokradiobrasil	https://static.wikia.nocookie.net/logopedia/images/f/f4/Tik
 BR|timesbrasil	t:commons/b/bc/Times_Brasil_CNBC_logo_2025.svg/960|p	timesbrasil.br
 BR|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
 BR|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
+BR|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
 BR|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 BR|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.br
 BR|tntsport2	i:E6pLvOV.png	tntsports2.br
@@ -5266,6 +5281,7 @@ CA|canadastar	i:57iXCDh.png	canadastartv.ca
 CA|canadianarab	i:rAZBgir.png	canadianarabtv.ca
 CA|canadianhomeshopping	t:commons/a/ab/TSC_logo.svg/960|p	tsc.ca
 CA|canald	t:en/5/55/CanalD.svg/960|p	canald.ca
+CA|canaldelassemblee	i:KFhhkEB.png	assembleenationaleduquebec.ca
 CA|canalindigo	i:QODDV67.png	canalindigo.ca
 CA|canalindigo2	i:qtEbVQI.png	canalindigo2.ca
 CA|canalindigo3	u:commons/1/12/Indigo_logo_2011.png	canalindigo3.ca
@@ -5306,6 +5322,7 @@ CA|citynewsvancouver	https://m.media-amazon.com/images/I/51Icdznow+L.png	citynew
 CA|citynewswinnipeg	https://m.media-amazon.com/images/I/51Icdznow+L.png	citynewswinnipeg.ca
 CA|citytvsaskatchewan	t:commons/9/9e/Citytv_logo.svg/960|p	citytvsaskatchewan.ca
 CA|cjil	u:en/8/8b/Miracle_Channel_logo.jpg	miraclechannel.ca
+CA|cjondt	i:KQtQg5y.png	ntv.ca
 CA|cknofm	i:sF2g7KE.png	cknofm.ca
 CA|classicalfm	https://proxy.zeno.fm/content/stations/f568c6c5-0b55-447d-a878-1b4fcf7afcec/image/?u=1713937709000	classicalfm.ca
 CA|classique	i:k8zuTtt.png	classiquetv.ca
@@ -5513,6 +5530,7 @@ CA|ncislosangeles	https://images.pluto.tv/channels/66a106c8a79dea0008aa5ef3/colo
 CA|neepawaaccess	i:m69BINt.png	neepawaaccesstv.ca
 CA|netvtoronto	i:WXRBuOW.png	netvtoronto.ca
 CA|newdetectives	https://images.pluto.tv/channels/62bdabbc5611f2000761ca30/colorLogoPNG.png	thenewdetectives.us
+CA|newfoundland	i:KQtQg5y.png	ntv.ca
 CA|news99	i:a3WzZ3Z.png	news99.ca
 CA|newsforum	i:hhqqiqg.png	thenewsforum.ca
 CA|nhlcentreice1	i:pBKZZ8z.png	nhlcentreice1.ca
@@ -5533,8 +5551,6 @@ CA|nickelodeonspongebobsquarepants	https://images.pluto.tv/channels/63f87d057533
 CA|nickelodeontortuesninja	https://images.pluto.tv/channels/62e9566e27ce19000732ec85/colorLogoPNG.png	tortuesninjatv.us
 CA|nicktoons	t:commons/b/be/Nicktoons_Logo_2023.svg/500|p	nicktoons.ca
 CA|noovo	t:commons/5/52/Noovo_logo.png/960	noovo.ca
-CA|noovoestrie	t:commons/5/52/Noovo_logo.png/960	noovoestrie.ca
-CA|noovoquebec	t:commons/5/52/Noovo_logo.png/960	noovoquebec.ca
 CA|nous	i:pSCAX1v.png	noustv.ca
 CA|novascotialegislative	i:JGOw3TZ.png	novascotialegislativetv.ca
 CA|nrb	i:oGNhnV3.png	nrbtv.ca
@@ -5545,6 +5561,7 @@ CA|omni	t:commons/a/a3/Omni_TV_2018.svg/960|p	omnitelevision.ca
 CA|one	u:en/a/af/ONE_TV_2021_logo.png	one.ca
 CA|onn	i:4nHnyyB.png	onntv.ca
 CA|ontariohockeyleague	i:Buy6kwX.png	ontariohockeyleague.ca
+CA|ontarioparliamentary	i:xKXs6ER.png	legislativeassemblyofontario.ca
 CA|opn	i:xKXs6ER.png	legislativeassemblyofontario.ca
 CA|out	i:kee5fPT.png	outtv.ca
 CA|oxygentruecrime	t:commons/d/df/Oxygen_TV_%282017_Logo%29.svg/960|p	oxygentruecrime.ca
@@ -8308,6 +8325,7 @@ CO|caracolinternacional	i:h7LWbt5.png	caracolinternacional.co
 CO|caracolmix	i:8Ekj4iw.jpeg	caracolmix.co
 CO|caracolmovil	i:HvbV0Cf.png	caracolmovil.co
 CO|carare	i:rA9Y0Z1.jpg	cararetv.co
+CO|cartoonito	t:commons/a/a5/Cartoonito_-_Logo_2021.svg/960|p	cartoonito.co
 CO|cartoonlatinamerica	t:commons/8/80/Cartoon_Network_2010_logo.svg/960|p	cartoonnetworklatinamerica.us
 CO|cayavision	i:9MGNolk.png	cayavision.co
 CO|ccm	i:y2Fj7n4.png	ccmtelevision.co
@@ -8383,6 +8401,7 @@ CO|cucutateve	i:3WGM8Ji.jpeg	cucutatv.co
 CO|cumaral	i:bADdOXX.png	cumaraltv.co
 CO|deportesrcn	i:PY1bdgI.png	deportesrcn.co
 CO|dhe	i:nsttoEa.png	dhe.co
+CO|discoveryhomehealth	t:commons/9/90/Discovery_H%26H_Logo_2022.webp/960|p	discoveryhomehealth.co
 CO|discoverykidslatinamerica	https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png	discoverykidslatinamerica.us
 CO|discoverylatinamerica	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannellatinamerica.us
 CO|disneyjuniorlatinamerica	t:commons/e/e3/2024_Disney_Jr._Logo.svg/500|p	disneyjrlatinamerica.ar
@@ -8632,6 +8651,7 @@ CO|surcolombiana	i:bajTeQN.jpeg	surcolombianatv.co
 CO|survision	i:crdKw3D.png	survisiontv.co
 CO|tamesisteve	i:HxFRHvu.png	tamesisteve.co
 CO|tamevision	i:xZ9gGYu.jpeg	tamevision.co
+CO|tcmlatinamerica	i:QpDkrmT.png	tcmlatinamerica.us
 CO|tdicolombia	i:svNeBNv.png	tdicolombia.co
 CO|teleaguadas	i:PIwflTF.png	teleaguadas.co
 CO|teleamalfi	i:q1R8Sip.png	teleamalfi.co
@@ -9275,6 +9295,7 @@ DE|adriamusic	i:QoDpnKg.png	adriamusictelevision.de
 DE|adventureearth	i:94Pq9Io.png	adventureearth.de
 DE|ae	t:commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg/500|p	crimeplusinvestigation.de
 DE|ahistory	i:fVyTIbZ.png	autentichistory.de
+DE|akibaanime	https://framerusercontent.com/images/YSStFEI9fN4jb9wa8G6CzRRLyc.png	akibaanime.de
 DE|alexberlin	i:eTmHk4e.png	alexberlin.de
 DE|allehassenchris	https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png	allehassenchris.de
 DE|allgau	t:commons/8/8e/Allg%C3%A4u_TV_Logo_%282021%29.svg/960|p	allgautv.de
@@ -9473,6 +9494,7 @@ DE|hsetrend	i:qwh2urX.png	hsetrend.de
 DE|icarlyplus	i:Wy73ywD.png	icarlyplus.us
 DE|ilmenauerstudentenfernsehfunk	i:1V3UXVb.jpg	istuff.de
 DE|iltestimone	https://images.pluto.tv/channels/61fbd3f0733df400076c9a2d/colorLogoPNG.png	iltestimone.de
+DE|imamhussein2 ar	i:IXVSPdJ.png	imamhusseintv2arabic.iq
 DE|investigationbypluto	https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png	investigationbyplutotv.de
 DE|isar	i:5sHzZAh.png	niederbayerntvlandshut.de
 DE|istuff	i:1V3UXVb.jpg	istuff.de
@@ -10905,8 +10927,8 @@ EC|yasuni	i:6io72Oy.jpeg	yasunitv.ec
 EC|yasunimedios	i:6io72Oy.jpeg	yasunitv.ec
 EC|zaracay	i:6q0Gp9R.png	zaracaytv.ec
 EC|zucanal	i:cFEHe0o.png	zucanal.ec
-EE|1plus2	https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512	1plus2.ee
-EE|1plus2international	https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512	1plus2.ee
+EE|1plus2	https://i.ibb.co/k2v2v9TM/1-2-2023.png	1plus2.ee
+EE|1plus2international	https://i.ibb.co/k2v2v9TM/1-2-2023.png	1plus2.ee
 EE|7d7	i:WrQI2EN.png	7d7.ee
 EE|alo	i:WS2rNI5.png	alotv.ee
 EE|aru	i:LBZip3s.jpg	arutv.ee
@@ -11209,7 +11231,6 @@ ES|congresodelosdiputados5	i:2LAzcH8.jpg	congresodelosdiputados5.es
 ES|constancemeyerjuezaenpracticas	i:OTSVrpf.png	constancemeyerjuezaenpracticas.us
 ES|cordoba	i:qVe0hET.png	cordobatv.es
 ES|cortsvalencianes	i:bVkRBg5.png	cortsvalencianes.es
-ES|cosmo	i:L2KKKuB.png	cosmo.es
 ES|costadelsol	i:01acb17.png	costadelsoltv.es
 ES|costanoroeste	i:iM9AN6Z.png	costanoroestetvsanlucardebarrameda.es
 ES|costanoroestesanlucardebarrameda	i:iM9AN6Z.png	costanoroestetvsanlucardebarrameda.es
@@ -12667,6 +12688,7 @@ FR|traceafrikora	i:CQDdnhp.png	traceafrikora.fr
 FR|traceayiti	i:KkJ6fet.png	traceayiti.fr
 FR|tracebrazuca	i:DFBocPu.png	tracebrazuca.fr
 FR|tracecaribbean	i:ZHD7Vxy.png	tracecaribbean.fr
+FR|tracechristmas	u:fr/1/1c/Tracechristmas2022.png	tracechristmas.fr
 FR|tracegospel	i:X0UmU3K.png	tracegospel.fr
 FR|tracehiphop	i:9E7zEwT.png	tracehiphop.fr
 FR|traceivoire	i:W2l3rVx.png	traceivoire.fr
@@ -12683,6 +12705,7 @@ FR|tracesportstars	i:FabFP5A.png	tracesportstars.fr
 FR|tracetoca	i:6SpWnBR.png	tracetoca.fr
 FR|traceurban	i:DLIbUMx.png	traceurban.fr
 FR|tracevanillaislands	i:ngF58fe.png	tracevanillaislands.fr
+FR|tracexmas	u:fr/1/1c/Tracechristmas2022.png	tracechristmas.fr
 FR|trailers	i:RwZ1hCN.png	trailers.es
 FR|trek	i:TcF53W4.png	trek.fr
 FR|troll	i:yORx97G.png	trolltv.us
@@ -13031,6 +13054,7 @@ GB|daznproleague3	i:4H7cI2X.png	daznproleague3.uk
 GB|daznwomensfootball	https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/1ccbd6b3-d27d-4f22-a4ae-3eabb4c9e062-width200-quality90.png	daznwomensfootball.uk
 GB|deadlywomen	i:dDVZ5Vd.png	deadlywomen.us
 GB|deen	i:Zp62Nbd.png	deentv.uk
+GB|dem	https://stream.tvdem.com/dem-tv.png	demtv.uk
 GB|dennisgnasher	https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DennisandGnasher1996.jpg/1280px-DennisandGnasher1996.jpg	dennisandgnasher.uk
 GB|der	https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Der%20TV.jpeg	dertv.uk
 GB|directstore	i:QG44w9J.png	directstoretv.uk
@@ -18084,8 +18108,7 @@ IR|ifilm en	u:commons/b/b9/IFILM.png	ifilmenglish.ir
 IR|ifilm2	u:fa/c/ce/Ifilm2logo.png	ifilm2.ir
 IR|ifilmpersian	u:commons/b/b9/IFILM.png	ifilmpersian.ir
 IR|ilam	t:commons/5/50/Ilam_TV.png/960	ilamtv.ir
-IR|imamhussein1	i:pDdUvz7.png	imamhusseintv1.ir
-IR|imamhusseintv1	https://live.imamhussein.tv/streamassest/images/1.png	imamhusseintv1.ir
+IR|imamhussein1farsi	https://live.imamhussein.tv/streamassest/images/1.png	imamhusseintv1farsi.ir
 IR|iranbeauty	i:e8vc8vh.jpg	iranbeauty.ir
 IR|iranearyaee	i:EYlcV3e.png	iranearyaeetv.ir
 IR|iraneman	https://static.telewebion.com/channelsLogo/9ee212fa-ad8b-45eb-a5fa-d737b4b6ef05/default	iraneman.ir
@@ -19646,6 +19669,7 @@ KE|romanzaplusafrica	i:HYg75w2.png	romanzaplusafrica.ke
 KE|sasa	i:wOe4shP.png	sasatv.ke
 KE|sautiyarehema	i:M2Fnxj7.png	sayaretv.ke
 KE|sayare	i:M2Fnxj7.png	sayaretv.ke
+KE|secretoffuture	https://vofsounds.com/logo.png	secretoffuturetv.ke
 KE|shifu	i:k2dli8o.png	shifutv.ke
 KE|shiloh	i:UN9yINb.jpg	shilohtv.ke
 KE|signs	i:rNmrcxY.jpg	signstv.ke
@@ -19929,7 +19953,7 @@ KR|animax	t:commons/6/6f/Animax.png/960	animax.kr
 KR|anione	i:2zq8PDL.png	anione.kr
 KR|aniplus	i:ZDDMrQG.png	aniplus.kr
 KR|arirang	i:Asu5pE9.png	arirangtv.kr
-KR|arirangradio	i:dtfiG9k.png	arirangradio.kr
+KR|arirangradio	i:5lPfpmV.png	arirangradio.kr
 KR|artarte	i:2LMURWO.png	arttvarte.kr
 KR|asia	i:Sl5Shjg.png	asiauhd.kr
 KR|asiam	i:UgZXkzN.png	asiam.kr
@@ -20975,8 +20999,6 @@ LU|televisiounsteesel	i:v2HogG0.png	televisiounsteesel.lu
 LU|todayradio	i:O1c6wpt.png	todayradio.lu
 LU|uelzechtkanal	i:pxkNrjj.png	uelzechtkanal.lu
 LU|wedotvmovie	i:GYw6dpI.png	wedotvmovies.ch
-LV|1plus2	https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512	1plus2.ee
-LV|1plus2international	https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512	1plus2.ee
 LV|360	i:bnSydaN.png	360tv.lv
 LV|4y	https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg/revision/latest/scale-to-width-down/500	4y.lv
 LV|8tv	i:F8P8GY3.png	8tv.lv
@@ -21595,7 +21617,6 @@ MN|mkino	https://www.mongolsat.mn/assets/img/channel/24.png	mkino.mn
 MN|mn25	https://www.mongolsat.mn/assets/img/channel/5.png	tv25.mn
 MN|mnb	i:RdRd0to.png	mnb.mn
 MN|mnbfamily	https://www.mongolsat.mn/assets/img/channel/23.png	mnbfamily.mn
-MN|mnbgerbul	https://www.mongolsat.mn/assets/img/channel/23.png	mnbfamily.mn
 MN|mnbmongoliinmedee	https://www.mongolsat.mn/assets/img/channel/21.png	mnbmongoliinmedee.mn
 MN|mnbworld	https://www.mongolsat.mn/assets/img/channel/22.png	mnbworld.mn
 MN|mnbгэрбүл	https://www.mongolsat.mn/assets/img/channel/23.png	mnbfamily.mn
@@ -22305,6 +22326,7 @@ MX|super12	i:dLHIvKz.png	superchannel12.mx
 MX|super9	i:TntqGmR.png	super9tv.mx
 MX|tamazvision	i:oOPaxij.jpeg	tamazvision.mx
 MX|tccncanalonce	i:TaHEUC2.jpeg	tccncanalonce.mx
+MX|tcmlatinamerica	i:QpDkrmT.png	tcmlatinamerica.us
 MX|tdnmexico	i:NtuBmQC.png	tdnmexico.mx
 MX|tele10	i:wuuA9UL.png	tele10.mx
 MX|tele4ojocaliente	i:TkzIqR2.jpg	tele4ojocaliente.mx
@@ -22366,6 +22388,7 @@ MX|tlnovelaseuropa	i:8AKW7Uu.png	tlnovelaseuropa.mx
 MX|tlnovelaslatinamerica	i:Rvm38Mu.png	tlnovelaslatinamerica.mx
 MX|tlnovelasmexico	u:commons/6/62/Tlnovelas_logo_2021.png	tlnovelasmexico.mx
 MX|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
+MX|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.mx
 MX|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 MX|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.mx
 MX|tooncast	i:3yXRbQy.png	tooncast.us
@@ -22657,7 +22680,8 @@ MZ|eco	i:1V6VENw.png	ecotv.mz
 MZ|focos	i:CmfyYHG.jpeg	focostv.mz
 MZ|ftv	i:M0FMe3Z.png	ftv.mz
 MZ|gloom	i:OZUMm0c.png	gloomchannel.mz
-MZ|gungu	i:M7jFW4C.png	gungutv.mz
+MZ|gospel	i:NnavIAU.jpeg	gospeltv.mz
+MZ|gungu	i:1TBbo2C.jpeg	gungutv.mz
 MZ|haq	i:rs1Xvkt.png	haqtv.mz
 MZ|indiconews	i:QCO0XaY.jpeg	indiconewstv.mz
 MZ|iqra	i:1gRXL9P.png	itv.mz
@@ -23298,6 +23322,7 @@ NL|htr	i:IlwVHX0.png	htrtv.nl
 NL|hypevisualradio	https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png	hypevisualradio.nl
 NL|ideaal	i:JLYQFoX.png	ideaaltv.nl
 NL|ijsselmond	i:dXjlcyY.png	ijsselmondtv.nl
+NL|imamhussein2 ar	i:IXVSPdJ.png	imamhusseintv2arabic.iq
 NL|infast	https://cdn.uc.assets.prezly.com/42ab0c78-fd11-4b3c-88cb-64d9dd642f23/InFast_landscape-red.png	infast.nl
 NL|inplus	i:jx1HvKq.png	inplus.nl
 NL|intravel	https://cdn.uc.assets.prezly.com/731574b6-2dab-4d87-85cf-fa48648b845a/INTRAVELLandscapeColor.png	intravel.nl
@@ -24544,8 +24569,7 @@ PG|tvwansport3	i:xyA4LFd.png	tvwansports3.pg
 PG|tvwansport4	i:QNFmXbl.png	tvwansports4.pg
 PH|96 3easyrock	i:IMFwHbp.png	963easyrock.ph
 PH|a2z	i:1zsdloF.png	a2z.ph
-PH|abante	t:commons/d/d9/Abante_masthead.svg/500|p	abantetv.ph
-PH|abanteteletabloid	t:commons/d/d9/Abante_masthead.svg/500|p	abantetv.ph
+PH|abantenews	i:1h0XQlb.png	abantenewstv.ph
 PH|abscbnnews	i:odwRbRk.png	anc.ph
 PH|abscbnsportplusactionglobal	i:944fbor.png	abscbnsportsplusactionglobal.ph
 PH|aksyoninternational	i:oesGsK5.png	aksyontvinternational.ph
@@ -25839,6 +25863,7 @@ PY|tigosport	t:commons/3/3b/Tigo_Sports_2025.png/960	tigosports.py
 PY|tigosportplus	t:commons/3/3b/Tigo_Sports_2025.png/960	tigosportsplus.py
 PY|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
 PY|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
+PY|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
 PY|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 PY|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 PY|tooncast	i:3yXRbQy.png	tooncast.us
@@ -25884,7 +25909,7 @@ RO|10	i:qmRnD0M.png	digi24.ro
 RO|24mixteleshop	https://static.wikia.nocookie.net/logopedia/images/d/dc/24_Mix_Teleshop.svg/revision/latest/scale-to-width-down/512	24mixteleshop.ro
 RO|365	i:2cLx4ja.png	hd365tv.ro
 RO|3fm	https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512	antena3cnn.ro
-RO|a7	i:RmFg8BN.png	a7tv.ro
+RO|7tv	https://static.wikia.nocookie.net/logopedia/images/a/a3/Sapte_TV.svg/revision/latest/scale-to-width-down/500	saptetv.ro
 RO|acasa	t:commons/4/49/Acasa_2022_flat.png/960	acasa.ro
 RO|acasa2	https://static.wikia.nocookie.net/logopedia/images/f/fb/Acasa_Gold_2022.svg/revision/latest/scale-to-width-down/512	acasagold.ro
 RO|acasaclasic	https://static.wikia.nocookie.net/logopedia/images/f/fb/Acasa_Gold_2022.svg/revision/latest/scale-to-width-down/512	acasagold.ro
@@ -26152,6 +26177,7 @@ RO|rrtm	https://myradioonline.ro/public/uploads/radio_img/radio-romania-targu-mu
 RO|rtvd	i:jA1DnDu.png	radiotelevizuneadiasporei.ro
 RO|salajeanulinfo	i:IoSqOH7.png	salajeanulinfo.ro
 RO|sangeorz	https://sangeorztv.ro/wp-content/uploads/2025/12/sangeorz-tv-3.png	sangeorztv.ro
+RO|sapte	https://static.wikia.nocookie.net/logopedia/images/a/a3/Sapte_TV.svg/revision/latest/scale-to-width-down/500	saptetv.ro
 RO|sens	https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523	senstv.ro
 RO|shopon	https://static.wikia.nocookie.net/logopedia/images/9/9c/Shop_On_TV.svg/revision/latest/scale-to-width-down/500	shopontv.ro
 RO|skyshowtime1	https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest/scale-to-width-down/500	skyshowtime1.ro
@@ -28975,6 +29001,7 @@ SE|history2nordic	t:commons/c/c9/History2_logo_%282022%29.svg/500|p	history2nord
 SE|hits	i:EPYOSwZ.png	tv4hits.se
 SE|hogspanning	https://images.pluto.tv/channels/6537abf42cf1310008441686/colorLogoPNG.png	hogspanning.se
 SE|houseoflies	https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoPNG_1769415649672.png	houseoflies.se
+SE|imamhussein2 ar	i:IXVSPdJ.png	imamhusseintv2arabic.iq
 SE|investigationdiscovery	t:commons/3/35/InvestigationDiscoveryLogo2020.svg/960|p	investigationdiscovery.se
 SE|jerseyshorefamilyvacation	https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoPNG.png	jerseyshorefamilyvacation.se
 SE|jonkopingslokal	i:qymrxAV.png	jonkopingslokaltv.se
@@ -30584,7 +30611,7 @@ TR|almahriah	i:GgEeTNr.png	almahriahtv.tr
 TR|alqanat9	i:HC91Mho.png	alqanat9.tr
 TR|alrafidain	i:rjXDCN5.png	alrafidaintv.tr
 TR|altas	i:XaJ7fp6.png	altastv.tr
-TR|alzahraturkic	i:QEHKGnG.png	alzahratvturkic.tr
+TR|alzahra tr	i:QEHKGnG.png	alzahratvturkish.tr
 TR|amc	https://yt3.googleusercontent.com/Y2IRtAvvD_XR5pHphr1NmomnO314b6DremGbfjM2xN8Sxzu49UPR-n4Pjjn0w-c17JjfXdz7Sg=s160-c-k-c0x00ffffff-no-rj	amctv.tr
 TR|anadoluagency	i:dWElJll.png	anadoluagency.tr
 TR|anadoluajansı	i:dWElJll.png	anadoluagency.tr
@@ -30751,6 +30778,7 @@ TR|gemtravel	i:eQkBb4G.png	gemtravel.tr
 TR|go2travel	https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXOXOD_HyYqXWUcHbDcNdwuYtdJmw9_gMaoS4q6xJ80Ss7VhYx6Bx1h6FsbbhUoDncekY&usqp=CAU	go2travel.tr
 TR|gonca	i:TwqIJwo.png	goncatv.tr
 TR|grt	i:eRR0gkC.png	grt.tr
+TR|gunesfm	https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png	radyogunes.tr
 TR|guneydogu	i:JT5pp3Y.png	guneydogutv.tr
 TR|guneytarsus	i:solQ9nj.png	guneytvtarsus.tr
 TR|gzt	t:commons/e/ef/GZT_logo.svg/960|p	gzt.tr
@@ -30867,6 +30895,8 @@ TR|powerturkeniyiler	i:CM2Z9lg.png	powerturkeniyiler.tr
 TR|powerturkslow	i:tQSoQXW.png	powerturkslow.tr
 TR|powerturktaptaze	i:a5nW3HU.png	powerturktaptaze.tr
 TR|qaf	i:hrk7Uce.png	qaftv.tr
+TR|radyogunes	https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png	radyogunes.tr
+TR|radyogunes94 8fm	https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png	radyogunes.tr
 TR|rehber	i:fpkaw78.png	rehbertv.tr
 TR|rumeli	i:xpRPX3a.png	rumelitv.tr
 TR|saban	https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png	sabantv.tr
@@ -32460,7 +32490,8 @@ US|americasauction	i:YKhnHE6.png	americasauctionchannel.us
 US|americasnexttopmodel	https://images.pluto.tv/channels/68679fc6bb46d0bdd38ac9a4/colorLogoPNG_1756466390265.png	americasnexttopmodel.us
 US|americastestkitchen	i:prMkTsZ.png	americastestkitchen.us
 US|americasvalue	i:bNjiEfi.png	americasvaluechannel.us
-US|americasvoicenews	i:C4w0eYC.png	americasvoicenews.us
+US|americasvoice	t:commons/5/5c/Logo_Real_America%27s_Voice.svg/960|p	realamericasvoice.us
+US|americasvoicenews	t:commons/5/5c/Logo_Real_America%27s_Voice.svg/960|p	realamericasvoice.us
 US|americateve	u:en/a/af/Am%C3%A9rica_Tev%C3%A9_Logo.png	americateve.us
 US|americavsaddiction	i:iPt3wZ2.png	americavsaddiction.us
 US|ameritrade	https://images-na.ssl-images-amazon.com/images/I/71CZKwin9mL.png	ameritrade.us
@@ -32983,6 +33014,7 @@ US|cbsnewssacramento	i:0e1kSGX.png	cbsnewssacramento.us
 US|cbsnewstexas	i:PWXK33U.png	cbsnewsdfw.us
 US|cbsnliveevent	https://tvpmlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/70/06/67/USBA370000104_20200915T081312.png	cbsnliveevent.us
 US|cbssport^cbs sports hq	i:q8BENJg.png	cbssportshq.us
+US|cbssportgolazo	https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png	cbssportsgolazonetwork.us
 US|cbssportnetwork	i:A8CnA8g.png	cbssportsnetworkusa.us
 US|cbssportusa	i:A8CnA8g.png	cbssportsnetworkusa.us
 US|cbtvinternacional	i:7TaaMyJ.png	cbtvinternacional.us
@@ -33374,7 +33406,7 @@ US|dcc	i:YBWbiWZ.png	dcc.us
 US|dccouncilhearingroom120	i:8fljC7g.png	dccouncilhearingroom120.us
 US|dccouncilhearingroom123	i:DIau0GB.png	dccouncilhearingroom123.us
 US|dccouncilhearingroom412	i:DIau0GB.png	dccouncilhearingroom412.us
-US|dcn	i:DIau0GB.png	dcn.us
+US|dcn	i:GGZ8BQ8.png	districtofcolumbianetwork.us
 US|dcnewsnow	t:en/9/9e/Heroes_%26_Icons_logo.svg/960|p	wdvmtv251.us
 US|dctv23	i:HmOr2m8.png	douglascountytv.us
 US|dctveducationalaccess9	i:iW0anMX.png	dctveducationalaccesschannel9.us
@@ -33552,7 +33584,7 @@ US|elevationchurch	i:VosP75g.png	elevationchurchnetwork.us
 US|elmaqar	i:zZtY8cn.png	elmaqar.us
 US|elrey	i:u8hbbij.png	elrey.us
 US|elsegundomedia	i:gX1yTIH.png	elsegundomedia.us
-US|elsembradornuevaevangelizacionesne	i:APhSi1Y.jpg	elsembradornuevaevangelizacionesne.us
+US|elsembradornuevaevangelizacionesne	i:bwAuFgx.png	esnetv.us
 US|elvispresley	i:jAeU6AI.png	theelvispresleychannel.us
 US|emergencia911	i:k11mZW3.png	emergencia911.us
 US|emiddle	t:commons/9/96/E%21_Logo_2012.svg/500|p	emiddleeast.us
@@ -33734,7 +33766,7 @@ US|fctv3	i:Q7iaXyh.png	freeporttv3.us
 US|fctveducation14	i:Ycc3HSU.png	fctveducationchannel14.us
 US|fctvgovernment15	i:Ycc3HSU.png	fctvgovernmentchannel15.us
 US|fctvpublic13	i:Ycc3HSU.png	fctvpublicchannel13.us
-US|fe	i:Z9xclnE.png	fetv.us
+US|fe	i:EpDi2ry.png	fetv.us
 US|fearfactor	i:CIYnLWz.png	fearfactor.us
 US|fec	i:RzhKVPV.png	fectv.us
 US|feelgooddrama	https://images.pluto.tv/channels/65775af3b3801200084a3aa4/colorLogoPNG.png	feelgooddrama.us
@@ -33965,7 +33997,7 @@ US|gntvlatino	https://www.mygoodnewstv.com/uploaded_assets/11922-2020GNTV_Latino
 US|godiegogo	i:K7Zu8DR.png	godiegogo.us
 US|godslearning	t:commons/2/21/GLC_LOGO_Illustrator.png/960	godslearningchannel.us
 US|gol	i:pypul3s.png	goltvusa.us
-US|golazo	https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png	golazonetwork.us
+US|golazo	https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png	cbssportsgolazonetwork.us
 US|golden	https://alpha.uscreencdn.com/nullx100/images/logotypes/36356/all-orange-logo-on-transparent-background.1694501197.png	goldentv.us
 US|goldeneaglebroadcasting	t:commons/e/e8/GEB_logo_blue.png/960	gebnetwork.us
 US|golf	t:commons/f/fb/Golf_Channel_logo_2025.svg/960|p	golfchannel.us
@@ -34125,6 +34157,7 @@ US|hillslagunabeach	https://images.pluto.tv/channels/68e40bc9a1646a6c555a7e85/co
 US|hillsong	t:en/b/b0/Hillsong_Channel_Logo.png/960	hillsongchannel.us
 US|hisd	i:3jIcyaC.png	hisdtv.us
 US|hisglory	i:VTcdAJj.jpeg	hisglorytv.us
+US|historiaen es	https://static.wikia.nocookie.net/logopedia/images/6/69/Historia_2022_Spain.png/revision/latest?cb=20230401101057	historiaenespanol.us
 US|historiasdeultratumba	https://images.pluto.tv/channels/5f4d3696d938c900072679fd/colorLogoPNG.png	plutotvhistoriasdeultratumba.us
 US|history	t:commons/0/01/History_%282021%29.svg/500|p	history.us
 US|history2	t:commons/d/dc/Vice_TV_logo.svg/960|p	vicetv.us
@@ -34248,6 +34281,7 @@ US|incountry	i:uIUDtMR.png	incountrytv.us
 US|ind	i:ucf5efK.png	wwmt32.us
 US|independent	i:6lklsyN.png	kbsv231.us
 US|independentfilm	i:bQdkyF9.png	ifc.us
+US|indiebeat	https://tv.theindiebeat.fm/logo	theindiebeattelevision.us
 US|indieplex	t:commons/f/f3/Indieplex_logo.svg/960|p	indieplex.us
 US|indimusic	i:xIQwsGF.png	indimusictv.us
 US|indusa	i:DibiJ1l.png	indtvusa.us
@@ -34303,6 +34337,8 @@ US|jesuswonderful	i:hRHthF3.png	jesuswonderfultv.us
 US|jewelry	u:en/5/50/Jewelry_television_logo.png	jewelrytv.us
 US|jewelry es	i:tDaAozO.png	jtvespanol.us
 US|jewelryextra	i:gKwzr9S.png	jewelrytvextra.us
+US|jewishlife	i:0eFt69c.png	jewishlifetelevision.us
+US|jl	i:0eFt69c.png	jewishlifetelevision.us
 US|joelosteen	https://www.tablotv.com/wp-content/uploads/2025/05/Osteen_black.png	joelosteennetwork.us
 US|johnnycarson	i:KBTqpJ7.png	johnnycarsontv.us
 US|jornadanasestrelasanovageracao	https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoPNG_1766066212478.png	jornadanasestrelasanovageracao.us
@@ -35351,8 +35387,7 @@ US|newmarket13	i:X6D9MKf.png	newmarketchannel13.us
 US|neworleansgovernmentaccess	i:vwD5pPS.png	neworleansgovernmentaccess.us
 US|news12bronx	i:d6xQiaf.png	news12bronx.us
 US|news12brooklyn	i:fvcOzzK.png	news12brooklyn.us
-US|news12connecticut	t:commons/7/7a/News_12_logo_2019.png/960	news12conneticut.us
-US|news12conneticut	t:commons/7/7a/News_12_logo_2019.png/960	news12conneticut.us
+US|news12connecticut	t:commons/7/7a/News_12_logo_2019.png/960	news12connecticut.us
 US|news12hudsonvalley	t:commons/7/7a/News_12_logo_2019.png/960	news12hudsonvalley.us
 US|news12longisland	t:commons/7/7a/News_12_logo_2019.png/960	news12longisland.us
 US|news12newjersey	t:commons/7/7a/News_12_logo_2019.png/960	news12newjersey.us
@@ -35384,6 +35419,8 @@ US|newsytopstories	i:ZF2ig7K.png	newsytopstories.us
 US|newtangdynasty	i:XtSnC6H.png	kjkzld272.us
 US|newtrier	i:q1yWTvC.png	nttv.us
 US|nextlevelsport	https://www.sportsvideo.org/wp-content/uploads/2025/08/NLSE_c.png	nextlevelsportsentertainment.us
+US|nfl	t:en/8/8f/NFL_Network_logo.svg/960|p	nflnetwork.us
+US|nflchannel	i:mPGtwAP.png	nflchannel.us
 US|nflredzone	i:5lPqQj5.png	nflredzone.us
 US|nflsundayticket	i:W1TZk5n.png	nflsundayticket.us
 US|nflsundayticket1	i:OhHxZrE.png	nflsundayticket1.us
@@ -35681,7 +35718,6 @@ US|pbctapesh	i:50JzsmH.png	pbctapeshtv.us
 US|pbrridepass	i:gUxH97E.png	pbrridepass.us
 US|pbs	https://i.ibb.co/2KqyGjL/PBS-logo.png	pbs.us
 US|pbsantiquesroadshow	i:U9CYaok.png	pbsantiquesroadshow.us
-US|pbskid	t:commons/e/e3/PBS_Kids_logo_%282022%29.svg/500|p	pbskid.us
 US|pbskids	t:commons/e/e3/PBS_Kids_logo_%282022%29.svg/960|p	pbskids.us
 US|pbskids24 7	t:commons/e/e3/PBS_Kids_logo_%282022%29.svg/960|p	pbskids247.us
 US|pbskidsafrica	t:commons/e/e3/PBS_Kids_logo_%282022%29.svg/500|p	pbskidsafrica.us
@@ -35753,7 +35789,8 @@ US|placentia	i:CKwmLLN.png	placentiatv.us
 US|planetajunior	i:EaYYKb7.png	planetajuniortv.us
 US|plano	i:NefqONB.png	planotv.us
 US|plantbased	i:1a40NOg.png	plantbasednetwork.us
-US|pleasantprogramming	https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp	pleasantprogramming.us
+US|pleasantprogramming	https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp	pleasantprogrammingtherobotmeditationchannel.us
+US|pleasantprogrammingtherobotmeditation	https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp	pleasantprogrammingtherobotmeditationchannel.us
 US|plexaction	i:UgsVv3Q.png	plexaction.us
 US|plusbellelavie	i:T6rFkAE.png	plusbellelavie.us
 US|pluto80saction	https://images.pluto.tv/channels/66d717c6abec540008ba7eb5/colorLogoPNG.png	plutotv80saction.us
@@ -36693,6 +36730,7 @@ US|thewax	t:commons/e/ee/CBS_logo_%282020%29.svg/960|p	wfsb34.us
 US|thisoldhouse	i:nrVLyE6.png	thisoldhouse.us
 US|thornton8	i:C013OWn.png	thornton8.us
 US|threescompany	https://images.pluto.tv/channels/64ca723a2bc49300081a8966/colorLogoPNG.png	threescompany.us
+US|tib	https://tv.theindiebeat.fm/logo	theindiebeattelevision.us
 US|tierradelobos	i:kreETTf.png	tierradelobos.us
 US|timconwayshow	i:9uzmRTP.png	thetimconwayshow.us
 US|time	i:foaF7e1.png	timetelevision.us
@@ -36749,7 +36787,7 @@ US|tptnow	https://static.wikia.nocookie.net/logopedia/images/9/9d/Twin_Cities_Pu
 US|trailerparkboystheswearnetshow	i:xy4PGaC.png	trailerparkboystheswearnetshow.us
 US|trailersfromhell	i:ZGIlA51.png	trailersfromhell.us
 US|transformers	https://images.pluto.tv/channels/63da36dea995710008727d4d/colorLogoPNG.png	transformerstv.us
-US|travel	i:RmHGeP1.png	travelchannel.us
+US|travel	https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/1920px-2018_Travel_Channel_logo.svg.png	travelchannel.us
 US|traveladventureswithjeffswan	https://qph.cf2.quoracdn.net/main-thumb-36342885-100-vylrialbmjewkchxyegknvslsfhrzust.jpeg	traveladventureswithjeffswan.us
 US|traverseareacommunitymedia191	i:QMPYsuq.png	tacmchannel191.us
 US|traviscounty	i:nZfmCi1.png	traviscountytv.us
@@ -36883,7 +36921,7 @@ US|uctvgeneral	i:OeZiRu8.png	uctvgeneralchannel.us
 US|uctvgovernment	i:OeZiRu8.png	uctvgovernmentchannel.us
 US|uen	https://www.urbanedgenetwork.net/apple-touch-icon.png	urbanedgenetwork.us
 US|ug	i:SPTIUZI.png	ugtv.us
-US|ulfn	https://ulfn.org/wp-content/uploads/2023/03/Untitled-200-%C3%97-200-px-e1677949149961.png	ulfn.us
+US|ulfn	i:Yb4ILR8.png	universallivingfaithnetwork.us
 US|ultimatemusic	https://i.ytimg.com/vi/nr8mH8PQmt0/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGHIgQyhIMA8=&rs=AOn4CLAXqg6UODpKP2xNj-pbCndyv_qdDQ	theultimatemusicchannel.us
 US|ultrabanda	https://assets.cdn.olympusat.com/wp-content/uploads/ultraBanda_NLogo.png	ultrabanda.us
 US|ultracine	https://assets.cdn.olympusat.com/wp-content/uploads/UltraCine_NLogo.png	ultracine.us
@@ -37194,7 +37232,7 @@ US|wgal8 3	i:KQSKIdZ.jpeg	wgal83.us
 US|wgbsld7 2	u:en/5/50/Jewelry_television_logo.png	wgbsld72.us
 US|wggs	i:Btw83JA.png	wggstv161.us
 US|wggs16 1	i:Btw83JA.png	wggstv161.us
-US|wgn	i:sy2K2Kk.png	wgnhd.us
+US|wgn	i:gvHrpnf.png	wgntv91.us
 US|wgn9 1	i:gvHrpnf.png	wgntv91.us
 US|wgnt	t:commons/b/b1/The_CW_2024.svg/960|p	wgnt271.us
 US|wgnt27 1	t:commons/b/b1/The_CW_2024.svg/960|p	wgnt271.us
@@ -37729,6 +37767,7 @@ UY|tevediezrivera	i:skXYSE0.png	tv10rivera.uy
 UY|teveplusflorida	i:BTAJyox.png	teveplusflorida.uy
 UY|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
 UY|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
+UY|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
 UY|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 UY|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 UY|tooncast	i:3yXRbQy.png	tooncast.us
@@ -38619,6 +38658,7 @@ ZA|inxprime	i:pDUC8oq.png	inxprime.za
 ZA|itvn	i:JcyC19J.png	itvn.za
 ZA|itvnetworks	i:oR0bL2w.png	itvnetworks.za
 ZA|jetmart	i:zqKqoVE.png	jetmarttv.za
+ZA|justgospel	https://tv.justgospelrtv.co.za/logo	justgospeltv.za
 ZA|kfm94 5	i:TqWYhIR.png	kfm945.za
 ZA|kiddiwinks	i:tStBWnn.png	kiddiwinks.za
 ZA|kingdomcitizens	i:rPxm9N5.png	kingdomcitizenstv.za
@@ -38857,13 +38897,16 @@ ZW|zbc	i:NyxeweD.png	zbctv.zw
 ZW|zbcnews	i:CMANdot.png	zbcnews.zw
 ZW|ztnprime	i:lme28JR.png	ztnprime.zw
 ARAB|imamhussein1	i:pDdUvz7.png	imamhusseintv1.iq
+ARAB|imamhussein2	i:IXVSPdJ.png	imamhusseintv2.iq
+ARAB|imamhussein3	i:emQRHQZ.png	imamhusseintv3.iq
+ARAB|imamhussein4	i:0UYcylY.png	imamhusseintv4.iq
 BR|tooncast	i:3yXRbQy.png	tooncast.us
 CA|cbn	i:ct7TD3Q.png	cbn.ca
 CA|disneyxdcanada	i:hnMv1bZ.png	wildbraintv.ca
 CA|familychrgd	i:hnMv1bZ.png	wildbraintv.ca
 CA|ginxesports	i:6rlGu3V.png	ginxesportstvcanada.ca
 CA|ginxesportscanada	i:6rlGu3V.png	ginxesportstvcanada.ca
-CA|newfoundland	i:GXjWaOo.png	newfoundlandtv.ca
+CA|noovoquebec	t:commons/5/52/Noovo_logo.png/960	noovoquebec.ca
 CA|super4	i:6rlGu3V.png	ginxesportstvcanada.ca
 CA|teletoon	t:commons/8/80/Cartoon_Network_2010_logo.svg/960|p	cartoonnetwork.ca
 CA|wildbrain	i:hnMv1bZ.png	wildbraintv.ca
@@ -38871,8 +38914,10 @@ CO|nationalgeographic	i:2RZtafm.png	nationalgeographic.co
 GB|popmax	i:Z7XTTod.png	popmax.uk
 GB|utsavgold	i:7pTZm9O.png	utsavgold.uk
 IN|utsavgold	i:7pTZm9O.png	utsavgold.uk
+IT|radioticino	i:aY715xZ.png	radioticinochannel.it
 KR|arirangworld	i:5Aoithj.png	arirangworld.kr
 PL|panerex	https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg	panerextv.pl
+TR|alzahraturkic	i:QEHKGnG.png	alzahratvturkic.tr
 US|ballysportdetroit	t:commons/b/b2/FanDuel_Sports_Network_Detroit_logo.svg/500|p	fanduelsportsnetworkdetroit.us
 US|ballysportflorida	i:V1XSgDr.png	fanduelsportsnetworkflorida.us
 US|ballysportindiana	i:HrtNQLu.png	fanduelsportsnetworkindiana.us
@@ -38920,6 +38965,8 @@ US|foxsportwest	i:0s0Vc5X.png	fanduelsportsnetworkwest.us
 US|foxsportwisconsin	i:w7pVHNW.png	fanduelsportsnetworkwisconsin.us
 US|homesport	i:fuGKMAP.png	fanduelsportsnetworksouthwest.us
 US|midwestsport	i:VCy962a.png	fanduelsportsnetworknorth.us
+US|nbcsport	i:EzNf2Yx.png	nbcsportsnow.us
+US|news12conneticut	t:commons/7/7a/News_12_logo_2019.png/960	news12conneticut.us
 US|primesportmidwest	i:EjqmI1v.png	fanduelsportsnetworkmidwest.us
 US|primesportsouthwest	i:fuGKMAP.png	fanduelsportsnetworksouthwest.us
 US|primesportwest	i:0s0Vc5X.png	fanduelsportsnetworkwest.us

@@ -1,6 +1,6 @@
 # DuduZap: names more than one channel of iptv-org's public channel database carries (the part of a channel's key after
 # the bar), then "PLACE|name" where such a name is a run of words of another channel's name in that place.
-# made 2026-12-24
+# made 2026-12-28
 10
 11
 12канал
@@ -103,6 +103,7 @@ apluskids
 apna
 apnapunjab
 ar
+arabi
 arcadia
 arcadiaworld
 arena
@@ -159,6 +160,7 @@ b1
 baby
 backstage
 balkanikamusic
+balkanmusic
 banana
 bbc
 bbc1
@@ -1064,6 +1066,7 @@ ntn
 nts
 ntv
 ntvplus
+nu
 nuestravision
 nuevotiempo
 nur
@@ -1523,6 +1526,7 @@ tnh
 tnt
 tntcomedy
 tntmusic
+tntnovelas
 tntsport
 tntsport2
 tntsport3
@@ -1540,6 +1544,7 @@ tpa
 tpa2
 tptnow
 tracelatina
+tracexmas
 transformers
 travel
 trc
@@ -1817,7 +1822,9 @@ AD|white
 AF|afghannobel
 AF|amu
 AF|asia
+AF|farsi
 AF|hasti
+AF|imamhussein4
 AF|iman
 AF|maah
 AF|meraj
@@ -1882,7 +1889,6 @@ ARAB|almagharibia
 ARAB|amen
 ARAB|anwar
 ARAB|arab
-ARAB|arabi
 ARAB|ary
 ARAB|asr
 ARAB|assirat
@@ -1979,6 +1985,7 @@ AR|cruz
 AR|cumbia
 AR|cumbre
 AR|delpueblo
+AR|discoveryhomehealth
 AR|discoverylatinamerica
 AR|doce
 AR|dsports
@@ -2136,6 +2143,7 @@ AU|god
 AU|guidance
 AU|horse
 AU|horsecountry
+AU|imamhussein3
 AU|investigation
 AU|italia
 AU|kordia
@@ -2164,6 +2172,8 @@ AU|zone
 AW|energia
 AW|isla
 AW|nos
+AZ|al
+AZ|alzahra
 AZ|azerbaijan
 AZ|gunaz
 AZ|hayat
@@ -2258,6 +2268,7 @@ BF|zenith
 BG|78
 BG|air
 BG|auto
+BG|balkan
 BG|bloomberg
 BG|cinemax2
 BG|earth
@@ -2400,6 +2411,7 @@ BR|dating
 BR|deep
 BR|diario
 BR|discoverycivilisation
+BR|discoveryhomehealth
 BR|elatinamerica
 BR|em
 BR|familia
@@ -2628,6 +2640,7 @@ CA|ibctamil
 CA|ice
 CA|ice1
 CA|ilove
+CA|imamhussein3
 CA|independentfilm
 CA|india
 CA|italia
@@ -2664,6 +2677,7 @@ CA|ncislosangeles
 CA|network
 CA|network2
 CA|newdetectives
+CA|nfl
 CA|nhl
 CA|nickelodeondora
 CA|nickelodeontortuesninja
@@ -2907,6 +2921,7 @@ CL|costa
 CL|cruz
 CL|cultura
 CL|diputados
+CL|discoveryhomehealth
 CL|discoverylatinamerica
 CL|dsports
 CL|duna
@@ -3173,8 +3188,10 @@ DE|actionmovie
 DE|ados
 DE|adria
 DE|ag
+DE|al
 DE|alex
 DE|alo
+DE|alzahra
 DE|american
 DE|and
 DE|animaux
@@ -3226,6 +3243,7 @@ DE|eu
 DE|eurosport2
 DE|f1
 DE|familymovie
+DE|farsi
 DE|filmthriller
 DE|flashback
 DE|foreverkids
@@ -3247,6 +3265,8 @@ DE|icarly
 DE|ice
 DE|iltestimone
 DE|im
+DE|imamhussein2
+DE|imamhussein3
 DE|impacto
 DE|investigation
 DE|investigationbypluto
@@ -3500,7 +3520,6 @@ EC|unicentro
 EC|universallatinamerica
 EC|universitaria
 EC|uno
-EE|1plus2
 EE|7plus
 EE|af
 EE|base
@@ -3738,7 +3757,6 @@ FR|air
 FR|al
 FR|amourgloirebeaute
 FR|and
-FR|arabi
 FR|asia
 FR|az
 FR|bein
@@ -3961,6 +3979,7 @@ GB|howtousepluto
 GB|hunter
 GB|ice
 GB|ideal
+GB|imamhussein3
 GB|india
 GB|investigation
 GB|iron
@@ -3989,6 +4008,7 @@ GB|nanny
 GB|nat
 GB|nature
 GB|network
+GB|nfl
 GB|nickmusic
 GB|nosey
 GB|ntd
@@ -4354,6 +4374,7 @@ IE|na
 IE|nat
 IE|nature
 IE|network
+IE|nfl
 IE|pbs
 IE|plutoclassic
 IE|plutofamily
@@ -4440,6 +4461,7 @@ IN|hitz
 IN|hollywood
 IN|hunt
 IN|hyder
+IN|imamhussein4
 IN|ind
 IN|india
 IN|investigation
@@ -4597,6 +4619,7 @@ IT|gp
 IT|grande
 IT|icarly
 IT|iltestimone
+IT|imamhussein3
 IT|investigation
 IT|just
 IT|le
@@ -4626,7 +4649,6 @@ IT|premium
 IT|primo
 IT|racing
 IT|radio2
-IT|radioticino
 IT|rds
 IT|report
 IT|san
@@ -4719,6 +4741,8 @@ KE|preach
 KE|tvafrica
 KE|victory
 KE|zone
+KG|al
+KG|alzahra
 KG|and
 KG|asia
 KG|eltr
@@ -4777,6 +4801,8 @@ KY|government
 KY|onecaribbean
 KY|rushsport
 KY|sportextra
+KZ|al
+KZ|alzahra
 KZ|business
 KZ|cis
 KZ|el
@@ -4843,7 +4869,6 @@ LU|ketnet
 LU|lucky
 LU|network
 LU|voofoot
-LV|1plus2
 LV|friday
 LV|kokfights
 LV|mini
@@ -4968,6 +4993,7 @@ MX|congreso
 MX|cruz
 MX|cultural
 MX|cv
+MX|discoveryhomehealth
 MX|discoverylatinamerica
 MX|distrito
 MX|doce
@@ -4992,7 +5018,6 @@ MX|mvm
 MX|network
 MX|no
 MX|novelas
-MX|nu
 MX|nuevavision
 MX|parlamento
 MX|pet
@@ -5145,12 +5170,14 @@ NL|der
 NL|elevenproleague1
 NL|elevenproleague2
 NL|elevenproleague3
+NL|farsi
 NL|flashback
 NL|gh
 NL|ghana
 NL|horizon
 NL|horse
 NL|horsecountry
+NL|imamhussein2
 NL|investigation
 NL|just
 NL|ketnet
@@ -5248,9 +5275,11 @@ NZ|boxsets
 NZ|chatshow
 NZ|classics
 NZ|cnbc
+NZ|cnn
 NZ|duna
 NZ|duna2
 NZ|earth
+NZ|imamhussein3
 NZ|investigation
 NZ|mis
 NZ|movies
@@ -5378,6 +5407,7 @@ PK|geo
 PK|god
 PK|gr
 PK|humraaz
+PK|imamhussein4
 PK|inplus
 PK|jesuschrist
 PK|jnn
@@ -5520,6 +5550,7 @@ PY|ccv
 PY|concepcion
 PY|cristal
 PY|deleste
+PY|discoveryhomehealth
 PY|discoverylatinamerica
 PY|el
 PY|elatinamerica
@@ -5531,6 +5562,7 @@ PY|mora
 PY|motor
 PY|network
 PY|no
+PY|novelas
 PY|press
 PY|radioconcierto
 PY|radionacional
@@ -5738,11 +5770,13 @@ SE|cinema2
 SE|classics
 SE|dating
 SE|extra3
+SE|farsi
 SE|filmhits
 SE|frasier
 SE|fu
 SE|horse
 SE|horsecountry
+SE|imamhussein2
 SE|investigation
 SE|island
 SE|jerseyshore
@@ -5972,9 +6006,12 @@ TH|tv42
 TH|tvseries
 TH|wild
 TJ|and
+TJ|farsi
 TJ|tourism
 TJ|vostok
 TL|timor
+TM|al
+TM|alzahra
 TM|hayat
 TR|12
 TR|15
@@ -5985,7 +6022,6 @@ TR|4turk
 TR|aktif
 TR|al
 TR|alzahra
-TR|arabi
 TR|asian
 TR|az
 TR|bbn
@@ -6003,7 +6039,6 @@ TR|bric
 TR|cgtn
 TR|cnbc
 TR|cnn
-TR|cosmo
 TR|dramaplus
 TR|earth
 TR|eba
@@ -6381,6 +6416,7 @@ US|icarly
 US|ice
 US|ice1
 US|ilove
+US|imamhussein3
 US|india
 US|investigation
 US|iranefarda
@@ -6648,6 +6684,7 @@ UY|canalocho
 UY|canalregional
 UY|ccv
 UY|costa
+UY|discoveryhomehealth
 UY|discoverylatinamerica
 UY|dsports
 UY|el
@@ -6661,6 +6698,7 @@ UY|mision
 UY|monte
 UY|natural
 UY|network
+UY|novelas
 UY|ondirec
 UY|ovacion
 UY|premium
@@ -6675,6 +6713,8 @@ UY|tveo
 UY|tvrivera
 UY|tvuniversal
 UY|universallatinamerica
+UZ|al
+UZ|alzahra
 UZ|hayat
 UZ|madaniyat
 UZ|mtrk
@@ -6687,6 +6727,7 @@ VE|andes
 VE|andina
 VE|cultura
 VE|diaspora
+VE|discoveryhomehealth
 VE|discoverylatinamerica
 VE|elatinamerica
 VE|ev
@@ -6749,7 +6790,6 @@ VN|laothai
 VN|mnb
 VN|movies
 VN|network
-VN|nu
 VN|o2
 VN|outdoor
 VN|song

@@ -1,6 +1,6 @@
 # DuduZap: names of channels made for a whole region, from iptv-org's public channel database.
 # "REGION|name TAB the countries with a feed of their own (- none)". Lines that begin with # say nothing.
-# made 2026-12-24
+# made 2026-12-28
 AFRICA|abnafrica	US
 AFRICA|africa24	FR
 AFRICA|africa24 en	FR
@@ -199,6 +199,7 @@ ARAB|history2middle	-
 ARAB|historymiddle	-
 ARAB|hopemena	-
 ARAB|hummena	-
+ARAB|imamhussein2 ar	DE,NL,SE
 ARAB|ishtar	IQ
 ARAB|jeem	-
 ARAB|jimjammea	-
@@ -885,7 +886,7 @@ LATAM|studiouniversallatinamerica	AR,BO,BR,CL,CO,DO,EC,MX,PE,PY,UY,VE
 LATAM|superniceonline	US
 LATAM|suyai	-
 LATAM|tastemadeen es	-
-LATAM|tcmlatinamerica	AR,BR,CL,PY,UY
+LATAM|tcmlatinamerica	AR,BR,CL,CO,MX,PY,UY
 LATAM|teleclasicos	-
 LATAM|telefeinternacional	AR
 LATAM|telehit	-

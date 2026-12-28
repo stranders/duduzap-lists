@@ -1,6 +1,6 @@
 # DuduZap: channels' logos from the tv-logos collection (github.com/tv-logo/tv-logos), where the public channel database gives none.
 # "@PLACE TAB folder TAB letters" heads a folder; then "file" or "name TAB file": the key PLACE|name, the picture folder/file-letters.png.
-# made 2026-12-24
+# made 2026-12-28
 # tree d32e347bb7c4c640dceec23957802ad9182f58a6
 @AL	albania	al
 abc
@@ -1758,6 +1758,7 @@ cine-espanol-por-movistar-plus
 cine-por-movistar-plus
 clasicos-por-movistar-plus
 comedia-por-movistar-plus
+cosmo
 dazn
 dazn-laliga-3
 dazn-laliga-5

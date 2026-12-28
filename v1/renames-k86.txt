@@ -8,7 +8,7 @@ BG|foxlife	Star Life	t:commons/f/f9/Star_Life_2021.svg/960|p	Fox Life	2023-10-01
 CA|animalplanet	CTV Wild Channel	u:commons/6/68/CTV_Wild_Channel_Logo.png	Animal Planet	2025-01-01
 CA|discoveryscience	CTV Nature Channel	u:commons/a/a8/Updated_CTV_Nature_Channel_Logo.png	Discovery Science	2025-01-01
 CA|discoveryvelocity	CTV Speed Channel	u:commons/9/94/Updated_CTV_Speed_Channel_Logo.png	Discovery Velocity	2025-01-01
-CA|ginxesportscanada	Super Channel Quest	-	GINX Esports TV Canada	2024-09-04
+CA|ginxesportscanada	Super Channel Quest	https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/super-channel-quest-ca.png	GINX Esports TV Canada	2024-09-04
 CA|moicie	Temoin	-	Moi et Cie	2024-04-09
 CA|oln	Bravo	https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png	OLN	2024-09-01
 CA|unis	TV5 Unis	https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg/revision/latest/scale-to-width-down/500	Unis TV	2026-03-26
@@ -57,8 +57,8 @@ MX|adn40	ADN Noticias	t:commons/6/62/ADN_Noticias_%282025%29.svg/1280|p	ADN 40	2
 MX|foro	N+ Foro	t:commons/e/ea/N%2B_Foro_2024.svg/500|p	Foro	2024-09-13
 MY|astrosupersport3	Astro Premier League 3	i:fGlfHPF.png	Astro SuperSport 3	2024-10-07
 MY|sukanrtm	Sukan+	i:bt5oJQv.png	Sukan RTM	2026-03-31
-PL|nuta	Music TV PL	-	Nuta TV	2026-12-01
-PL|nutagold	Music Gold	-	Nuta Gold	2026-12-01
+PL|nuta	Music TV PL	https://static.wikia.nocookie.net/logopedia/images/6/69/Music_TV_PL.svg/revision/latest/scale-to-width-down/500	Nuta TV	2026-12-01
+PL|nutagold	Music Gold	https://static.wikia.nocookie.net/logopedia/images/1/12/Music_Gold_PL.svg/revision/latest/scale-to-width-down/500	Nuta Gold	2026-12-01
 PT|biggs	VinTV	https://static.wikia.nocookie.net/logopedia/images/5/5b/VinTV_Portugal_2026.png	Biggs	2026-05-04
 PT|foxmovie	Star Movies	t:commons/0/08/Star_Movies_2023.svg/960|p	Fox Movies	2024-02-07
 RS|foxlife	Star Life	https://static.wikia.nocookie.net/logopedia/images/b/b9/Star_Life_2023.svg/revision/latest/scale-to-width-down/500	Fox Life	2023-10-01
@@ -74,7 +74,7 @@ SE|cmoremix	TV4 Motor	i:IWEOuwZ.png	C More Mix	2023-08-14
 SE|cmorestars	TV4 Stars	i:Sn7QnZa.png	C More Stars	2023-08-14
 SE|sportkanalen	TV4 Sportkanalen	t:commons/f/fd/TV4_Sportkanalen_Logo_2023.svg/960|p	Sportkanalen	2023-01-01
 TR|fox	NOW	i:5EYjWK7.png	Fox	2024-02-12
-US|attsportsnetsouthwest	Space City Home Network	-	AT&T SportsNet Southwest	2023-10-02
+US|attsportsnetsouthwest	Space City Home Network	https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/space-city-home-network-us.png	AT&T SportsNet Southwest	2023-10-02
 US|circle	Circle Country	t:commons/7/78/Circle_Country_logo.webp/1280|p	Circle	2023-12-31
 US|decades	Catchy Comedy	https://i.postimg.cc/X77vrqN9/Catchy-Comedy-logo-svg.png	Decades	2023-03-27
 US|hbo2	HBO Hits	https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hits_Logo.svg/960px-HBO_Hits_Logo.svg.png	HBO 2	2025-09-04
