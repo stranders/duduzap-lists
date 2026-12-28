@@ -1744,4 +1744,16 @@ TR|adanakoza	sporttv2.pt
 MX|nfl	canal.nfl.network.mx
 MX|nfl	canal.nfl.network.cr
 MT|rtl	rtl.mt
+US|tlc	us-tlc usa - eastern
+US|tlc	tlc.us
+US|tlcwest	us| tlc west
+US|pbskids	us-pbs kids (kcts-tv2) seattle, wa
+US|dabl	wkmgdt2.us
+US|nbcsportnow	nbcsnwashington.us
+US|motortrend	motortrendfasttv.us
+US|metvtoons	metvtoons.us
+US|3abnkids	3abn.us
+US|cinemaxaction	cinemax.us
+US|daystar	daystar.us
+US|retro	retro.us2
 # end
