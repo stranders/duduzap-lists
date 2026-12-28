@@ -5,6 +5,7 @@ AU|skynewsextra	News24 World	i:mzc1nJS.png	Sky News Extra	2026-07-27
 AU|skynewsweather	News24 Weather	i:HkBec1e.png	Sky News Weather Channel	2026-07-27
 BG|foxcrime	Star Crime	t:commons/4/40/Star_Crime_2023.svg/960|p	Fox Crime	2023-10-01
 BG|foxlife	Star Life	t:commons/f/f9/Star_Life_2021.svg/960|p	Fox Life	2023-10-01
+BR|tbslatinamerica	TNT Novelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	TBS Latin America	2023-06-26
 CA|animalplanet	CTV Wild Channel	u:commons/6/68/CTV_Wild_Channel_Logo.png	Animal Planet	2025-01-01
 CA|discoveryscience	CTV Nature Channel	u:commons/a/a8/Updated_CTV_Nature_Channel_Logo.png	Discovery Science	2025-01-01
 CA|discoveryvelocity	CTV Speed Channel	u:commons/9/94/Updated_CTV_Speed_Channel_Logo.png	Discovery Velocity	2025-01-01
@@ -13,6 +14,9 @@ CA|moicie	Temoin	-	Moi et Cie	2024-04-09
 CA|oln	Bravo	https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png	OLN	2024-09-01
 CA|unis	TV5 Unis	https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg/revision/latest/scale-to-width-down/500	Unis TV	2026-03-26
 CA|yoopa	QUB	-	Yoopa	2024-01-11
+CZ|filmbox	FILMBOX+ One	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png	FilmBox	2026-09-01
+CZ|filmboxextra	FILMBOX+ Emotion	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png	FilmBox Extra	2026-06-10
+CZ|filmboxpremium	FILMBOX+ Hits	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png	FilmBox Premium	2026-06-10
 DE|1 2 3	123.live	-	1-2-3.tv	2026-04-28
 DE|dabei	MOMENTS	-	Dabei TV	2026-03-31
 DE|sony	AXN White	t:commons/6/68/AXN_White_logo_%282015%29.svg/500|p	Sony Channel	2023-09-01
@@ -35,6 +39,9 @@ GB|cbsreality	True Crime	i:LK2NFst.png	CBS Reality	2023-11-22
 GB|itvbe	ITV Quiz	t:commons/9/99/The_official_ITV_Quiz_logo.svg/960|p	ITVBe	2025-06-09
 GB|realityxtra	True Crime Xtra	i:17govRf.png	RealityXtra	2023-11-22
 GB|skysportarena	Sky Sports+	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png	Sky Sports Arena	2024-08-08
+HU|filmboxextra	FILMBOX+ Emotion	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png	FilmBox Extra	2026-06-10
+HU|filmboxpremium	FILMBOX+ Hits	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png	FilmBox Premium	2026-06-10
+HU|filmboxstars	FILMBOX+ Love & Crime	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png	FilmBox Stars	2026-06-10
 ID|infotainment	Celebrities TV	https://i.postimg.cc/bNmq98dK/225px-Celebrities-TV.png	Infotainment	2023-01-01
 ID|lifestylefashion	Hanacaraka TV	https://static.wikia.nocookie.net/logopedia/images/f/fa/Hanacaraka_TV_2024.jpg	Lifestyle & Fashion	2023-07-01
 ID|mncnews	Sindo News TV	t:commons/5/5d/SindoNewsTV_2023.png/960	MNC News	2023-07-01
@@ -42,6 +49,8 @@ ID|mncsport2	Sportstars 2	https://i.postimg.cc/MHB74jJf/Sportstars-2.png	MNC Spo
 ID|mncsport3	Sportstars 3	https://i.postimg.cc/664fTF46/Sportstars-3.png	MNC Sports 3	2023-07-01
 ID|net	MDTV	t:commons/8/89/MDTV_logo.svg/960|p	NET.	2025-02-28
 ID|okezone	Hanacaraka TV	https://static.wikia.nocookie.net/logopedia/images/f/fa/Hanacaraka_TV_2024.jpg	Okezone TV	2024-11-15
+IE|realityxtra	True Crime Xtra	i:17govRf.png	RealityXtra	2023-11-22
+IE|skysportarena	Sky Sports+	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png	Sky Sports Arena	2024-08-08
 IN|ddpodhigai	DD Tamil	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PHOTO-_HD_2000_X_1125_Transpharent.png	DD Podhigai	2023-01-19
 IN|dhinchaak2	Goldmines Bollywood	i:6mNQ9mM.png	Dhinchaak 2	2023-04-01
 IN|geminicomedy	Sun Gemini Comedy	https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Comedy.png	Gemini Comedy	2026-03-19
@@ -57,6 +66,10 @@ MX|adn40	ADN Noticias	t:commons/6/62/ADN_Noticias_%282025%29.svg/1280|p	ADN 40	2
 MX|foro	N+ Foro	t:commons/e/ea/N%2B_Foro_2024.svg/500|p	Foro	2024-09-13
 MY|astrosupersport3	Astro Premier League 3	i:fGlfHPF.png	Astro SuperSport 3	2024-10-07
 MY|sukanrtm	Sukan+	i:bt5oJQv.png	Sukan RTM	2026-03-31
+PL|filmboxarthouse	FILMBOX+ Festival	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png	FilmBox Arthouse	2026-06-10
+PL|filmboxextra	FILMBOX+ Emotion	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png	FilmBox Extra	2026-06-10
+PL|filmboxfamily	FILMBOX+ Comedy	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png	FilmBox Family	2026-06-10
+PL|filmboxpremium	FILMBOX+ Hits	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png	FilmBox Premium	2026-06-10
 PL|nuta	Music TV PL	https://static.wikia.nocookie.net/logopedia/images/6/69/Music_TV_PL.svg/revision/latest/scale-to-width-down/500	Nuta TV	2026-12-01
 PL|nutagold	Music Gold	https://static.wikia.nocookie.net/logopedia/images/1/12/Music_Gold_PL.svg/revision/latest/scale-to-width-down/500	Nuta Gold	2026-12-01
 PT|biggs	VinTV	https://static.wikia.nocookie.net/logopedia/images/5/5b/VinTV_Portugal_2026.png	Biggs	2026-05-04
@@ -81,6 +94,7 @@ US|hbo2	HBO Hits	https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hi
 US|hbosignature	HBO Drama	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/HBO_Drama_Logo.svg/960px-HBO_Drama_Logo.svg.png	HBO Signature	2025-09-04
 US|hbozone	HBO Movies	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/HBO_Movies_Logo.svg/960px-HBO_Movies_Logo.svg.png	HBO Zone	2025-09-04
 US|msnbc	MS NOW	t:commons/c/c2/MS_NOW_logo.svg/960|p	MSNBC	2025-11-15
+UY|tbslatinamerica	TNT Novelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	TBS Latin America	2023-06-26
 VN|haugiang	Can Tho TV 2	https://i.ibb.co/JjVvkMsf/cantho2-2025.png	Hau Giang TV	2025-06-30
 VN|soctrang2	Can Tho TV 3	https://i.ibb.co/d4G2PD9s/cantho3-2025.png	Soc Trang TV 2	2025-06-30
 VN|travinh	Vinh Long TV 5	https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png	Tra Vinh TV	2025-09-03

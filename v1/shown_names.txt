@@ -3586,6 +3586,7 @@ AU|tencomedy	10 Comedy
 #=UA|nastoyashcheyevremya	UA|настоящеевремя
 #=UA|suspilnekultura	UA|культура
 #=UA|ternopil1	UA|тернопіль1
+BR|tbslatinamerica	TNT Novelas
 CA|ginxesportscanada	Super Channel Quest
 CA|oln	Bravo
 DE|dabei	MOMENTS
@@ -3597,6 +3598,8 @@ FR|multisports4	Canal+ Live 4
 FR|multisports5	Canal+ Live 5
 FR|multisports6	Canal+ Live 6
 GB|skysportarena	Sky Sports+
+IE|realityxtra	True Crime Xtra
+IE|skysportarena	Sky Sports+
 IN|dhinchaak2	Goldmines Bollywood
 IN|zeeanmol	Anmol TV
 IN|zeebanglacinema	Zee Bangla Sonar
@@ -3604,6 +3607,7 @@ IN|zeeganga	Anmol Cinema 2
 IT|classica	Sky Classica
 PL|nuta	Music TV PL
 PL|nutagold	Music Gold
+UY|tbslatinamerica	TNT Novelas
 VN|haugiang	Can Tho TV 2
 VN|travinh	Vinh Long TV 5
 # end
