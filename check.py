@@ -101,7 +101,8 @@ SHARED_WORD = re.compile(r"[^\s\t]([^\t]*[^\s\t])?$")
 MARKS_FILE = re.compile(r"checked_logos-k\d+\.txt$")
 FEWEST_MARKS = 100
 FEWEST_TV = 1_000
-TV_HEAD = re.compile(r"@[A-Z]{2,8}\t[a-z0-9-]+(/[a-z0-9-]+)?\t[a-z]{2,3}$")
+# (A place may be "4K" or "F1"; a folder may lie three deep: "united-states/us-local/cw".)
+TV_HEAD = re.compile(r"@[A-Z0-9]{2,8}\t[a-z0-9-]+(/[a-z0-9-]+){0,2}\t[a-z]{2,3}$")
 TV_WORD = re.compile(r"[^\s/\\#@]+$")
 OFF = "# off"
 NOT, NAMES, LOGO, HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, SPELL = "not", "names", "logos", "homes", "wide", "channels", "tv", "shared", "marks", "spell"
