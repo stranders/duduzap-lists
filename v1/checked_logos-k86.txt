@@ -588,7 +588,7 @@ GB|skyatlantic	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/51
 GB|skycinemapremiere	i:Di39qLn.png
 GB|skykids	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png
 GB|skynature	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1194.png
-GB|skysportf1	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png
+GB|skysportf1	!https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png
 GB|skysportgolf	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png
 GB|skysportmainevent	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png
 GB|skysportplus	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png
@@ -1225,6 +1225,17 @@ AU|10comedyperth	+t:en/8/84/10_Comedy_2025_logo.svg/960|p
 AU|10comedysydney	+t:en/8/84/10_Comedy_2025_logo.svg/960|p
 AU|tendrama	+t:en/b/b0/10_Drama_2025_logo.svg/960|p
 AU|tencomedy	+t:en/8/84/10_Comedy_2025_logo.svg/960|p
+IE|skysportf1	!https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png
+CZ|eurosport	+i:s4jDnJh.png
+ES|eurosport	+i:s4jDnJh.png
+GR|eurosport	+i:s4jDnJh.png
+HU|eurosport	+i:s4jDnJh.png
+ME|eurosport	+i:s4jDnJh.png
+MT|eurosport	+i:s4jDnJh.png
+NL|eurosport	+i:s4jDnJh.png
+PK|eurosport	+i:s4jDnJh.png
+PL|eurosport	+i:s4jDnJh.png
+SI|eurosport	+i:s4jDnJh.png
 BR|tbslatinamerica	+t:commons/6/67/TNT_Novelas_2025.svg/1920|p
 CA|ginxesportscanada	+https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/super-channel-quest-ca.png
 CA|oln	+https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png
