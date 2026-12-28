@@ -53,6 +53,9 @@ PLACE|name.
 - game_channels-k<N>.txt (D-536): channels seen while a game was on that their guide named. Every entry is "PLACE|name TAB
   league TAB right", "wrong", "doubt" (right at other games, wrong at one), or "-" (taken back), and may end in "TAB 2026-12-26", the day it was last seen; "PLACE|name#1f0c93ab" is one copy of the channel alone; a channel or
   a copy once per league; no address; not half of the entries published before are lost.
+- renames-k<N>.txt (D-688): channels that got another name, found each week by the public channel database and a free guide of
+  their country. Every entry is "PLACE|name TAB name of today TAB logo TAB name before TAB 2025-09-04", the logo an address
+  written short or a whole https address, or "-"; a key once; not half of the entries published before are lost.
 - games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
   credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
   TAB team TAB state [TAB score TAB score] [TAB record TAB record]", the start in UTC, no more than three days before the
@@ -106,6 +109,8 @@ WRONG_FILE = re.compile(r"wrong_logo_files-k\d+\.txt$")
 JUDGED, OTHERS, WRONG = "judged", "others", "wrong"
 SEEN_FILE = re.compile(r"game_channels-k\d+\.txt$")
 SEEN = "seen"
+RENAMES_FILE = re.compile(r"renames-k\d+\.txt$")
+RENAMES = "renames"
 SEEN_KEY = re.compile(r"[A-Z0-9]{2,8}\|[^#\s]([^#\t]*[^#\s])?(#[0-9a-f]{8})?$")
 SEEN_DAY = re.compile(r"20\d\d-[01]\d-[0-3]\d$")
 SEEN_ANSWERS = {"right", "wrong", "doubt", "-"}
@@ -151,6 +156,8 @@ def kind_of(name):
         return OTHERS
     if WRONG_FILE.match(name):
         return WRONG
+    if RENAMES_FILE.match(name):
+        return RENAMES
     if SEEN_FILE.match(name):
         return SEEN
     return LOGO if LOGOS.match(name) else None
@@ -286,6 +293,11 @@ def entries(text, kind):
                 continue
             out[key] = parts[2]
             continue
+        elif kind == RENAMES:
+            if len(parts) != 5 or not SEEN_KEY.match(key) or not all(p and p == p.strip() and len(p) <= LONGEST_NAME and "://" not in p for p in (parts[1], parts[3])) \
+                    or not (parts[2] == "-" or parts[2].startswith(SHORT) and " " not in parts[2]) or not SEEN_DAY.match(parts[4]):
+                faults.append(f"line {n}: not 'PLACE|name TAB name of today TAB logo or - TAB name before TAB day'")
+                continue
         elif kind == WRONG:
             if len(parts) != 2 or not FILE_WORDS.match(parts[1]):
                 faults.append(f"line {n}: not 'PLACE|name TAB files' or 'PLACE|name TAB -'")
@@ -428,7 +440,7 @@ def main():
             faults.append("carriage returns")
         if not text.rstrip().endswith("\n" + END):
             faults.append(f"the last line is not '{END}'")
-        if kind not in (LOGO, CHANNELS, MARKS) and "://" in text:
+        if kind not in (LOGO, CHANNELS, MARKS, RENAMES) and "://" in text:
             faults.append("an address stands in it")
         now, more = entries(text, kind)
         faults += more[:20]
