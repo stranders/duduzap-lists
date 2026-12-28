@@ -1996,7 +1996,7 @@ IT|daznzona	Zona DAZN
 IT|deakids	DeA Kids
 IT|discoverydmax	DMAX
 IT|discoveryfrisbee	Frisbee
-IT|discoverymotortrend	Motor Trend
+IT|discoverymotortrend	Discovery Turbo
 IT|irismediaset	Iris
 IT|italia2	Italia 2
 IT|italia2mediaset	Italia 2
@@ -2007,6 +2007,7 @@ IT|mediasetiris	Iris
 IT|mediasetitalia2	Italia 2
 IT|mediasetitaliadue	Italia 2
 IT|milan it	Milan TV
+IT|motortrend	Discovery Turbo
 IT|nasa	NASA TV
 IT|raiitaly	Rai Italia
 IT|raisportplus	Rai Sport
@@ -2981,7 +2982,7 @@ US|cspan1	C-SPAN
 US|discovery es	Discovery en Español
 US|discoveryinvestigation	Investigation Discovery
 US|discoveryscience	Science Channel
-US|discoveryvelocity	MotorTrend
+US|discoveryvelocity	Discovery Turbo
 US|e	E!
 US|ebony	Ebony TV by Lionsgate
 US|ebonybylionsgate	Ebony TV by Lionsgate
@@ -3075,7 +3076,7 @@ US|massn2	MASN 2
 US|mav	Racer Network
 US|mavtvmotorsports	Racer Network
 US|miamiflwplgind10a3miamiftlauderdale	Local 10 (WPLG) Miami
-US|motortrend	MotorTrend
+US|motortrend	Discovery Turbo
 US|movieextra	The Movie Channel Xtra
 US|moviesphere	MovieSphere by Lionsgate
 US|moviextra	The Movie Channel Xtra

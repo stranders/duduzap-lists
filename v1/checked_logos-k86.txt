@@ -994,4 +994,8 @@ US|nbaleaguepass12	+https://raw.githubusercontent.com/tv-logo/tv-logos/main/coun
 US|nbaleaguepass13	+https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nba-league-pass-us.png
 US|nbaleaguepass14	+https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nba-league-pass-us.png
 US|nbaleaguepass15	+https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nba-league-pass-us.png
+IT|discoverymotortrend	+https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/960px-Discovery_Turbo_2025.svg.png
+IT|motortrend	+https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/960px-Discovery_Turbo_2025.svg.png
+US|discoveryvelocity	+https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/960px-Discovery_Turbo_2025.svg.png
+US|motortrend	+https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/960px-Discovery_Turbo_2025.svg.png
 # end
