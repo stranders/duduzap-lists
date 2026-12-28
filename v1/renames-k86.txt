@@ -81,8 +81,6 @@ US|hbo2	HBO Hits	https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hi
 US|hbosignature	HBO Drama	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/HBO_Drama_Logo.svg/960px-HBO_Drama_Logo.svg.png	HBO Signature	2025-09-04
 US|hbozone	HBO Movies	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/HBO_Movies_Logo.svg/960px-HBO_Movies_Logo.svg.png	HBO Zone	2025-09-04
 US|msnbc	MS NOW	t:commons/c/c2/MS_NOW_logo.svg/960|p	MSNBC	2025-11-15
-US|nbcsportwashington	Monumental Sports Network	-	NBC Sports Washington	2023-09-12
-US|nbcsportwashingtonplus	Monumental Sports Network 2	-	NBC Sports Washington Plus	2023-09-12
 VN|haugiang	Can Tho TV 2	https://i.ibb.co/JjVvkMsf/cantho2-2025.png	Hau Giang TV	2025-06-30
 VN|soctrang2	Can Tho TV 3	https://i.ibb.co/d4G2PD9s/cantho3-2025.png	Soc Trang TV 2	2025-06-30
 VN|travinh	Vinh Long TV 5	https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png	Tra Vinh TV	2025-09-03

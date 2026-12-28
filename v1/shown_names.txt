@@ -3149,7 +3149,7 @@ US|nbcseattlewa	NBC 5 (KING) Seattle
 US|nbcsnbayarea	NBC Sports Bay Area
 US|nbcsnboston	NBC Sports Boston
 US|nbcsnphiladelphia	NBC Sports Philadelphia
-US|nbcsnwashington	Monumental Sports Network
+US|nbcsnwashington	NBC Sports Washington
 US|nbcspokanewa	NBC 6 (KHQ) Spokane
 US|nbcsportphiladelfia	NBC Sports Philadelphia
 US|nbcsportphiladelphia	NBC Sports Philadelphia
@@ -3430,8 +3430,6 @@ IN|zeeganga	Anmol Cinema 2
 IT|classica	Sky Classica
 PL|nuta	Music TV PL
 PL|nutagold	Music Gold
-US|nbcsportwashington	Monumental Sports Network
-US|nbcsportwashingtonplus	Monumental Sports Network 2
 VN|haugiang	Can Tho TV 2
 VN|travinh	Vinh Long TV 5
 # end
