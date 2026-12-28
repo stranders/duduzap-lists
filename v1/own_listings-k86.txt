@@ -4,7 +4,6 @@
 4K|cocina	canal.cocina.es
 4K|decasa	decasa.es
 4K|digi	digi.4k.ro
-4K|home	home.4k.pl
 4K|home	home.tv.hd.pl
 4K|home	home.tv.pl
 4K|la1	la.1.es
@@ -40,7 +39,6 @@ AFRICA|arisenews	arise.news.za
 AFRICA|automoto	auto.moto.be
 AFRICA|automoto	automoto.ch
 AFRICA|baby	babytv.es
-AFRICA|baby	babytv.hd.gr
 AFRICA|baby	babytv.nl
 AFRICA|baby	babytv.ro
 AFRICA|baby	babytv.rs
@@ -76,7 +74,6 @@ AFRICA|cgtndocumentary	cgtn-documentary.sg
 AFRICA|cgtndocumentary	cgtn.documentary.id
 AFRICA|cherifla	cherifla.tv.fr
 AFRICA|cnninternational	cnn.international.(hd).sg
-AFRICA|cnninternational	cnn.international.ae
 AFRICA|cnninternational	cnn.international.be
 AFRICA|cnninternational	cnn.international.ca2
 AFRICA|cnninternational	cnn.international.cz
@@ -191,7 +188,6 @@ AL|artsport3	sport.3.al
 AL|artsport3	sport3.al
 AL|artsport4	sport.4.al
 AL|baby	babytv.es
-AL|baby	babytv.hd.gr
 AL|baby	babytv.nl
 AL|baby	babytv.ro
 AL|baby	babytv.rs
@@ -223,7 +219,6 @@ AL|duck	duck.tv.cy
 AL|duck	duck.tv.hd.ro
 AL|duck	duck.tv.hd.tr
 AL|duck	duck.tv.hu
-AL|duck	duck.tv.mt
 AL|duck	duck.tv.ro
 AL|exphistory	exp.histori.al
 AL|exphistory	exphistori.al
@@ -360,7 +355,6 @@ ARAB|artalkass6	alkass_6_ar.bein
 ARAB|artalkass7	alkass_7_ar.bein
 ARAB|artalkass8	alkass_8_ar.bein
 ARAB|baby	babytv.es
-ARAB|baby	babytv.hd.gr
 ARAB|baby	babytv.nl
 ARAB|baby	babytv.ro
 ARAB|baby	babytv.rs
@@ -1826,9 +1820,7 @@ DK|skynews	sky.news.ie
 DK|skynews	sky.news.it
 DK|skynews	sky.news.nz
 DK|skynews	sky.news.pl
-DK|skynews	sky.news.pt
 DK|skynews	sky.news.ro
-DK|skynews	sky.news.za
 DK|tv2kosmopol	kosmopol.dk
 DK|tv2lorry	kosmopol.dk
 DK|tv2oj	tv2.østjylland.dk
@@ -1969,7 +1961,6 @@ ES|discoverykids	discovery.kids.co
 ES|disneych	disney.channel.es
 ES|duck	ducktv.ch
 ES|duck	ducktv.hd.pl
-ES|duck	ducktv.nl
 ES|duck	ducktv.pl
 ES|duck	ducktv.us2
 ES|elgourmet	canal.elgourmet.ar
@@ -2200,7 +2191,6 @@ EXYU|duck	duck.tv.cy
 EXYU|duck	duck.tv.hd.ro
 EXYU|duck	duck.tv.hd.tr
 EXYU|duck	duck.tv.hu
-EXYU|duck	duck.tv.mt
 EXYU|duck	duck.tv.ro
 EXYU|eurosport1	eurosport.1.hd.rs
 EXYU|eurosport2	eurosport.2.hd.rs
@@ -2392,7 +2382,6 @@ FR|cnbc	cnbc.hr
 FR|cnbc	cnbc.id
 FR|cnbc	cnbc.mt
 FR|cnbc	cnbc.nz
-FR|cnbc	cnbc.pl
 FR|cnbc	cnbc.pt
 FR|cnbc	cnbc.ro
 FR|cnbc	cnbc.tr
@@ -3147,9 +3136,7 @@ IN|skynews	sky.news.ie
 IN|skynews	sky.news.it
 IN|skynews	sky.news.nz
 IN|skynews	sky.news.pl
-IN|skynews	sky.news.pt
 IN|skynews	sky.news.ro
-IN|skynews	sky.news.za
 IN|skysportcricket	sky.sports.cricket.hd.ie
 IN|skysportcricket	sky.sports.cricket.ie
 IN|sonic	sonic.hindi.in
@@ -3275,7 +3262,6 @@ IS|cnbc	cnbc.hr
 IS|cnbc	cnbc.id
 IS|cnbc	cnbc.mt
 IS|cnbc	cnbc.nz
-IS|cnbc	cnbc.pl
 IS|cnbc	cnbc.pt
 IS|cnbc	cnbc.ro
 IS|cnbc	cnbc.tr
@@ -3299,9 +3285,7 @@ IS|skynews	sky.news.ie
 IS|skynews	sky.news.it
 IS|skynews	sky.news.nz
 IS|skynews	sky.news.pl
-IS|skynews	sky.news.pt
 IS|skynews	sky.news.ro
-IS|skynews	sky.news.za
 IT|27mediaset	27.twentyseven.it
 IT|27mediaset	mediaset27twentyseven.it
 IT|canaleitalia	canale.italia.ch
@@ -3322,7 +3306,6 @@ IT|daznmilan it	milantv.it
 IT|daznzona it	zonadazn.it
 IT|duck	ducktv.ch
 IT|duck	ducktv.hd.pl
-IT|duck	ducktv.nl
 IT|duck	ducktv.pl
 IT|duck	ducktv.us2
 IT|eurosport1	eurosport.it
@@ -3415,7 +3398,6 @@ LATAM|aztecacinema	azcinema.cl
 LATAM|aztecacinema	canal.cinema.mx
 LATAM|aztecaclic	canal.clic.mx
 LATAM|aztecauno	canal.azteca.uno.mx
-LATAM|babyfirst	babyfirst.hu
 LATAM|babyfirst	babyfirst.tv.us2
 LATAM|babyfirst	canal.babyfirst.tv.mx
 LATAM|bbcworld	bbc.world.news.co
@@ -4404,7 +4386,6 @@ PT|duck	duck.tv.cy
 PT|duck	duck.tv.hd.ro
 PT|duck	duck.tv.hd.tr
 PT|duck	duck.tv.hu
-PT|duck	duck.tv.mt
 PT|duck	duck.tv.ro
 PT|ducubox	docubox.pt
 PT|dwnews	dw.pt
@@ -4565,7 +4546,6 @@ RS|duck	duck.tv.cy
 RS|duck	duck.tv.hd.ro
 RS|duck	duck.tv.hd.tr
 RS|duck	duck.tv.hu
-RS|duck	duck.tv.mt
 RS|duck	duck.tv.ro
 RS|filmboxarthouse	filmbox+.festival.rs
 RS|filmboxstars	filmbox+.love&crime.rs
@@ -4924,9 +4904,7 @@ SE|skynews	sky.news.ie
 SE|skynews	sky.news.it
 SE|skynews	sky.news.nz
 SE|skynews	sky.news.pl
-SE|skynews	sky.news.pt
 SE|skynews	sky.news.ro
-SE|skynews	sky.news.za
 SE|sportkanalen	[sportk].tv4.sportkanalen.se
 SE|svt1dalarna	[svt1hd].svt1.hd.se
 SE|svt1dalarna	svt1.sweden.(se,sv-se).no
@@ -5523,7 +5501,6 @@ VIP|decasa	decasa.es
 VIP|diemasport2	diema.sport.2.hd.bg
 VIP|funbox	funbox.uhd.pl
 VIP|funbox	funbox.uhd.ro
-VIP|home	home.4k.pl
 VIP|home	home.tv.hd.pl
 VIP|home	home.tv.pl
 VIP|inultra	inultra.be
