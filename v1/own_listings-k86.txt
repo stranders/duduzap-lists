@@ -538,6 +538,7 @@ BE|deluxemusic	deluxe.music.tv.europe.be
 BE|discoveryscience	discscience.be
 BE|dreamworks	dreamworks.fr
 BE|elevensport1 fr	dazn1fr.be
+BE|eurosport1	eurosport.1.nl
 BE|fox	star.be
 BE|fox	starchannel.be
 BE|france24	france.24.fr
@@ -1493,7 +1494,6 @@ ES|mplusprimerafederacion	primera.federación.es
 ES|nautica	nautical.channel.es
 ES|navarra1	navarra.televisión.es
 ES|navarra1	navarratelevision.es
-ES|rtvccanarias	televisióncanaria.es
 ES|rtvccanarias	tvcanaria.es
 ES|selekt	amc.selekt.es
 ES|super3 33	sx3-33.es
@@ -3580,4 +3580,12 @@ MX|nfl	nflnetwork.us
 MX|nfl	nfl.network.hd.us2
 MT|rtl	rtl1025tv.it
 GB|gold	u.and.gold.hd.uk
+ES|paramount	squirreldos.es
+ES|paramount	squirrel.2.es
+GR|nickelodeon	keedoo.gr
+AU|10comedysydney	10peachsydney.au
+AU|10comedymelbourne	10peachmelbourne.au
+AU|10comedydarwin	10peachdarwin.au
+AU|10dramasydney	10boldsydney.au
+ES|televisioncanaria	tvcanaria.es
 # end

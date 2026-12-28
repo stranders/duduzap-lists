@@ -1766,4 +1766,24 @@ FR|13emerue	13emerue.mu
 PT|mezzo	mezzo.mu
 CA|wsbk	ca.wsbk (tv-38) boston hd
 US|tcmwest	tmc-us-pacific
+ES|paramount	paramountnetwork.es
+ES|paramount	paramount.network.es
+GR|nickelodeon	nickelodeonplus.gr
+DK|viasatexplore	viasat.explore.denmark.(dk,da).no
+DK|vexplore	viasat.explore.denmark.(dk,da).no
+DK|vexploremultisub	viasat.explore.denmark.(dk,da).no
+DK|viasatexplorer	viasat.explore.denmark.(dk,da).no
+DK|viasathistory	viasat.history.denmark.(dk,da).no
+DK|vhistory	viasat.history.denmark.(dk,da).no
+DK|vhistorymultisub	viasat.history.denmark.(dk,da).no
+DK|viasatnature	viasat.nature.nordic.denmark.(dk,da).no
+DK|vnature	viasat.nature.nordic.denmark.(dk,da).no
+DK|vnaturemultisub	viasat.nature.nordic.denmark.(dk,da).no
+ES|syfy	scifi.es
+ES|tvcanaria	televisióncanaria.es
+ES|rtvccanarias	televisióncanaria.es
+ES|televisioncanaria	televisióncanaria.es
+DK|viasathistory	history.dk
+DK|vhistory	history.dk
+ES|paramount	paramountchannel.es
 # end

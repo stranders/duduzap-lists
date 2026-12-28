@@ -2,6 +2,7 @@
 # where a playlist misspells it or no rule can know it. An entry touches the channels of exactly that key.
 # "#=key TAB key": one channel whose names are both right (two alphabets). Other lines that begin with # say nothing.
 AFRICA|almauritaniya	Al Mouritaniya
+AFRICA|baby	BabyTV
 AFRICA|canal2intecm	Canal 2 International
 AFRICA|canal2intercm	Canal 2 International
 AFRICA|canalpluscentr	Canal+ Centre
@@ -54,6 +55,10 @@ AL|expnatyra	Explorer Natyra
 AL|expshkenca	Explorer Shkence
 AL|expshkence	Explorer Shkence
 AL|film24histori	Filma24 Histori
+AL|filmboxarthouse	FilmBox+ Festival
+AL|filmboxextra	FilmBox+ Emotion
+AL|filmboxpremium	FilmBox+ Hits
+AL|filmboxstars	FilmBox+ Love & Crime
 AL|fox	Star
 AL|foxlife	Star Life
 AL|foxmovie	Star Movies
@@ -185,6 +190,7 @@ ARAB|artalkass5	Alkass Five
 ARAB|assadissa	Assadissa
 ARAB|assadissatnt	Assadissa
 ARAB|atessia	Attessia TV
+ARAB|baby	BabyTV
 ARAB|bbc ar	BBC News Arabic
 ARAB|bbcworldnews ar	BBC News Arabic
 ARAB|beinbaraeam	Baraem
@@ -488,6 +494,7 @@ ARAB|راغبعلامه	راغب علامة
 ARAB|قصصالأياتفيالقرآن	قصص الآيات في القرآن
 AR|26	Canal 26
 AR|america24	A24
+AR|baby	BabyTV
 AR|canal21	Orbe 21
 AR|canal26	Canal 26
 AR|canal9	El Nueve
@@ -501,6 +508,7 @@ AR|tvp	TV Publica
 AR|tyc	TyC Sports
 ASIA|starsport1 en	Star Sports 1
 ASIA|starsporthindi1	Star Sports 1 Hindi
+AT|baby	BabyTV
 AT|comedycentral	Comedy Central Austria
 AT|deluxemusicaustria	Deluxe Music
 AT|hitradiooe3	Hitradio Ö3
@@ -568,6 +576,7 @@ AU|kayofoxsport506	Fox Sports 506
 AU|kayofoxsport507	Fox Sports More
 AU|kayofoxsportnews	Fox Sports News
 AU|skyracingthoroughbredcentral	Sky Thoroughbred Central
+AZ|baby	BabyTV
 BA|aljezzerabalkans	Al Jazeera Balkans
 BA|arenasport1	Arena Sport 1 BiH
 BA|arenasportbih1	Arena Sport 1 BiH
@@ -616,6 +625,7 @@ BE|vitaya	VTM 3
 BE|vtm nl	VTM
 BE|vtm1	VTM
 BE|vtm2 nl	VTM 2
+BG|baby	BabyTV
 BG|balkanika	Balkanika
 BG|balkanikamusic	Balkanika
 BG|bgmusik	BG Music
@@ -627,8 +637,12 @@ BG|crimeinvestigation	Crime & Investigation
 BG|davincilearning	Da Vinci
 BG|diemasport1	Diema Sport
 BG|eurosport	Eurosport 1
+BG|filmboxarthouse	FilmBox+ Festival
+BG|filmboxextra	FilmBox+ Emotion
+BG|filmboxstars	FilmBox+ Love & Crime
 BG|suppertoons	Super Toons
 BG|viasatexplorer	Viasat Explore
+BR|baby	BabyTV
 BR|canacaonova	Canção Nova
 BR|canalsony	Sony Channel
 BR|cartoon	Cartoon Network
@@ -673,6 +687,7 @@ BR|tvmaismarical	TV Mais Marica
 BR|woohooenc	WooHoo
 CA|assembleenationaleduquebec	Assemblée nationale du Québec
 CA|assembleenationalequebec	Assemblée nationale du Québec
+CA|baby	BabyTV
 CA|bbcworld	BBC News
 CA|bbcworldnews	BBC News
 CA|bnn	BNN Bloomberg
@@ -856,21 +871,25 @@ CR|teletica	Teletica 7
 CR|trececostarica	Trece
 CR|willowcricket2	Willow Cricket
 CY|ant1	ANT1 Cyprus
+CY|baby	BabyTV
 CY|cabelnetsport1	Cablenet Sport 1
 CY|cabelnetsport2	Cablenet Sport 2
 CY|cablenetsp1	Cablenet Sports 1
 CZ|barrandov	TV Barrandov
 CZ|bomeerang	Boomerang
 CZ|epicdrama	Viasat Epic Drama
+CZ|filmbox	FilmBox+ One
 CZ|filmboxextra	FilmBox+ Emotion
 CZ|filmboxfamily	FilmBox+ Comedy
 CZ|filmboxpremium	FilmBox+ Hits
 CZ|filmboxpremuim	FilmBox+ Hits
+CZ|filmboxstars	FilmBox+ Love & Crime
 CZ|novesport1	Nova Sport 1
 CZ|novesport2	Nova Sport 2
 CZ|paprika	TV Paprika
 CZ|tvpaprika	TV Paprika
 DE|ard	Das Erste
+DE|baby	BabyTV
 DE|brfernsehensud	BR Fernsehen Süd
 DE|brnord	BR Fernsehen Nord
 DE|brsud	BR Fernsehen Süd
@@ -1297,6 +1316,10 @@ ES|vamos	M+ Vamos
 ES|vivircongatos	Vivir Con Gatos
 ES|vivirconperros	Vivir con perros
 ES|warner	Warner TV
+EXYU|baby	BabyTV
+EXYU|filmboxarthouse	FilmBox+ Festival
+EXYU|filmboxextra	FilmBox+ Emotion
+EXYU|filmboxstar	FilmBox+ Love & Crime
 EXYU|pnkmovie	Pink Movies
 EXYU|rtvcg1	TVCG 1
 EXYU|tvsarajevo	TVSA
@@ -1477,9 +1500,9 @@ FR|multisport5	Canal+ Live 5
 FR|mycaraibes	My TV Caraïbes
 FR|mytvcaraibes	My TV Caraïbes
 FR|natinalgeo	National Geographic
-FR|nickelodeon4teen	Nickelodeon Teen
+FR|nickelodeon4teen	Nicktoons
 FR|nickelodeonjunior	Nickelodeon Junior
-FR|nickelodeonteen	Nickelodeon Teen
+FR|nickelodeonteen	Nicktoons
 FR|nickjunior	Nickelodeon Junior
 FR|novelas	Novelas+
 FR|ol	OLPLAY
@@ -1644,7 +1667,7 @@ GR|cosmotesport5	Magenta Sport 5
 GR|cosmotesport6	Magenta Sport 6
 GR|cosmotesport7	Magenta Sport 7
 GR|cosmotesport8	Magenta Sport 8
-GR|cosmotesporthighlight	Cosmote Sport Highlights
+GR|cosmotesporthighlight	Magenta Sport Highlights
 GR|cosmotesportslpanathinaikospass	Cosmote Sport SL Pass Panathinaikos
 GR|ept1	ERT1
 GR|ept2	ERT 2
@@ -1742,7 +1765,13 @@ HR|viasatexplorer	Viasat Explore
 HT|tmacarlibes	TMA Caraïbes
 HU|duna	Duna
 HU|dunatelevizio	Duna
+HU|filmbox	FilmBox+ One
+HU|filmboxarthouse	FilmBox+ Festival
 HU|filmboxextra	FilmBox+ Emotion
+HU|filmboxfamily	FilmBox+ Comedy
+HU|filmboxpremium	FilmBox+ Hits
+HU|filmboxstars	FilmBox+ Love & Crime
+HU|filmboxstarsint	FilmBox+ Love & Crime
 HU|m2	M2 / Petofi TV
 HU|m4	M4 Sport
 HU|nickjuniorhungary	Nick Jr.
@@ -1754,6 +1783,7 @@ HU|spiler	Spíler1 TV
 HU|spiler1	Spíler1 TV
 HU|supertv2	Super TV2
 ID|asianfood	Asian Food Network
+ID|baby	BabyTV
 ID|jawapos	Jawa Pos TV
 ID|kompas	KompasTV
 IE|rtejunior	RTÉ KIDSjr
@@ -1815,6 +1845,7 @@ IN|alankarodia	Alankar TV
 IN|amritha	Amrita TV
 IN|andexplorer	&xplor
 IN|andxplor	&xplor
+IN|baby	BabyTV
 IN|ballebale	Balle Balle
 IN|bhakti	Bhakthi TV
 IN|cartoon en	Cartoon Network
@@ -1860,7 +1891,7 @@ IN|history18 en	History TV18
 IN|hm	HMTV
 IN|hungamabolhadipa	Hungama Bol Hadippa
 IN|hungamabolhadippa	Hungama Bol Hadippa
-IN|idnlokmat	News18 Lokmat
+IN|idnlokmat	News18 Marathi
 IN|indianewsmp	India News MP CH
 IN|jalshamovie	Star Jalsha Movies
 IN|kairal	Kairali TV
@@ -1883,7 +1914,7 @@ IN|mh1shradha	MH One Shraddha
 IN|nationalgeographic	National Geographic
 IN|news18gujrati	News18 Gujarati
 IN|news18keralamalaylam	News18 Kerala
-IN|news18lokmat	News18 Lokmat
+IN|news18lokmat	News18 Marathi
 IN|news18oriya	News18 Odia
 IN|news18up	News18 Uttar Pradesh Uttarakhand
 IN|nicksonic	Sonic
@@ -1979,6 +2010,7 @@ IR|simayazadi	Simaye Azadi
 IR|tamasha	IRIB Tamasha
 IR|tapesh	Tapesh TV
 IR|varzesh	IRIB Varzesh
+IS|baby	BabyTV
 IT|27mediaset	27 Twentyseven
 IT|27twentyseven	27 Twentyseven
 IT|cartonito	Cartoonito
@@ -2057,6 +2089,7 @@ IT|vh1italia	VH1
 IT|wine	Wine-TV
 JP|nhkworld	NHK World Japan
 JP|nhkworldjapan	NHK World Japan
+KIDS|baby	BabyTV
 KR|bbs	BBS TV
 KR|good	GOODTV
 KURD|amozhgary	Amozhgary TV
@@ -2125,6 +2158,7 @@ LATAM|univisiondeportes	TUDN
 LATAM|vamvidsmore	VAM Vid's & More
 LATAM|vamvidsmorecw	VAM Vid's & More
 LATAM|zeewrld	Zee World
+LT|filmboxarthouse	FilmBox+ Festival
 LT|mtvhitseurope	MTV Hits
 LT|seimastiesiogia	Seimas Tiesiogiai
 LU|rtlluxemburg	RTL Télé Lëtzebuerg
@@ -2135,6 +2169,7 @@ ME|arenasport6	Arena Sport 6
 ME|arenasport7	Arena Sport 7
 ME|arenasport8	Arena Sport 8
 ME|arenasport9	Arena Sport 9
+ME|baby	BabyTV
 ME|rtcg1	TVCG 1
 ME|rtcg2	TVCG 2
 ME|rtcgsat	TVCG MNE
@@ -2143,6 +2178,9 @@ ME|rtvcg2	TVCG 2
 ME|tvcgsat	TVCG MNE
 ME|vijesti	TV Vijesti
 MK|24vesti	TV 24
+MK|filmboxarthouse	FilmBox+ Festival
+MK|filmboxextra	FilmBox+ Emotion
+MK|filmboxstars	FilmBox+ Love & Crime
 MK|hugo2	Hugo 2
 MK|intvavsralija	In TV Australia
 MK|intvavstralija	In TV Australia
@@ -2153,6 +2191,7 @@ MK|sitel1	Sitel
 MK|sobraniskikanal	MRT Sobraniski Kanal
 MK|sutel	Shutel TV
 MR|elmouritania	Al Mouritaniya
+MT|baby	BabyTV
 MT|parlementlamalta	Parliament TV
 MT|parliamentlamalta	Parliament TV
 MT|tvm1	TVM
@@ -2171,6 +2210,7 @@ MX|aztecaclick	Az Clic
 MX|aztecacorazon	Az Corazon
 MX|aztecamundo	Az Mundo
 MX|aztecauno	Azteca Uno
+MX|baby	BabyTV
 MX|canaldelasestrellas	Las Estrellas
 MX|canaljudicial	Justicia TV
 MX|canallasestrellas	Las Estrellas
@@ -2317,6 +2357,7 @@ PK|arymuzik	ARY Musik
 PK|aryq	ARY QTV
 PK|asport	A Sports
 PK|asports	A Sports
+PK|baby	BabyTV
 PK|filamx	Filmax
 PK|geotezz	Geo Tez
 PK|kohenoor	Kohinoor TV
@@ -2329,6 +2370,7 @@ PL|amcpolska	AMC
 PL|animalplane	Animal Planet
 PL|axnblackpoland	AXN Black
 PL|axnwhitepoland	AXN White
+PL|baby	BabyTV
 PL|bbccbeebiespolska	BBC CBeebies
 PL|canalpluskuchinia	Canal+ Kuchnia
 PL|canalplusseriale	Canal+ Seriale
@@ -2343,6 +2385,8 @@ PL|crimeinvestigation	Crime+Investigation Polsat
 PL|discoveyid	ID
 PL|domoplus	Canal+ Domo
 PL|epicdrama	Viasat Epic Drama
+PL|filmboxaction	FilmBox+ Action
+PL|filmboxarthouse	FilmBox+ Festival
 PL|filmboxextra	FilmBox+ Emotion
 PL|filmboxfamily	FilmBox+ Comedy
 PL|filmboxpremium	FilmBox+ Hits
@@ -2357,6 +2401,7 @@ PL|paramountpolska	Paramount Network
 PL|sciencepoland	Discovery Science
 PL|scifi	SciFi
 PL|scifiuniversal	SciFi
+PL|sundance	FilmMania
 PL|teletoon	Teletoon+
 PL|tnt	Warner TV
 PL|tvphistory	TVP Historia
@@ -2469,7 +2514,14 @@ RO|e	E! Entertainment
 RO|eentertaiment	E! Entertainment
 RO|epicdrama	Viasat Epic Drama
 RO|eurosport	Eurosport 1
+RO|filmbox	FilmBox+ One
+RO|filmboxarthouse	FilmBox+ Festival
+RO|filmboxemotion	FilmBox+ Emotion
+RO|filmboxextra	FilmBox+ Emotion
+RO|filmboxfamily	FilmBox+ Comedy
 RO|filmboxpremium	FilmBox+ Hits
+RO|filmboxstars	FilmBox+ Love & Crime
+RO|filmboxstarsint	FilmBox+ Love & Crime
 RO|hboromania	HBO
 RO|historyromania	History
 RO|iasilife	IasiTV Life
@@ -2488,7 +2540,12 @@ RO|zu	ZU TV
 RS|arenasport1premium	Arena Premium 1
 RS|arenasport2premium	Arena Premium 2
 RS|arenasport3premium	Arena Premium 3
+RS|baby	BabyTV
 RS|belleami	Belle Amie
+RS|filmboxarthouse	FilmBox+ Festival
+RS|filmboxextra	FilmBox+ Emotion
+RS|filmboxpremium	FilmBox+ Hits
+RS|filmboxstars	FilmBox+ Love & Crime
 RS|happyrealitu1	Happy Reality 1
 RS|hbo	HBO
 RS|hbo1	HBO
@@ -2754,6 +2811,7 @@ SE|vnaturemultisub	Viasat Nature
 SE|vseries	V Series
 SE|vsportfootball	V Sport Fotboll
 SE|vvinter	V Sport Vinter
+SI|baby	BabyTV
 SI|otoslo	Oto
 SN|a2imusic	A2ITV Music
 SN|asfiyah	Asfiyahi TV
@@ -2763,6 +2821,7 @@ SN|sen	SenTV
 SO|putland	Puntland TV
 SO|rtddjbouti	RTD Djibouti
 SV|canal19	Megavision Canal 19
+TH|baby	BabyTV
 TH|ch8	Channel 8
 TH|channel5	TV5
 TH|dreamsworks	DreamWorks
@@ -3286,6 +3345,9 @@ VN|dongnai1	Đồng Nai 1
 VN|dongnai2	Đồng Nai 2
 VN|htv2	HTV2 VieChannel
 VN|htvcgiadinh	HTVC Gia Đình
+XK|filmboxarthouse	FilmBox+ Festival
+XK|filmboxextra	FilmBox+ Emotion
+XK|filmboxpremium	FilmBox+ Hits
 ZA|dsssmaximo1champions	SuperSport Maximo 1
 ZA|maximo1champions	SuperSport Maximo 1
 ZA|sscricket	SuperSport Cricket
@@ -3340,6 +3402,120 @@ US|hbo2	HBO Hits
 US|hbosignature	HBO Drama
 US|hbozone	HBO Movies
 VN|soctrang2	Can Tho TV 3
+AL|foxcrime	Star Crime
+ARAB|boomerang	Cartoonito
+AR|boomerang	Cartoonito
+AR|maschic	AMC Series
+ASIA|subharti	Dhool
+AT|sport1plus	Sportdigital1+
+AU|10shakeadelaide	Nickelodeon Adelaide
+AU|10shakebrisbane	Nickelodeon Brisbane
+AU|10shakecanberra	Nickelodeon Canberra
+AU|10shakedarwin	Nickelodeon Darwin
+AU|10shakehobart	Nickelodeon Hobart
+AU|10shakemelbourne	Nickelodeon Melbourne
+AU|10shakeperth	Nickelodeon Perth
+AU|10shakesydney	Nickelodeon Sydney
+AU|abcme	ABC Entertains
+AU|abcmeadelaide	ABC Entertains Adelaide
+AU|abcmebrisbane	ABC Entertains Brisbane
+AU|abcmecanberra	ABC Entertains Canberra
+AU|abcmedarwin	ABC Entertains Darwin
+AU|abcmehobart	ABC Entertains Hobart
+AU|abcmemelbourne	ABC Entertains Melbourne
+AU|abcmenational	ABC Entertains
+AU|abcmeperth	ABC Entertains Perth
+AU|abcmesydney	ABC Entertains Sydney
+BE|vtmkids	VTM Life
+BG|boomerang	Cartoonito
+BG|fox	Star Channel
+BR|boomerang	Cartoonito
+CL|maschic	AMC Series
+CO|boomerang	Cartoonito
+CO|maschic	AMC Series
+CY|ertworld	ERT Cosmos
+CZ|boomerang	Cartoonito
+DE|boomerang	Cartoonito
+DE|sport1plus	Sportdigital1+
+DK|boomerang	Cartoonito
+EC|maschic	AMC Series
+ES|fox	Star Channel
+ES|paramount	Squirrel Dos
+EXYU|fox	Star
+EXYU|foxcrime	Star Crime
+EXYU|foxlife	Star Life
+EXYU|foxmovie	Star Movies
+FI|boomerang	Cartoonito
+FR|cherie25	RMC Life
+GR|boomerang	Cartoonito
+GR|cosmotehistory	Magenta History
+GR|cosmoteseriesmarathon	Magenta Series Marathon
+GR|cosmotesport9	Magenta Sport 9
+GR|cosmotesporthighlights	Magenta Sport Highlights
+GR|ertworld	ERT Cosmos
+GR|fox	FX
+GR|foxlife	FX Life
+GR|nickelodeon	Keedoo
+HR|boomerang	Cartoonito
+HR|fox	Star
+HR|foxcrime	Star Crime
+HR|foxlife	Star Life
+HR|foxmovie	Star Movies
+HU|boomerang	Cartoonito
+HU|viasatfilm	AXN Crime
+IN|andflix	Unite8 Sports 2
+IN|gemini	Sun Gemini
+IN|geminicomedy	Sun Gemini Comedy
+IN|geminilife	Sun Gemini Life
+IN|geminimovie	Sun Gemini Movies
+IN|geminimusic	Sun Gemini Music
+IN|subharti	Dhool
+IN|zeecafe	Unite8 Sports 1
+LATAM|boomerang	Cartoonito
+LATAM|maschic	AMC Series
+MK|foxlife	Star Life
+MX|boomerang	Cartoonito
+MX|maschic	AMC Series
+NL|boomerang	Cartoonito
+PL|boomerang	Cartoonito
+PL|fox	FX
+PL|polsatsportpremium3	Polsat Sport Extra 1
+PL|polsatsportpremium4	Polsat Sport Extra 2
+PL|polsatsportpremium5	Polsat Sport Extra 3
+PL|polsatsportpremium6	Polsat Sport Extra 4
+PT|boomerang	Cartoonito
+RS|boomerang	Cartoonito
+RS|fox	Star
+RS|foxcrime	Star Crime
+RS|foxmovie	Star Movies
+RU|laminor	Muzyka Live
+SE|boomerang	Cartoonito
+SI|boomerang	Cartoonito
+TR|boomerang	Cartoonito
+US|latinmaschic	AMC Series
+US|newsy	Scripps News
+US|showtime	Paramount+ with Showtime
+UY|maschic	AMC Series
+AU|10bold	10 Drama
+AU|10boldadelaide	10 Drama Adelaide
+AU|10boldbrisbane	10 Drama Brisbane
+AU|10boldcanberra	10 Drama Canberra
+AU|10bolddarwin	10 Drama Darwin
+AU|10boldhobart	10 Drama Hobart
+AU|10boldmelbourne	10 Drama Melbourne
+AU|10boldperth	10 Drama Perth
+AU|10boldsydney	10 Drama Sydney
+AU|10peach	10 Comedy
+AU|10peachadelaide	10 Comedy Adelaide
+AU|10peachbrisbane	10 Comedy Brisbane
+AU|10peachcanberra	10 Comedy Canberra
+AU|10peachdarwin	10 Comedy Darwin
+AU|10peachhobart	10 Comedy Hobart
+AU|10peachmelbourne	10 Comedy Melbourne
+AU|10peachperth	10 Comedy Perth
+AU|10peachsydney	10 Comedy Sydney
+AU|tendrama	10 Drama
+AU|tencomedy	10 Comedy
 #=AT|nickelodeon	AT|nickelodeonaustria
 #=GR|vouli	GR|vouligr	GR|voulitileorasi	GR|βουλη
 #=JP|shop	JP|ショップチャンネル
@@ -3422,8 +3598,6 @@ FR|multisports5	Canal+ Live 5
 FR|multisports6	Canal+ Live 6
 GB|skysportarena	Sky Sports+
 IN|dhinchaak2	Goldmines Bollywood
-IN|geminicomedy	Sun Gemini Comedy
-IN|geminilife	Sun Gemini Life
 IN|zeeanmol	Anmol TV
 IN|zeebanglacinema	Zee Bangla Sonar
 IN|zeeganga	Anmol Cinema 2
