@@ -1756,4 +1756,13 @@ US|3abnkids	3abn.us
 US|cinemaxaction	cinemax.us
 US|daystar	daystar.us
 US|retro	retro.us2
+GB|gold	=u.and.gold.uk
+GB|dave	davejavu.uk
+NL|cartoonito	cartoonnetwork.nl
+NL|cartoonito	cartoon.network.nl
+NL|ziggosport3	ziggosportracing.nl
+US|showtimewest	us-showtime west
+FR|13emerue	13emerue.mu
+PT|mezzo	mezzo.mu
+CA|wsbk	ca.wsbk (tv-38) boston hd
 # end

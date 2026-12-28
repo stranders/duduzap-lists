@@ -3296,6 +3296,50 @@ ZA|supersportmotosport	SuperSport Motorsport
 ZA|supersportsaction	SuperSport Action
 ZA|supersportsmaximo1	SuperSport Maximo 1
 ZA|zasupersportrugby	SuperSport Rugby
+AU|skynewsweather	News24 Weather
+BG|foxcrime	Star Crime
+BG|foxlife	Star Life
+CA|animalplanet	CTV Wild Channel
+CA|discoveryscience	CTV Nature Channel
+CA|yoopa	QUB
+DE|sony	AXN White
+FI|vsport1suomi	Viaplay 1 Urheilu
+FI|vsport2suomi	Viaplay 2 Urheilu
+FI|vsportplussuomi	Viaplay 3 Urheilu
+FR|toonami	Warner TV Next
+GB|cbsreality	True Crime
+GB|itvbe	ITV Quiz
+ID|infotainment	Celebrities TV
+ID|lifestylefashion	Hanacaraka TV
+ID|mncnews	Sindo News TV
+ID|mncsport2	Sportstars 2
+ID|mncsport3	Sportstars 3
+ID|net	MDTV
+ID|okezone	Hanacaraka TV
+IN|utvaction	Star Gold Thrills
+IN|utvmovie	Star Gold Romance
+IT|la7d	La7 Cinema
+JP|bsshochikutokyu	JCOM BS
+MY|astrosupersport2	Astro Premier League 2
+MY|astrosupersport3	Astro Premier League 3
+MY|astrosupersport4	Astro Football
+PT|biggs	VinTV
+RS|foxlife	Star Life
+SE|cmorefotboll	TV4 Fotboll
+SE|cmorelive	TV4 Sport Live 1
+SE|cmorelive2	TV4 Sport Live 2
+SE|cmorelive3	TV4 Sport Live 3
+SE|cmorelive4	TV4 Sport Live 4
+SE|cmorelive5	TV4 Tennis
+SE|cmoremix	TV4 Motor
+SE|cmorestars	TV4 Stars
+SE|sportkanalen	TV4 Sportkanalen
+TR|fox	NOW
+US|decades	Catchy Comedy
+US|hbo2	HBO Hits
+US|hbosignature	HBO Drama
+US|hbozone	HBO Movies
+VN|soctrang2	Can Tho TV 3
 #=AT|nickelodeon	AT|nickelodeonaustria
 #=GR|vouli	GR|vouligr	GR|voulitileorasi	GR|βουλη
 #=JP|shop	JP|ショップチャンネル
