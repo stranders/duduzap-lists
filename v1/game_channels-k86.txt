@@ -51,7 +51,9 @@ ARAB|beinsport1#f86559b2	premierleague	right	2026-12-26
 ARAB|beinsport2	nfl	wrong	2026-12-26
 ARAB|beinsport2	premierleague	right	2026-12-26
 ARAB|beinsport2 en	nfl	wrong	2026-12-27
-ARAB|beinsport2 fr	nba	wrong	2026-12-27
+ARAB|beinsport2 fr#138b7715	nba	right	2026-12-27
+ARAB|beinsport2 fr#5f109439	nba	wrong	2026-12-27
+ARAB|beinsport2 fr#e4a082b0	nba	wrong	2026-12-27
 ARAB|beinsport2#0b928ef2	premierleague	right	2026-12-26
 ARAB|beinsport2#ace79d12	premierleague	right	2026-12-26
 ARAB|beinsport2#d9e26bce	premierleague	right	2026-12-26
@@ -63,9 +65,7 @@ ARAB|beinsport4#0dcf3e5d	premierleague	right	2026-12-26
 ARAB|beinsport4#93585dc7	premierleague	right	2026-12-26
 ARAB|beinsport4#941fb08d	premierleague	right	2026-12-26
 ARAB|beinsport8	nba	wrong	2026-12-26
-ARAB|beinsport8#04578209	nfl	wrong	2026-12-27
-ARAB|beinsport8#b65d829c	nfl	wrong	2026-12-27
-ARAB|beinsport8#f30a0d62	nfl	doubt	2026-12-27
+ARAB|beinsport8	nfl	wrong	2026-12-27
 ARAB|beinsport9	nba	wrong	2026-12-27
 AR|espn#1582a523	premierleague	doubt	2026-12-27
 AR|espn#7f7f3175	premierleague	wrong	2026-12-26
@@ -83,8 +83,8 @@ ASIA|starsportselect1	premierleague	right	2026-12-26
 ASIA|starsportselect1#715c67d1	premierleague	right	2026-12-26
 ASIA|starsportselect2	premierleague	right	2026-12-26
 ASIA|starsportselect2#8a04c221	premierleague	right	2026-12-26
-AT|rtl	nfl	right	2026-12-24
-AT|rtl#05955567	nfl	right	2026-12-24
+AT|rtl	nfl	right	2026-12-27
+AT|rtl#05955567	nfl	right	2026-12-27
 AT|rtlaustria	nfl	right	2026-12-27
 AT|rtlaustria#88655e4e	nfl	right	2026-12-27
 AT|skysportaustria	premierleague	right	2026-12-27
@@ -115,8 +115,10 @@ BE|dazn1	nba	wrong	2026-12-25
 BE|dazn1	nfl	wrong	2026-12-27
 BE|dazn1 nl	nba	wrong	2026-12-25
 BE|dazn2	nba	wrong	2026-12-26
+BE|dazn2	nfl	right	2026-12-27
 BE|dazn2 nl	nfl	right	2026-12-24
 BE|dazn2 nl#3347c4a3	nfl	right	2026-12-24
+BE|dazn2#251e7d58	nfl	right	2026-12-27
 BE|playsport1	premierleague	right	2026-12-27
 BE|playsport1#1d2caea3	premierleague	right	2026-12-27
 BE|playsport1#445991f8	premierleague	right	2026-12-27
@@ -136,12 +138,15 @@ BR|espn2#295acbc1	nfl	right	2026-12-27
 BR|espn2#5d065141	nba	right	2026-12-26
 BR|espn2#5d065141	nfl	right	2026-12-27
 BR|espn2#df2e825c	nba	right	2026-12-26
+BR|espn3	nhl	right	2026-12-27
+BR|espn3#e70f9b54	nhl	right	2026-12-27
 BR|espn4	premierleague	doubt	2026-12-26
 BR|espn4#32fb270d	premierleague	doubt	2026-12-26
 BR|espn5	premierleague	wrong	2026-12-26
 BR|espnbrasil#06d9054e	premierleague	right	2026-12-27
 BR|espnbrasil#3ca7aeca	premierleague	right	2026-12-26
 BR|espnbrasil#5c7f0de5	premierleague	doubt	2026-12-27
+BR|espnextra	nhl	wrong	2026-12-27
 BR|foxsport	premierleague	right	2026-12-26
 BR|foxsport#449312da	premierleague	right	2026-12-26
 BR|foxsport#855d10ea	premierleague	right	2026-12-26
@@ -160,8 +165,8 @@ BR|sportv2#82ea50e6	nfl	right	2026-12-27
 BR|sportv2#972416ae	nfl	doubt	2026-12-27
 CA|city2	nba	wrong	2026-12-25
 CA|city2	nfl	wrong	2026-12-24
-CA|ctv	nfl	right	2026-12-25
-CA|ctv#6c42fd61	nfl	right	2026-12-25
+CA|ctv	nfl	right	2026-12-27
+CA|ctv#6c42fd61	nfl	right	2026-12-27
 CA|ctv2	nba	right	2026-12-25
 CA|ctv2	nfl	right	2026-12-24
 CA|ctv2#afaa9df0	nba	right	2026-12-25
@@ -217,8 +222,8 @@ CA|ctvprincealbert#cf3989b2	nfl	right	2026-12-27
 CA|ctvprincealbert#d9e1edfb	nfl	right	2026-12-27
 CA|ctvreddeer	nfl	right	2026-12-27
 CA|ctvreddeer#c7b0b412	nfl	right	2026-12-27
-CA|ctvregina	nfl	right	2026-12-26
-CA|ctvregina#171644dd	nfl	right	2026-12-26
+CA|ctvregina	nfl	right	2026-12-27
+CA|ctvregina#171644dd	nfl	right	2026-12-27
 CA|ctvregina#e720834b	nfl	right	2026-12-26
 CA|ctvreginasaskatchewan	nfl	right	2026-12-26
 CA|ctvreginasaskatchewan#2b3ea0a0	nfl	right	2026-12-26
@@ -257,11 +262,15 @@ CA|nba#e93eac75	nba	right	2026-12-23
 CA|nfl	nfl	wrong	2026-12-26
 CA|rds	nba	right	2026-12-23
 CA|rds	nfl	right	2026-12-25
+CA|rds	nhl	right	2026-12-27
 CA|rds#489c5c49	nba	right	2026-12-23
 CA|rds#4af29778	nfl	right	2026-12-25
+CA|rds#4af29778	nhl	right	2026-12-27
 CA|rds#5792d6f3	nba	right	2026-12-23
 CA|rds#5792d6f3	nfl	right	2026-12-25
+CA|rds#5792d6f3	nhl	right	2026-12-27
 CA|rds#676ab9f4	nba	right	2026-12-23
+CA|rds#676ab9f4	nhl	right	2026-12-27
 CA|rds#ad3af030	nfl	right	2026-12-24
 CA|rds#c85eb79a	nba	right	2026-12-23
 CA|rds#d631642b	nfl	right	2026-12-24
@@ -269,8 +278,8 @@ CA|rds2	nfl	right	2026-12-27
 CA|rds2#194b6105	nfl	right	2026-12-27
 CA|rds2#5ef6fdcd	nfl	right	2026-12-27
 CA|rds2#ce400987	nfl	right	2026-12-26
-CA|sortsnet360	nhl	right	2026-12-26
-CA|sortsnet360#334a827c	nhl	right	2026-12-26
+CA|sortsnet360	nhl	right	2026-12-27
+CA|sortsnet360#334a827c	nhl	right	2026-12-27
 CA|sportsnet	nba	right	2026-12-25
 CA|sportsnet	nhl	right	2026-12-27
 CA|sportsnet#8570d40d	nba	right	2026-12-25
@@ -285,8 +294,9 @@ CA|sportsnet1#79667e81	nba	right	2026-12-27
 CA|sportsnet1#79667e81	nhl	right	2026-12-26
 CA|sportsnet1#9be035f6	nba	right	2026-12-26
 CA|sportsnet1#de37b427	nba	right	2026-12-27
-CA|sportsnet360	nhl	right	2026-12-26
-CA|sportsnet360#8605d23e	nhl	right	2026-12-26
+CA|sportsnet360	nhl	right	2026-12-27
+CA|sportsnet360#44b1287e	nhl	right	2026-12-27
+CA|sportsnet360#8605d23e	nhl	right	2026-12-27
 CA|sportsnetontario	nhl	right	2026-12-26
 CA|sportsnetontario#1503011d	nhl	right	2026-12-26
 CA|sportsnetontario#359eafc9	nhl	right	2026-12-26
@@ -310,10 +320,12 @@ CA|tsn1#d03b9a04	nfl	right	2026-12-25
 CA|tsn2	nhl	right	2026-12-27
 CA|tsn2#4dfca335	nhl	right	2026-12-27
 CA|tsn2#67c4a5cc	nhl	right	2026-12-27
+CA|tsn2#c61ad607	nhl	right	2026-12-27
 CA|tsn3	nfl	right	2026-12-27
 CA|tsn3#31e9ed16	nfl	right	2026-12-27
-CA|tsn3#6b9dfc6b	nfl	right	2026-12-25
-CA|tsn3#b61fc30b	nfl	right	2026-12-25
+CA|tsn3#6b9dfc6b	nfl	right	2026-12-27
+CA|tsn3#a8483d4d	nfl	right	2026-12-27
+CA|tsn3#b61fc30b	nfl	right	2026-12-27
 CA|tsn3#d225fe98	nfl	right	2026-12-24
 CA|tsn3#de8ada9c	nfl	right	2026-12-27
 CA|tsn4	nba	right	2026-12-25
@@ -325,10 +337,11 @@ CA|tsn4#a8e698b6	nba	right	2026-12-25
 CA|tsn4#c387bc4e	nba	right	2026-12-25
 CA|tsn4#c387bc4e	nfl	right	2026-12-25
 CA|tsn5	nfl	right	2026-12-26
-CA|tsn5	nhl	right	2026-12-27
 CA|tsn5#22c42bc1	nfl	right	2026-12-26
 CA|tsn5#40f323d7	nfl	right	2026-12-26
+CA|tsn5#40f323d7	nhl	wrong	2026-12-27
 CA|tsn5#596b27fb	nfl	right	2026-12-26
+CA|tsn5#596b27fb	nhl	right	2026-12-27
 CA|tsn5#800f2ef7	nfl	right	2026-12-26
 CA|tsn5#99d62b8a	nfl	right	2026-12-26
 CA|tsn5#99d62b8a	nhl	right	2026-12-27
@@ -346,8 +359,8 @@ CA|tvasport2#9180d195	nhl	right	2026-12-26
 CA|tvasport2#f2e16710	nhl	right	2026-12-26
 CH|canalplussport360	premierleague	right	2026-12-26
 CH|canalplussport360#0347b342	premierleague	right	2026-12-26
-CH|mysportedge	nhl	right	2026-12-26
-CH|mysportedge#fdda0240	nhl	right	2026-12-26
+CH|mysportedge	nhl	right	2026-12-27
+CH|mysportedge#fdda0240	nhl	right	2026-12-27
 CL|espn1	premierleague	right	2026-12-27
 CL|espn1#67d639de	premierleague	right	2026-12-27
 CL|espn2	nba	right	2026-12-25
@@ -388,6 +401,7 @@ CZ|novasport2#da144329	nba	right	2026-12-26
 CZ|novasport2#da144329	nhl	right	2026-12-26
 CZ|novasport5	nfl	right	2026-12-27
 CZ|novasport5#3b51b6b2	nfl	right	2026-12-27
+CZ|novasport5#7e69cb26	nfl	right	2026-12-27
 CZ|novasport5#caf6769a	nfl	right	2026-12-27
 CZ|novasport6	nba	right	2026-12-27
 CZ|novasport6#237f3b22	nba	right	2026-12-27
@@ -398,6 +412,8 @@ CZ|novesport2	nhl	right	2026-12-26
 CZ|novesport2#2d4d2343	nba	right	2026-12-27
 CZ|novesport2#2d4d2343	nhl	right	2026-12-26
 DE|rtl	nfl	wrong	2026-12-24
+DE|rtlregionalnrw	nfl	right	2026-12-27
+DE|rtlregionalnrw#51e99016	nfl	right	2026-12-27
 DE|skysport1	premierleague	right	2026-12-26
 DE|skysport1#2ccd5fb7	nfl	wrong	2026-12-27
 DE|skysport1#2ccd5fb7	premierleague	right	2026-12-26
@@ -407,8 +423,11 @@ DE|skysport1#f7dc6a20	nfl	right	2026-12-27
 DE|skysport2	nhl	right	2026-12-27
 DE|skysport2	premierleague	wrong	2026-12-26
 DE|skysport2#8663ab8b	nhl	right	2026-12-27
-DE|skysport3	nba	wrong	2026-12-27
 DE|skysport3	premierleague	wrong	2026-12-26
+DE|skysport3#62295f9b	nba	right	2026-12-27
+DE|skysport3#a319d3d5	nba	wrong	2026-12-27
+DE|skysport3#a48a6834	nba	right	2026-12-27
+DE|skysport3#a50ccc09	nba	right	2026-12-27
 DE|skysportmix	nba	right	2026-12-26
 DE|skysportmix	nhl	right	2026-12-26
 DE|skysportmix	premierleague	right	2026-12-26
@@ -422,16 +441,16 @@ DE|skysportpremierleague#35e17ef1	premierleague	right	2026-12-26
 DE|skysportpremierleague#816cf16d	premierleague	right	2026-12-26
 DE|skysportpremierleague#b14656c7	premierleague	right	2026-12-27
 DE|skysporttopevent	nba	right	2026-12-25
-DE|skysporttopevent	nfl	right	2026-12-24
+DE|skysporttopevent	nfl	right	2026-12-27
 DE|skysporttopevent	nhl	right	2026-12-26
 DE|skysporttopevent	premierleague	right	2026-12-27
 DE|skysporttopevent#07323664	nba	right	2026-12-25
-DE|skysporttopevent#07323664	nfl	right	2026-12-24
+DE|skysporttopevent#07323664	nfl	right	2026-12-27
 DE|skysporttopevent#07323664	nhl	right	2026-12-26
 DE|skysporttopevent#07323664	premierleague	right	2026-12-27
 DE|skysporttopevent#5ff2b3d4	premierleague	right	2026-12-26
 DE|skysporttopevent#d5eea016	nba	right	2026-12-25
-DE|skysporttopevent#d5eea016	nfl	right	2026-12-24
+DE|skysporttopevent#d5eea016	nfl	right	2026-12-27
 DE|skysporttopevent#d5eea016	premierleague	right	2026-12-26
 DK|6eren	nba	right	2026-12-25
 DK|6eren#1d9ab00a	nba	right	2026-12-25
@@ -462,7 +481,9 @@ DK|tv3plus#e2619a67	premierleague	right	2026-12-26
 DK|tv3sport	premierleague	right	2026-12-26
 DK|tv3sport#93580710	premierleague	right	2026-12-26
 DK|tv3sport#c1b57d8c	premierleague	right	2026-12-26
+DK|tv3sport1	nhl	right	2026-12-27
 DK|tv3sport1	premierleague	right	2026-12-26
+DK|tv3sport1#7be24a50	nhl	right	2026-12-27
 DK|tv3sport1#7be24a50	premierleague	right	2026-12-26
 DK|viaplaysportnews	premierleague	right	2026-12-26
 DK|viaplaysportnews#a80faaa8	premierleague	right	2026-12-26
@@ -470,6 +491,12 @@ DK|viasatsport#5021b54b	premierleague	right	2026-12-26
 DK|viasatsport#c3ae21fa	premierleague	wrong	2026-12-26
 DK|vsport#76da95b3	premierleague	wrong	2026-12-27
 DK|vsport#f8415d1f	premierleague	right	2026-12-27
+ES|cuatro	nfl	right	2026-12-27
+ES|cuatro#223405db	nfl	right	2026-12-27
+ES|cuatro#4a924084	nfl	right	2026-12-27
+ES|cuatro#869185ae	nfl	right	2026-12-27
+ES|cuatro#896c11b1	nfl	right	2026-12-27
+ES|cuatro#ae6f4347	nfl	right	2026-12-27
 ES|dazn1	nfl	right	2026-12-27
 ES|dazn1#14c0e2bc	premierleague	wrong	2026-12-26
 ES|dazn1#18e10378	nfl	right	2026-12-27
@@ -487,10 +514,11 @@ ES|dazn1#d737565e	premierleague	right	2026-12-27
 ES|dazn1bar	premierleague	right	2026-12-27
 ES|dazn1bar#a1ab9026	premierleague	right	2026-12-27
 ES|dazn1bar#c1b21030	premierleague	right	2026-12-27
-ES|dazn2	nfl	right	2026-12-24
+ES|dazn2	nfl	right	2026-12-27
 ES|dazn2#7a742ca9	nfl	right	2026-12-24
-ES|dazn2#9a40e8b3	nfl	right	2026-12-24
-ES|dazn2#f9c8a16a	nfl	right	2026-12-24
+ES|dazn2#9a40e8b3	nfl	right	2026-12-27
+ES|dazn2#be6d95d0	nfl	right	2026-12-27
+ES|dazn2#f9c8a16a	nfl	right	2026-12-27
 ES|dazn2bar	premierleague	right	2026-12-26
 ES|dazn2bar#b567e5a6	premierleague	right	2026-12-26
 ES|dazn3	nfl	right	2026-12-27
@@ -541,29 +569,34 @@ FI|viasatsport2suomi#67358ed9	nhl	right	2026-12-26
 FI|viasatsport2suomi#67358ed9	premierleague	doubt	2026-12-27
 FI|viasatsport2suomi#7ddc7020	nhl	right	2026-12-26
 FI|viasatsport2suomi#7ddc7020	premierleague	right	2026-12-26
-FI|viasatsportplussuomi#71c84651	nhl	right	2026-12-26
+FI|viasatsportplussuomi#71c84651	nhl	right	2026-12-27
 FI|viasatsportplussuomi#75a40f95	nhl	wrong	2026-12-26
 FI|vsport2suomi	nhl	wrong	2026-12-26
 FI|vsport2suomi	premierleague	wrong	2026-12-27
 FR|beinsport1	nba	right	2026-12-26
-FR|beinsport1	nfl	right	2026-12-27
 FR|beinsport1#1decdad1	nba	right	2026-12-26
-FR|beinsport1#1decdad1	nfl	right	2026-12-27
+FR|beinsport1#1decdad1	nfl	doubt	2026-12-27
 FR|beinsport1#228c03aa	nba	right	2026-12-26
-FR|beinsport1#228c03aa	nfl	right	2026-12-27
+FR|beinsport1#228c03aa	nfl	doubt	2026-12-27
 FR|beinsport1#28a44542	nba	right	2026-12-26
 FR|beinsport1#64178a3f	nfl	right	2026-12-24
 FR|beinsport1#76782b63	nba	right	2026-12-26
-FR|beinsport1#76782b63	nfl	right	2026-12-27
+FR|beinsport1#76782b63	nfl	doubt	2026-12-27
 FR|beinsport1#927f671d	nfl	right	2026-12-24
 FR|beinsport1#b28da8d7	nfl	right	2026-12-24
 FR|beinsport1#b379875b	nba	right	2026-12-26
-FR|beinsport1#b379875b	nfl	right	2026-12-27
+FR|beinsport1#b379875b	nfl	doubt	2026-12-27
 FR|beinsport1#c6c87a7f	nfl	right	2026-12-27
 FR|beinsport2	nba	right	2026-12-27
+FR|beinsport2#17d483c1	nba	right	2026-12-27
+FR|beinsport2#6bd22572	nba	right	2026-12-27
+FR|beinsport2#76cb331b	nba	right	2026-12-27
+FR|beinsport2#b14551e7	nba	right	2026-12-27
 FR|beinsport2#e400b405	nba	right	2026-12-27
 FR|beinsportmax5	nhl	right	2026-12-27
+FR|beinsportmax5#46fb81a1	nhl	right	2026-12-27
 FR|beinsportmax5#a5c61781	nhl	right	2026-12-27
+FR|beinsportmax5#e7668a42	nhl	right	2026-12-27
 FR|canalplus	premierleague	right	2026-12-26
 FR|canalplus#095be15a	premierleague	right	2026-12-26
 FR|canalplus#1900546e	premierleague	right	2026-12-26
@@ -639,10 +672,10 @@ GB|eplhullcity	premierleague	wrong	2026-12-26
 GB|eplnottinghamforest	premierleague	wrong	2026-12-27
 GB|paramount	nfl	wrong	2026-12-27
 GB|premiersport1#1d36f91e	nhl	wrong	2026-12-26
-GB|premiersport1#51305719	nhl	right	2026-12-26
+GB|premiersport1#51305719	nhl	right	2026-12-27
 GB|premiersport1#611b9816	nhl	wrong	2026-12-26
 GB|premiersport1#684dd85d	nhl	wrong	2026-12-26
-GB|premiersport1#6902505f	nhl	wrong	2026-12-26
+GB|premiersport1#6902505f	nhl	wrong	2026-12-27
 GB|premiersport1#9e362326	nhl	wrong	2026-12-26
 GB|premiersport1#a6194376	nhl	wrong	2026-12-26
 GB|premiersport1#bab7cd48	nhl	wrong	2026-12-26
@@ -659,18 +692,23 @@ GB|premiersport2#d17e4de1	nhl	right	2026-12-27
 GB|premiersport2#f4b1ff03	nhl	right	2026-12-27
 GB|skysportaction	nfl	right	2026-12-27
 GB|skysportaction#3ff91aa6	nfl	right	2026-12-27
+GB|skysportaction#b2827224	nfl	right	2026-12-27
 GB|skysportaction#b2ad2d4a	nfl	right	2026-12-27
-GB|skysportmainevent	nfl	right	2026-12-25
+GB|skysportaction#c20d9862	nfl	right	2026-12-27
+GB|skysportmainevent	nfl	right	2026-12-27
 GB|skysportmainevent#1e450c06	premierleague	right	2026-12-26
 GB|skysportmainevent#1f284208	premierleague	right	2026-12-26
+GB|skysportmainevent#5ffb7f30	nfl	right	2026-12-27
 GB|skysportmainevent#5ffb7f30	premierleague	right	2026-12-27
 GB|skysportmainevent#7b7b17fd	premierleague	right	2026-12-26
 GB|skysportmainevent#88ee11ba	premierleague	right	2026-12-26
+GB|skysportmainevent#996413e3	nfl	right	2026-12-27
 GB|skysportmainevent#996413e3	premierleague	doubt	2026-12-27
-GB|skysportmainevent#c081eab5	nfl	right	2026-12-25
+GB|skysportmainevent#c081eab5	nfl	right	2026-12-27
 GB|skysportmainevent#c5aaafeb	premierleague	right	2026-12-27
 GB|skysportmainevent#d73c2972	premierleague	right	2026-12-26
 GB|skysportmainevent#df414a96	nfl	right	2026-12-25
+GB|skysportmainevent#e8ed150d	nfl	right	2026-12-27
 GB|skysportmainevent#e8ed150d	premierleague	right	2026-12-27
 GB|skysportmix	nba	right	2026-12-25
 GB|skysportmix#03254d91	nba	right	2026-12-25
@@ -710,7 +748,7 @@ GB|tntsport1#818dc9e6	premierleague	right	2026-12-26
 GB|tntsport1#a5c4239d	premierleague	right	2026-12-26
 GB|tntsport1#f67316d7	premierleague	right	2026-12-26
 GB|viaplay1#452ffb8f	nhl	right	2026-12-26
-GB|viaplay1#5b10c612	nhl	right	2026-12-26
+GB|viaplay1#5b10c612	nhl	right	2026-12-27
 GB|viaplay1#8cc60085	nhl	wrong	2026-12-26
 GB|viaplay2	nhl	right	2026-12-27
 GB|viaplay2#5044c76d	nhl	right	2026-12-27
@@ -805,6 +843,7 @@ KIND|208ee5cb	nfl	right	2026-12-26
 KIND|208ee5cb	nhl	right	2026-12-27
 KIND|208ee5cb	premierleague	right	2026-12-27
 KIND|2227cefd	nba	wrong	2026-12-26
+KIND|24f10216	nhl	wrong	2026-12-27
 KIND|2a15fdd3	nba	wrong	2026-12-27
 KIND|3a2ccf64	nba	wrong	2026-12-26
 KIND|3a2ccf64	nfl	wrong	2026-12-27
@@ -814,14 +853,16 @@ KIND|4fb4a48f	nba	doubt	2026-12-25
 KIND|63b74fda	nba	wrong	2026-12-26
 KIND|63dc1190	nhl	doubt	2026-12-27
 KIND|6dc5bbb0	nba	wrong	2026-12-26
-KIND|7cc5f17b	nba	wrong	2026-12-23
+KIND|7cc5f17b	nba	wrong	2026-12-27
 KIND|8eea3254	nba	right	2026-12-27
 KIND|8eea3254	nfl	right	2026-12-27
 KIND|8eea3254	nhl	right	2026-12-27
 KIND|8eea3254	premierleague	right	2026-12-27
+KIND|91c1a1f2	nfl	wrong	2026-12-27
 KIND|9623eaff	nba	wrong	2026-12-27
 KIND|99721c49	nba	wrong	2026-12-27
 KIND|a4554685	nhl	wrong	2026-12-27
+KIND|a7e9d5f9	nhl	wrong	2026-12-27
 KIND|bed9cad0	nba	right	2026-12-27
 KIND|bed9cad0	nfl	right	2026-12-27
 KIND|bed9cad0	nhl	right	2026-12-27
@@ -835,6 +876,7 @@ KIND|e6ae978a	nba	right	2026-12-25
 KIND|e6ae978a	nfl	right	2026-12-26
 KIND|e6ae978a	nhl	right	2026-12-27
 KIND|e6ae978a	premierleague	right	2026-12-27
+KIND|eb2bb605	nfl	doubt	2026-12-27
 LATAM|espn	premierleague	wrong	2026-12-26
 LATAM|espn2	nfl	wrong	2026-12-26
 LATAM|espndeportes	nba	right	2026-12-25
@@ -899,13 +941,16 @@ MX|canal5#47add0a5	nfl	right	2026-12-27
 MX|canalnueve	nfl	right	2026-12-27
 MX|canalnueve#a2216797	nfl	right	2026-12-27
 MX|espn	nba	right	2026-12-26
+MX|espn	nfl	right	2026-12-27
 MX|espn#8dc2aff7	nba	right	2026-12-26
 MX|espn#9edb96e6	nba	right	2026-12-26
+MX|espn#9edb96e6	nfl	right	2026-12-27
 MX|espn2	nba	wrong	2026-12-26
+MX|espn2	nfl	wrong	2026-12-27
 MX|espn2	premierleague	wrong	2026-12-27
 MX|foxsportpremium	nfl	wrong	2026-12-27
-MX|nba	nba	right	2026-12-26
-MX|nba#c8e9ede4	nba	right	2026-12-26
+MX|nba	nba	right	2026-12-27
+MX|nba#c8e9ede4	nba	right	2026-12-27
 MX|nba#ee474e8d	nba	right	2026-12-26
 MX|nfl#1eade098	nfl	right	2026-12-26
 MX|nfl#89e62983	nfl	doubt	2026-12-27
@@ -915,10 +960,10 @@ MX|nu9ve	nfl	right	2026-12-27
 MX|nu9ve#3f22bc2f	nfl	right	2026-12-27
 MX|nue9ve	nfl	right	2026-12-27
 MX|nue9ve#0a091589	nfl	right	2026-12-27
-MX|skysport1	nhl	right	2026-12-26
-MX|skysport1#b371b53b	nhl	right	2026-12-26
+MX|skysport1	nhl	right	2026-12-27
+MX|skysport1#b371b53b	nhl	right	2026-12-27
 MX|skysport1#b6df1d7b	nhl	right	2026-12-26
-MX|skysport1#df5ee2ac	nhl	right	2026-12-26
+MX|skysport1#df5ee2ac	nhl	right	2026-12-27
 MX|tnt	premierleague	right	2026-12-27
 MX|tnt#22d9737e	premierleague	right	2026-12-27
 MX|tnt#3ac5b04f	premierleague	right	2026-12-26
@@ -974,6 +1019,7 @@ NL|espn2#d16c999a	nhl	right	2026-12-27
 NL|espn2#e2af061b	nfl	right	2026-12-25
 NL|espn2#e2af061b	nhl	right	2026-12-27
 NL|espn3	nfl	right	2026-12-27
+NL|espn3#264aa9d4	nfl	right	2026-12-27
 NL|espn3#e9ae1641	nfl	right	2026-12-27
 NL|espnziggo	nba	right	2026-12-25
 NL|espnziggo	nfl	right	2026-12-26
@@ -1024,11 +1070,11 @@ PE|espn	premierleague	wrong	2026-12-26
 PE|espn2	nfl	wrong	2026-12-26
 PH|beinsport1	nfl	wrong	2026-12-24
 PH|beinsport1	premierleague	wrong	2026-12-26
-PH|nbaphilipnes	nba	right	2026-12-26
-PH|nbaphilipnes#6463f6dd	nba	right	2026-12-26
-PH|nbaphilippines	nba	right	2026-12-26
+PH|nbaphilipnes	nba	right	2026-12-27
+PH|nbaphilipnes#6463f6dd	nba	right	2026-12-27
+PH|nbaphilippines	nba	right	2026-12-27
 PH|nbaphilippines#4c0e51a1	nba	right	2026-12-26
-PH|nbaphilippines#9e8f2396	nba	right	2026-12-26
+PH|nbaphilippines#9e8f2396	nba	right	2026-12-27
 PL|canalplusextra1	premierleague	right	2026-12-27
 PL|canalplusextra1#0e8e42bd	premierleague	right	2026-12-27
 PL|canalplusextra1#2673a514	premierleague	right	2026-12-27
@@ -1058,13 +1104,13 @@ PL|tvpsport#df28fb51	nba	right	2026-12-27
 PT|dazn1#60959b82	nfl	right	2026-12-27
 PT|dazn1#60959b82	premierleague	right	2026-12-27
 PT|dazn1#62b34887	premierleague	right	2026-12-26
-PT|dazn1#8e8bdc3e	nfl	wrong	2026-12-27
+PT|dazn1#8e8bdc3e	nfl	doubt	2026-12-27
 PT|dazn1#8e8bdc3e	premierleague	wrong	2026-12-27
 PT|dazn1#9f58074c	nfl	right	2026-12-24
 PT|dazn1#ac0dd3d9	nfl	right	2026-12-27
 PT|dazn1#ac0dd3d9	premierleague	right	2026-12-27
 PT|dazn1#bd380065	nfl	right	2026-12-24
-PT|dazn1#cedb4fe3	nfl	right	2026-12-24
+PT|dazn1#cedb4fe3	nfl	right	2026-12-27
 PT|dazn1#cedb4fe3	premierleague	right	2026-12-27
 PT|dazn2	premierleague	right	2026-12-26
 PT|dazn2#24a625cc	premierleague	right	2026-12-26
@@ -1085,8 +1131,9 @@ PT|daznsport3	premierleague	right	2026-12-26
 PT|daznsport3#2cd2d6f6	premierleague	right	2026-12-26
 PT|daznsport4	premierleague	right	2026-12-26
 PT|daznsport4#df376f14	premierleague	right	2026-12-26
-PT|elevensport1	nfl	wrong	2026-12-27
+PT|elevensport1#c2572d87	nfl	doubt	2026-12-27
 PT|elevensport1#c2572d87	premierleague	wrong	2026-12-27
+PT|elevensport1#d8d96c2d	nfl	right	2026-12-27
 PT|elevensport1#d8d96c2d	premierleague	right	2026-12-27
 PT|elevensport2	premierleague	right	2026-12-26
 PT|elevensport2#49a737ba	premierleague	right	2026-12-26
@@ -1104,9 +1151,11 @@ PT|sport1#ee007816	nba	right	2026-12-26
 PT|sport1#f1949640	nba	right	2026-12-26
 PT|sport2	nba	right	2026-12-27
 PT|sport2	nhl	right	2026-12-27
+PT|sport2#001bcdb2	nhl	right	2026-12-27
 PT|sport2#0fcaeea1	nba	right	2026-12-27
 PT|sport2#0fcaeea1	nhl	right	2026-12-26
 PT|sport2#37ca3181	nba	right	2026-12-27
+PT|sport2#37ca3181	nhl	right	2026-12-27
 PT|sport2#784f0900	nba	right	2026-12-27
 PT|sport2#784f0900	nhl	right	2026-12-27
 PT|sport2#be5a7fa1	nhl	right	2026-12-26
@@ -1123,15 +1172,18 @@ SI|arenasport1	nfl	right	2026-12-27
 SI|arenasport1	premierleague	right	2026-12-27
 SI|arenasport1#00bfdbd3	nfl	right	2026-12-27
 SI|arenasport1#00bfdbd3	premierleague	right	2026-12-27
-SI|arenasport1#649bbd6b	nfl	right	2026-12-24
+SI|arenasport1#649bbd6b	nfl	right	2026-12-27
 SI|arenasport1#8215cb87	premierleague	right	2026-12-27
 SI|arenasport1#fd793192	nfl	right	2026-12-27
 SI|arenasport1#fd793192	premierleague	right	2026-12-27
 SI|arenasport2	nfl	right	2026-12-27
+SI|arenasport2	nhl	right	2026-12-27
 SI|arenasport2	premierleague	right	2026-12-27
 SI|arenasport2#1d62d491	nfl	right	2026-12-27
+SI|arenasport2#1d62d491	nhl	right	2026-12-27
 SI|arenasport2#1d62d491	premierleague	right	2026-12-27
 SI|arenasport2#39e8e25f	nfl	right	2026-12-27
+SI|arenasport2#39e8e25f	nhl	right	2026-12-27
 SI|arenasport2#39e8e25f	premierleague	right	2026-12-27
 SI|arenasport3	premierleague	right	2026-12-26
 SI|arenasport3#457d1e50	premierleague	right	2026-12-26
@@ -1162,9 +1214,11 @@ TR|beinsport4#526560eb	premierleague	wrong	2026-12-26
 TR|beinsport4#547fd707	premierleague	right	2026-12-26
 TR|beinsport4#cf3f543d	premierleague	right	2026-12-26
 TR|beinsport4#e1a4763b	premierleague	right	2026-12-26
-TR|nba	nba	right	2026-12-26
+TR|nba	nba	right	2026-12-27
+TR|nba#1283ab22	nba	right	2026-12-27
 TR|nba#47db514c	nba	right	2026-12-26
-TR|nba#b70a316d	nba	right	2026-12-26
+TR|nba#ad6ced21	nba	right	2026-12-27
+TR|nba#b70a316d	nba	right	2026-12-27
 TR|ssport	nba	right	2026-12-27
 TR|ssport#416463b5	nba	right	2026-12-27
 TR|ssport#67a49f08	nba	right	2026-12-27
@@ -1176,7 +1230,7 @@ UEFAPT|sport2#25540d9e	nhl	right	2026-12-26
 UG|africamagicfamily	premierleague	right	2026-12-26
 UG|africamagicfamily#70e204df	premierleague	right	2026-12-26
 US|abckatu	nba	right	2026-12-27
-US|abckatu#027a2cc0	nba	right	2026-12-25
+US|abckatu#027a2cc0	nba	right	2026-12-27
 US|abckatu#47714392	nba	right	2026-12-27
 US|abcwaay	nba	right	2026-12-25
 US|abcwaay#67498c6a	nba	right	2026-12-25
@@ -1196,6 +1250,9 @@ US|abcwtok#f422e299	nba	right	2026-12-25
 US|abcwtvm	nba	right	2026-12-25
 US|abcwtvm#78a10ac0	nba	right	2026-12-25
 US|abcwtvm#b19b9290	nba	right	2026-12-25
+US|altitudesport	nba	right	2026-12-27
+US|altitudesport#15a40e69	nba	right	2026-12-27
+US|altitudesport#787a909c	nba	right	2026-12-27
 US|arizonasfamilysportphoenix	nba	right	2026-12-26
 US|arizonasfamilysportphoenix#c745740d	nba	right	2026-12-26
 US|arizonasfamilysportphoenix#e6dd7c45	nba	right	2026-12-26
@@ -1278,14 +1335,14 @@ US|csnboston#321bd8a3	nba	right	2026-12-23
 US|csncalifornia	nba	right	2026-12-27
 US|csncalifornia	nhl	wrong	2026-12-26
 US|csncalifornia#6fd6a7d7	nba	right	2026-12-27
-US|csnphiladelphia	nba	right	2026-12-23
-US|csnphiladelphia#52c6395e	nba	right	2026-12-23
+US|csnphiladelphia	nba	right	2026-12-27
+US|csnphiladelphia#52c6395e	nba	right	2026-12-27
 US|csnwashington	nba	wrong	2026-12-26
 US|cwkpax#224ebace	nhl	right	2026-12-26
 US|cwkpax#42333082	nhl	wrong	2026-12-26
-US|cwkstw	nba	right	2026-12-26
+US|cwkstw	nba	right	2026-12-27
 US|cwkstw#26a73aa3	nba	right	2026-12-26
-US|cwkstw#35c17db4	nba	right	2026-12-26
+US|cwkstw#35c17db4	nba	right	2026-12-27
 US|cwkstw#da79bf21	nba	right	2026-12-26
 US|cwwsfl	nhl	right	2026-12-26
 US|cwwsfl#17b2f62a	nhl	right	2026-12-26
@@ -1325,7 +1382,10 @@ US|foxkriv#4f6e7535	nfl	right	2026-12-27
 US|foxkswb	nfl	right	2026-12-27
 US|foxkswb#e5e3c9a5	nfl	right	2026-12-27
 US|foxkttv	nfl	right	2026-12-27
+US|foxkttv	nhl	right	2026-12-27
+US|foxkttv#661ab49e	nhl	right	2026-12-27
 US|foxkttv#e710a33a	nfl	right	2026-12-27
+US|foxkttv#e710a33a	nhl	right	2026-12-27
 US|foxkvhp	nfl	wrong	2026-12-27
 US|foxkvvu	nfl	right	2026-12-27
 US|foxkvvu#f0d71f4f	nfl	right	2026-12-27
@@ -1396,7 +1456,7 @@ US|msgplus	nhl	right	2026-12-27
 US|msgplus#47a12701	nba	right	2026-12-23
 US|msgplus#47a12701	nhl	right	2026-12-27
 US|msgplus#c2ec6ffe	nba	right	2026-12-23
-US|msgplus#c2ec6ffe	nhl	right	2026-12-26
+US|msgplus#c2ec6ffe	nhl	right	2026-12-27
 US|msgsportsnet	nhl	right	2026-12-26
 US|msgsportsnet#83a49e5f	nhl	right	2026-12-26
 US|my24milwaukee	nba	right	2026-12-27
@@ -1417,10 +1477,11 @@ US|mytvwrdc#d69ab905	nba	right	2026-12-27
 US|mytvwuxp	nba	right	2026-12-23
 US|mytvwuxp#ce5be4cd	nba	right	2026-12-23
 US|nba#470a3fbd	nba	right	2026-12-26
-US|nba#54859ced	nba	right	2026-12-26
-US|nba#6145c505	nba	right	2026-12-26
-US|nba#a464a24d	nba	wrong	2026-12-26
+US|nba#54859ced	nba	right	2026-12-27
+US|nba#6145c505	nba	right	2026-12-27
+US|nba#a464a24d	nba	wrong	2026-12-27
 US|nba#d089165b	nba	right	2026-12-26
+US|nba#d75a55c6	nba	right	2026-12-27
 US|nbabrooklynnets	nba	right	2026-12-26
 US|nbabrooklynnets#9f6b7113	nba	right	2026-12-26
 US|nbachicagobulls	nba	right	2026-12-26
@@ -1430,7 +1491,7 @@ US|nbadetroitpistons	nba	right	2026-12-26
 US|nbadetroitpistons#7a919d56	nba	right	2026-12-26
 US|nbaindianapacers	nba	right	2026-12-26
 US|nbaindianapacers#d55b76ac	nba	right	2026-12-26
-US|nbaleaguepass1	nba	wrong	2026-12-26
+US|nbaleaguepass1	nba	wrong	2026-12-27
 US|nbaleaguepass2	nba	wrong	2026-12-23
 US|nbaleaguepass4	nba	wrong	2026-12-26
 US|nbaleaguepass7	nba	wrong	2026-12-26
@@ -1468,8 +1529,8 @@ US|nbcktiv	premierleague	right	2026-12-27
 US|nbcktiv#e352e624	premierleague	right	2026-12-27
 US|nbcktuu	premierleague	right	2026-12-26
 US|nbcktuu#f25834b2	premierleague	right	2026-12-26
-US|nbckusa	nfl	right	2026-12-25
-US|nbckusa#481a80c7	nfl	right	2026-12-25
+US|nbckusa	nfl	right	2026-12-27
+US|nbckusa#481a80c7	nfl	right	2026-12-27
 US|nbckxan	nba	right	2026-12-22
 US|nbckxan	premierleague	right	2026-12-27
 US|nbckxan#029af64b	nba	right	2026-12-22
@@ -1477,9 +1538,9 @@ US|nbckxan#029af64b	premierleague	right	2026-12-27
 US|nbcsnboston	premierleague	wrong	2026-12-26
 US|nbcsnwashington	nba	wrong	2026-12-26
 US|nbcsport	premierleague	wrong	2026-12-26
-US|nbcsportbayarea	nba	right	2026-12-23
-US|nbcsportbayarea#0e822c57	nba	right	2026-12-23
-US|nbcsportbayarea#ea31dbc8	nba	right	2026-12-23
+US|nbcsportbayarea	nba	right	2026-12-27
+US|nbcsportbayarea#0e822c57	nba	right	2026-12-27
+US|nbcsportbayarea#ea31dbc8	nba	right	2026-12-27
 US|nbcsportbayarea#ed40f27a	nba	right	2026-12-23
 US|nbcsportboston	nba	right	2026-12-23
 US|nbcsportboston#3e6860ee	nba	right	2026-12-23
@@ -1497,9 +1558,9 @@ US|nbcsportcaliforniaplus2	nba	wrong	2026-12-27
 US|nbcsportcaliforniaplus2	nhl	wrong	2026-12-26
 US|nbcsportnow	nba	wrong	2026-12-27
 US|nbcsportphiladelfia	nba	wrong	2026-12-23
-US|nbcsportphiladelphia	nba	right	2026-12-23
+US|nbcsportphiladelphia	nba	doubt	2026-12-27
 US|nbcsportphiladelphia	nhl	right	2026-12-27
-US|nbcsportphiladelphia#696eb324	nba	right	2026-12-23
+US|nbcsportphiladelphia#696eb324	nba	doubt	2026-12-27
 US|nbcsportphiladelphia#696eb324	nhl	right	2026-12-27
 US|nbcsportwashington	nba	wrong	2026-12-26
 US|nbcuniverso	premierleague	right	2026-12-26
@@ -1517,20 +1578,21 @@ US|nbcwdam#cc3a1d16	nba	right	2026-12-23
 US|nbcwect	nhl	right	2026-12-26
 US|nbcwect#6a0c11a3	nhl	right	2026-12-26
 US|nbcwect#be253760	nhl	right	2026-12-26
-US|nbcwgba	nfl	right	2026-12-25
+US|nbcwgba#052b2fbd	nfl	wrong	2026-12-27
 US|nbcwgba#c0f9df9e	nfl	right	2026-12-25
 US|nbcwgem	premierleague	right	2026-12-26
 US|nbcwgem#7d0db9fc	premierleague	right	2026-12-26
-US|nbcwgrz	nfl	right	2026-12-25
+US|nbcwgrz	nfl	right	2026-12-27
 US|nbcwgrz	premierleague	right	2026-12-26
 US|nbcwgrz#9b33fc3a	nfl	right	2026-12-25
+US|nbcwgrz#acd0329e	nfl	right	2026-12-27
 US|nbcwgrz#acd0329e	premierleague	right	2026-12-26
 US|nbcwilx	nba	right	2026-12-26
 US|nbcwilx#fcc35e17	nba	right	2026-12-26
 US|nbcwlbz	premierleague	right	2026-12-26
 US|nbcwlbz#78789564	premierleague	right	2026-12-26
-US|nbcwlwt	nfl	right	2026-12-26
-US|nbcwlwt#ce154d07	nfl	right	2026-12-26
+US|nbcwlwt	nfl	right	2026-12-27
+US|nbcwlwt#ce154d07	nfl	right	2026-12-27
 US|nbcwmbf	nhl	right	2026-12-26
 US|nbcwmbf#2f4df5fb	nhl	right	2026-12-26
 US|nbcwpbi	premierleague	right	2026-12-26
@@ -1610,13 +1672,15 @@ US|spacecity#4a0fb3ed	nba	right	2026-12-27
 US|spacecityhome	nba	right	2026-12-27
 US|spacecityhome#826f8381	nba	right	2026-12-27
 US|spacecityhome#f0699f8b	nba	right	2026-12-27
-US|spectrumsportsnet	nba	right	2026-12-23
+US|spectrumsportsnet	nba	right	2026-12-27
 US|spectrumsportsnet#87219338	nba	right	2026-12-23
-US|spectrumsportsnet#b964e2d6	nba	right	2026-12-23
-US|spectrumsportsnetlakers	nba	right	2026-12-23
-US|spectrumsportsnetlakers#0082ae4d	nba	right	2026-12-23
+US|spectrumsportsnet#b964e2d6	nba	right	2026-12-27
+US|spectrumsportsnetlakers	nba	right	2026-12-27
+US|spectrumsportsnetlakers#0082ae4d	nba	right	2026-12-27
 US|sportgrid	nfl	wrong	2026-12-27
 US|sportsgrid	nfl	wrong	2026-12-27
+US|sportsnetlalakers	nba	right	2026-12-27
+US|sportsnetlalakers#c2d34ef4	nba	right	2026-12-27
 US|sportsnetpittsburgh	nhl	right	2026-12-26
 US|sportsnetpittsburgh#8891b3a1	nhl	right	2026-12-26
 US|sportsnetsouthwest	nba	wrong	2026-12-27
@@ -1664,6 +1728,7 @@ UY|espn#03c01f71	premierleague	doubt	2026-12-27
 UY|espn2	nfl	wrong	2026-12-26
 VIP|canalplus	premierleague	wrong	2026-12-26
 VIP|espn	nba	wrong	2026-12-25
+VIP|nbc	nfl	wrong	2026-12-27
 VIP|skysportmainevent	premierleague	right	2026-12-27
 VIP|skysportmainevent#7ce4bd5f	premierleague	right	2026-12-27
 VIP|sport1	nba	wrong	2026-12-26
@@ -1683,7 +1748,15 @@ ZA|supersportfootball#84503712	premierleague	right	2026-12-26
 ZA|supersportfootball#9ab53fdc	premierleague	right	2026-12-26
 ZA|supersportpl	premierleague	doubt	2026-12-27
 ZA|supersportpl#1939b446	premierleague	doubt	2026-12-27
-ARAB|beinsport8	nfl	-
+ARAB|beinsport2 fr	nba	-
+ARAB|beinsport8#04578209	nfl	-
+ARAB|beinsport8#b65d829c	nfl	-
+ARAB|beinsport8#f30a0d62	nfl	-
+CA|tsn5	nhl	-
+DE|skysport3	nba	-
+FR|beinsport1	nfl	-
+PT|elevensport1	nfl	-
+US|nbcwgba	nfl	-
 AU|7matemelbourne	nfl	-
 AU|espn1	nfl	-
 DE|skysport1	nfl	-
