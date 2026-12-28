@@ -690,7 +690,7 @@ CA|cabktsn5	TSN5
 CA|cafrmeteo	MétéoMédia
 CA|cafrrds2	RDS 2
 CA|cafrtvamontreal	TVA Montreal
-CA|cafrunis	Unis TV
+CA|cafrunis	TV5 Unis
 CA|cbccalgaryab	CBC Calgary
 CA|cbccharlottetownpe	CBC Charlottetown
 CA|cbcedmontonab	CBC Edmonton
@@ -798,8 +798,8 @@ CA|tvamontreal	TVA Montreal
 CA|tvatroisrevieres	TVA Trois-Rivières
 CA|tvontario	TVO
 CA|tvoontario	TVO
-CA|unis	Unis TV
-CA|unis fr	Unis TV
+CA|unis	TV5 Unis
+CA|unis fr	TV5 Unis
 CA|vmontreal	Noovo Montreal
 CH|bluesport2	Blue Sport 2
 CH|bluezoom fr	blue Zoom F
@@ -1132,7 +1132,7 @@ ES|disneychannel	Disney Channel
 ES|disneyjunior	Disney Channel
 ES|eitbbasque	ETB Basque
 ES|elconfedencial	El Confidencial TV
-ES|enfamilla	Enfamilia
+ES|enfamilla	VinTV
 ES|esmpluslcampeon3	M+ Liga de Campeones 3
 ES|extremadurasat	Canal Extremadura Sat
 ES|factoradeficcin	Factoría de Ficción
@@ -1309,7 +1309,7 @@ FI|cmoremax	MTV Max
 FI|cmoresport1	MTV Urheilu 1
 FI|historymulti	History
 FI|mtvsport1	MTV Urheilu 1
-FI|sport1suomi	V Sport 1 Suomi
+FI|sport1suomi	Viaplay 1 Urheilu
 FI|vexploremultisub	Viasat Explore
 FI|vfilmpremier	V Film Premiere
 FI|vhistorymultisub	Viasat History
@@ -1317,8 +1317,8 @@ FI|viasatexplorer	Viasat Explore
 FI|viasatfilmfamily	V Film Family
 FI|viasatfilmpremiere	V Film Premiere
 FI|viasathistory	Viasat History
-FI|viasatsport1suomi	V Sport 1 Suomi
-FI|viasatsport2suomi	V Sport 2 Suomi
+FI|viasatsport1suomi	Viaplay 1 Urheilu
+FI|viasatsport2suomi	Viaplay 2 Urheilu
 FI|viasatsportpremium	V Sport Premium
 FI|vnaturemultisub	Viasat Nature
 FI|vsport	V Sport Ultra
@@ -1375,14 +1375,14 @@ FR|canalsport	Canal+ Sport
 FR|carrac3	Carac 3
 FR|cdisneyplus1	Disney Channel +1
 FR|cineclassic	Ciné+ Classic
-FR|cineclub	Cine+ Club
+FR|cineclub	Cine+ Festival
 FR|cineemotion	Ciné+ Émotion
 FR|cinefamily	Ciné+ Family
 FR|cinefamiz	Ciné+ Family
 FR|cinefestival	Ciné+ Festival
 FR|cinefrisson	Ciné+ Frisson
 FR|cineocs	Ciné+ OCS
-FR|cineplusclub	Cine+ Club
+FR|cineplusclub	Cine+ Festival
 FR|cineplusfamilly	Ciné+ Family
 FR|cineplusfamily	Ciné+ Family
 FR|cinepluspremier	Cine+ Premier
@@ -1469,11 +1469,11 @@ FR|ligue1plus8	Ligue 1+ 8
 FR|ligue1plus9	Ligue 1+ 9
 FR|m6musicv	M6 Music
 FR|mgg	MGG TV
-FR|multisport1	MultiSports 1
-FR|multisport2	MultiSports 2
-FR|multisport3	MultiSports 3
-FR|multisport4	MultiSports 4
-FR|multisport5	MultiSports 5
+FR|multisport1	Canal+ Live 1
+FR|multisport2	Canal+ Live 2
+FR|multisport3	Canal+ Live 3
+FR|multisport4	Canal+ Live 4
+FR|multisport5	Canal+ Live 5
 FR|mycaraibes	My TV Caraïbes
 FR|mytvcaraibes	My TV Caraïbes
 FR|natinalgeo	National Geographic
@@ -2431,7 +2431,7 @@ PT|latinbenfica	Benfica TV
 PT|mtv	MTV Portugal
 PT|natgeogeographic	National Geographic
 PT|newsnow	Now
-PT|pandabiggs	Biggs
+PT|pandabiggs	VinTV
 PT|q	Canal Q
 PT|rtp3	RTP Notícias
 PT|rtpint	RTP Internacional
@@ -2699,7 +2699,7 @@ SE|tv3	TV3
 SE|tv3sverige	TV3
 SE|tv4football	TV4 Fotboll
 SE|tv4fotboll	TV4 Fotboll
-SE|tv4sportkanalen	Sportkanalen
+SE|tv4sportkanalen	TV4 Sportkanalen
 SE|tv6	TV6
 SE|tv8	TV8
 SE|vexplore	Viasat Explore
@@ -3149,7 +3149,7 @@ US|nbcseattlewa	NBC 5 (KING) Seattle
 US|nbcsnbayarea	NBC Sports Bay Area
 US|nbcsnboston	NBC Sports Boston
 US|nbcsnphiladelphia	NBC Sports Philadelphia
-US|nbcsnwashington	NBC Sports Washington
+US|nbcsnwashington	Monumental Sports Network
 US|nbcspokanewa	NBC 6 (KHQ) Spokane
 US|nbcsportphiladelfia	NBC Sports Philadelphia
 US|nbcsportphiladelphia	NBC Sports Philadelphia
@@ -3410,4 +3410,28 @@ VN|soctrang2	Can Tho TV 3
 #=UA|nastoyashcheyevremya	UA|настоящеевремя
 #=UA|suspilnekultura	UA|культура
 #=UA|ternopil1	UA|тернопіль1
+CA|ginxesportscanada	Super Channel Quest
+CA|oln	Bravo
+DE|dabei	MOMENTS
+ES|enfamilia	VinTV
+FR|multisports1	Canal+ Live 1
+FR|multisports2	Canal+ Live 2
+FR|multisports3	Canal+ Live 3
+FR|multisports4	Canal+ Live 4
+FR|multisports5	Canal+ Live 5
+FR|multisports6	Canal+ Live 6
+GB|skysportarena	Sky Sports+
+IN|dhinchaak2	Goldmines Bollywood
+IN|geminicomedy	Sun Gemini Comedy
+IN|geminilife	Sun Gemini Life
+IN|zeeanmol	Anmol TV
+IN|zeebanglacinema	Zee Bangla Sonar
+IN|zeeganga	Anmol Cinema 2
+IT|classica	Sky Classica
+PL|nuta	Music TV PL
+PL|nutagold	Music Gold
+US|nbcsportwashington	Monumental Sports Network
+US|nbcsportwashingtonplus	Monumental Sports Network 2
+VN|haugiang	Can Tho TV 2
+VN|travinh	Vinh Long TV 5
 # end

@@ -1,0 +1,89 @@
+# DuduZap: channels that got another name, found by the public channel database and a free guide of their country.
+# "key TAB name of today TAB logo or - TAB name before TAB the day". Lines that begin with # say nothing.
+AU|skynewsaustralia	News24	https://cf-images.ap-southeast-2.prod.boltdns.net/v1/static/5647924203001/8e3eba6d-3ed7-4687-8793-ce06bebb0f37/4f567b79-c56c-426c-91c3-0b277e41879e/1920x1080/match/image.jpg	Sky News Australia	2026-07-27
+AU|skynewsextra	News24 World	i:mzc1nJS.png	Sky News Extra	2026-07-27
+AU|skynewsweather	News24 Weather	i:HkBec1e.png	Sky News Weather Channel	2026-07-27
+BG|foxcrime	Star Crime	t:commons/4/40/Star_Crime_2023.svg/960|p	Fox Crime	2023-10-01
+BG|foxlife	Star Life	t:commons/f/f9/Star_Life_2021.svg/960|p	Fox Life	2023-10-01
+CA|animalplanet	CTV Wild Channel	u:commons/6/68/CTV_Wild_Channel_Logo.png	Animal Planet	2025-01-01
+CA|discoveryscience	CTV Nature Channel	u:commons/a/a8/Updated_CTV_Nature_Channel_Logo.png	Discovery Science	2025-01-01
+CA|discoveryvelocity	CTV Speed Channel	u:commons/9/94/Updated_CTV_Speed_Channel_Logo.png	Discovery Velocity	2025-01-01
+CA|ginxesportscanada	Super Channel Quest	-	GINX Esports TV Canada	2024-09-04
+CA|moicie	Temoin	-	Moi et Cie	2024-04-09
+CA|oln	Bravo	https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png	OLN	2024-09-01
+CA|unis	TV5 Unis	https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg/revision/latest/scale-to-width-down/500	Unis TV	2026-03-26
+CA|yoopa	QUB	-	Yoopa	2024-01-11
+DE|1 2 3	123.live	-	1-2-3.tv	2026-04-28
+DE|dabei	MOMENTS	-	Dabei TV	2026-03-31
+DE|sony	AXN White	t:commons/6/68/AXN_White_logo_%282015%29.svg/500|p	Sony Channel	2023-09-01
+ES|enfamilia	VinTV	t:commons/c/cb/Logo_de_VinTV.png/960	Enfamilia	2025-06-30
+FI|cmoresport1	MTV Urheilu 1	i:b9jZgbd.png	C More Sport 1	2023-10-01
+FI|cmoresport2	MTV Urheilu 2	i:tgezMDk.png	C More Sport 2	2023-10-01
+FI|vsport1suomi	Viaplay 1 Urheilu	https://static.wikia.nocookie.net/logopedia/images/1/1f/Viaplay_1_Urheilu_Stacked.svg/revision/latest/scale-to-width-down/500	V Sport 1 Suomi	2025-08-12
+FI|vsport2suomi	Viaplay 2 Urheilu	https://static.wikia.nocookie.net/logopedia/images/1/1a/Viaplay_2_Urheilu_Stacked.svg/revision/latest/scale-to-width-down/500	V Sport 2 Suomi	2025-08-12
+FI|vsportplussuomi	Viaplay 3 Urheilu	https://static.wikia.nocookie.net/logopedia/images/4/47/Viaplay_3_Urheilu.svg/revision/latest/scale-to-width-down/500	V Sport+ Suomi	2025-08-01
+FR|cineplusclub	Cine+ Festival	i:ROvEXf9.jpeg	Cine+ Club	2024-07-03
+FR|multisports1	Canal+ Live 1	-	MultiSports 1	2024-09-09
+FR|multisports2	Canal+ Live 2	-	MultiSports 2	2024-09-09
+FR|multisports3	Canal+ Live 3	-	MultiSports 3	2024-09-09
+FR|multisports4	Canal+ Live 4	-	MultiSports 4	2024-09-09
+FR|multisports5	Canal+ Live 5	-	MultiSports 5	2024-09-09
+FR|multisports6	Canal+ Live 6	-	MultiSports 6	2024-09-09
+FR|syfy	SciFi	t:commons/d/d1/SciFi_2026.svg/500|p	Syfy	2026-03-17
+FR|toonami	Warner TV Next	u:commons/2/29/Warner_TV_Next_logo.png	Toonami	2023-09-04
+GB|cbsreality	True Crime	i:LK2NFst.png	CBS Reality	2023-11-22
+GB|itvbe	ITV Quiz	t:commons/9/99/The_official_ITV_Quiz_logo.svg/960|p	ITVBe	2025-06-09
+GB|realityxtra	True Crime Xtra	i:17govRf.png	RealityXtra	2023-11-22
+GB|skysportarena	Sky Sports+	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png	Sky Sports Arena	2024-08-08
+ID|infotainment	Celebrities TV	https://i.postimg.cc/bNmq98dK/225px-Celebrities-TV.png	Infotainment	2023-01-01
+ID|lifestylefashion	Hanacaraka TV	https://static.wikia.nocookie.net/logopedia/images/f/fa/Hanacaraka_TV_2024.jpg	Lifestyle & Fashion	2023-07-01
+ID|mncnews	Sindo News TV	t:commons/5/5d/SindoNewsTV_2023.png/960	MNC News	2023-07-01
+ID|mncsport2	Sportstars 2	https://i.postimg.cc/MHB74jJf/Sportstars-2.png	MNC Sports 2	2023-07-01
+ID|mncsport3	Sportstars 3	https://i.postimg.cc/664fTF46/Sportstars-3.png	MNC Sports 3	2023-07-01
+ID|net	MDTV	t:commons/8/89/MDTV_logo.svg/960|p	NET.	2025-02-28
+ID|okezone	Hanacaraka TV	https://static.wikia.nocookie.net/logopedia/images/f/fa/Hanacaraka_TV_2024.jpg	Okezone TV	2024-11-15
+IN|ddpodhigai	DD Tamil	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PHOTO-_HD_2000_X_1125_Transpharent.png	DD Podhigai	2023-01-19
+IN|dhinchaak2	Goldmines Bollywood	i:6mNQ9mM.png	Dhinchaak 2	2023-04-01
+IN|geminicomedy	Sun Gemini Comedy	https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Comedy.png	Gemini Comedy	2026-03-19
+IN|geminilife	Sun Gemini Life	https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Life.png	Gemini Life	2026-03-19
+IN|utvaction	Star Gold Thrills	https://dtil.tmsimg.com/assets/s158822_ld_h15_aa.png?lock=720x540	UTV Action	2023-03-15
+IN|zeeanmol	Anmol TV	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/AnmolTV_Transparent_6e1b4782-0685-4ccd-bac0-436a0c0ea947.png	Zee Anmol	2025-06-08
+IN|zeebanglacinema	Zee Bangla Sonar	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ZeeBanglaSonar_Transparent_6bea30f2-39ba-462c-a2c8-317d68f08519.png	Zee Bangla Cinema	2025-08-24
+IN|zeeganga	Anmol Cinema 2	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/AnmolCinema2_Transparent_49fbb3ad-ca3c-4e37-9746-e826fcb521ee.png	Zee Ganga	2024-04-26
+IT|classica	Sky Classica	t:commons/1/1c/Sky_Classica.png/330	Classica	2025-02-01
+IT|la7d	La7 Cinema	i:khPweok.png	LA7d	2025-10-01
+JP|bsshochikutokyu	JCOM BS	-	BS Shochiku Tokyu	2025-07-01
+MX|adn40	ADN Noticias	t:commons/6/62/ADN_Noticias_%282025%29.svg/1280|p	ADN 40	2025-09-17
+MX|foro	N+ Foro	t:commons/e/ea/N%2B_Foro_2024.svg/500|p	Foro	2024-09-13
+MY|astrosupersport3	Astro Premier League 3	i:fGlfHPF.png	Astro SuperSport 3	2024-10-07
+MY|sukanrtm	Sukan+	i:bt5oJQv.png	Sukan RTM	2026-03-31
+PL|nuta	Music TV PL	-	Nuta TV	2026-12-01
+PL|nutagold	Music Gold	-	Nuta Gold	2026-12-01
+PT|biggs	VinTV	https://static.wikia.nocookie.net/logopedia/images/5/5b/VinTV_Portugal_2026.png	Biggs	2026-05-04
+PT|foxmovie	Star Movies	t:commons/0/08/Star_Movies_2023.svg/960|p	Fox Movies	2024-02-07
+RS|foxlife	Star Life	https://static.wikia.nocookie.net/logopedia/images/b/b9/Star_Life_2023.svg/revision/latest/scale-to-width-down/500	Fox Life	2023-10-01
+SE|cmorefotboll	TV4 Fotboll	i:k83j0Nl.png	C More Fotboll	2023-08-14
+SE|cmorehits	TV4 Hits	i:EPYOSwZ.png	C More Hits	2023-09-14
+SE|cmorehockey	TV4 Hockey	i:GZ0rLfa.png	C More Hockey	2023-08-14
+SE|cmorelive	TV4 Sport Live 1	i:rveZPpn.png	C More Live	2023-08-14
+SE|cmorelive2	TV4 Sport Live 2	i:a59DoEM.png	C More Live 2	2023-08-14
+SE|cmorelive3	TV4 Sport Live 3	i:zkPpXQB.png	C More Live 3	2023-08-14
+SE|cmorelive4	TV4 Sport Live 4	i:KBHOg6D.png	C More Live 4	2023-08-14
+SE|cmorelive5	TV4 Tennis	i:ZW4rCG1.png	C More Live 5	2023-08-14
+SE|cmoremix	TV4 Motor	i:IWEOuwZ.png	C More Mix	2023-08-14
+SE|cmorestars	TV4 Stars	i:Sn7QnZa.png	C More Stars	2023-08-14
+SE|sportkanalen	TV4 Sportkanalen	t:commons/f/fd/TV4_Sportkanalen_Logo_2023.svg/960|p	Sportkanalen	2023-01-01
+TR|fox	NOW	i:5EYjWK7.png	Fox	2024-02-12
+US|attsportsnetsouthwest	Space City Home Network	-	AT&T SportsNet Southwest	2023-10-02
+US|circle	Circle Country	t:commons/7/78/Circle_Country_logo.webp/1280|p	Circle	2023-12-31
+US|decades	Catchy Comedy	https://i.postimg.cc/X77vrqN9/Catchy-Comedy-logo-svg.png	Decades	2023-03-27
+US|hbo2	HBO Hits	https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hits_Logo.svg/960px-HBO_Hits_Logo.svg.png	HBO 2	2025-09-04
+US|hbosignature	HBO Drama	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/HBO_Drama_Logo.svg/960px-HBO_Drama_Logo.svg.png	HBO Signature	2025-09-04
+US|hbozone	HBO Movies	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/HBO_Movies_Logo.svg/960px-HBO_Movies_Logo.svg.png	HBO Zone	2025-09-04
+US|msnbc	MS NOW	t:commons/c/c2/MS_NOW_logo.svg/960|p	MSNBC	2025-11-15
+US|nbcsportwashington	Monumental Sports Network	-	NBC Sports Washington	2023-09-12
+US|nbcsportwashingtonplus	Monumental Sports Network 2	-	NBC Sports Washington Plus	2023-09-12
+VN|haugiang	Can Tho TV 2	https://i.ibb.co/JjVvkMsf/cantho2-2025.png	Hau Giang TV	2025-06-30
+VN|soctrang2	Can Tho TV 3	https://i.ibb.co/d4G2PD9s/cantho3-2025.png	Soc Trang TV 2	2025-06-30
+VN|travinh	Vinh Long TV 5	https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png	Tra Vinh TV	2025-09-03
+# end
