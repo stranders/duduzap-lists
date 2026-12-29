@@ -1,14 +1,12 @@
-# the real games of the coming days, made 2026-12-29T17:31Z
+# the real games of the coming days, made 2026-12-29T21:54Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
 nfl	2026-12-27T01:00:00Z	Minnesota Vikings	Washington Commanders	final	10	17
-del	2026-12-27T18:00:00Z	Löwen Frankfurt	Kölner Haie	final	3	1
 nfl	2026-12-27T18:00:00Z	Atlanta Falcons	Tampa Bay Buccaneers	final	9	26
 nfl	2026-12-27T18:00:00Z	Baltimore Ravens	Cleveland Browns	final	23	20
 nfl	2026-12-27T18:00:00Z	Miami Dolphins	Los Angeles Chargers	final	20	22
 nfl	2026-12-27T18:00:00Z	New Orleans Saints	Arizona Cardinals	final	41	16
 nfl	2026-12-27T18:00:00Z	New York Jets	New England Patriots	final	34	0
 nfl	2026-12-27T18:00:00Z	Pittsburgh Steelers	Carolina Panthers	final	6	16
-premierleague	2026-12-27T19:00:00Z	Crystal Palace FC	FC Arsenal	final	1	1
 nhl	2026-12-27T20:00:00Z	Chicago Blackhawks	Philadelphia Flyers	scheduled
 nba	2026-12-27T20:30:00Z	Houston Rockets	Oklahoma City Thunder	final	102	119
 nfl	2026-12-27T21:05:00Z	Las Vegas Raiders	Tennessee Titans	final	16	10
@@ -42,13 +40,13 @@ nfl	2026-12-29T01:15:00Z	Detroit Lions	New York Giants	final	17	10
 nba	2026-12-29T02:00:00Z	Phoenix Suns	Golden State Warriors	final	110	107
 nhl	2026-12-29T02:30:00Z	Los Angeles Kings	Vancouver Canucks	scheduled
 nba	2026-12-29T03:30:00Z	Denver Nuggets	Minnesota Timberwolves	final	101	113
-del	2026-12-29T18:30:00Z	Eisbären Berlin	Augsburger Panther	scheduled
-del	2026-12-29T18:30:00Z	Krefeld Pinguine	Pinguins Bremerhaven	scheduled
-del	2026-12-29T18:30:00Z	Kölner Haie	Red Bull München	scheduled
-del	2026-12-29T18:30:00Z	Schwenninger Wild Wings	Löwen Frankfurt	scheduled
-del	2026-12-29T18:30:00Z	Straubing Tigers	Grizzlys Wolfsburg	scheduled
-premierleague	2026-12-29T19:30:00Z	Hull City	Leeds United	scheduled
-premierleague	2026-12-29T19:30:00Z	Tottenham Hotspur FC	Brighton & Hove Albion	scheduled
+del	2026-12-29T18:30:00Z	Eisbären Berlin	Augsburger Panther	final	4	0
+del	2026-12-29T18:30:00Z	Krefeld Pinguine	Pinguins Bremerhaven	final	4	1
+del	2026-12-29T18:30:00Z	Kölner Haie	Red Bull München	final	1	3
+del	2026-12-29T18:30:00Z	Schwenninger Wild Wings	Löwen Frankfurt	final	1	3
+del	2026-12-29T18:30:00Z	Straubing Tigers	Grizzlys Wolfsburg	final	3	3
+premierleague	2026-12-29T19:30:00Z	Hull City	Leeds United	final	0	5
+premierleague	2026-12-29T19:30:00Z	Tottenham Hotspur FC	Brighton & Hove Albion	final	1	1
 premierleague	2026-12-29T20:15:00Z	Everton FC	Manchester City	scheduled
 nba	2026-12-30T00:00:00Z	Atlanta Hawks	Chicago Bulls	scheduled	18-13	13-18
 nba	2026-12-30T00:00:00Z	Charlotte Hornets	Orlando Magic	scheduled	13-18	17-14
@@ -255,6 +253,7 @@ nba	2027-01-07T01:00:00Z	San Antonio Spurs	Indiana Pacers	scheduled	28-6	14-18
 nba	2027-01-07T03:00:00Z	Golden State Warriors	New York Knicks	scheduled	16-17	16-16
 nhl	2027-01-07T03:00:00Z	Dallas Stars	San Jose Sharks	scheduled
 nhl	2027-01-07T03:00:00Z	Los Angeles Kings	Washington Capitals	scheduled
+premierleague	2027-01-07T20:00:00Z	Manchester United FC	Newcastle United FC	scheduled
 nba	2027-01-08T00:00:00Z	Atlanta Hawks	Indiana Pacers	scheduled	18-13	14-18
 nba	2027-01-08T00:00:00Z	Charlotte Hornets	Denver Nuggets	scheduled	13-18	18-13
 nba	2027-01-08T00:00:00Z	Orlando Magic	Cleveland Cavaliers	scheduled	17-14	15-18
