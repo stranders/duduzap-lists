@@ -1553,6 +1553,7 @@ GB|aljazeera	Al Jazeera English
 GB|aljazeera en	Al Jazeera English
 GB|aljazeeranews	Al Jazeera English
 GB|animalplant	Animal Planet
+GB|animalplntplus1	Animal Planet +1
 GB|baby	BabyTV
 GB|babytv	BabyTV
 GB|bbc1ni	BBC One Northern Ireland
