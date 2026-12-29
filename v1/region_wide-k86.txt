@@ -199,7 +199,7 @@ ARAB|history2middle	-
 ARAB|historymiddle	-
 ARAB|hopemena	-
 ARAB|hummena	-
-ARAB|imamhussein2 ar	DE,NL,SE
+ARAB|imamhussein2 ar	AE,BH,DE,DJ,DZ,EG,IQ,JO,KM,KW,LB,LY,MA,MR,NL,OM,PS,QA,SA,SD,SE,SO,SY,TN,YE
 ARAB|ishtar	IQ
 ARAB|jeem	-
 ARAB|jimjammea	-
@@ -902,7 +902,7 @@ LATAM|tigoinformativo	BO,CO,PY
 LATAM|tlclatinamerica	AR,BO,BR,CL,CO,EC,MX,PE,PY,UY,VE
 LATAM|tlnovelaslatinamerica	-
 LATAM|tlplus	SV
-LATAM|tntlatinamerica	AR,BR,CL,CO,MX,PA,PY,UY,VE
+LATAM|tntnovelaslatinamerica	AR,BR,PY,UY
 LATAM|tntserieslatinamerica	AR,BO,BR,CL,CO,EC,MX,PA,PE,PY,UY,VE
 LATAM|tooncast	AR,BO,BR,CL,CO,EC,MX,PE,PY,UY,VE
 LATAM|toonizaki	-

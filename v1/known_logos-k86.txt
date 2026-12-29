@@ -22,6 +22,7 @@
 #carried tele7bizkaia.es ES|tele7
 #carried tvrlarioja.es ES|tvr
 #carried votvvallesoriental.es ES|vo
+#carried tntnovelaslatinamerica.us US|tntnovelas
 AD|24horas	https://i.ibb.co/21sXZ3GT/24h.png	24horas.es
 AD|andorra	u:commons/3/32/Logo_Andorra_Televisi%C3%B3.png	andorratv.ad
 AD|andorratelevisio	u:commons/3/32/Logo_Andorra_Televisi%C3%B3.png	andorratv.ad
@@ -2181,7 +2182,6 @@ AR|misionescuatro	i:HXRpRlK.png	misionescuatro.ar
 AR|monte	i:0NJkR7X.png	montetv.ar
 AR|morenovision	i:yOmTk1s.png	morenovision.ar
 AR|mtvlatinamerica	t:commons/6/68/MTV_2021_%28brand_version%29.svg/960|p	mtvlatinamerica.us
-AR|much	i:0N6OKea.png	much.ar
 AR|multimedioscoloniaavellaneda	i:PNcgdbz.png	multimedioscoloniaavellaneda.ar
 AR|multivisionfederal	i:jX0lqy3.png	multivisionfederal.ar
 AR|musictop	https://cdn.mitvstatic.com/channels/ar_musictop_m.png	musictop.ar
@@ -2295,8 +2295,7 @@ AR|tierramia	i:LQCaoH9.png	tierramiatv.ar
 AR|tiv	i:gsgXGEj.png	tivtelevision.ar
 AR|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
 AR|tn	i:vFwPhPS.png	tn.ar
-AR|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
-AR|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
+AR|tntnovelaslatinamerica	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelaslatinamerica.us
 AR|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 AR|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 AR|tooncast	i:3yXRbQy.png	tooncast.us
@@ -3919,7 +3918,6 @@ BO|tigoinformativo	i:H7kgv0O.png	tigoinformativo.py
 BO|tigosport	t:commons/3/3b/Tigo_Sports_2025.png/960	tigosports.bo
 BO|tikivision	i:wjIXdgd.png	tikivision.bo
 BO|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
-BO|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
 BO|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 BO|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 BO|tooncast	i:3yXRbQy.png	tooncast.us
@@ -4149,7 +4147,7 @@ BR|discoverykidslatinamerica	https://thumb.wikimedia.org/wikipedia/commons/thumb
 BR|discoverykidslive	i:C0VEHXU.png	discoverykidslive.br
 BR|discoverykidslivelatinamerica	i:C0VEHXU.png	discoverykidslivelatinamerica.br
 BR|discoverylatinamerica	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannellatinamerica.us
-BR|discoverysciencelatinamerica	t:commons/8/8b/Discovery_science_new_logo_2017.png/960	discoverysciencelatinamerica.us
+BR|discoverysciencelatinamerica	https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail	discoverysciencelatinamerica.us
 BR|discoverytheater	i:T07gvEb.png	discoverytheater.br
 BR|discoveryturbolatinamerica	i:1pQPxu3.png	discoveryturbolatinamerica.us
 BR|discoveryworld	i:yNFmUkE.png	discoveryworld.us
@@ -4589,8 +4587,7 @@ BR|terraviva	i:wnYsE3O.png	terraviva.br
 BR|tiktokradiobrasil	https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg/revision/latest/scale-to-width-down/500	tiktokradiobrasil.br
 BR|timesbrasil	t:commons/b/bc/Times_Brasil_CNBC_logo_2025.svg/960|p	timesbrasil.br
 BR|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
-BR|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
-BR|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
+BR|tntnovelaslatinamerica	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelaslatinamerica.us
 BR|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 BR|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.br
 BR|tntsport2	i:E6pLvOV.png	tntsports2.br
@@ -6863,7 +6860,6 @@ CL|thema	https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png
 CL|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
 CL|tmn	i:mTlu5IK.png	tmntv.cl
 CL|tne	i:8QbvXva.png	tne.cl
-CL|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
 CL|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 CL|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.cl
 CL|tntsport2	i:nR1oe65.png	tntsports2.cl
@@ -8706,7 +8702,6 @@ CO|tevecolombia	i:vPwiJTw.png	tevecolombia.co
 CO|tevekids	i:yKz78Q9.png	tevekids.co
 CO|tigoinformativo	i:H7kgv0O.png	tigoinformativo.py
 CO|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
-CO|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
 CO|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 CO|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 CO|tolimagrande	i:ajyIrW4.jpeg	tolimagrandetelevision.co
@@ -9518,6 +9513,7 @@ DE|kika	i:vZdNp5S.png	kika.de
 DE|kinowelt	t:commons/0/0d/Kinowelt_TV_Logo_2020.svg/960|p	kinowelttv.de
 DE|krimico	t:commons/3/3c/Sky_Krimi_2020.svg/960|p	skykrimi.de
 DE|ktv	i:2Fhbmdk.png	ktv.de
+DE|ktv en	i:CkC7nPS.png	ktvenglish.de
 DE|kulturmd	i:io7cJ1Z.png	kulturmd.de
 DE|kwwildau	i:zSklDLl.png	kwtvwildau.de
 DE|labor14	https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg	labor14.de
@@ -10106,6 +10102,7 @@ DE|znation	https://provider-static.plex.tv/epg/cms/production/63687b98-1b80-4b25
 DE|zweimusic	i:RbdpCNf.png	zweimusictelevision.de
 DE|нашкиномир	i:7M1J42A.png	nashkinomir.de
 DE|новыймир	i:KirWvQc.png	novyymir.ru
+DJ|imamhussein2 ar	i:IXVSPdJ.png	imamhusseintv2arabic.iq
 DJ|radiodiffusiondedjibouti	https://static.wikia.nocookie.net/logopedia/images/8/8b/Radio_Television_of_Djibouti_Logo.png	rtd.dj
 DJ|rtd	https://static.wikia.nocookie.net/logopedia/images/8/8b/Radio_Television_of_Djibouti_Logo.png	rtd.dj
 DJ|rtd1	i:n5UqBtj.png	rtd1.dj
@@ -10883,7 +10880,6 @@ EC|televisionmanabita	https://pbs.twimg.com/profile_images/1283904488462585856/8
 EC|televisionuniversitaria	i:KcdrOFh.jpg	utv.ec
 EC|tenguelcanal2	i:O7QCgbf.jpeg	tengueltvcanal2.ec
 EC|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
-EC|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
 EC|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 EC|tooncast	i:3yXRbQy.png	tooncast.us
 EC|tropictvcanal6	i:ed1SMIy.jpeg	tropictvcanal6.ec
@@ -19917,6 +19913,7 @@ KH|ទរទសសនអបសរ	i:9wJe71I.png	apsaratv11.kh
 KI|kiri1	i:lYYbIUO.png	kirionetv.ki
 KI|wave	i:CFHOSww.jpg	wavetv.ki
 KM|huri	i:FHs0Lwx.png	huritv.km
+KM|imamhussein2 ar	i:IXVSPdJ.png	imamhusseintv2arabic.iq
 KM|nickjunior	t:commons/9/99/Nickelodeon_Junior.png/960	nickelodeonjunior.fr
 KM|ortc	i:G93088y.png	ortctv.km
 KN|channel5	i:fB09i6X.png	ziztv.kn
@@ -21805,6 +21802,7 @@ MR|elwataniya	i:I8LYqan.png	elwataniyatv.mr
 MR|foxarabia	t:commons/9/96/FOX_wordmark-orange.svg/960|p	foxarabia.ae
 MR|ghimem	i:TNIqFJT.png	ghimemtv.mr
 MR|holpac	i:aoLnwNI.jpeg	holpactv.mr
+MR|imamhussein2 ar	i:IXVSPdJ.png	imamhusseintv2arabic.iq
 MR|mbc1	i:CiA3plN.png	mbc1.ae
 MR|mbc2	i:n9mSHuP.png	mbc2.ae
 MR|mbc3	i:PVt8OPN.png	mbc3.ae
@@ -22387,7 +22385,6 @@ MX|tln	i:NSnPG4O.png	tlnnetwork.mx
 MX|tlnovelaseuropa	i:8AKW7Uu.png	tlnovelaseuropa.mx
 MX|tlnovelaslatinamerica	i:Rvm38Mu.png	tlnovelaslatinamerica.mx
 MX|tlnovelasmexico	u:commons/6/62/Tlnovelas_logo_2021.png	tlnovelasmexico.mx
-MX|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
 MX|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.mx
 MX|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 MX|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.mx
@@ -24056,7 +24053,6 @@ PA|televisoranacional	i:tGeHwxd.png	tvn.pa
 PA|tigoinformativo	i:H7kgv0O.png	tigoinformativo.py
 PA|tigosport	i:65Mg9OE.png	tigosports.pa
 PA|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
-PA|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
 PA|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 PA|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 PA|tooncast	i:3yXRbQy.png	tooncast.us
@@ -24466,7 +24462,6 @@ PE|televisiontarapoto	i:Dzen7sh.png	televisiontarapoto.pe
 PE|teveempresa	https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/07/02/1775503150878/c34840061c94_480_270.png	teveempresa.pe
 PE|tevesur	i:LcZ2Hhd.jpeg	tevesur.pe
 PE|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
-PE|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
 PE|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 PE|tooncast	i:3yXRbQy.png	tooncast.us
 PE|top	i:tiNvihZ.png	toptv.pe
@@ -25862,8 +25857,7 @@ PY|tigoinformativo	i:H7kgv0O.png	tigoinformativo.py
 PY|tigosport	t:commons/3/3b/Tigo_Sports_2025.png/960	tigosports.py
 PY|tigosportplus	t:commons/3/3b/Tigo_Sports_2025.png/960	tigosportsplus.py
 PY|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
-PY|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
-PY|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
+PY|tntnovelaslatinamerica	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelaslatinamerica.us
 PY|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 PY|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 PY|tooncast	i:3yXRbQy.png	tooncast.us
@@ -28855,6 +28849,7 @@ SD|ashorooq	https://i.ibb.co/ynvG4SL/logo-1.png	ashorooqtv.sd
 SD|bluenile	i:z6QzZVx.png	bluenilechannel.sd
 SD|bluenile2	i:X8X5D43.png	bluenilechannel2.sd
 SD|dabanga	i:BH1N6TA.png	dabangatv.sd
+SD|imamhussein2 ar	i:IXVSPdJ.png	imamhusseintv2arabic.iq
 SD|kanonsudan	i:x0E5Wwm.png	kanontvsudan.sd
 SD|karari	i:99YfYHN.png	kararitv.sd
 SD|khartoum	i:0TXj5mq.png	khartoumtv.sd
@@ -29812,6 +29807,7 @@ SO|gobanimo	i:PCb2dfe.png	gobanimotv.so
 SO|goobjoog	i:g0oG6f7.jpg	goobjoogtv.so
 SO|hirshabelle	i:Kk0A2o7.png	hirshabelletv.so
 SO|iftiin	i:rIr3FhC.png	iftiintv.so
+SO|imamhussein2 ar	i:IXVSPdJ.png	imamhusseintv2arabic.iq
 SO|jubbaland	i:SEgEYjV.png	jubbalandtv.so
 SO|kgs	i:MCDFlCk.png	kgstv.so
 SO|maan	i:EfSgY21.png	maantv.so
@@ -33217,6 +33213,7 @@ US|cnjn	i:RWI8NCL.png	cnjn.us
 US|cnn	t:commons/b/b1/CNN.svg/960|p	cnn.us
 US|cnnen es	t:commons/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960|p	cnnenespanol.us
 US|cnnheadlines	https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png	cnnheadlines.us
+US|cnnheadlinesinternational	i:VgnnsuF.png	cnnheadlinesinternational.us
 US|cnni	https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png	cnninternational.us
 US|cnninternational	https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png	cnninternational.us
 US|cnnoriginals	https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png	cnnoriginals.us
@@ -33464,7 +33461,7 @@ US|discoverykidslatinamerica	https://thumb.wikimedia.org/wikipedia/commons/thumb
 US|discoverylatinamerica	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannellatinamerica.us
 US|discoverylife	i:ObPFgT8.png	discoverylife.us
 US|discoverymiddleeastafrica	t:commons/f/f1/2019_Discovery_logo.svg/960|p	discoverychannelmiddleeastafrica.us
-US|discoverysciencelatinamerica	t:commons/8/8b/Discovery_science_new_logo_2017.png/960	discoverysciencelatinamerica.us
+US|discoverysciencelatinamerica	https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail	discoverysciencelatinamerica.us
 US|discoverytheaterlatinamerica	i:AqR0Jkn.png	discoverytheaterlatinamerica.us
 US|discoverytourismguyana	i:WULCjJZ.png	discoverytourismguyana.us
 US|discoveryturbo	t:commons/7/74/Discovery_Turbo_2025.svg/1920|p	discoveryturbo.us
@@ -36753,7 +36750,7 @@ US|tnawrestling	https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af
 US|tnced	i:i8K3g10.png	tnctved.us
 US|tnt	t:commons/2/24/TNT_Logo_2016.svg/960|p	tnt.us
 US|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
-US|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
+US|tntnovelaslatinamerica	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelaslatinamerica.us
 US|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 US|tntsport	https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/TNT_Sports_2024_vector_logo_black.svg/960px-TNT_Sports_2024_vector_logo_black.svg.png	tntsports.us
 US|today	https://i.ibb.co/v1shhjb/IMG-20230629-125100.jpg	todaytv.us
@@ -37766,8 +37763,7 @@ UY|televisionnacionaluruguay	i:IpYxSr1.png	canal5.uy
 UY|tevediezrivera	i:skXYSE0.png	tv10rivera.uy
 UY|teveplusflorida	i:BTAJyox.png	teveplusflorida.uy
 UY|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
-UY|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
-UY|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
+UY|tntnovelaslatinamerica	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelaslatinamerica.us
 UY|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 UY|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 UY|tooncast	i:3yXRbQy.png	tooncast.us
@@ -38107,7 +38103,7 @@ VE|tiunafm	i:cArzCz4.png	tiunafmtv.ve
 VE|tlclatinamerica	t:commons/7/74/TLC_Logo.svg/960|p	tlclatinamerica.us
 VE|tlt	u:commons/3/3b/Tele_Tuya_Logo_%282026%29.png	lateletuya.ve
 VE|tnoradio	https://i.ibb.co/0rYsbRk/Logo-TNO-2021-white.png	tnoradio.ve
-VE|tntlatinamerica	t:commons/2/24/TNT_Logo_2016.svg/960|p	tntlatinamerica.us
+VE|tnt	t:commons/2/24/TNT_Logo_2016.svg/960|p	tnt.ve
 VE|tntserieslatinamerica	t:commons/c/c0/TNT_Series_2025.svg/1920|p	tntserieslatinamerica.us
 VE|tntsport	t:commons/d/d3/TNT_Sports_2021_logo.svg/960|p	tntsports.ar
 VE|tooncast	i:3yXRbQy.png	tooncast.us
@@ -38911,7 +38907,6 @@ CA|super4	i:6rlGu3V.png	ginxesportstvcanada.ca
 CA|teletoon	t:commons/8/80/Cartoon_Network_2010_logo.svg/960|p	cartoonnetwork.ca
 CA|wildbrain	i:hnMv1bZ.png	wildbraintv.ca
 CO|nationalgeographic	i:2RZtafm.png	nationalgeographic.co
-GB|popmax	i:Z7XTTod.png	popmax.uk
 GB|utsavgold	i:7pTZm9O.png	utsavgold.uk
 IN|utsavgold	i:7pTZm9O.png	utsavgold.uk
 IT|radioticino	i:aY715xZ.png	radioticinochannel.it
@@ -38974,6 +38969,7 @@ US|sportschannelflorida	i:V1XSgDr.png	fanduelsportsnetworkflorida.us
 US|sportschannelohio	i:dcNrFyg.png	fanduelsportsnetworkohio.us
 US|sunshine	i:TvrHLaH.png	fanduelsportsnetworksun.us
 US|sunsport	i:TvrHLaH.png	fanduelsportsnetworksun.us
+US|tntnovelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	tntnovelas.us
 US|turnersouth	i:BUmngwB.png	fanduelsportsnetworksoutheast.us
 US|tyt	i:rZQWV08.png	tytnetwork.us
 US|vh10	https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp	vh010.us

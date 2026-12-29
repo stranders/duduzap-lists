@@ -1526,7 +1526,6 @@ tnh
 tnt
 tntcomedy
 tntmusic
-tntnovelas
 tntsport
 tntsport2
 tntsport3
@@ -2042,6 +2041,7 @@ AR|solidaria
 AR|telemundo
 AR|telesur
 AR|televisionuniversitaria
+AR|tntnovelas
 AR|turismo
 AR|tvlatinasat
 AR|universallatinamerica
@@ -2495,6 +2495,7 @@ BR|startrek
 BR|tastemade
 BR|tem
 BR|times
+BR|tntnovelas
 BR|tooncast
 BR|trace
 BR|trash
@@ -5572,6 +5573,7 @@ PY|sancristobal
 PY|series
 PY|social
 PY|telemundo
+PY|tntnovelas
 PY|tvfrontera
 PY|universallatinamerica
 PY|universo
@@ -6614,6 +6616,7 @@ US|telehit
 US|telehitmusica
 US|three
 US|times
+US|tntnovelas
 US|todays
 US|together
 US|topgear
@@ -6709,6 +6712,7 @@ UY|san
 UY|sanjose
 UY|series
 UY|telemundo
+UY|tntnovelas
 UY|tveo
 UY|tvrivera
 UY|tvuniversal
