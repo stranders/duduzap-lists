@@ -3224,8 +3224,8 @@ US|nbcwgbcdt2	NBC 30 (WGBC-DT2) Meridian
 US|nbcwnbd	NBC 33 (WNBD) Greenwood
 US|nbcwneu	Telemundo Boston
 US|nbcwnju	Telemundo 47 (WNJU) New York
-US|nbcwpbi	NBC 16 (WPBI-LD2) Lafayette
-US|nbcwpbidt2	NBC 16 (WPBI-LD2) Lafayette
+US|nbcwpbi	NBC 16 Lafayette (WPBI)
+US|nbcwpbidt2	NBC 16 Lafayette (WPBI-LD2)
 US|nbcwrc	NBC 4 (WRC) Washington
 US|nbcwrdm	Telemundo Hartford
 US|nbcwsns	Telemundo Chicago

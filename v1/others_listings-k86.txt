@@ -965,6 +965,7 @@ US|cbswbbjdt3	cbs12wjtv.us
 US|cbswsbk	cbs4wbz.us
 US|cookscountry	cookingchannel.us
 US|cw39houston	cw33kdaf.us
+US|cwkiah	cw33kdaf.us
 US|cwwlmt	wnol.us
 US|f1	skysportsf1.uk
 US|fanduelextra	ballysportssoutheast.us
@@ -1658,6 +1659,7 @@ US|localnow	andtv.us
 US|monumentalsport	andtv.us
 US|moviextra	360north.us
 US|nbc4wrcwashington	360north.us
+US|nbcwrc	360north.us
 US|nbckamr	360northanchorage.us
 US|nbcsnnorthwest	a3cine.us
 US|nbcsport	360northanchorage.us
