@@ -4104,6 +4104,14 @@ NL|tvoost	oost.nl
 NL|tvwest	rtv.west.nl
 NL|veronicadisneyxd	veronica./.disney.jr..nl
 NL|vox	vox.de
+NL|ziggosportgolf	ziggo.sport.3.nl
+NL|ziggosportgolf	ziggosport3.nl
+NL|ziggosportracing	ziggo.sport.4.nl
+NL|ziggosportracing	ziggosport4.nl
+NL|ziggosportselect	ziggo.sport.1.nl
+NL|ziggosportselect	ziggosport.nl
+NL|ziggosporttennis	ziggo.sport.6.nl
+NL|ziggosporttennis	ziggosport6.nl
 NO|bbcbrit	bbc.nordic.norway.(no,nb-no).no
 NO|bbcbrit	bbcnordic.no
 NO|bbcearth	bbc.earth.(english).nordics.(is,en).no

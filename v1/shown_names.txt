@@ -2297,7 +2297,7 @@ NL|rtvdrentheregionalepubliekeomroep	RTV Drenthe
 NL|rtvnoordholland	NH
 NL|rtvwest	Omroep West
 NL|slamfm	SLAM!TV
-NL|sport1voetbal	Ziggo Sport Voetbal
+NL|sport1voetbal	Ziggo Sport 2
 NL|telekids	RTL Telekids
 NL|tvdrenthe	RTV Drenthe
 NL|tvgelderland	Omroep Gelderland
@@ -2310,7 +2310,7 @@ NL|veronicadisneyxd	Veronica / Disney Jr.
 NL|ziggosport1	Ziggo Sport 1
 NL|ziggosport1plus	Ziggo Sport 1
 NL|ziggosporttottal	Ziggo Sport Totaal
-NL|ziggosportvoetbal	Ziggo Sport Voetbal
+NL|ziggosportvoetbal	Ziggo Sport 2
 NL|ziziggosport4	Ziggo Sport 4
 NL|zziggosport2	Ziggo Sport 2
 NO|balkanalenautomotorsport	Bilkanalen Auto Motor og Sport TV
@@ -3517,6 +3517,11 @@ AU|10peachperth	10 Comedy Perth
 AU|10peachsydney	10 Comedy Sydney
 AU|tendrama	10 Drama
 AU|tencomedy	10 Comedy
+HR|ziggosportracing	Ziggo Sport 4
+NL|ziggosportdocu	Ziggo Sport 5
+NL|ziggosportgolf	Ziggo Sport 3
+NL|ziggosportracing	Ziggo Sport 4
+NL|ziggosporttennis	Ziggo Sport 6
 #=AT|nickelodeon	AT|nickelodeonaustria
 #=GR|vouli	GR|vouligr	GR|voulitileorasi	GR|βουλη
 #=JP|shop	JP|ショップチャンネル

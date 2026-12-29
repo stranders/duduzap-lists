@@ -1236,6 +1236,7 @@ NL|eurosport	+i:s4jDnJh.png
 PK|eurosport	+i:s4jDnJh.png
 PL|eurosport	+i:s4jDnJh.png
 SI|eurosport	+i:s4jDnJh.png
+US|doraemon	!t:commons/0/01/Doraemon_Merch_EN_Logo.svg/500|p
 BR|tbslatinamerica	+t:commons/6/67/TNT_Novelas_2025.svg/1920|p
 CA|ginxesportscanada	+https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/super-channel-quest-ca.png
 CA|oln	+https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png

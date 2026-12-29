@@ -184,7 +184,12 @@ MX|canal28	canal22.mx
 MX|fxm	fx.mx
 MX|goldenplus	hbofamily.mx
 NL|sbs6classics	sbs6.nl
-NL|ziggosportracing	ziggo.sport.4.nl
+NL|ziggosportgolf	ziggo.sport.6.nl
+NL|ziggosportgolf	ziggosport6.nl
+NL|ziggosportracing	ziggo.sport.3.nl
+NL|ziggosportracing	ziggosport3.nl
+NL|ziggosporttennis	ziggo.sport.4.nl
+NL|ziggosporttennis	ziggosport4.nl
 NO|tv2sportpremium2	tv2sportpremium.no
 NO|tvagder	animalplanet.no
 NO|tvl	animalplanet.no
