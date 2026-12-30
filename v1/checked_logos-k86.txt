@@ -1285,6 +1285,14 @@ ME|mnesport2	+https://channels2.digital.ugbb.net/wp-content/uploads/2022/04/logo
 ME|mnesport2cg	+https://channels2.digital.ugbb.net/wp-content/uploads/2022/04/logo-adriatic-sport-2.png
 ME|mnesport3	+https://channels2.digital.ugbb.net/wp-content/uploads/2022/04/logo-adriatic-sport-3.png
 ME|mnesport3cg	+https://channels2.digital.ugbb.net/wp-content/uploads/2022/04/logo-adriatic-sport-3.png
+ES|calle13vos	+i:dvkzH8n.png
+IN|cinema	+https://dtil.tmsimg.com/assets/s142713_ld_h15_aa.png?lock=720x540
+IT|crimeinvestigation	+i:GtzBChY.png
+IT|skycrimeinvestigation	+i:GtzBChY.png
+BR|nationalgeographic	+i:C0stYcu.png
+BR|foxsport	+https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png
+ARAB|wanasah	+https://www.mbcmood.com/images/Logo.png
+IN|dighvijaynews	+https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Republic_Kannada_logo.svg/960px-Republic_Kannada_logo.svg.png
 US|doraemon	!t:commons/0/01/Doraemon_Merch_EN_Logo.svg/500|p
 AU|foxsport501	+i:V8hb6tJ.png
 AU|seven	+t:commons/5/55/Seven_Network_logo.svg/500|p

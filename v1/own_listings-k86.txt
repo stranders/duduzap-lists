@@ -1106,6 +1106,8 @@ BLUE|blueaction	blue.action.ch
 BR|canaloff	off.hd.br
 BR|discoveryhh	discovery.home.&.health.br
 BR|discoveryhh	são.paulo/sp..discovery.home.and.health.hd.br
+BR|foxsport	espn.4.br
+BR|nationalgeographic	national.geographic.wild.hd.pt
 CA|action	adult.swim.ca2
 CA|action	adultswim.ca
 CA|americanheroes	american.heroes.channel.-.canada.ca2
@@ -1167,6 +1169,7 @@ CA|citytvvancouver	citytv.vancouver.hd.ca2
 CA|citytvvancouver	citytvvancouver-ckvu.ca
 CA|cnnnews	cnn.ca
 CA|cnnnews	cnn.hd.ca2
+CA|cooking	cooking.channel.hd.us2
 CA|crimeplusinverstigation	crime.plus.investigation.sd.ca2
 CA|crimeplusinverstigation	crimeplusinvestigation.ca
 CA|ctv2alberta	ctv.two.alberta.ca2
@@ -1192,6 +1195,7 @@ CA|discoverysciencecanada	ctv.nature.hd.ca2
 CA|discoverysciencecanada	ctvnature.ca
 CA|discoveryvelocity	ctv.speed.hd.ca2
 CA|discoveryvelocity	ctvspeed.ca
+CA|disneyxd	disney.xd.hd.us2
 CA|e	e!.entertainment.television.canada.hd.ca2
 CA|e	eentertainmenttelevision.ca
 CA|ecanada	e!.entertainment.television.canada.hd.ca2
@@ -1333,6 +1337,7 @@ CA|musiqueplus	elle.fictions.hd.ca2
 CA|musiqueplus	ellefictions.ca
 CA|nasa	nasa.tv.pl
 CA|nhl	nhl.network.hd.us2
+CA|nickelodeon	nickelodeon.hd.us2
 CA|noovoabitibitemiscamingue	cfvs.ca2
 CA|noovocftf	cftf-dt.ca2
 CA|noovomontreal	cfjp-dt.ca2
@@ -1352,6 +1357,7 @@ CA|oln	bravo.ca
 CA|oln	bravo.canada.hd.ca2
 CA|onegetfit	onetv.ca
 CA|onegetfit	onetv.ca2
+CA|own	oprah.winfrey.network.(pacific.a.feed).us2
 CA|peachtree	wpch.cable.hd.ca2
 CA|prise	prise.2.hd.ca2
 CA|prise	prise2.ca
@@ -1929,6 +1935,8 @@ ES|bbcworldnews	bbc.world.es
 ES|bbcworldnews	bbcworld.es
 ES|bedmad	be.mad.es
 ES|bedmad	bemad.es
+ES|calle13vos	tvg.es
+ES|calle13vos	tvg-tvgalicia.es
 ES|canalestrellas	canal.de.las.estrellas.europa.es
 ES|canalestrellas	canaldelasestrellas.es
 ES|canalhollywood	hollywood.es
@@ -2598,6 +2606,7 @@ GB|itvwestcountrywest	itv1west.uk
 GB|itvyorkshireeast	itv1yorkshireeast.uk
 GB|liverpoolfc	lfctv.hd.uk
 GB|liverpoolfc	lfctv.uk
+GB|mtvclassic	mtv.classic.us2
 GB|nbcnewsnow	nbcnewsnow.au
 GB|oireachtas	oireachtas.tv.ie
 GB|oireachtas	oireachtastv.ie
@@ -2978,6 +2987,7 @@ IN|chardikalahtimes	chardikala.time.tv.in
 IN|chardikalahtimes	chardikla.time.tv.in
 IN|chardiklatimes	chardikala.time.tv.in
 IN|chardiklatimes	chardikla.time.tv.in
+IN|cinema	bhojpuri.cinema.in
 IN|cineplex	colors.cineplex.in
 IN|clubbing	clubbing.tv.pl
 IN|cnbc18news	cnbc.tv18.in
@@ -3292,6 +3302,7 @@ IT|canaleitalia	canale.italia.ch
 IT|classhorse	horse.tv.hd.it
 IT|classhorse	horsetv.it
 IT|classmoda	class.tv.moda.ch
+IT|crimeinvestigation	sky.crime.it
 IT|dazneurosport1	eurosport.it
 IT|dazneurosport1	eurosport.italia.it
 IT|dazneurosport1 it	eurosport.it
@@ -3323,6 +3334,7 @@ IT|paroledivita	parole.di.vita.ch
 IT|radioticino	radio.ticino.channel.ch
 IT|radiozeta	radio.zeta.be
 IT|skyacisport	aci.sport.tv.it
+IT|skycrimeinvestigation	sky.crime.it
 IT|skydiscovery	discovery.channel.it
 IT|skydiscovery	discovery.it
 IT|skyhistory	history.it

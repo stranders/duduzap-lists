@@ -489,6 +489,7 @@ ARAB|uaedubaisport1	Dubai Sports 1
 ARAB|uaedubaisport2	Dubai Sports 2
 ARAB|uaedubaisport3	Dubai Sports 3
 ARAB|uaeyassport	Yas Sports
+ARAB|wanasah	MBC Mood
 ARAB|watanegypt	Watan TV
 ARAB|yahalabilarabi	OSN Yahala Bil Arabi
 ARAB|yamanshabab	Yemen Shabab
@@ -657,6 +658,7 @@ BR|discoverych	Discovery Channel
 BR|discoveryhh	Discovery Home & Health
 BR|discoverytheather	Discovery Theater
 BR|discoverytlc	TLC
+BR|foxsport	ESPN 4
 BR|globobrasila	Globo Brasília
 BR|globoeptvcampinas	EPTV Campinas
 BR|globoflorianopolis	NSC TV Florianópolis
@@ -671,6 +673,7 @@ BR|gnt2	GNT
 BR|hboextreme	HBO Xtreme
 BR|history2	History 2
 BR|investigationdiscovery	Investigação Discovery
+BR|nationalgeographic	Nat Geo Wild
 BR|premier1	Premiere 1
 BR|premier2	Premiere 2
 BR|premier3	Premiere 3
@@ -1110,6 +1113,7 @@ ES|axnwhite	AXN Movies
 ES|bbcworld	BBC News
 ES|bedmad	Be Mad
 ES|betis	Betis TV
+ES|calle13vos	TVG
 ES|canalodisea	Odisea
 ES|castillalamancha	CMM TV
 ES|cazapesca	Caza y Pesca
@@ -1863,6 +1867,7 @@ IN|bhakti	Bhakthi TV
 IN|cartoon en	Cartoon Network
 IN|chardikalahtimes	Chardikla Time TV
 IN|chardiklatimes	Chardikla Time TV
+IN|cinema	Bhojpuri Cinema
 IN|cnbc18news	CNBC TV18
 IN|cnbc18news en	CNBC TV18
 IN|cnbc18primenews	CNBC-TV18 Prime
@@ -1883,6 +1888,7 @@ IN|ddsaptagiritelugu	DD Saptagiri
 IN|ddsaptgiri	DD Saptagiri
 IN|ddsaptigiri	DD Saptagiri
 IN|ddup	DD Uttar Pradesh
+IN|dighvijaynews	Republic Kannada
 IN|disneyinternational en	Disney International
 IN|divya	Divya TV
 IN|divyadevotional	Divya TV
@@ -2029,7 +2035,7 @@ IT|27twentyseven	27 Twentyseven
 IT|cartonito	Cartoonito
 IT|cicrimeinvestigation	Crime Investigation
 IT|classhorse	Horse TV
-IT|crimeinvestigation	Crime Investigation
+IT|crimeinvestigation	Sky Crime
 IT|dazneurosport1	Eurosport 1
 IT|dazneurosport1 it	Eurosport 1
 IT|dazneurosport2	Eurosport 2
@@ -2074,7 +2080,7 @@ IT|skycinemasuspance	Sky Cinema Suspense
 IT|skycinemasuspanse	Sky Cinema Suspense
 IT|skycinemasuspence	Sky Cinema Suspense
 IT|skycrimeinvest	Crime+Investigation
-IT|skycrimeinvestigation	Crime+Investigation
+IT|skycrimeinvestigation	Sky Crime
 IT|skydeajunior	DeA Junior
 IT|skydeakids	DeA Kids
 IT|skydocumentari	Sky Documentaries
