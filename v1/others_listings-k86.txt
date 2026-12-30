@@ -1881,4 +1881,5 @@ PL|canalplus360	frcanalplusfamily.pl
 PT|rtparena	rtpaçores.pt
 PT|stvnoticias	sicnotícias.pt
 IT|skycinemadueplus24	sky.cinema.due.+24.it
+RU|m1global	mma‑tvcom.ru
 # end

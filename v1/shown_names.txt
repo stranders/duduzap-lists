@@ -3548,6 +3548,35 @@ NL|ziggosportgolf	Ziggo Sport 3
 NL|ziggosportracing	Ziggo Sport 4
 NL|ziggosporttennis	Ziggo Sport 6
 ZW|rtpinternacional	RTP Mundo
+RU|sonyturbo	.black
+RU|sonytb	.red
+RU|sonyred	.red
+RU|sonyscifi	.sci-fi
+RU|disney	Solnce
+RU|super	Subbota!
+RU|tlum	Mult
+RU|zee	India
+NO|viasport1	V Sport 1
+NO|viasport2	V Sport 2
+NO|viasport3	V Sport 3
+LV|duo7	Kanal 7
+US|nbcsportchicago	Chicago Sports Network
+US|nbcsportchicagoplus	Chicago Sports Network Plus
+US|csnchicago	Chicago Sports Network
+US|csnchicagoplus	Chicago Sports Network Plus
+CG|mnesport1	Adriatic Sport 1
+CG|mnesport2	Adriatic Sport 2
+CG|mnesport3	Adriatic Sport 3
+EXYU|mnesport1	Adriatic Sport 1
+EXYU|mnesport2	Adriatic Sport 2
+EXYU|mnesport3	Adriatic Sport 3
+EX|mnesport2mne	Adriatic Sport 2
+ME|mnesport1	Adriatic Sport 1
+ME|mnesport1cg	Adriatic Sport 1
+ME|mnesport2	Adriatic Sport 2
+ME|mnesport2cg	Adriatic Sport 2
+ME|mnesport3	Adriatic Sport 3
+ME|mnesport3cg	Adriatic Sport 3
 #=AT|nickelodeon	AT|nickelodeonaustria
 #=GR|vouli	GR|vouligr	GR|voulitileorasi	GR|βουλη
 #=JP|shop	JP|ショップチャンネル
