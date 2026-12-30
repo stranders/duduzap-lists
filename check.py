@@ -311,8 +311,8 @@ def entries(text, kind):
             continue
         elif kind == RENAMES:
             if len(parts) != 5 or not SEEN_KEY.match(key) or not all(p and p == p.strip() and len(p) <= LONGEST_NAME and "://" not in p for p in (parts[1], parts[3])) \
-                    or not (parts[2] == "-" or parts[2].startswith(SHORT) and " " not in parts[2]) or not SEEN_DAY.match(parts[4]):
-                faults.append(f"line {n}: not 'PLACE|name TAB name of today TAB logo or - TAB name before TAB day'")
+                    or not (parts[2] == "-" or parts[2].startswith(SHORT) and " " not in parts[2]) or not (parts[4] == "-" or SEEN_DAY.match(parts[4])):
+                faults.append(f"line {n}: not 'PLACE|name TAB name of today TAB logo or - TAB name before TAB day or -'")
                 continue
         elif kind == WRONG:
             if len(parts) != 2 or not FILE_WORDS.match(parts[1]):
