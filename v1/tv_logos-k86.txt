@@ -1,6 +1,6 @@
 # DuduZap: channels' logos from the tv-logos collection (github.com/tv-logo/tv-logos), where the public channel database gives none.
 # "@PLACE TAB folder TAB letters" heads a folder; then "file" or "name TAB file": the key PLACE|name, the picture folder/file-letters.png.
-# made 2026-12-28
+# made 2026-12-30
 # tree d32e347bb7c4c640dceec23957802ad9182f58a6
 @AL	albania	al
 abc
@@ -1838,6 +1838,7 @@ azteca-clic
 azteca-noticias
 cartoonito
 de-pelicula
+foxsportpremium	fox-sports-premium
 las-estrellas-2-horas
 lasestrellas2hr	las-estrellas-2-horas
 multimedios
@@ -2073,7 +2074,9 @@ laliga	laliga-tv
 motorvision-plus
 motorvision	motorvision-tv
 norway-live
+max	rex
 rex
+tvnmax	rex
 sf-kanalen
 sky-showtime-1
 sky-showtime-2
@@ -2160,6 +2163,7 @@ filmbox-extra
 filmbox-family
 filmbox-premium
 fx
+foxcomedy	fx-comedy
 fx-comedy
 ipla
 itvn
@@ -3514,12 +3518,12 @@ nautical	nautical-channel
 nba-finals
 nba-league-pass-mls-direct-kick-combo
 nbcweau	nbc-13-weau
-nbc-13-who
+nbcwho	nbc-13-who
 nbcwfie	nbc-14-wfie
 nbcwmtv	nbc-15-wmtv
 nbcwlex	nbc-18-wlex
 nbc25peoria	nbc-25-week
-nbc-25-week
+nbcweek	nbc-25-week
 nbcwagt	nbc-26-wagt
 nbcwgba	nbc-26-wgba
 nbcwvir	nbc-29-wvir

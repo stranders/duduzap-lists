@@ -2,7 +2,7 @@
 # "key TAB id", and "TAB logo" where that list has no logo of the channel; "@" after the id: carried from abroad. Lines that begin with # say nothing.
 # "key*end,end TAB id": the keys key+end. "PLACE=COUNTRY TAB name,name": PLACE|name is the channel the logo list has as COUNTRY|name.
 # "id|name,name TAB PLACE? [TAB logo]": names of the channel a row's key may carry only with that id as its own guide ID.
-# made 2026-12-28
+# made 2026-12-30
 AD|cineespanolpormovistarplusplus	cineespanolpormovistarplusplus.es@
 AD|cinepormovistarplusplus	cinepormovistarplusplus.es@
 AD|clasicospormovistarplusplus	clasicospormovistarplusplus.es@
@@ -434,7 +434,7 @@ BR|bandnacional	bandnacional.br
 BR|bandrede	bandrede.br
 BR|canaluol	canaluol.br
 BR|caze	cazetv.br
-BR|comedycentralbrasil	comedycentralbrasil.br	https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png
+BR|comedycentralbrasil	comedycentralbrasil.br	t:commons/a/aa/Comedy_Central_2018.svg/960|p
 BR|damasioeducacional11	damasioeducacional11.br
 BR|damasioeducacional12	damasioeducacional12.br
 BR|damasioeducacional13	damasioeducacional13.br
@@ -1954,6 +1954,7 @@ IT|la7d	la7d.it	i:sM0A3GD.png
 IT|loveworlditalia	loveworlditalia.ng@
 IT|luna	lunatv.it
 IT|mapreport	themapreporttv.it
+IT|matchmusic	matchmusic.it
 IT|mediasetextra	mediasetextra.it	i:G51Lvah.png
 IT|mediasetextra2	mediasetextra2.it	i:G51Lvah.png
 IT|medjugorjeitalia	medjugorjeitaliatv.it
@@ -1961,6 +1962,7 @@ IT|mojito	mojitotv.it
 IT|nationalgeographic	nationalgeographic.it	t:commons/f/fc/Natgeologo.svg/960|p
 IT|nationalgeographicpeople	natgeopeople.it	t:commons/9/9f/New_NatGeo_People_logo.svg/960|p
 IT|nationalgeographicwild	nationalgeographicwild.it	t:commons/2/27/National_Geographic_Wild_logo.svg/960|p
+IT|nokep	nokeptv.it
 IT|paramount	paramountnetwork.it	t:commons/9/9f/Paramount_Network.svg/960|p
 IT|premiumaction	premiumaction.it	i:m8POolj.png
 IT|premiumcinema1	premiumcinema1.it	t:it/8/83/PremiumCinema1.png/960
@@ -3409,6 +3411,7 @@ US|fanduelsportsouthwest	fanduelsportsnetworksouthwest.us	i:fuGKMAP.png
 US|fanduelsportsun	fanduelsportsnetworksun.us	i:TvrHLaH.png
 US|fanduelsportwest	fanduelsportsnetworkwest.us	i:0s0Vc5X.png
 US|fanduelsportwisconsin	fanduelsportsnetworkwisconsin.us	i:w7pVHNW.png
+US|fast	fasttv.us	https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250
 US|fave	favetv.us
 US|foxfamilymovie	foxfamilymovies.us	i:TnPN4nP.png
 US|foxlife	foxlife.us	i:O2miSLA.png
@@ -3460,6 +3463,7 @@ US|jewelry2	jewelrytv2.us
 US|jpopsuki	jpopsukitv.us
 US|juce	jucetv.us	i:GX27bHU.png
 US|k18drd5	k18drd5.us
+US|kbcw44 1	kbcw441.us
 US|kbpsport	kbpsports.us
 US|kddcld23 6	kddcld236.us
 US|kdglld23 6	kdglld236.us
@@ -3592,25 +3596,6 @@ US|nbaleaguepass27	nbaleaguepass27.us
 US|nbaleaguepass28	nbaleaguepass28.us
 US|nbaleaguepass29	nbaleaguepass29.us
 US|nbaleaguepass30	nbaleaguepass30.us
-US|nbaleaguepass750	nbaleaguepass750.us
-US|nbaleaguepass751	nbaleaguepass751.us
-US|nbaleaguepass752	nbaleaguepass752.us
-US|nbaleaguepass753	nbaleaguepass753.us
-US|nbaleaguepass754	nbaleaguepass754.us
-US|nbaleaguepass755	nbaleaguepass755.us
-US|nbaleaguepass756	nbaleaguepass756.us
-US|nbaleaguepass757	nbaleaguepass757.us
-US|nbaleaguepass758	nbaleaguepass758.us
-US|nbaleaguepass759	nbaleaguepass759.us
-US|nbaleaguepass760	nbaleaguepass760.us
-US|nbaleaguepass761	nbaleaguepass761.us
-US|nbaleaguepass762	nbaleaguepass762.us
-US|nbaleaguepass763	nbaleaguepass763.us
-US|nbaleaguepass764	nbaleaguepass764.us
-US|nbaleaguepass765	nbaleaguepass765.us
-US|nbaleaguepass766	nbaleaguepass766.us
-US|nbaleaguepass767	nbaleaguepass767.us
-US|nbaleaguepass768	nbaleaguepass768.us
 US|nbclx	nbclx.us	i:5iT7hEa.png
 US|nbcsportchicago	nbcsportschicago.us	t:commons/0/01/NBC_Sports_Chicago_Logo.svg/500|p
 US|nbcsportchicagoplus	nbcsportschicagoplus.us	i:AzgFCLl.png
@@ -3853,6 +3838,7 @@ US|voaglobal	voatvglobal.us
 US|voaindianocean	voatvindianocean.us
 US|voalatinamerica	voatvlatinamerica.us
 US|vogue	vogue.us
+US|wanf46 1	wanf461.us
 US|wapaamerica	wapaamerica.us
 US|weqtld9 1	weqtld91.us
 US|westerns4u	westerns4u.us
@@ -3866,6 +3852,7 @@ US|wlngradio	wlngradio.us
 US|wmfd68 2	wmfdtv682.us
 US|wotf26 1	wotftv261.us
 US|wownowkids	wownowkids.us
+US|wpcw19 1	wpcw191.us
 US|wpde15 4	wpdetv154.us
 US|wpsg57 1	wpsg571.us
 US|wpvncd24 5	wpvncd245.us
@@ -9665,6 +9652,43 @@ US|nbcwscv	telemundo.us@
 US|nbcwsns	telemundo.us@
 US|nbcwtmo	telemundo.us@
 US|nbcwwsi	telemundo.us@
+US|abckgo	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
+US|abcwls	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
+US|abcwoi	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
+US|abcwsb	abc.us@	t:commons/2/2f/ABC-2021-LOGO.svg/960|p
+US|cbskyw	cbs.us@
+US|cbswbz	cbs.us@
+US|cbswhp	cbs.us@
+US|cbswjz	cbs.us@
+US|cbswwj	cbs.us@
+US|cbswwl	cbs.us@
+US|foxwjw	fox.us@
+US|nbckhq	nbc.us@
+US|nbckgw	nbc.us@
+US|nbckob	nbc.us@
+US|nbcksl	nbc.us@
+US|nbcwho	nbc.us@
+US|nbcwis	nbc.us@
+US|nbcwmc	nbc.us@
+US|nbcwrc	nbc.us@
+GB|bbc1oxford	bbcone.uk@
+GB|bbc1york	bbcone.uk@
+GB|bbc1yorkshirenorthmidlands	bbcone.uk@
+GB|bbc1wmid	bbcone.uk@
+GB|bbc1swest	bbcone.uk@
+GB|bbc1lon	bbcone.uk@
+GB|bbc1easte	bbcone.uk@
+GB|itvmeridiannorth	itv1.uk@
+GB|itvwestcountrysouthwest	itv1.uk@
+GB|itvyorkshire	itv1.uk@
+GB|itvmeridian	itv1.uk@
+GB|itvmeridianwest	itv1.uk@
+GB|itvmeridianthamesvalley	itv1.uk@
+GB|itvplus1london	itv1.uk@
+GB|itvplus1granada	itv1.uk@
+GB|itvplus1centralwest	itv1.uk@
+GB|itv1westcountrywest	itv1.uk@
+GB|itv1meridiannorth	itv1.uk@
 ARAB|2mmonde*plus1	2mmonde.ma@
 ARAB|alaoula*inter,middleeast	alaoula.ma@
 ARAB|alfaseries*plus2	alfaseries.ae@
@@ -10199,7 +10223,7 @@ US|ntd*west	ntdtv.us@
 US|onepiece*us	onepiece.us@
 US|oxygentruecrime*west	oxygentruecrime.us@
 US|paramount*west	paramountnetwork.us@
-US|pbs*kacv,kaet,kaft,kaid,kakm,kamu,kawb,kawe,kbab,kbgs,kbhe,kbin,kbme,kbtc,kcdt,kcge,kcka,kcos,kcpt,kcsd,kcts,kcwc,kcwt,kdck,kdin,kdsd,kdse,kedt,keet,kemv,kenw,kepb,kera,kesd,keta,ketc,ketg,kets,ketz,kfme,kfts,kgfe,kgtf,khet,khin,khne,kiin,kipt,kisu,kixe,kjhp,kjre,klcs,klne,klpa,klpb,klrn,klru,kltl,kltm,klts,klvx,kmde,kmeb,kmne,kmos,knme,knpb,koab,koac,koce,kodg,koed,koet,kood,kopb,kozj,kozk,kpbs,kpbt,kpne,kpsd,kptw,kqed,kqet,kqin,kqsd,krin,krma,krmj,krmu,krmz,krne,krwg,ksin,ksmn,ksmq,ksps,ksre,kswk,ksys,ktca,ktej,ktin,ktne,ktnw,ktoo,ktsc,ktsd,kttz,ktvr,ktwu,kuac,kuas,kuat,kued,kues,kuew,kufm,kugf,kuhm,kuht,kuid,kukl,kuon,kusd,kusm,kvcr,kvie,kvpt,kwcm,kwet,kwks,kwse,kwyp,kxgn,kxne,kyin,kyne,kyuk,kyus,kyve,wabe,wabw,wacs,waiq,wbgu,wbiq,wbra,wcbb,wces,wcet,wcfe,wciq,wcml,wcmu,wcmv,wcmw,wcny,wcpb,wcte,wcve,wcvn,wcvw,wdcq,wdiq,wdpb,wdse,weao,weba,wedh,wedn,wedu,wedw,weiq,wekw,wenh,west,weta,wetk,wetp,wfiq,wfpt,wfsg,wfsu,wfwa,wfyi,wgbh,wgby,wgcu,wgiq,wgpt,wgte,wgtv,wgvk,wgvu,whiq,whla,whmc,whrm,whro,whtj,whwc,whyy,wiiq,will,wipb,witf,witv,wjct,wjpm,wjsp,wjwj,wkar,wkas,wkgb,wkha,wkle,wkma,wkmr,wkmu,wkno,wkoh,wkon,wkop,wkpc,wkpd,wkpi,wkso,wkyu,wkzt,wled,wlef,wliw,wljt,wlpb,wlrn,wlvt,wmab,wmae,wmah,wmao,wmau,wmav,wmaw,wmea,wmeb,wmec,wmed,wmem,wmht,wmpb,wmpn,wmpt,wmum,wmvs,wned,wneh,wneo,wnet,wngh,wnin,wnit,wnjb,wnjs,wnjt,wnmu,wnpb,wnpi,wnpt,wnsc,wntv,wosu,woub,wouc,wpan,wpbs,wpbt,wpne,wpsx,wptd,wpto,wqec,wqed,wqln,wqpt,wret,wrja,wrlk,wrpt,wsbe,wsec,wsiu,wska,wskg,wswp,wtci,wtiu,wtjx,wttw,wtvi,wtvp,wtvs,wucf,wuft,wund,wunf,wung,wunj,wunk,wunl,wunu,wusi,wvan,wver,wvia,wviz,wvpb,wvpt,wvpy,wvta,wvtb,wwpb,wxel,wxga,wxxi,wyes	pbs.us@
+US|pbs*kacv,kaet,kaft,kaid,kakm,kamu,kawb,kawe,kbab,kbgs,kbhe,kbin,kbme,kbtc,kcdt,kcge,kcka,kcos,kcpt,kcsd,kcts,kcwc,kcwt,kdck,kdin,kdsd,kdse,kedt,keet,kemv,kepb,kera,kesd,keta,ketc,ketg,kets,ketz,kfme,kfts,kgfe,kgtf,khet,khin,khne,kiin,kipt,kisu,kixe,kjhp,kjre,klcs,klne,klpa,klpb,klrn,klru,kltl,kltm,klts,klvx,kmde,kmeb,kmne,kmos,knme,knpb,koab,koac,koce,kodg,koed,koet,kood,kopb,kozj,kozk,kpbs,kpbt,kpne,kpsd,kptw,kqed,kqet,kqin,kqsd,krin,krma,krmj,krmu,krmz,krne,krwg,ksin,ksmn,ksmq,ksps,ksre,kswk,ksys,ktca,ktej,ktin,ktne,ktnw,ktoo,ktsc,ktsd,kttz,ktvr,ktwu,kuac,kuas,kuat,kued,kues,kuew,kufm,kugf,kuhm,kuht,kuid,kukl,kuon,kusd,kusm,kvcr,kvie,kvpt,kwcm,kwet,kwks,kwse,kwyp,kxgn,kxne,kyin,kyne,kyuk,kyus,kyve,wabe,wabw,wacs,waiq,wbgu,wbiq,wbra,wcbb,wces,wcet,wcfe,wciq,wcml,wcmu,wcmv,wcmw,wcny,wcpb,wcte,wcve,wcvn,wcvw,wdcq,wdiq,wdpb,wdse,weao,weba,wedh,wedn,wedu,wedw,weiq,wekw,wenh,west,weta,wetk,wetp,wfiq,wfpt,wfsg,wfsu,wfwa,wfyi,wgbh,wgby,wgcu,wgiq,wgpt,wgte,wgtv,wgvk,wgvu,whiq,whla,whmc,whrm,whro,whtj,whwc,whyy,wiiq,will,wipb,witf,witv,wjct,wjpm,wjsp,wjwj,wkar,wkas,wkgb,wkha,wkle,wkma,wkmr,wkmu,wkno,wkoh,wkon,wkop,wkpc,wkpd,wkpi,wkso,wkyu,wkzt,wled,wlef,wliw,wljt,wlpb,wlrn,wlvt,wmab,wmae,wmah,wmao,wmau,wmav,wmaw,wmea,wmeb,wmec,wmed,wmem,wmht,wmpb,wmpn,wmpt,wmum,wmvs,wned,wneh,wneo,wnet,wngh,wnin,wnit,wnjb,wnjs,wnjt,wnmu,wnpb,wnpi,wnpt,wnsc,wntv,wosu,woub,wouc,wpan,wpbs,wpbt,wpne,wpsx,wptd,wpto,wqec,wqed,wqln,wqpt,wret,wrja,wrlk,wrpt,wsbe,wsec,wsiu,wska,wskg,wswp,wtci,wtiu,wtjx,wttw,wtvi,wtvp,wtvs,wucf,wuft,wund,wunf,wung,wunj,wunk,wunl,wunu,wusi,wvan,wver,wvia,wviz,wvpb,wvpt,wvpy,wvta,wvtb,wwpb,wxel,wxga,wxxi,wyes	pbs.us@
 US|pbswisconsin*wisconsin	pbswisconsin.us@
 US|petcollective*us	thepetcollective.us@
 US|plutoaction*us	plutotvaction.us@
@@ -11401,6 +11425,7 @@ voapersian.us|voapersian	US?
 voatvpersian.us|voapersian	US?	i:TmqComb.png
 vptv.ro|valeaprahovei	RO?
 w.ie|w	IE?	t:commons/f/fd/W_%28UKTV%29_2022.svg/960|p
+wanf461.us|atlantanewsfirst,wanf	US?
 wanzhousanxiayiminchannel.cn|三峡移民频道	CN?
 wciutv261.us|u	US?
 wctv.us|wc	US?
@@ -11474,9 +11499,6 @@ SR|cinemax	cinemax.us@
 TH|cinemax	cinemax.us@
 US|arirangworld	arirangworld.kr@
 US|cinemaxwest	cinemax.us@
-US|pbskbdi	pbs.us@
-US|pbskpts	pbs.us@
-US|pbswgbx	pbs.us@
 UY|cinemax	cinemax.us@
 ajmantv.ae|ajman	ARAB?	i:hVNIwgE.png
 alyaumtv.ae|alyaum	ARAB?	i:rBixF3P.png

@@ -1,47 +1,94 @@
 # DuduZap: channels that got another name, found by the public channel database and a free guide of their country.
 # "key TAB name of today TAB logo or - TAB name before TAB the day (- where the channel stayed the same one)". Lines that begin with # say nothing.
+AT|orf2niederosterreich	ORF 2 NO	i:92yKTOD.png	ORF 2 Niederösterreich	-
+AU|foxsport501	Fox Cricket	i:V8hb6tJ.png	Fox Sports 501	-
+AU|seven	7	t:commons/5/55/Seven_Network_logo.svg/500|p	Seven	-
 AU|skynewsaustralia	News24	https://cf-images.ap-southeast-2.prod.boltdns.net/v1/static/5647924203001/8e3eba6d-3ed7-4687-8793-ce06bebb0f37/4f567b79-c56c-426c-91c3-0b277e41879e/1920x1080/match/image.jpg	Sky News Australia	2026-07-27
 AU|skynewsextra	News24 World	i:mzc1nJS.png	Sky News Extra	2026-07-27
 AU|skynewsweather	News24 Weather	i:HkBec1e.png	Sky News Weather Channel	2026-07-27
+BA|federalna	Federalna televizija	i:astdRrE.png	Federalna TV	-
+BE|canvas	VRT Canvas	i:nMQE1jh.png	Canvas	-
+BE|een	VRT 1	i:wPAGbNb.png	Één	-
+BE|rtcteleliege	Qu4tre Liège Média	i:GHFuvmZ.png	RTC Télé Liège	-
 BG|foxcrime	Star Crime	t:commons/4/40/Star_Crime_2023.svg/960|p	Fox Crime	2023-10-01
 BG|foxlife	Star Life	t:commons/f/f9/Star_Life_2021.svg/960|p	Fox Life	2023-10-01
-BR|tbslatinamerica	TNT Novelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	TBS Latin America	2023-06-26
+BR|gefast	ge TV	https://i.ibb.co/WGXHDnF/logo-ge-fast.png	ge Fast	-
+BR|viva	Globoplay Novelas	https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png	Viva	-
 CA|animalplanet	CTV Wild Channel	u:commons/6/68/CTV_Wild_Channel_Logo.png	Animal Planet	2025-01-01
+CA|atnsport	ATN DD Sports	i:BTzTaAM.png	ATN Sports	-
+CA|businessnews	BNN Bloomberg	t:commons/4/45/BNN_Bloomberg.svg/960|p	Business News Network	-
+CA|cmusic	Stingray CMusic	i:3UppN5P.png	C Music TV	-
+CA|discoverycanada	Discovery Channel	t:commons/f/f1/2019_Discovery_logo.svg/960|p	Discovery Canada	-
 CA|discoveryscience	CTV Nature Channel	u:commons/a/a8/Updated_CTV_Nature_Channel_Logo.png	Discovery Science	2025-01-01
 CA|discoveryvelocity	CTV Speed Channel	u:commons/9/94/Updated_CTV_Speed_Channel_Logo.png	Discovery Velocity	2025-01-01
 CA|ginxesportscanada	Super Channel Quest	https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/super-channel-quest-ca.png	GINX Esports TV Canada	2024-09-04
+CA|hbo	HBO 1	https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/HBO_Canada_Logo.png/960px-HBO_Canada_Logo.png	HBO East	-
+CA|homegarden	HGTV	https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/HGTV_Canada_Logo.png/960px-HGTV_Canada_Logo.png	Home & Garden Television	-
 CA|moicie	Temoin	-	Moi et Cie	2024-04-09
 CA|oln	Bravo	https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png	OLN	2024-09-01
 CA|unis	TV5 Unis	https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg/revision/latest/scale-to-width-down/500	Unis TV	2026-03-26
 CA|yoopa	QUB	-	Yoopa	2024-01-11
+CH|rtsun	RTS 1	i:OP5lHv9.png	RTS UN	-
+CO|senalinstitucional	Canal Institucional	i:hqfQVrU.png	Señal Institucional	-
 CZ|filmbox	FILMBOX+ One	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png	FilmBox	2026-09-01
 CZ|filmboxextra	FILMBOX+ Emotion	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png	FilmBox Extra	2026-06-10
 CZ|filmboxpremium	FILMBOX+ Hits	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png	FilmBox Premium	2026-06-10
 DE|1 2 3	123.live	-	1-2-3.tv	2026-04-28
 DE|dabei	MOMENTS	-	Dabei TV	2026-03-31
+DE|pro7	ProSieben	i:zZOk3nh.png	Pro7	-
+DE|rtlnitro	Nitro	t:commons/8/87/Nitro_Logo.svg/960|p	RTL Nitro	-
+DE|skynostalgie	Sky Cinema Classics	t:commons/d/d7/Sky_Cinema_Classics_DE_Logo_2020.svg/960|p	Sky Nostalgie	-
 DE|sony	AXN White	t:commons/6/68/AXN_White_logo_%282015%29.svg/500|p	Sony Channel	2023-09-01
+ES|13	Trece	t:commons/c/c4/Trece.svg/960|p	13tv	-
+ES|7regiondemurcia	La 7	t:commons/2/26/La_7_logo.svg/960|p	7 Televisión Región de Murcia	-
+ES|blaze	AMC Break	https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512	Blaze	-
+ES|crimeninvestigacion	AMC Crime	i:g8zMKwk.png	Crimen & Investigación	-
+ES|crimenplusinvestigacion	AMC Crime	i:g8zMKwk.png	Crimen + Investigación	-
 ES|enfamilia	VinTV	t:commons/c/cb/Logo_de_VinTV.png/960	Enfamilia	2025-06-30
+ES|movistaraccion	Acción por Movistar Plus+	t:commons/e/ea/Acci%C3%B3n_por_Movistar_Plus%2B_2023_Logo.svg/960|p	Movistar Acción	-
+ES|movistarcine es	Cine Español por Movistar Plus+	https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/cine-espanol-por-movistar-plus-es.png	Movistar Cine Español	-
+ES|movistardeportes	Deportes por Movistar Plus+	https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/deportes-por-movistar-plus-es.png	Movistar Deportes	-
+ES|squirreldos	Squirrel 2	t:commons/c/c2/Nuevo_Logo_de_Squirrel_2_en_2026.svg/960|p	Squirrel Dos	-
 FI|cmoresport1	MTV Urheilu 1	i:b9jZgbd.png	C More Sport 1	2023-10-01
 FI|cmoresport2	MTV Urheilu 2	i:tgezMDk.png	C More Sport 2	2023-10-01
 FI|vsport1suomi	Viaplay 1 Urheilu	https://static.wikia.nocookie.net/logopedia/images/1/1f/Viaplay_1_Urheilu_Stacked.svg/revision/latest/scale-to-width-down/500	V Sport 1 Suomi	2025-08-12
 FI|vsport2suomi	Viaplay 2 Urheilu	https://static.wikia.nocookie.net/logopedia/images/1/1a/Viaplay_2_Urheilu_Stacked.svg/revision/latest/scale-to-width-down/500	V Sport 2 Suomi	2025-08-12
 FI|vsportplussuomi	Viaplay 3 Urheilu	https://static.wikia.nocookie.net/logopedia/images/4/47/Viaplay_3_Urheilu.svg/revision/latest/scale-to-width-down/500	V Sport+ Suomi	2025-08-01
+FR|cherie25	RMC Life	https://img1.dc2.oqee.net/channel_pictures/3606/w512	Chérie 25	-
 FR|cineplusclub	Cine+ Festival	i:ROvEXf9.jpeg	Cine+ Club	2024-07-03
+FR|discoveryscience	TLC	-	Discovery Science	-
 FR|multisports1	Canal+ Live 1	-	MultiSports 1	2024-09-09
 FR|multisports2	Canal+ Live 2	-	MultiSports 2	2024-09-09
 FR|multisports3	Canal+ Live 3	-	MultiSports 3	2024-09-09
 FR|multisports4	Canal+ Live 4	-	MultiSports 4	2024-09-09
 FR|multisports5	Canal+ Live 5	-	MultiSports 5	2024-09-09
 FR|multisports6	Canal+ Live 6	-	MultiSports 6	2024-09-09
+FR|planeteplusae	Planète+ Aventure	i:h09sbN0.png	Planète+ A&E	-
+FR|planeteplusci	Planete+ Crime	i:xGGBbun.png	Planète+ CI	-
 FR|syfy	SciFi	t:commons/d/d1/SciFi_2026.svg/500|p	Syfy	2026-03-17
 FR|toonami	Warner TV Next	u:commons/2/29/Warner_TV_Next_logo.png	Toonami	2023-09-04
+GB|alibi	U&Alibi	i:uazjv8g.png	Alibi	-
 GB|cbsreality	True Crime	i:LK2NFst.png	CBS Reality	2023-11-22
+GB|dave	U&Dave	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2306.png	Dave	-
+GB|drama	U&Drama	i:cGBJx59.png	Drama	-
+GB|eden	U&Eden	i:K1GKUug.png	Eden	-
+GB|ginxesports	GINX TV	i:diw20TN.png	GINX Esports TV	-
+GB|greatmovieaction	GREAT! action	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3708.png	GREAT! movies action	-
+GB|horror	Legend	i:dN2OsIT.png	Horror Channel	-
 GB|itvbe	ITV Quiz	t:commons/9/99/The_official_ITV_Quiz_logo.svg/960|p	ITVBe	2025-06-09
+GB|nickjuniorpeppa	Nick Jr. Too	i:Fa9Nqt9.png	Nick Jr. Peppa	-
+GB|paramount	5Action	t:en/d/d4/5Action_logo.svg/960|p	Paramount Network	-
 GB|realityxtra	True Crime Xtra	i:17govRf.png	RealityXtra	2023-11-22
 GB|skysportarena	Sky Sports+	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png	Sky Sports Arena	2024-08-08
+GB|yesterday	U&Yesterday	i:r3pqSHl.png	Yesterday	-
+GR|otehistory	Cosmote History	i:dkN7rJP.png	OTE History HD	-
+HK|tvbjade	Jade	https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png	TVB Jade	-
+HK|tvbpearl	Pearl	i:UPdcMkW.png	TVB Pearl	-
+HR|televizijazapad	TV Zapad	i:cgCeX12.png	Televizija Zapad	-
 HU|filmboxextra	FILMBOX+ Emotion	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png	FilmBox Extra	2026-06-10
 HU|filmboxpremium	FILMBOX+ Hits	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png	FilmBox Premium	2026-06-10
 HU|filmboxstars	FILMBOX+ Love & Crime	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png	FilmBox Stars	2026-06-10
+HU|rtl2	RTL Kettő	i:IVv0qrI.png	RTL II	-
 ID|infotainment	Celebrities TV	https://i.postimg.cc/bNmq98dK/225px-Celebrities-TV.png	Infotainment	2023-01-01
 ID|lifestylefashion	Hanacaraka TV	https://static.wikia.nocookie.net/logopedia/images/f/fa/Hanacaraka_TV_2024.jpg	Lifestyle & Fashion	2023-07-01
 ID|mncnews	Sindo News TV	t:commons/5/5d/SindoNewsTV_2023.png/960	MNC News	2023-07-01
@@ -55,17 +102,41 @@ IN|ddpodhigai	DD Tamil	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Tem
 IN|dhinchaak2	Goldmines Bollywood	i:6mNQ9mM.png	Dhinchaak 2	2023-04-01
 IN|geminicomedy	Sun Gemini Comedy	https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Comedy.png	Gemini Comedy	2026-03-19
 IN|geminilife	Sun Gemini Life	https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Life.png	Gemini Life	2026-03-19
+IN|maagold	Star Maa Gold	https://dtil.tmsimg.com/assets/s143822_ld_h15_aa.png?lock=720x540	Maa Gold	-
+IN|maamovie	Star Maa Movies	https://dtil.tmsimg.com/assets/s143825_ld_h15_aa.png?lock=720x540	Maa Movies	-
+IN|maamusic	Star Maa Music	https://dtil.tmsimg.com/assets/s143828_ld_h15_aa.png?lock=720x540	Maa Music	-
+IN|sony10 4	Sony Sports Ten 4	i:dVRMHM4.png	Sony Ten 4	-
+IN|sony6	Sony Sports Ten 5	https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540	Sony Six	-
+IN|starjalshamovie	Jalsha Movies	https://dtil.tmsimg.com/assets/s143218_ld_h15_aa.png?lock=720x540	Star Jalsha Movies	-
+IN|surya	Sun Surya	https://sund-images.sunnxt.com/194398/300x300_SunSurya_194398_f62d9cbc-0fd2-4a49-9da4-1a0fe8521aaa.png	Surya TV	-
+IN|ten1	Sony Sports Ten 1	https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540	Ten 1	-
+IN|tensport	Sony Sports Ten 1	https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540	Ten Sports	-
+IN|udaya	Sun Udaya	https://sund-images.sunnxt.com/193239/300x300_SunUdaya_193239_bc806bb9-e348-4cbf-a152-48a2abd0a7c5.png	Udaya TV	-
 IN|utvaction	Star Gold Thrills	https://dtil.tmsimg.com/assets/s158822_ld_h15_aa.png?lock=720x540	UTV Action	2023-03-15
+IN|utvmovie	Star Gold Romance	https://dtil.tmsimg.com/assets/s158298_ld_h15_aa.png?lock=720x540	UTV Movies	2023-03-15
+IN|vijay	Star Vijay	-	Vijay TV	-
+IN|vijaymusic	Vijay Takkar	https://dtil.tmsimg.com/assets/s144078_ld_h15_aa.png?lock=720x540	Vijay Music	-
 IN|zeeanmol	Anmol TV	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/AnmolTV_Transparent_6e1b4782-0685-4ccd-bac0-436a0c0ea947.png	Zee Anmol	2025-06-08
 IN|zeebanglacinema	Zee Bangla Sonar	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ZeeBanglaSonar_Transparent_6bea30f2-39ba-462c-a2c8-317d68f08519.png	Zee Bangla Cinema	2025-08-24
 IN|zeeganga	Anmol Cinema 2	https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/AnmolCinema2_Transparent_49fbb3ad-ca3c-4e37-9746-e826fcb521ee.png	Zee Ganga	2024-04-26
+IT|bikesmartmobility	Bike Channel	i:WrNxg2k.png	Bike Smart Mobility	-
 IT|classica	Sky Classica	t:commons/1/1c/Sky_Classica.png/330	Classica	2025-02-01
 IT|la7d	La7 Cinema	i:khPweok.png	LA7d	2025-10-01
+IT|skycinema1	Sky Cinema Uno	t:commons/a/a1/Sky_Cinema_Uno_-_Logo_2021.svg/960|p	Sky Cinema 1	-
 JP|bsshochikutokyu	JCOM BS	-	BS Shochiku Tokyu	2025-07-01
 MX|adn40	ADN Noticias	t:commons/6/62/ADN_Noticias_%282025%29.svg/1280|p	ADN 40	2025-09-17
 MX|foro	N+ Foro	t:commons/e/ea/N%2B_Foro_2024.svg/500|p	Foro	2024-09-13
+MY|astrosupersport2	Astro Premier League 2	i:QtsG3ra.png	Astro SuperSport 2	2024-10-07
 MY|astrosupersport3	Astro Premier League 3	i:fGlfHPF.png	Astro SuperSport 3	2024-10-07
+MY|astrosupersport4	Astro Football	i:BZZyglC.png	Astro SuperSport 4	2024-10-07
 MY|sukanrtm	Sukan+	i:bt5oJQv.png	Sukan RTM	2026-03-31
+NL|tvwest	Omroep West	i:5IDb9fk.png	TV West	-
+NL|ziggosportdocu	Ziggo Sport 5	t:commons/0/0e/Ziggo_Sport_logo.svg/960|p	Ziggo Sport Docu	-
+NL|ziggosportvoetbal	Ziggo Sport 2	t:commons/0/0e/Ziggo_Sport_logo.svg/960|p	Ziggo Sport Voetbal	-
+NZ|maori	Whakaata Māori	i:oT3PrHZ.png	Māori Television	-
+NZ|prime	Sky Open	i:eYyYojh.png	Prime	-
+PH|nbapremium	NBA TV Philippines	i:X0wl61N.png	NBA Premium TV	-
+PL|comedycentralfamily	Polsat Comedy Central Extra	i:6GOWgtE.png	Comedy Central Family	-
 PL|filmboxarthouse	FILMBOX+ Festival	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png	FilmBox Arthouse	2026-06-10
 PL|filmboxextra	FILMBOX+ Emotion	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png	FilmBox Extra	2026-06-10
 PL|filmboxfamily	FILMBOX+ Comedy	https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png	FilmBox Family	2026-06-10
@@ -75,6 +146,16 @@ PL|nutagold	Music Gold	https://static.wikia.nocookie.net/logopedia/images/1/12/M
 PT|biggs	VinTV	https://static.wikia.nocookie.net/logopedia/images/5/5b/VinTV_Portugal_2026.png	Biggs	2026-05-04
 PT|foxmovie	Star Movies	t:commons/0/08/Star_Movies_2023.svg/960|p	Fox Movies	2024-02-07
 RS|foxlife	Star Life	https://static.wikia.nocookie.net/logopedia/images/b/b9/Star_Life_2023.svg/revision/latest/scale-to-width-down/500	Fox Life	2023-10-01
+RU|first	Channel One	i:RUSX0rX.png	First Channel	-
+RU|время	Vremya	i:jZlj3ga.png	Время	-
+RU|дагестан	Dagestan	i:jumkRvc.png	Дагестан	-
+RU|известия	Izvestia	i:r5HzA6J.png	Известия	-
+RU|матч	Match!	i:iKZvKyP.png	Матч!	-
+RU|матчарена	Match! Arena	i:udTzwzu.png	Матч! Арена	-
+RU|мир	Mir	i:AqWaJT8.png	Мир	-
+RU|первыйканал	Channel One	i:RUSX0rX.png	Первый канал	-
+RU|россия1	Russia-1	i:Osd2JHL.png	Россия-1	-
+RU|союз	Soyuz	i:w3OewHc.png	Союз	-
 SE|cmorefotboll	TV4 Fotboll	i:k83j0Nl.png	C More Fotboll	2023-08-14
 SE|cmorehits	TV4 Hits	i:EPYOSwZ.png	C More Hits	2023-09-14
 SE|cmorehockey	TV4 Hockey	i:GZ0rLfa.png	C More Hockey	2023-08-14
@@ -86,15 +167,31 @@ SE|cmorelive5	TV4 Tennis	i:ZW4rCG1.png	C More Live 5	2023-08-14
 SE|cmoremix	TV4 Motor	i:IWEOuwZ.png	C More Mix	2023-08-14
 SE|cmorestars	TV4 Stars	i:Sn7QnZa.png	C More Stars	2023-08-14
 SE|sportkanalen	TV4 Sportkanalen	t:commons/f/fd/TV4_Sportkanalen_Logo_2023.svg/960|p	Sportkanalen	2023-01-01
+SI|planetplus	Planet Eva	i:hukz0Fg.png	Planet Plus	-
+SI|popbrio	BRIO	i:QD6Jk0j.png	POP BRIO	-
+TH|gmm	GMM 25	i:uARba6N.png	GMM Channel	-
 TR|fox	NOW	i:5EYjWK7.png	Fox	2024-02-12
+UA|наука	Nauka	i:ClGdZCe.png	Наука	-
+US|americasvoice	Real America's Voice	t:commons/5/5c/Logo_Real_America%27s_Voice.svg/960|p	America's Voice	-
+US|americasvoicenews	Real America's Voice	t:commons/5/5c/Logo_Real_America%27s_Voice.svg/960|p	America's Voice News	-
 US|attsportsnetsouthwest	Space City Home Network	https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/space-city-home-network-us.png	AT&T SportsNet Southwest	2023-10-02
 US|circle	Circle Country	t:commons/7/78/Circle_Country_logo.webp/1280|p	Circle	2023-12-31
+US|cnni	CNN International	https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png	CNNi	-
 US|decades	Catchy Comedy	https://i.postimg.cc/X77vrqN9/Catchy-Comedy-logo-svg.png	Decades	2023-03-27
+US|epix	MGM+	t:commons/4/49/MGM%2B_logo.svg/960|p	Epix	2023-01-15
+US|epix2	MGM+ Hits	t:commons/2/28/MGM%2B_Hits_2023.svg/960|p	Epix 2	2023-01-15
+US|epixdrivein	MGM+ Drive-In	t:commons/f/f3/MGM%2B_Drive-In_2023.svg/960|p	Epix Drive-In	-
+US|espnnews	ESPNews	t:commons/1/1b/ESPNews.svg/960|p	ESPN News	-
+US|espnocho	ESPN8: The Ocho	https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png	ESPN Ocho	-
+US|fast	Discovery Turbo TV	t:commons/7/74/Discovery_Turbo_2025.svg/1920|p	Fast TV	2026-01-09
+US|get	Great Entertainment Television	https://cdn01.cimediacloud.com/cifiles/782e35e908d4416091758c46aca4fae8/renditions/thumbnail.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKjovL2NkbjAxLmNpbWVkaWFjbG91ZC5jb20vY2lmaWxlcy83ODJlMzVlOTA4ZDQ0MTYwOTE3NThjNDZhY2E0ZmFlOC9yZW5kaXRpb25zL3RodW1ibmFpbC5qcGciLCJDb25kaXRpb24iOnsiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9LCJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MjE0NTgzMDQwMH19fV19&Signature=DiLjktG2J7VL8LOfmC0Dlc6Xv5LjyqAFz985TJNPEU0StighCSow8LDKct~xn7daQw7ejjc43Xr1H4xFFfPmOd-UBnA5xLgasQ5Cc0sUJX3O7VKerMWRatKzBJnTFHbj5-Crzn6yWL5Rf1ASzB3s~pw7Dt0129YcDqXM0AVL9a8_&Key-Pair-Id=APKAJNUSFH4IKQRZ44WA	getTV	-
 US|hbo2	HBO Hits	https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hits_Logo.svg/960px-HBO_Hits_Logo.svg.png	HBO 2	2025-09-04
 US|hbosignature	HBO Drama	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/HBO_Drama_Logo.svg/960px-HBO_Drama_Logo.svg.png	HBO Signature	2025-09-04
 US|hbozone	HBO Movies	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/HBO_Movies_Logo.svg/960px-HBO_Movies_Logo.svg.png	HBO Zone	2025-09-04
 US|msnbc	MS NOW	t:commons/c/c2/MS_NOW_logo.svg/960|p	MSNBC	2025-11-15
-UY|tbslatinamerica	TNT Novelas	t:commons/6/67/TNT_Novelas_2025.svg/1920|p	TBS Latin America	2023-06-26
+US|news12thebronx	News12 Bronx	i:d6xQiaf.png	News 12 The Bronx	-
+US|viceland	VICE TV	t:commons/d/dc/Vice_TV_logo.svg/960|p	Viceland	-
+UY|montecarlo	Canal 4	i:E4gotbu.png	Monte Carlo Televisión	-
 VN|haugiang	Can Tho TV 2	https://i.ibb.co/JjVvkMsf/cantho2-2025.png	Hau Giang TV	2025-06-30
 VN|soctrang2	Can Tho TV 3	https://i.ibb.co/d4G2PD9s/cantho3-2025.png	Soc Trang TV 2	2025-06-30
 VN|travinh	Vinh Long TV 5	https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png	Tra Vinh TV	2025-09-03

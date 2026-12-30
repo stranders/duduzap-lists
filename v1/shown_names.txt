@@ -3647,28 +3647,85 @@ ME|mnesport3cg	Adriatic Sport 3
 #=UA|nastoyashcheyevremya	UA|настоящеевремя
 #=UA|suspilnekultura	UA|культура
 #=UA|ternopil1	UA|тернопіль1
-BR|tbslatinamerica	TNT Novelas
+AU|seven	7
+BA|federalna	Federalna televizija
+BE|rtcteleliege	Qu4tre Liège Média
+BR|gefast	ge TV
+BR|viva	Globoplay Novelas
+CA|atnsport	ATN DD Sports
+CA|cmusic	Stingray CMusic
+CA|discoverycanada	Discovery Channel
 CA|ginxesportscanada	Super Channel Quest
+CA|hbo	HBO 1
+CA|homegarden	HGTV
 CA|oln	Bravo
+CO|senalinstitucional	Canal Institucional
 DE|dabei	MOMENTS
+DE|pro7	ProSieben
+ES|blaze	AMC Break
+ES|crimenplusinvestigacion	AMC Crime
 ES|enfamilia	VinTV
+ES|movistaraccion	Acción por Movistar Plus+
+ES|squirreldos	Squirrel 2
 FR|multisports1	Canal+ Live 1
 FR|multisports2	Canal+ Live 2
 FR|multisports3	Canal+ Live 3
 FR|multisports4	Canal+ Live 4
 FR|multisports5	Canal+ Live 5
 FR|multisports6	Canal+ Live 6
+GB|alibi	U&Alibi
+GB|dave	U&Dave
+GB|drama	U&Drama
+GB|eden	U&Eden
+GB|ginxesports	GINX TV
+GB|nickjuniorpeppa	Nick Jr. Too
+GB|paramount	5Action
 GB|skysportarena	Sky Sports+
+GB|yesterday	U&Yesterday
+HR|televizijazapad	TV Zapad
+HU|rtl2	RTL Kettő
 IE|realityxtra	True Crime Xtra
 IE|skysportarena	Sky Sports+
 IN|dhinchaak2	Goldmines Bollywood
+IN|maamusic	Star Maa Music
+IN|sony10 4	Sony Sports Ten 4
+IN|sony6	Sony Sports Ten 5
+IN|starjalshamovie	Jalsha Movies
+IN|surya	Sun Surya
+IN|ten1	Sony Sports Ten 1
+IN|tensport	Sony Sports Ten 1
+IN|udaya	Sun Udaya
+IN|vijaymusic	Vijay Takkar
 IN|zeeanmol	Anmol TV
 IN|zeebanglacinema	Zee Bangla Sonar
 IN|zeeganga	Anmol Cinema 2
+IT|bikesmartmobility	Bike Channel
 IT|classica	Sky Classica
+IT|skycinema1	Sky Cinema Uno
+NZ|maori	Whakaata Māori
+NZ|prime	Sky Open
+PH|nbapremium	NBA TV Philippines
+PL|comedycentralfamily	Polsat Comedy Central Extra
 PL|nuta	Music TV PL
 PL|nutagold	Music Gold
-UY|tbslatinamerica	TNT Novelas
+RU|first	Channel One
+RU|время	Vremya
+RU|дагестан	Dagestan
+RU|известия	Izvestia
+RU|мир	Mir
+RU|первыйканал	Channel One
+RU|россия1	Russia-1
+RU|союз	Soyuz
+SI|planetplus	Planet Eva
+SI|popbrio	BRIO
+TH|gmm	GMM 25
+UA|наука	Nauka
+US|cnni	CNN International
+US|espnocho	ESPN8: The Ocho
+US|fast	Discovery Turbo TV
+US|get	Great Entertainment Television
+US|news12thebronx	News12 Bronx
+UY|montecarlo	Canal 4
 VN|haugiang	Can Tho TV 2
 VN|travinh	Vinh Long TV 5
 # end

@@ -1,6 +1,6 @@
 # DuduZap: channels' own logos, from iptv-org's public channel database. "key TAB logo TAB id": the channel's key as the
 # app writes it, its logo's address written short, and the channel's id in that database. Lines that begin with # say nothing.
-# made 2026-12-28
+# made 2026-12-30
 #carried imamhusseintv2arabic.iq ARAB|imamhussein2
 #carried imamhusseintv3english.iq ARAB|imamhussein3
 #carried imamhusseintv4urdu.iq ARAB|imamhussein4
@@ -4296,6 +4296,7 @@ BR|nature	i:g7pLORX.png	naturetv.br
 BR|naturetime	https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png	naturetime.ca
 BR|ncis	https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png	ncis.us
 BR|ndtvrecordcriciuma	i:wskp11q.png	ndtvrecordtvcriciuma.br
+BR|nery	https://nerytv.pages.dev/logo.png	nerytv.br
 BR|nickclassico	i:Crip6wT.png	nickclassico.us
 BR|nickelodeonastartarugasninja	https://images.pluto.tv/channels/63dd5c904e83e700088fb68a/colorLogoPNG_1768926936698.png	astartarugasninja.us
 BR|nickelodeonavataralendadeaang	https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png	avataralendadeaang.us
@@ -12811,6 +12812,7 @@ GB|5buildingbritain	i:YTrHoLr.png	5buildingbritain.us
 GB|5cops	i:QFPRaXK.png	5cops.us
 GB|5cruisingwithjanemcdonald	i:Cw6foyA.png	5cruisingwithjanemcdonald.us
 GB|5destinationbritain	i:pcfTefk.png	5destinationbritain.us
+GB|5drama	https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg/revision/latest/scale-to-width-down/500	5drama.uk
 GB|5gps	i:xrK2M3o.png	5gps.us
 GB|5select	i:WJ9xR6l.png	5select.uk
 GB|5star	i:PI11s9s.png	5star.uk
@@ -27587,6 +27589,7 @@ RU|novayatelekompaniya	i:W9s1flH.png	ntk21.ru
 RU|novgorobl	i:2JspHVY.png	novgorobltv.ru
 RU|novgorodskoeoblastnoetelevidenie	i:2JspHVY.png	novgorobltv.ru
 RU|novoeradio	i:AsMjZ51.png	novoeradio.ru
+RU|novogodni	https://i.ibb.co/7xKgpcS6/IMG-2260.png	novogodni.ru
 RU|novorossiya	i:ijmf0bV.png	novorossiyatv.ru
 RU|novyirusskii	i:iuRSScH.png	novyirusskii.ru
 RU|novyvek	i:8aYYi3r.png	novyvek.ru
@@ -32299,6 +32302,8 @@ US|90skids	https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoPN
 US|90skids2	https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png	90skidstv2.us
 US|90sthrowback	i:KoGko6M.png	90sthrowback.us
 US|aabc	i:nxQJqhA.png	aabctv.us
+US|abc7bayarea24 7	u:commons/2/27/WWAY_logo.png	kgodt1247news.us
+US|abc7chicago24 7	u:commons/2/27/WWAY_logo.png	wlsdt1247news.us
 US|abcnewslive	t:commons/6/63/ABC_News_Live_logo_2021.svg/960|p	abcnewslive.us
 US|abcnewslive1	t:commons/6/63/ABC_News_Live_logo_2021.svg/960|p	abcnewslive1.us
 US|abcnewslive10	t:commons/6/63/ABC_News_Live_logo_2021.svg/960|p	abcnewslive10.us
@@ -32653,9 +32658,9 @@ US|ballysportsoutheasttennessee	i:u1aehLm.png	fanduelsportsnetworksoutheasttenne
 US|ballysportsouthgeorgia	i:HE0h13u.png	fanduelsportsnetworksouthgeorgia.us
 US|ballysportsouthkentucky	i:HE0h13u.png	fanduelsportsnetworksouthkentucky.us
 US|ballysportsouthmississippi	i:HE0h13u.png	fanduelsportsnetworksouthmississippi.us
-US|ballysportsouthnorthcarolinas	i:HE0h13u.png	fanduelsportsnetworksouthnorthcarolinas.us
+US|ballysportsouthnorthcarolina	i:HE0h13u.png	fanduelsportsnetworksouthnorthcarolina.us
 US|ballysportsouthplus	i:kD4PYYB.png	fanduelsportsnetworksouthplus.us
-US|ballysportsouthsouthcarolinas	i:HE0h13u.png	fanduelsportsnetworksouthsouthcarolinas.us
+US|ballysportsouthsouthcarolina	i:HE0h13u.png	fanduelsportsnetworksouthsouthcarolina.us
 US|ballysportsouthtennessee	i:HE0h13u.png	fanduelsportsnetworksouthtennessee.us
 US|ballysportsouthwestarkansas	i:7kdTMgW.png	fanduelsportsnetworksouthwestarkansas.us
 US|ballysportsouthwestdallasfortworth	i:zsQOT6O.png	fanduelsportsnetworksouthwestdallasfortworth.us
@@ -33009,6 +33014,7 @@ US|cbsnewspittsburgh	i:Un9IrUh.png	cbsnewspittsburgh.us
 US|cbsnewssacramento	i:0e1kSGX.png	cbsnewssacramento.us
 US|cbsnewstexas	i:PWXK33U.png	cbsnewsdfw.us
 US|cbsnliveevent	https://tvpmlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/70/06/67/USBA370000104_20200915T081312.png	cbsnliveevent.us
+US|cbsnmiami	i:DExbVa9.png	cbsnewsmiami.us
 US|cbssport^cbs sports hq	i:q8BENJg.png	cbssportshq.us
 US|cbssportgolazo	https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png	cbssportsgolazonetwork.us
 US|cbssportnetwork	i:A8CnA8g.png	cbssportsnetworkusa.us
@@ -33730,9 +33736,9 @@ US|fanduelsportsoutheasttennessee	i:u1aehLm.png	fanduelsportsnetworksoutheastten
 US|fanduelsportsouthgeorgia	i:HE0h13u.png	fanduelsportsnetworksouthgeorgia.us
 US|fanduelsportsouthkentucky	i:HE0h13u.png	fanduelsportsnetworksouthkentucky.us
 US|fanduelsportsouthmississippi	i:HE0h13u.png	fanduelsportsnetworksouthmississippi.us
-US|fanduelsportsouthnorthcarolinas	i:HE0h13u.png	fanduelsportsnetworksouthnorthcarolinas.us
+US|fanduelsportsouthnorthcarolina	i:HE0h13u.png	fanduelsportsnetworksouthnorthcarolina.us
 US|fanduelsportsouthplus	i:kD4PYYB.png	fanduelsportsnetworksouthplus.us
-US|fanduelsportsouthsouthcarolinas	i:HE0h13u.png	fanduelsportsnetworksouthsouthcarolinas.us
+US|fanduelsportsouthsouthcarolina	i:HE0h13u.png	fanduelsportsnetworksouthsouthcarolina.us
 US|fanduelsportsouthtennessee	i:HE0h13u.png	fanduelsportsnetworksouthtennessee.us
 US|fanduelsportsouthwestarkansas	i:7kdTMgW.png	fanduelsportsnetworksouthwestarkansas.us
 US|fanduelsportsouthwestdallasfortworth	i:zsQOT6O.png	fanduelsportsnetworksouthwestdallasfortworth.us
@@ -33747,7 +33753,6 @@ US|farmersbranch	i:soPulk5.png	farmersbranchtv.us
 US|farscape	i:2WH4lSc.png	farscape.us
 US|farsi	https://i.ibb.co/TmfPhG3/farsi-tv.png	farsitv.us
 US|fashionfinds	i:GvDRZgq.png	fashionfinds.us
-US|fast	https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250	fasttv.us
 US|fatveducation	i:uh6GxaW.png	fatveducationchannel.us
 US|fatvgovernment	i:AojfAKO.png	fatvgovernmentchannel.us
 US|fatvpublic	i:XNzMXr7.png	fatvpublicchannel.us
@@ -34484,6 +34489,7 @@ US|kftyld45 1	t:commons/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/
 US|kg9blu	i:3i9zDtg.jpeg	kg9blu.us
 US|kgbscd19 2	t:commons/9/97/Comet_logo.svg/960|p	kgbscd192.us
 US|kgngld26 2	t:commons/d/d6/Buzzr_logo.svg/960|p	kgngld262.us
+US|kgoabc7bayarea24 7	u:commons/2/27/WWAY_logo.png	kgodt1247news.us
 US|kgodt1 24 7news	u:commons/2/27/WWAY_logo.png	kgodt1247news.us
 US|kgov	i:HUQ0MjM.png	kgovtv.us
 US|khfdld16 6	t:commons/f/f6/As_seen_on_TV.svg/960|p	khfdld166.us
@@ -35124,7 +35130,6 @@ US|moreu	i:iGSebLx.png	moreu.us
 US|morrobay20	i:UZeC6xH.png	morrobaychannel20.us
 US|motorcyclist	i:QIEhpPp.png	motorcyclist.us
 US|motorsport1	i:Rb1H5cV.png	mtrspt1.us
-US|motortrendfast	https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250	fasttv.us
 US|mountaintop	i:wJbyxvV.png	mountaintoptv.us
 US|mountprospectcommunications	i:9iKdBBl.png	mpdc.us
 US|mountrainier	i:vSAQuPb.png	mrtv.us
@@ -36316,6 +36321,7 @@ US|scientology	i:HOYF8NA.png	scientologynetwork.us
 US|scotchplains	i:Kq0GTb7.png	scotchplainstv.us
 US|scottsdale11	i:lfE6Q9i.png	scottsdalechannel11.us
 US|scp	i:G5i7kcP.png	scptv.us
+US|screambox	i:MghRT59.png	screamboxtv.us
 US|screamfactory	i:9IsBu9m.png	screamfactorytv.us
 US|screamfest	i:bZstXT1.png	screamfest.us
 US|screendreams	i:AHIo9oz.png	screendreams.us
@@ -37329,6 +37335,7 @@ US|wlny	i:ubsNr5F.jpg	wlnytv551.us
 US|wlny10 55	i:ubsNr5F.jpg	wlnytv551.us
 US|wlny55 1	i:ubsNr5F.jpg	wlnytv551.us
 US|wlnydt	i:ubsNr5F.jpg	wlnytv551.us
+US|wlsabc7chicago24 7	u:commons/2/27/WWAY_logo.png	wlsdt1247news.us
 US|wlsdt1 24 7news	u:commons/2/27/WWAY_logo.png	wlsdt1247news.us
 US|wlvi56 1	t:commons/b/b1/The_CW_2024.svg/960|p	wlvi71.us
 US|wlvi7 1	t:commons/b/b1/The_CW_2024.svg/960|p	wlvi71.us
