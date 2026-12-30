@@ -1,6 +1,8 @@
 # DuduZap: channels' names known one by one. "key TAB name": the name to show for the channel of that key,
 # where a playlist misspells it or no rule can know it. An entry touches the channels of exactly that key.
 # "#=key TAB key": one channel whose names are both right (two alphabets). Other lines that begin with # say nothing.
+4K|canaldecasa	AMC Living
+4K|decasa	AMC Living
 AFRICA|almauritaniya	Al Mouritaniya
 AFRICA|baby	BabyTV
 AFRICA|canal2intecm	Canal 2 International
@@ -15,6 +17,7 @@ AFRICA|mojalove	Mojalove
 AFRICA|mojaloveza	Mojalove
 AFRICA|mouritaniaathagavia	Mauritania Athaqafia
 AFRICA|planetplus	Planète+
+AFRICA|rtpinternacional	RTP Mundo
 AFRICA|sabc2za	SABC 2
 AFRICA|sabc3za	SABC 3
 AFRICA|sabcnewsza	SABC News
@@ -611,6 +614,7 @@ BE|daznproleague2 fr	DAZN Pro League 2 FR
 BE|daznproleague2 nl	DAZN Pro League 2 NL
 BE|daznproleagues2	DAZN Pro League 2 NL
 BE|daznproleagues2 fr	DAZN Pro League 2 FR
+BE|een	VRT 1
 BE|elevenproleagues3	Eleven Pro League 3
 BE|l1limburg	L1MBURG
 BE|ment nl	Ment TV
@@ -1251,6 +1255,7 @@ ES|movistarlaliga4	M+ LaLiga TV 4
 ES|movistaroriginales	M+ Originales
 ES|movistarplus	Movistar Plus+
 ES|movistarplusplus	Movistar Plus+
+ES|movistarseries	Movistar Series
 ES|mplus	Movistar Plus+
 ES|mplusaccin	M+ Acción
 ES|mplusaccion	M+ Acción
@@ -1384,6 +1389,7 @@ FR|bfmnicecotedazur	BFM Nice Côte d'Azur
 FR|bfmnicecotedazure	BFM Nice Côte d'Azur
 FR|bfmparis	BFM Paris Ile-de-France
 FR|bfmtoulonv ar	BFM Toulon Var
+FR|boing	Cartoonito
 FR|boomerangboomerang	Boomerang
 FR|canalaplusdocs	Canal+ Docs
 FR|canalfoot	Canal+ Foot
@@ -1412,12 +1418,13 @@ FR|cinepluspremier	Cine+ Premier
 FR|cinepluspremiere	Cine+ Premier
 FR|cinepremier	Cine+ Premier
 FR|cstarhit	CStar Hits France
-FR|cstarhits	CStar Hits France
-FR|cstarhitsfrance	CStar Hits France
-FR|cstarhitsfrenance	CStar Hits France
+FR|cstarhits	Europe 2 Pop TV
+FR|cstarhitsfrance	Europe 2 Pop TV
+FR|cstarhitsfrenance	Europe 2 Pop TV
 FR|dazn1	DAZN 1
 FR|dazn1france	DAZN 1
 FR|discoveryinvestigations	Investigation Discovery
+FR|discoveryscience	TLC
 FR|disneychannell	Disney Channel
 FR|disneyjuinior	Disney Junior
 FR|disneyplus1	Disney Channel +1
@@ -1479,6 +1486,7 @@ FR|lachanemeteo	La Chaîne Météo
 FR|lcpassembleenationale	LCP
 FR|lefigaroiledefrance	Le Figaro TV Ile-de-France
 FR|lequipe21	L'Équipe
+FR|lfm	Carac 3
 FR|ligue1plus	Ligue 1+
 FR|ligue1plus1	Ligue 1+ 1
 FR|ligue1plus10	Ligue 1+ 10
@@ -1604,6 +1612,7 @@ GB|premiersport1uk	Premier Sports 1
 GB|premiersport2	Premier Sports 2
 GB|premiersport2ireland	Premier Sports 2 Ireland
 GB|premiersport2uk	Premier Sports 2
+GB|racinguk	Racing TV
 GB|skyaction	Sky Cinema Action
 GB|skyarts1	Sky Arts
 GB|skycinemagreat	Sky Cinema Greats
@@ -1751,6 +1760,8 @@ GR|voulitileorasi	Vouli
 GR|zonepluskidspowerpuffgirl	Zone+ Kids Powerpuff Girls
 GR|βουλη	Βουλή
 GT|tvaztecaguate	Azteca Guate
+HK|tvbjade	TVB Jade
+HK|tvbpearl	TVB Pearl
 HN|hontelesistema	Telesistema
 HN|telesistema	Telesistema
 HR|baby	BabyTV
@@ -1901,6 +1912,7 @@ IN|kairalnews	Kairali News
 IN|krishnavanidevotional	Krishna Vani
 IN|lakshayagujrati	Lakshya TV
 IN|livingindiapunjabinews	Living India News
+IN|loksabha	Sansad TV 1
 IN|maa	Star Maa
 IN|maagold	Star Maa Gold
 IN|maamovie	Star Maa Movies
@@ -2143,6 +2155,7 @@ LATAM|nostvbonaire	NOS TV Bonaire
 LATAM|parliament	Parliament Channel
 LATAM|parliamenttt	Parliament Channel
 LATAM|re	RETV
+LATAM|rtpinternacional	RTP Mundo
 LATAM|sportmax1	SportsMax 1
 LATAM|sportmax2	SportsMax 2
 LATAM|sportsmax1	SportsMax 1
@@ -2225,6 +2238,10 @@ MX|discoverywor	Discovery World
 MX|filmandarts	Film & Arts
 MX|filmarts	Film & Arts
 MX|foro	N+ FORO
+MX|foxsport	Nación Deportes
+MX|foxsport2	Nación Deportes 2
+MX|foxsport3	Nación Deportes 3
+MX|foxsportpremium	Nación Deportes Premium
 MX|justicia	Justicia TV
 MX|lasestrellas	Las Estrellas
 MX|mexiquense	TV Méxiquense
@@ -2242,6 +2259,7 @@ MY|alhijrah	TV Alhijrah
 MY|asianfood	Asian Food Network
 MY|bbcworldnews	BBC News
 NG|channels24nigeria	Channels 24
+NG|rtpinternacional	RTP Mundo
 NG|tvcontintental	TV Continental
 NL|at5	AT5
 NL|at5amsterdam	AT5
@@ -2316,6 +2334,7 @@ NL|zziggosport2	Ziggo Sport 2
 NO|balkanalenautomotorsport	Bilkanalen Auto Motor og Sport TV
 NO|bbcworldnews	BBC News
 NO|eurosport	Eurosport 1
+NO|max	Rex
 NO|natur1kanal	Naturkanal1
 NO|naturekanal1	Naturkanal1
 NO|naturkanal1	Naturkanal1
@@ -2480,9 +2499,9 @@ PT|newsnow	Now
 PT|pandabiggs	VinTV
 PT|q	Canal Q
 PT|rtp3	RTP Notícias
-PT|rtpint	RTP Internacional
-PT|rtpinternacional	RTP Internacional
-PT|rtpinternational	RTP Internacional
+PT|rtpint	RTP Mundo
+PT|rtpinternacional	RTP Mundo
+PT|rtpinternational	RTP Mundo
 PT|sicinternational	SIC Internacional
 PT|sickids	SIC K
 PT|sport1nos	Sport TV1
@@ -2504,6 +2523,7 @@ PT|tvireallity	TVI Reality
 PT|tvivplus	V+ TVI
 PT|vplus	V+ TVI
 RO|axnromania	AXN
+RO|bollywoodclasic	Bollywood Classic
 RO|boomerang	Cartoonito
 RO|cinemax	Cinemax
 RO|cinemax1	Cinemax
@@ -2566,6 +2586,7 @@ RS|pinkthriler	Pink Thriller
 RS|pinkwesteren	Pink Western
 RS|rtvojvodina1	RTV Vojvodina 1
 RS|rtvojvodina2	RTV Vojvodina 2
+RS|tv1000	Viasat Kino
 RS|tvbelleamie	Belle Amie
 RS|tvnovipazar	RTV Novi Pazar
 RU|1000ruskino	viju TV1000 Russkoe
@@ -2671,6 +2692,7 @@ RU|thtmusic	ТНТ Музыка
 RU|tnt4	TNT4
 RU|tntrussia	TNT
 RU|tv	RU.TV
+RU|tv1000	viju TV1000
 RU|tv1000comedy	viju+ Comedy
 RU|tv1000megahit	viju+ Megahit
 RU|tv1000premium	viju+ Premiere
@@ -3137,6 +3159,7 @@ US|mav	Racer Network
 US|mavtvmotorsports	Racer Network
 US|miamiflwplgind10a3miamiftlauderdale	Local 10 (WPLG) Miami
 US|motortrend	Discovery Turbo
+US|motortrendfast	Discovery Turbo TV
 US|movieextra	The Movie Channel Xtra
 US|moviesphere	MovieSphere by Lionsgate
 US|moviextra	The Movie Channel Xtra
@@ -3266,6 +3289,7 @@ US|saltlakecityutkslnbc5a3philadelphia	NBC 5 (KSL) Salt Lake City
 US|science	Science Channel
 US|screambox	Screambox TV
 US|secespn	SEC Network
+US|sonymovie	Sony Movies
 US|spacecity	Space City Home Network
 US|spacecityhome	Space City Home Network
 US|spectrumnew1madison	Spectrum News 1 Madison
@@ -3351,6 +3375,7 @@ XK|filmboxextra	FilmBox+ Emotion
 XK|filmboxpremium	FilmBox+ Hits
 ZA|dsssmaximo1champions	SuperSport Maximo 1
 ZA|maximo1champions	SuperSport Maximo 1
+ZA|rtpinternacional	RTP Mundo
 ZA|sscricket	SuperSport Cricket
 ZA|ssgrandstand	SuperSport Grandstand
 ZA|ssmotorsport	SuperSport Motorsport
@@ -3522,6 +3547,7 @@ NL|ziggosportdocu	Ziggo Sport 5
 NL|ziggosportgolf	Ziggo Sport 3
 NL|ziggosportracing	Ziggo Sport 4
 NL|ziggosporttennis	Ziggo Sport 6
+ZW|rtpinternacional	RTP Mundo
 #=AT|nickelodeon	AT|nickelodeonaustria
 #=GR|vouli	GR|vouligr	GR|voulitileorasi	GR|βουλη
 #=JP|shop	JP|ショップチャンネル
