@@ -76,6 +76,9 @@ MAX_BYTES = 4 * 1024 * 1024
 END = "# end"
 LETTERS = {"L", "E", "R"}
 GAMES = "games"
+# The parts of the app switched off for everybody: "off TAB name", nothing else; usually none.
+SWITCHES = "switches"
+SWITCH_NAMES = {"actor-photos"}
 FEWEST_GAMES = 5
 MADE = re.compile(r"# .* made (\d{4}-\d\d-\d\dT\d\d:\d\d)Z\n")
 LEAGUE = re.compile(r"[a-z][a-z0-9]{1,19}$")
@@ -140,6 +143,8 @@ def kind_of(name):
         return NOT
     if name == "games.txt":
         return GAMES
+    if name == "switches.txt":
+        return SWITCHES
     if name == "shown_names.txt":
         return NAMES
     if name == "name_spelling.txt":
@@ -209,6 +214,17 @@ def game_lines(text):
 
 
 def entries(text, kind):
+    if kind == SWITCHES:
+        out, faults = {}, []
+        for n, line in enumerate(text.splitlines(), 1):
+            if not line.strip() or line.startswith("#"):
+                continue
+            parts = line.split("\t")
+            if len(parts) != 2 or parts[0] != "off" or parts[1] not in SWITCH_NAMES:
+                faults.append(f"line {n}: not 'off TAB name' of a part the app knows")
+            else:
+                out[parts[1]] = "off"
+        return out, faults
     if kind == GAMES:
         return game_lines(text)
     if kind == TV:
@@ -462,7 +478,7 @@ def main():
         faults += more[:20]
         # (The tv-logos switch, D-472: no entry, and no loss to count against the list before it, nor a list's after it.)
         off = kind in (TV, SHARED, MARKS) and is_off(text)
-        if not now and not off:
+        if not now and not off and kind != SWITCHES:
             faults.append("no entry")
         if kind == TV and not off and len(now) < FEWEST_TV:
             faults.append(f"{len(now)} keys where {FEWEST_TV} are the least")
@@ -486,7 +502,7 @@ def main():
         if kind == GAMES and len(now) < FEWEST_GAMES:
             faults.append(f"{len(now)} games where {FEWEST_GAMES} are the least")
         # (The games change by the day: how many stood in the list before says nothing.)
-        old = None if kind == GAMES else before(path, kind)
+        old = None if kind in (GAMES, SWITCHES) else before(path, kind)
         if old and not off:
             lost = sum(1 for k in old if k not in now)
             other = sum(1 for k in old if k in now and now[k] != old[k])
