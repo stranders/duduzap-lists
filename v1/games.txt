@@ -1,4 +1,4 @@
-# the real games of the coming days, made 2026-12-30T17:17Z
+# the real games of the coming days, made 2026-12-30T21:38Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
 nfl	2026-12-28T01:20:00Z	Dallas Cowboys	Jacksonville Jaguars	final	24	30
 nhl	2026-12-28T19:00:00Z	Minnesota Wild	Vegas Golden Knights	scheduled
@@ -38,12 +38,12 @@ nba	2026-12-30T03:00:00Z	Portland Trail Blazers	Brooklyn Nets	final	132	118
 nba	2026-12-30T03:00:00Z	Sacramento Kings	Philadelphia 76ers	final	85	128
 nhl	2026-12-30T03:00:00Z	Anaheim Ducks	Toronto Maple Leafs	scheduled
 nba	2026-12-30T03:30:00Z	Los Angeles Lakers	Houston Rockets	final	131	113
-del	2026-12-30T18:30:00Z	ERC Ingolstadt	Iserlohn Roosters	scheduled
-premierleague	2026-12-30T19:30:00Z	Coventry City	Brentford F.C.	scheduled
-premierleague	2026-12-30T19:30:00Z	Crystal Palace FC	AFC Bournemouth	scheduled
-premierleague	2026-12-30T19:30:00Z	Fulham FC	FC Arsenal	scheduled
+del	2026-12-30T18:30:00Z	ERC Ingolstadt	Iserlohn Roosters	final	3	1
+premierleague	2026-12-30T19:30:00Z	Coventry City	Brentford F.C.	final	1	3
+premierleague	2026-12-30T19:30:00Z	Crystal Palace FC	AFC Bournemouth	final	0	2
+premierleague	2026-12-30T19:30:00Z	Fulham FC	FC Arsenal	final	1	2
 premierleague	2026-12-30T19:30:00Z	Manchester United FC	Sunderland	scheduled
-premierleague	2026-12-30T19:30:00Z	Newcastle United FC	Nottingham Forest	scheduled
+premierleague	2026-12-30T19:30:00Z	Newcastle United FC	Nottingham Forest	final	2	2
 premierleague	2026-12-30T20:15:00Z	Aston Villa	FC Liverpool	scheduled
 premierleague	2026-12-30T20:15:00Z	Ipswich Town	Chelsea FC	scheduled
 nhl	2026-12-30T21:00:00Z	New York Islanders	Washington Capitals	scheduled
@@ -249,6 +249,14 @@ nhl	2027-01-08T02:00:00Z	Tampa Bay Lightning	Vancouver Canucks	scheduled
 nba	2027-01-08T03:00:00Z	Golden State Warriors	Detroit Pistons	scheduled	16-17	19-13
 nba	2027-01-08T03:00:00Z	Los Angeles Lakers	Boston Celtics	scheduled	25-8	24-8
 nba	2027-01-08T03:00:00Z	Sacramento Kings	Chicago Bulls	scheduled	4-27	13-19
+del	2027-01-08T18:30:00Z	ERC Ingolstadt	Augsburger Panther	scheduled
+del	2027-01-08T18:30:00Z	Eisbären Berlin	Schwenninger Wild Wings	scheduled
+del	2027-01-08T18:30:00Z	Krefeld Pinguine	Löwen Frankfurt	scheduled
+del	2027-01-08T18:30:00Z	Nürnberg Ice Tigers	Kölner Haie	scheduled
+del	2027-01-08T18:30:00Z	Pinguins Bremerhaven	Grizzlys Wolfsburg	scheduled
+del	2027-01-08T18:30:00Z	Straubing Tigers	Iserlohn Roosters	scheduled
+eredivisie	2027-01-08T19:00:00Z	FC Twente Enschede	Fortuna Sittard	scheduled
+bundesliga	2027-01-08T19:30:00Z	Borussia Dortmund	1. FSV Mainz 05	scheduled
 nba	2027-01-09T00:00:00Z	Philadelphia 76ers	Miami Heat	scheduled	22-11	20-13
 nba	2027-01-09T00:00:00Z	Washington Wizards	Minnesota Timberwolves	scheduled	12-21	22-12
 nhl	2027-01-09T00:00:00Z	Buffalo Sabres	Columbus Blue Jackets	scheduled
