@@ -61,7 +61,11 @@ PLACE|name.
   address; a pair once; not half of the entries published before are lost.
 - film_origins.txt (D-791): films made from a book and films of a real person's life, from Wikidata, made each week. Every entry is "book" or
   "life" TAB name TAB year TAB how many Wikipedias know it; a film once per origin; no address; 2,000 and 300 at least; no more than
-  a quarter of the entries published before are lost.
+  a quarter of the entries published before are lost. And "gem" (films) and "gems" (series), known to some Wikipedias and not to most.
+- official_films.txt, official_series.txt (D-799): every film and series with a public number, from Wikidata (CC0). Every entry is "number
+  TAB languages it was made in TAB name TAB original title, "=" for the name TAB years TAB marks TAB marks", the marks short sums of its
+  other names, three letters each; a number once; no address; 150,000 and 30,000 at least; no more than a tenth lost; 40 MB at most.
+  official_films_new.txt, official_series_new.txt: the same for what is new since; may be empty.
 - games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
   credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
   TAB team TAB state [TAB score TAB score] [TAB record TAB record]", the start in UTC, no more than three days before the
@@ -85,6 +89,13 @@ SWITCH_NAMES = {"actor-photos"}
 FEWEST_GAMES = 5
 ORIGINS = "origins"
 FEWEST_ORIGINS = {"book": 2_000, "life": 300}
+# (Asked for only once the list has them: the job may have made it without.)
+FEWEST_GEMS = {"gem": 8_000, "gems": 1_500}
+OFFICIAL_FILE = re.compile(r"official_(films|series)(_new)?\.txt$")
+OFFICIAL = "official"
+FEWEST_OFFICIAL = {"official_films.txt": 150_000, "official_series.txt": 30_000}
+MOST_OFFICIAL = 40 * 1024 * 1024
+OFFICIAL_LINE = re.compile(r"(\d{1,9})\t([a-z][a-z0-9,-]*)?\t([^\t]*)\t([^\t]*)\t((?:\d{4})(?:,\d{4})*)?\t((?:[A-Za-z0-9+/]{3})*)\t((?:[A-Za-z0-9+/]{3})*)$")
 MADE = re.compile(r"# .* made (\d{4}-\d\d-\d\dT\d\d:\d\d)Z\n")
 LEAGUE = re.compile(r"[a-z][a-z0-9]{1,19}$")
 START = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d:00Z$")
@@ -152,6 +163,8 @@ def kind_of(name):
         return SWITCHES
     if name == "film_origins.txt":
         return ORIGINS
+    if OFFICIAL_FILE.match(name):
+        return OFFICIAL
     if name == "shown_names.txt":
         return NAMES
     if name == "name_spelling.txt":
@@ -234,20 +247,34 @@ def entries(text, kind):
         return out, faults
     if kind == GAMES:
         return game_lines(text)
+    if kind == OFFICIAL:
+        out, faults = {}, []
+        for n, line in enumerate(text.split("\n"), 1):
+            if not line or line.startswith("#"):
+                continue
+            m = OFFICIAL_LINE.match(line)
+            if not m or not (m[3] or m[4]) or any(ord(ch) < 32 for ch in m[3] + m[4]):
+                faults.append(f"line {n}: not 'number TAB languages TAB name TAB title TAB years TAB marks TAB marks'")
+            elif m[1] in out:
+                faults.append(f"line {n}: the number stands twice")
+            else:
+                out[m[1]] = ""
+        return out, faults
     if kind == ORIGINS:
         out, faults = {}, []
         for n, line in enumerate(text.splitlines(), 1):
             if not line.strip() or line.startswith("#"):
                 continue
             p = line.split("\t")
-            if len(p) != 4 or p[0] not in FEWEST_ORIGINS or not p[1].strip() or p[1] != p[1].strip() or len(p[1]) > 250 \
+            if len(p) != 4 or p[0] not in FEWEST_ORIGINS and p[0] not in FEWEST_GEMS or not p[1].strip() or p[1] != p[1].strip() or len(p[1]) > 250 \
                     or any(ord(ch) < 32 for ch in p[1]) or not re.fullmatch(r"(18|19|20)\d\d", p[2]) or not re.fullmatch(r"\d{1,3}", p[3]):
                 faults.append(f"line {n}: not 'origin TAB name TAB year TAB count'")
             elif "\t".join(p[:3]) in out:
                 faults.append(f"line {n}: the film stands twice")
             else:
                 out["\t".join(p[:3])] = p[3]
-        for origin, least in FEWEST_ORIGINS.items():
+        gems = FEWEST_GEMS if any(k.startswith("gem") for k in out) else {}
+        for origin, least in {**FEWEST_ORIGINS, **gems}.items():
             have = sum(k.startswith(origin + "\t") for k in out)
             if have < least:
                 faults.append(f"{have} films of '{origin}' where {least} are the least")
@@ -485,8 +512,8 @@ def main():
             continue
         raw = open(path, "rb").read()
         faults = []
-        if len(raw) > MAX_BYTES:
-            faults.append("larger than 4 MB")
+        if len(raw) > (MOST_OFFICIAL if kind == OFFICIAL else MAX_BYTES):
+            faults.append("larger than it may be")
         try:
             text = raw.decode("utf-8")
         except UnicodeDecodeError:
@@ -495,7 +522,7 @@ def main():
             continue
         if "\r" in text:
             faults.append("carriage returns")
-        if not text.rstrip().endswith("\n" + END):
+        if not ("\n" + text.rstrip()).endswith("\n" + END):
             faults.append(f"the last line is not '{END}'")
         if kind not in (LOGO, CHANNELS, MARKS, RENAMES) and "://" in text:
             faults.append("an address stands in it")
@@ -503,7 +530,7 @@ def main():
         faults += more[:20]
         # (The tv-logos switch, D-472: no entry, and no loss to count against the list before it, nor a list's after it.)
         off = kind in (TV, SHARED, MARKS) and is_off(text)
-        if not now and not off and kind != SWITCHES:
+        if not now and not off and kind != SWITCHES and not name.endswith("_new.txt"):
             faults.append("no entry")
         if kind == TV and not off and len(now) < FEWEST_TV:
             faults.append(f"{len(now)} keys where {FEWEST_TV} are the least")
@@ -524,10 +551,12 @@ def main():
             answers = sum(1 for k, v in now.items() if v != TAKEN_BACK and not k.endswith("\t" + TAKEN_BACK))
             if answers < fewest:
                 faults.append(f"{answers} answers where {fewest} are the least")
+        if len(now) < FEWEST_OFFICIAL.get(name, 0):
+            faults.append(f"{len(now)} works where {FEWEST_OFFICIAL[name]} are the least")
         if kind == GAMES and len(now) < FEWEST_GAMES:
             faults.append(f"{len(now)} games where {FEWEST_GAMES} are the least")
         # (The games change by the day: how many stood in the list before says nothing.)
-        old = None if kind in (GAMES, SWITCHES) else before(path, kind)
+        old = None if kind in (GAMES, SWITCHES) or name.endswith("_new.txt") else before(path, kind)
         if old and not off:
             lost = sum(1 for k in old if k not in now)
             other = sum(1 for k in old if k in now and now[k] != old[k])
@@ -536,7 +565,7 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
-            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG):
+            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG, OFFICIAL):
                 if lost * 10 > len(old):
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
