@@ -59,6 +59,9 @@ PLACE|name.
 - moved_listings-k<N>.txt (D-717): listings of the free guide files that got another ID, found each week by their letters or name
   and their programmes. Every entry is "ID before TAB ID of today TAB 2026-12-28", both as the guide files write them, no
   address; a pair once; not half of the entries published before are lost.
+- film_origins.txt (D-791): films made from a book and films of a real person's life, from Wikidata, made each week. Every entry is "book" or
+  "life" TAB name TAB year TAB how many Wikipedias know it; a film once per origin; no address; 2,000 and 300 at least; no more than
+  a quarter of the entries published before are lost.
 - games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
   credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
   TAB team TAB state [TAB score TAB score] [TAB record TAB record]", the start in UTC, no more than three days before the
@@ -80,6 +83,8 @@ GAMES = "games"
 SWITCHES = "switches"
 SWITCH_NAMES = {"actor-photos"}
 FEWEST_GAMES = 5
+ORIGINS = "origins"
+FEWEST_ORIGINS = {"book": 2_000, "life": 300}
 MADE = re.compile(r"# .* made (\d{4}-\d\d-\d\dT\d\d:\d\d)Z\n")
 LEAGUE = re.compile(r"[a-z][a-z0-9]{1,19}$")
 START = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d:00Z$")
@@ -145,6 +150,8 @@ def kind_of(name):
         return GAMES
     if name == "switches.txt":
         return SWITCHES
+    if name == "film_origins.txt":
+        return ORIGINS
     if name == "shown_names.txt":
         return NAMES
     if name == "name_spelling.txt":
@@ -227,6 +234,24 @@ def entries(text, kind):
         return out, faults
     if kind == GAMES:
         return game_lines(text)
+    if kind == ORIGINS:
+        out, faults = {}, []
+        for n, line in enumerate(text.splitlines(), 1):
+            if not line.strip() or line.startswith("#"):
+                continue
+            p = line.split("\t")
+            if len(p) != 4 or p[0] not in FEWEST_ORIGINS or not p[1].strip() or p[1] != p[1].strip() or len(p[1]) > 250 \
+                    or any(ord(ch) < 32 for ch in p[1]) or not re.fullmatch(r"(18|19|20)\d\d", p[2]) or not re.fullmatch(r"\d{1,3}", p[3]):
+                faults.append(f"line {n}: not 'origin TAB name TAB year TAB count'")
+            elif "\t".join(p[:3]) in out:
+                faults.append(f"line {n}: the film stands twice")
+            else:
+                out["\t".join(p[:3])] = p[3]
+        for origin, least in FEWEST_ORIGINS.items():
+            have = sum(k.startswith(origin + "\t") for k in out)
+            if have < least:
+                faults.append(f"{have} films of '{origin}' where {least} are the least")
+        return out, faults
     if kind == TV:
         return tv_lines(text)
     # (D-484: the shared names and the looks have the tv-logos list's off switch too, and no entry may stand beside it.)
@@ -516,6 +541,8 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another state")
+            elif kind == ORIGINS and lost * 4 > len(old):
+                faults.append(f"{lost} of the {len(old)} entries published before are gone")
             elif len(now) * 2 < len(old):
                 faults.append(f"{len(now)} entries where {len(old)} were published before")
         if faults:
