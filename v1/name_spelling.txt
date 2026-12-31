@@ -454,4 +454,1918 @@ sportdigitalfussball	Sportdigital FUSSBALL	AT DE
 travelxp	Travelxp
 travelxphindi	Travelxp Hindi
 travelxptamil	Travelxp Tamil
+10tv	10 TV	IN
+123tv	1-2-3.tv	DE
+12arabia	12 Arabia	ARAB
+1magic	1Magic	AFRICA
+1tv	1 TV	IR
+1tv	1TV	AF GE
+20mediaset	20 Mediaset	IT
+24horas	24 Horas	ES
+24hoursinpolicecustody	24 Hours in Police Custody	US
+2stv	2STV	SN
+2tv	2 TV	GE
+2x2	2x2	RU
+3fm	3FM	NL
+3plus	3PLUS	LT
+4kurd	4 Kurd	IR
+4music	4Music	GB
+4seven	4seven	GB
+4tvnews	4TV News	IN
+5action	5Action	GB
+5star	5STAR	GB
+5starmax	5StarMax	US
+6ter	6ter	FR
+7matebrisbane	7mate Brisbane	AU
+7mateperth	7mate Perth	AU
+7twomelbourne	7TWO Melbourne	AU
+80ssitcom	80s Sitcom	US
+8kanal	8 Kanal	RU
+90ssitcom	90s Sitcom	US
+9gem	9Gem	AU
+9gembrisbane	9Gem Brisbane	AU
+9go	9Go!	AU
+9goperth	9Go! Perth	AU
+9life	9Life	AU
+9rushadelaide	9Rush Adelaide	AU
+9rushbrisbane	9Rush Brisbane	AU
+9rushmelbourne	9Rush Melbourne	AU
+9rushsydney	9Rush Sydney	AU
+9xm	9XM	IN
+9xtashan	9X Tashan	IN
+a&e	A & E	ES
+a&e	A&E	CA
+a+international	A+ International	AFRICA
+a2itv	A2I TV	SN
+a2itvreligion	A2I TV Religion	SN
+a3series	A3 Series	ES MX
+aajtak	Aaj Tak	IN
+aajtaktez	Aaj Tak Tez	IN
+ab1	AB1	FR
+abclocalish	ABC Localish	US
+abcmesydney	ABC ME Sydney	AU
+abpnewsindia	ABP News India	IN
+abudhabinatgeo	Abu Dhabi Nat Geo	ARAB
+abzymovies	Abzy Movies	IN
+accordingtojim	According to Jim	US
+acontra+cine	Acontra+ Cine	ES
+adamsandler	Adam Sandler	US
+adn40	ADN 40	MX
+adsportsasialiveevent1	AD Sports Asia Live Event 1	ARAB
+adventuresofthegummibears	Adventures of the Gummi Bears	US
+africamagicfamily	Africa Magic Family	ZA
+africamagicyoruba	Africa Magic Yoruba	ZA
+africanews	Africa News	CM
+africatv1	Africa TV1	AFRICA
+africatv2	Africa TV2	AFRICA
+africatv3	Africa TV3	AFRICA
+afrobeats	Afrobeats	HT
+afromusic	Afro Music	PT
+afrovibestv	AfroVibes TV	HT
+agrotv	Agro TV	RO
+alaan	Al Aan	ARAB
+alaantv	Al Aan TV	ARAB
+alacarte1	A la carte 1	FR
+alacarte3	A la carte 3	FR
+alacarte7	A la carte 7	FR
+alacarte8	A la carte 8	FR
+alacarte9	A la carte 9	FR
+alafiatv	Alafia TV	AFRICA
+alanistv	Al Anis TV	ARAB
+alarabiyaalhadath	Al Arabiya Al Hadath	ARAB
+alawhadtv	Al Awhad TV	ARAB
+albaghdadiya	Albaghdadiya	ARAB
+albayane	Albayane	AFRICA
+albkanalemusictv	AlbKanale Music TV	AL
+albuk	Alb UK	AL
+alekino+	Ale Kino+	PL
+alf	ALF	EXYU
+alfathtv	Alfath TV	ARAB
+algerian4kids	Algerian 4KIDS	ARAB
+alghadalmushreq	Al Ghad Al Mushreq	ARAB
+alhadathalyoum	AlHadath Alyoum	ARAB
+alhawyahtv	Al Hawyah TV	ARAB
+alhayat	Al Hayat	ARAB
+alhayatmuslsalat	Al Hayat Muslsalat	ARAB
+alhisn	Al Hisn	ARAB
+alhujjatv	Alhujja TV	ARAB
+alhurrairaq	Alhurra Iraq	ARAB
+aljadeed	Al Jadeed	ARAB
+aljadeed+6h	Al Jadeed +6H	ARAB
+aljazeera2	Al Jazeera 2	ARAB
+aljazeeradocumentary	Al Jazeera Documentary	ARAB
+aljazeeraenglish	Al Jazeera English	ARAB
+aljazeeramubasher	Al Jazeera Mubasher	ARAB
+aljazeeramubasher2	Al Jazeera Mubasher 2	ARAB
+alkaherawalnas	Al Kahera Wal Nas	ARAB
+alkaherawalnas2	Al Kahera Wal Nas 2	ARAB
+alkarmaus	Alkarma US	ARAB
+alkofiya	Al Kofiya	ARAB
+allehassenchris	Alle hassen Chris	DE
+allrealitybywetv	All Reality by WE tv	US
+almaareftv	Al Maaref TV	ARAB
+almagdtv	Almagd TV	ARAB
+almagharibiatv	Almagharibia TV	ARAB
+almahriah	Al Mahriah	ARAB
+almajlis	Al Majlis	ARAB
+almamlaka	Al Mamlaka	ARAB
+almamlakatv	Al Mamlaka TV	ARAB
+almasartv	Al Masar TV	ARAB
+almashhad	Al Mashhad	ARAB
+almasirahtv	Al Masirah TV	ARAB
+almasriya	Al Masriya	ARAB
+almassartv	Al Massar TV	ARAB
+almayadeen	Al Mayadeen	ARAB
+alnabaa	Al Nabaa	ARAB
+alnaharone	Al-Nahar One	ARAB
+alnas	Al Nas	ARAB
+alqanat9	Al Qanat 9	ARAB
+alrabiaairaq	Al Rabiaa Iraq	ARAB
+alraitv	Alrai TV	ARAB
+alresala	Al Resala	ARAB
+alsahraa	Al Sahraa	ARAB
+alsahraatv	Al Sahraa TV	ARAB
+alsalamtv	Al Salam TV	ARAB
+alshams	Al Shams	ARAB
+alsharqiyanews	Al Sharqiya News	ARAB
+altenburgtv	Altenburg TV	DE
+althanya2	Al Thanya 2	ARAB
+althaqafeya	Al Thaqafeya	ARAB
+alwesamtv	Alwesam TV	ARAB
+alwilayahtv	Al Wilayah TV	ARAB
+alyaumtv	Al Yaum TV	ARAB
+alyawm	Al Yawm	ARAB
+amc	AMC	RS
+amedia2	Amedia 2	RU
+americastestkitchen	America's Test Kitchen	US
+animevisionclassics	Anime Vision Classics	ES
+animexhidive	Anime x HIDIVE	US
+ant1	ANT1	GR
+ant1	Ant 1	CY
+antena3int	Antena 3 Int.	ES
+antennea	Antenne A	AFRICA
+antofagastatv	Antofagasta TV	CL
+antv	ANTV	VN
+aplus	A Plus	PK
+appletv+seriesinfo	Apple TV+ Series Info	US
+aptn	APTN	CA
+ardalpha	ARD-alpha	DE
+arenaesport	Arena Esport	RS
+arewethereyet	Are We There Yet?	US
+areyouafraidofthedark	Are You Afraid of the Dark	US
+arirang	Arirang	KR
+art	ART	GR
+artdoku1	ART Doku 1	AL
+artdoku2	ART Doku 2	AL
+artepisode	ART Episode	AL
+artgurmania	ART Gurmania	AL
+artitv	Arti TV	KURD
+artkino1	ART Kino 1	AL
+artkino2	ART Kino 2	AL
+artkino3	ART Kino 3	AL
+artsport2	ART Sport 2	AL
+artsport4	ART Sport 4	AL
+artsport5	ART Sport 5	AL
+artsport6	ART Sport 6	AL
+artv	ARTV	PT
+arubatv	Aruba.TV	LATAM
+arydigital	ARY Digital	PK
+arydigitalasia	ARY Digital Asia	PK
+aryfamily	ARY Family	PK
+arymusik	ARY Musik	PK
+arynews	ARY News	PK
+aryzindagi	ARY Zindagi	PK
+asosport	ASO Sport	KURD
+aspiretv	Aspire TV	US
+asports	A Sports	PK
+astrosupersport	Astro SuperSport	MY
+astrosupersport1	Astro SuperSport 1	MY
+astrosupersport2	Astro SuperSport 2	MY
+astrosupersport3	Astro SuperSport 3	MY
+astrosupersport4	Astro SuperSport 4	MY
+astrosupersport5	Astro SuperSport 5	MY
+astv	ASTV	FR
+at5	AT5	NL
+atfalmawaheb	Atfal Mawaheb	ARAB
+atnnews	ATN News	AF IR
+atv	ATV	AL BA
+atv2	ATV2	AT
+atvantwerpen	ATV Antwerpen	BE
+atvavrupa	ATV Avrupa	TR
+augsburgtv	Augsburg TV	DE
+automoto	Automoto	FR
+automotorsport	Auto Motor Sport	DE
+automotorundsport	Auto Motor und Sport	DE
+autoplustv	Autoplus TV	FR
+avafamily	AVA Family	IR
+avatathelastairbender	Avata the Last Airbender	US
+axnadria	AXN Adria	EXYU RS
+axnspin	AXN Spin	RO
+axstv	AXS TV	LATAM
+aymsports	AyM Sports	MX
+azcinema	Az Cinema	MX
+azmundo	Az Mundo	MX
+azteca1	Azteca 1	MX
+aztecadeportes	Azteca Deportes	MX
+aztecainternacional	Azteca Internacional	MX
+babalhara	Bab Al Hara	ARAB
+backtothefuture	Back to the Future	US
+balitv	Bali TV	ID
+bandofbrothers	Band of Brothers	US
+banglavision	Bangla Vision	BD
+bauersuchtfrau	Bauer sucht Frau	DE
+bbc1	BBC 1	GB
+bbcdrama	BBC Drama	ES
+bbcfirst	BBC First	CA
+bbciplayerseries1	BBC iPlayer Series 1	GB
+bbciplayerseries2	BBC iPlayer Series 2	GB
+bbciplayerseries3	BBC iPlayer Series 3	GB
+bbciplayerseries4	BBC iPlayer Series 4	GB
+bbciplayerseries5	BBC iPlayer Series 5	GB
+bbciplayerseries6	BBC iPlayer Series 6	GB
+bbciplayerseries7	BBC iPlayer Series 7	GB
+bbciplayerseries8	BBC iPlayer Series 8	GB
+bbclifestyle	BBC Lifestyle	MY PL
+bbcradio1	BBC Radio 1	GB
+bbcradio2	BBC Radio 2	GB
+bbcradio3	BBC Radio 3	GB
+bbcradio4extra	BBC Radio 4 Extra	GB
+bbstv	BBS TV	KR
+be1	Be 1	BE
+be1series	Be 1 Series	BE
+beachtvpanamacity	Beach TV Panama City	US
+beavisandbutthead	Beavis and Butt Head	US
+belarus1	Belarus 1	RU
+belarus2	Belarus 2	RU
+belarus24	Belarus 24	RU
+bemad	Be Mad	ES
+bet	BET	CA FR
+betistv	Betis TV	ES
+betjams	BET Jams	LATAM
+beyaztv	Beyaz TV	TR
+bfm2	BFM2	FR
+bfmalsace	BFM Alsace	FR
+bfmcotedazur	BFM Cote d'Azur	FR
+bfmgrandlille	BFM Grand Lille	FR
+bfmgrandlittoral	BFM Grand Littoral	FR
+bfmlyon	BFM Lyon	FR
+bfmmarseilleprovence	BFM Marseille Provence	FR
+bfmnormandie	BFM Normandie	FR
+bfmparis	BFM Paris	FR
+bfmtoulonvar	BFM Toulon Var	FR
+bht1	BHT 1	BA
+bhtv	BHTV	BG PE
+bigtennetworkoverflow1	Big Ten Network Overflow 1	US
+bigtennetworkoverflow2	Big Ten Network Overflow 2	US
+bigtennetworkoverflow3	Big Ten Network Overflow 3	US
+bigtimeplus	Big Time Plus	ARAB
+biptv	BIP TV	FR
+blackish	Black-ish	US
+bloomberght	Bloomberg HT	TR
+bluesport1	Blue Sport 1	CH
+bluesport2	Blue Sport 2	CH
+bluesport3	Blue Sport 3	CH
+bluesport4	Blue Sport 4	CH
+bluezoom	Blue Zoom	CH
+bn2	BN 2	BA
+bn2tv	BN 2 TV	BA
+bnmusic	BN Music	BA
+bnrnieuwsradio	BNR Nieuwsradio	NL
+bnsat	BN Sat	BA
+bnt3	BNT 3	BG
+bomcine	Bom Cine	ES
+bouncetv	Bounce TV	US
+bouncexl	Bounce XL	US
+bravovault	Bravo Vault	US
+bridetv	Bride TV	NG
+britboxmysteries	BritBox Mysteries	US
+brooklynninenine	Brooklyn Nine-Nine	US
+brt2	BRT 2	TR
+btv	BTV	ID
+burnnotice	Burn Notice	US
+bx1	BX1	BE
+byutv	BYU TV	US
+cablenoticias	Cablenoticias	CO
+cableondasports	Cable Onda Sports	PA
+cacciaepesca	Caccia e Pesca	IT
+calabash	Cala Bash	LATAM
+calle13	Calle 13	ES
+canal+action	Canal+ Action	AT CZ
+canal+boxoffice1	Canal+ Box Office 1	FR
+canal+boxoffice10	Canal+ Box Office 10	FR
+canal+boxoffice11	Canal+ Box Office 11	FR
+canal+boxoffice12	Canal+ Box Office 12	FR
+canal+boxoffice13	Canal+ Box Office 13	FR
+canal+boxoffice14	Canal+ Box Office 14	FR
+canal+boxoffice15	Canal+ Box Office 15	FR
+canal+boxoffice16	Canal+ Box Office 16	FR
+canal+boxoffice17	Canal+ Box Office 17	FR
+canal+boxoffice18	Canal+ Box Office 18	FR
+canal+boxoffice19	Canal+ Box Office 19	FR
+canal+boxoffice2	Canal+ Box Office 2	FR
+canal+boxoffice3	Canal+ Box Office 3	FR
+canal+boxoffice4	Canal+ Box Office 4	FR
+canal+boxoffice5	Canal+ Box Office 5	FR
+canal+boxoffice6	Canal+ Box Office 6	FR
+canal+boxoffice7	Canal+ Box Office 7	FR
+canal+boxoffice8	Canal+ Box Office 8	FR
+canal+boxoffice9	Canal+ Box Office 9	FR
+canal+boxofficeinfo	Canal+ Box Office Info	FR
+canal+docs	Canal+ Docs	FR
+canal+dokument	Canal+ Dokument	PL
+canal+domo	Canal+ Domo	PL
+canal+family	Canal+ Family	FR PL
+canal+film	Canal+ Film	PL
+canal+formula1	Canal+ Formula 1	FR
+canal+kuchnia	Canal+ Kuchnia	PL
+canal+live1	Canal+ Live 1	FR
+canal+live10	Canal+ Live 10	FR
+canal+live11	Canal+ Live 11	FR
+canal+live12	Canal+ Live 12	FR
+canal+live13	Canal+ Live 13	FR
+canal+live14	Canal+ Live 14	FR
+canal+live15	Canal+ Live 15	FR
+canal+live16	Canal+ Live 16	FR
+canal+live17	Canal+ Live 17	FR
+canal+live18	Canal+ Live 18	FR
+canal+live19	Canal+ Live 19	FR
+canal+live2	Canal+ Live 2	FR
+canal+live3	Canal+ Live 3	FR
+canal+live4	Canal+ Live 4	FR
+canal+live5	Canal+ Live 5	FR
+canal+live6	Canal+ Live 6	FR
+canal+live7	Canal+ Live 7	FR
+canal+live8	Canal+ Live 8	FR
+canal+live9	Canal+ Live 9	FR
+canal+motogp	Canal+ MotoGP	FR
+canal+now	Canal+ Now	PL
+canal+premierleague	Canal+ Premier League	FR
+canal+premium	Canal+ Premium	PL
+canal+seriale	Canal+ Seriale	PL
+canal+series	Canal+ Series	FR
+canal+sport1	Canal+ Sport 1	FR
+canal+sport2	Canal+ Sport 2	PL
+canal+sport3	Canal+ Sport 3	FR PL
+canal+sport4	Canal+ Sport 4	PL
+canal+sport5	Canal+ Sport 5	FR PL
+canal+sport6	Canal+ Sport 6	PL
+canal+sport7	Canal+ Sport 7	PL
+canal13	Canal 13	CL LATAM
+canal2	Canal 2	CO
+canal2international	Canal 2 International	AFRICA
+canal32	Canal 32	FR
+canal3benin	Canal 3 Benin	AFRICA
+canal6	Canal 6	MX
+canal9	Canal 9	CH
+canaldecasa	Canal Decasa	ES
+canaldelasestrellas	Canal de las Estrellas	LATAM
+canaldtv	Canal DTV	DO
+canale5	Canale 5	IT
+canalextremadura	Canal Extremadura	ES
+canali	Canal I	VE
+canalipe	Canal IPe	PE
+canalm	Canal M	UY
+canalorbe21	Canal Orbe 21	AR ES
+canalplay10	Canal Play 10	FR
+canalplay9	Canal Play 9	FR
+canalsur	Canal Sur	ES
+canalsur2	Canal Sur 2	ES
+canalsura	Canal Sur A.	ES
+canaltro	Canal TRO	CO
+carac2	Carac 2	CH
+carac3	Carac 3	CH
+carchase	Car Chase	US
+cartoonito	Cartoonito	IT
+casaecozinha	Casa e Cozinha	PT
+cbsreality	CBS Reality	RS
+cctv2	CCTV-2	CN
+cctventertainment	CCTV-Entertainment	CN
+cctvopera	CCTV-Opera	CN
+cemtv	Cem TV	TR
+cgtnarabic	CGTN Arabic	ARAB
+cgtndocumentary	CGTN Documentary	ID
+challenge	Challenge	GB
+channel21	Channel 21	DE
+channel4+1	Channel 4 +1	GB
+channels	Channel-S	IN
+chappellesshow	Chappelle's Show	US
+charge	Charge!	US
+cine+club	Cine+ Club	FR
+cine+famiz	Cine+ Famiz	FR
+cine34	Cine34	IT
+cinecanal	Cinecanal	LATAM MX
+cineestrellatv	Cine EstrellaTV	US
+cinelatino	Cine Latino	US
+cinelatino	CineLatino	MX
+cinemaworld	Cinema World	ID PH
+cinemax1	Cinemax 1	BG HR
+cinethronix	Cinethronix	RO
+cinevault	Cinevault	US
+cinevaultclassics	Cinevault Classics	US
+cinevaultwesterns	Cinevault Westerns	US
+cinevisioncanal19	Cine Vision Canal 19	DO
+citiesoftheunderworld	Cities of the Underworld	US
+citv	CITV	GB
+citynews247	CityNews 24/7	CA
+citynewstoronto	CityNews Toronto	CA
+citytv	Citytv	CO
+citytvcalgary	City TV Calgary	CA
+clarosports	Claro Sports	MX
+cmmtv	CMM TV	ES
+cnbctv18	CNBC TV18	IN
+cnews	CNews	FR
+cnnnews18	CNN News 18	IN
+codefashiontv	Code Fashion TV	BG
+colorsrishtey	Colors Rishtey	GB
+colorvision	Color Vision	DO
+comedycentralextra	Comedy Central Extra	NL
+cp24	CP24	CA
+crave1	Crave 1	CA
+crave2	Crave 2	CA
+crave3	Crave 3	CA
+crave4	Crave 4	CA
+crimethrillher	Crime Thrillher	US
+crtv	CRTV	CM
+crtvnews	CRTV News	CM
+cspan	C-SPAN	US
+cspan2	C-SPAN 2	US
+cspan3	C-SPAN 3	US
+csport	C Sport	LATAM
+ctv2barrie	CTV2 Barrie	CA
+ctv2london	CTV2 London	CA
+ctv2toronto	CTV2 Toronto	CA
+ctv2victoria	CTV2 Victoria	CA
+ctv2windsor	CTV2 Windsor	CA
+ctvsaultstemarie	CTV Sault Ste. Marie	CA
+ctvscifichannel	CTV Sci-Fi Channel	CA
+cubav	Cuba V	LATAM
+cubavision	Cubavision	LATAM
+curbyourenthusiasm	Curb Your Enthusiasm	US
+curta	Curta!	BR
+cvmtv	CVM TV	LATAM
+danangtv1	Da Nang TV 1	VN
+dancetelevision	Dance Television	NL
+darkaksion	Dark Aksion	AL
+darkfantazi	Dark Fantazi	AL
+darkhindi	Dark Hindi	AL
+darkkomedi	Dark Komedi	AL
+darkwestern	Dark Western	AL
+darshanatv	Darshana TV	IN
+dateline247	Dateline 24/7	DE US
+davinci	Da Vinci	TR
+davincilearning	Da Vinci Learning	HU
+daystar	Daystar	US
+dazn1	DAZN 1	DE ES IT PT
+dazn2	DAZN 2	DE ES IT PT
+dazn3	DAZN 3	PT
+dazn4	DAZN 4	PT
+dazn6	DAZN 6	PT
+daznmotogp	DAZN MotoGP	ES
+daznppv	DAZN PPV	GB
+daznringside	DAZN Ringside	US
+dbike	DBIKE	ES
+ddgirnar	DD Girnar	IN
+deakids	DeA Kids	IT
+dealornodeal	Deal or No Deal	US
+deathinparadise	Death in Paradise	US
+decasa	Decasa	ES
+depedtv	DepEd TV	PH
+depelicula	De Pelicula	LATAM
+deportv	DeporTV	AR
+deshtv	Desh TV	BD
+detroitsportsnet	Detroit SportsNet	US
+digianimalworld	Digi Animal World	HU RO
+digigold	Digi Gold	AL
+digigold1	Digi Gold 1	AL
+digigold2	Digi Gold 2	AL
+digigold3	Digi Gold 3	AL
+digigold4	Digi Gold 4	AL
+digilife	Digi Life	HU RO
+digisport1	Digi Sport 1	HU RO
+digisport2	Digi Sport 2	HU RO
+digisport3	Digi Sport 3	RO
+digisport4	Digi Sport 4	RO
+digiworld	Digi World	HU
+discovery+1	Discovery +1	GB
+discoveryhome&health	Discovery Home & Health	LATAM UY
+discoveryidxtra	Discovery ID Xtra	RU
+disney+1	Disney+ 1	FR
+disneyjunior	Disney Junior	FR
+dizipremium	DiZi Premium	TR
+dkiss	DKISS	ES
+dltv1	DLTV 1	TH
+dltv10	DLTV 10	TH
+dltv11	DLTV 11	TH
+dltv12	DLTV 12	TH
+dltv13	DLTV 13	TH
+dltv14	DLTV 14	TH
+dltv15	DLTV 15	TH
+dltv2	DLTV 2	TH
+dltv3	DLTV 3	TH
+dltv4	DLTV 4	TH
+dltv5	DLTV 5	TH
+dltv6	DLTV 6	TH
+dltv7	DLTV 7	TH
+dltv8	DLTV 8	TH
+dltv9	DLTV 9	TH
+dmax	DMAX	DE ES GB IT TR
+dmc	DMC	ARAB
+dmcdrama	DMC Drama	ARAB
+dmsat	DM Sat	RS
+doctorwho	Doctor Who	US
+docubox	DocuBox	ARAB EXYU HR
+dogthebountyhunter	Dog the Bounty Hunter	GB
+doratheexplorer	Dora the Explorer	US
+dr1	DR1	DK
+dr1	Dr 1	IS
+dr2	DR2	DK
+draftkings	DraftKings	US
+dragonballsuper	Dragon Ball Super	US
+dragonballz	Dragon Ball Z	US
+dreamworks	DreamWorks	FR
+drgmedicalexaminer	Dr G Medical Examiner	US
+dronetv	DroneTV	US
+drramasjang	DR Ramasjang	DK
+dubairacing1tv	Dubai Racing 1 TV	ARAB
+dubaisport1	Dubai Sport 1	ARAB
+dubaisport2	Dubai Sport 2	ARAB
+ducktv	Duck TV	CZ NL RO
+dunaworld	Duna World	HU
+duo3	Duo 3	LT
+dwenespanol	DW en Español	ES
+dwenglish	DW English	MY
+e24	E 24	IN
+e2xl	E 2XL	AL
+eaction	E Action	AL
+earthxtv	EarthxTV	US
+ecakashpija	E CA Ka Shpija	AL
+ecifteli	E Cifteli	AL
+eclipstv	Eclips TV	BE
+ecomedy	E Comedy	AL
+ecoteltv	Ecotel TV	EC
+ecuadortv	Ecuador TV	EC
+edark	E Dark	AL
+eden+1	Eden +1	GB
+edgesport	Edge Sport	DE
+edrama	E Drama	AL
+een	EEN	BE
+eentertainment	E! Entertainment	LATAM PL PT RO
+efamily	E Family	AL
+efilma24	E Filma24	AL
+ehistori	E Histori	AL
+ehumor	E Humor	AL
+ekafenejajone	E Kafeneja Jone	AL
+ekids	E Kids	AL
+ekids	EKids	BG
+elcanaldelfutbol	El Canal del Futbol	EC
+elenaofavalor	Elena of Avalor	US
+elevensports2	Eleven Sports 2	PL
+elevensports3	Eleven Sports 3	PL
+elevensports4	Eleven Sports 4	PL
+elgourmet	El Gourmet	LATAM
+ellefictions	Elle Fictions	CA
+elmahadra	El Mahadra	ARAB
+elmoled	El Moled	ARAB
+elmourabitontv	Elmourabiton TV	ARAB
+elmouritania	Elmouritania	ARAB
+elmouritania2	Elmouritania 2	ARAB
+elnueve	El Nueve	AR
+elpaistv	El Pais TV	ES
+elsharqtv	Elsharq TV	ARAB
+eltrece	El Trece	AR
+elwataniatv	Elwatania TV	ARAB
+emcitv	EMCI TV	AFRICA
+emusichits	E Music Hits	AL
+enatyra	E Natyra	AL
+enfamilia	Enfamilia	ES
+ennahartv	Ennahar TV	ARAB
+enoanimasyon	ENO Animasyon	TR
+enovizyon1	ENO Vizyon 1	TR
+enovizyon2	ENO Vizyon 2	TR
+enovizyon3	ENO Vizyon 3	TR
+enovizyon4	ENO Vizyon 4	TR
+enovizyon5	ENO Vizyon 5	TR
+enovizyon7	ENO Vizyon 7	TR
+enovizyon8	ENO Vizyon 8	TR
+eosamire	E OSA Mire	AL
+epirustv1	Epirus TV1	GR
+epix2	Epix 2	US
+epixhits	Epix Hits	US
+epopullore	E Popullore	AL
+epremiere1	E Premiere 1	AL
+epremiere2	E Premiere 2	AL
+epremiere3	E Premiere 3	AL
+epremiere4	E Premiere 4	AL
+eritv	ERI TV	ER
+eromance	E Romance	AL
+escifi	E Sci-Fi	AL
+eshkenca	E Shkenca	AL
+espn	ESPN	PE
+espn2caribbean	ESPN 2 Caribbean	LATAM
+espn3	ESPN 3	BR LATAM MX NL PE
+espn4	ESPN 4	NL
+espnextra	ESPN Extra	MX
+espnsecnetwork	ESPN SEC Network	US
+espnu	ESPNU	LATAM US
+espnucollegesports	ESPNU College Sports	US
+esport3	Esport3	ES
+espresotv	Espreso TV	UA
+estrellatv	EstrellaTV	US
+etb1	ETB 1	ES
+etb2	ETB 2	ES
+etb3	ETB 3	ES
+etb4	ETB 4	ES
+etchina	Et China	TW
+etdrama	Et Drama	TW
+etfinancialnews	ET Financial News	TW
+etglobal	Et Global	TW
+ethriller	E Thriller	AL
+etnotv	Etno TV	RO
+etnow	ET Now	IN
+etom&jerry	E Tom & Jerry	AL
+etv	e.tv	ZA
+eurochannel	Eurochannel	FR
+eurofilm	Euro Film	AL
+euronews	Euronews	AFRICA FR LATAM PT RO US
+euronewsalbania	Euronews Albania	AL
+euronewsserbia	Euronews Serbia	RS
+europaplustv	Europa Plus TV	RU
+eurosport	Eurosport	NO
+eurosport2xtra	Eurosport 2 Xtra	DE
+everdecreasingcircles	Ever Decreasing Circles	US
+evrokino	Evrokino	RU
+ewestern	E Western	AL
+exhamiaetabakeve	E Xhamia e Tabakeve	AL
+extremadurasat	Extremadura Sat	ES
+exxensport4	EXXEN Sport 4	TR
+f1tv	F1 TV	US
+f3corseviastella	F3 Corseviastella	FR
+failarmy	FailArmy	US
+falastinitv	Falastini TV	ARAB
+family7	Family 7	NL
+familychrgd	Family CHRGD	CA
+familyties	Family Ties	US
+fan	FAN	RU
+fbtv	FB TV	TR
+fearfactor	Fear Factor	US
+fem3	FEM3	HU
+fetv	FETV	US
+fightklub	Fight Klub	PL
+fightnetwork	Fight Network	ARAB
+film&arts	Film & Arts	AR
+film&co	Film&Co	ES
+film1action	Film1 Action	NL
+film1drama	Film1 Drama	NL
+film1family	Film1 Family	NL
+film1premiere	Film1 Premiere	NL
+film4+1	Film 4 +1	GB
+filma24drame	Filma24 Drame	AL
+filma24mister	Filma24 Mister	AL
+filma24netflix	Filma24 Netflix	AL
+filmbox+love&crime	FilmBox+ Love & Crime	BG
+filmboxextra	Filmbox Extra	CZ PL RO RS
+filmboxfamily	Filmbox Family	CZ PL
+filmboxpremium	Filmbox Premium	HU PL RS
+filmboxstars	Filmbox Stars	CZ MK
+filmboxyesilcam	Filmbox Yesilcam	TR
+filmcafe	Film Cafe	RO
+filmcafe	Filmcafé	HU
+filmdy	Film Dy	AL
+filmgold	Filmgold	DE
+filmnow	Film Now	RO
+filmuadrama	Film UA Drama	LV
+filmworld	Film World	PK
+filmzone	Film Zone	LV
+firefly	Firefly	US
+flamencoauditorio	Flamenco Auditorio	ES
+flowsports2	Flow Sports 2	LATAM
+fmtv	FM TV	TR
+foodnetwork	Food Network	CZ GR
+forgedinfire	Forged in Fire	US
+forotv	Foro TV	MX
+fox	Fox	LATAM
+foxlife	Fox Life	GR
+foxsportssouthwest	Fox Sports Southwest	US
+france3corseviastella	France 3 Corse ViaStella	FR
+francetvdocs	France TV Docs	FR
+ftroop	F-Troop	US
+fubosportsnetwork	Fubo Sports Network	US
+funoon	Funoon	ARAB
+fusiontv	Fusion TV	FR
+fxm	FXM	MX
+fxmoviechannel	FX Movie Channel	US
+fyi	FYI	LATAM
+galaxy4	Galaxy4	HU
+gameofthrones	Game of Thrones	US
+ganjehozour	Ganje Hozour	IR
+gem24b	GEM 24B	IR
+gemacademy	GEM Academy	IR
+gemarabia	GEM Arabia	IR
+gemaz	GEM AZ	IR
+gemaz1	GEM AZ 1	IR
+gembollywood	GEM Bollywood	IR
+gemclassic	GEM Classic	IR
+gemcomedy	GEM Comedy	IR
+gemdrama	GEM Drama	IR
+gemdramaplus	GEM Drama Plus	IR
+gemfilm	GEM Film	IR
+gemfit	GEM Fit	IR
+gemfood	GEM Food	IR
+geminicomedy	Gemini Comedy	IN
+geminilife	Gemini Life	IN
+gemjunior	GEM Junior	IR
+gemkids	GEM Kids	IR
+gemlatino	GEM Latino	IR
+gemlife	GEM Life	IR
+gemmaxx	GEM Maxx	IR
+gemmifa	GEM Mifa	IR
+gemmifamusic	GEM Mifa Music	IR
+gemnature	GEM Nature	IR
+gemonyx	GEM Onyx	IR
+gemproperty	GEM Property	IR
+gemriver	GEM River	IR
+gemriverplus	GEM River Plus	IR
+gemrubix	GEM Rubix	IR
+gemrubixplus	GEM Rubix Plus	IR
+gemseries	GEM Series	IR
+gemseriesplus	GEM Series Plus	IR
+gemtravel	GEM Travel	IR
+gemtv	GEM TV	IR
+gemtvplus	GEM TV Plus	IR
+gemusa	GEM USA	IR
+gendarmedesainttopez	Gendarme de Saint-Topez	FR
+geotv	Geo TV	GB
+gettv	Get TV	US
+gilligansisland	Gilligans Island	US
+ginx	GINX	NL
+ginxesportstv	GINX Esports TV	AFRICA
+ginxtv	GINX TV	MT
+globalokanagannews	Global Okanagan News	CA
+globoplaynovelas	Globoplay Novelas	BR
+globotvtemsorocaba	Globo TV TEM Sorocaba	BR
+gmmone	GMM One	TH
+godfatherofharlem	Godfather of Harlem	US
+gold+1	Gold +1	GB
+golfchannel	Golf Channel	FR
+golperu	Gol Peru	PE
+goltv	Gol TV	EC LATAM
+goodluckcharlie	Good Luck Charlie	US
+goodtv	GOODTV	KR
+gotraveler	GoTraveler	US
+graphetv	Graphé TV	FR
+grjngowesternmovies	Grjngo - Western Movies	US
+gstv	GS TV	TR
+gulliafrica	Gulli Africa	AFRICA
+h2tv	H2 TV	AM
+haditv3	Hadi TV 3	IR
+haditv6	Hadi TV 6	IR
+hardcorepawn	Hardcore Pawn	US
+harkhabar	Har Khabar	IN
+harrypotter	Harry Potter	US
+haunttv	HauntTV	CA
+hawaiifiveo	Hawaii Five-O	US
+hbo	HBO	RS
+hbo1	HBO 1	CA PL
+hbo2	HBO 2	BR CA CZ HU LATAM PL RO RS US
+hbo3	HBO 3	BG CZ HU PL RO RS
+heimatkanal	Heimatkanal	DE
+hellonwheels	Hell on Wheels	US
+hellskitchen	Hell's Kitchen	US
+hemanandthemastersoftheuniverse	He-Man and the Masters of the Universe	US
+hermanasmirabaltv	Hermanas Mirabal TV	DO
+hersphere	HerSphere	US
+hidehi	Hi-de-Hi!	US
+hiimpacts	Hi-Impacts	NG
+hispantv	HispanTV	SV
+historytv18	History TV18	IN
+hiyah	Hi-YAH!	US
+hmtv	HMTV	IN
+holatv	Hola TV	MX
+hollywoodsuite80s&90s	Hollywood Suite 80s & 90s	CA
+horizontv	Horizon TV	AFRICA
+hotones	HOT Ones	US
+houngfa	Houng Fa	VN
+houseofcards	House of Cards	US
+howimetyourmother	How I Met Your Mother	US
+hpitv	HPItv	CA
+hrt1	HRT 1	HR
+hrt2	HRT 2	HR
+hrt3	HRT 3	HR
+hrt4	HRT 4	HR
+hrt5	HRT 5	HR
+htb	HTB	RU
+htsportv	HTSpor TV	TR
+htv2	HTV2	VN
+htv3	HTV3	VN
+htv7	HTV7	VN
+htv9	HTV9	VN
+htvccanhac	HTVC Ca Nhạc	VN
+hubpremier1	Hub Premier 1	GB
+hubpremier10	Hub Premier 10	GB
+hubpremier11	Hub Premier 11	GB
+hubpremier2	Hub Premier 2	GB
+hubpremier3	Hub Premier 3	GB
+hubpremier4	Hub Premier 4	GB
+hubpremier5	Hub Premier 5	GB
+hubpremier6	Hub Premier 6	GB
+hubpremier7	Hub Premier 7	GB
+hubpremier8	Hub Premier 8	GB
+hubpremier9	Hub Premier 9	GB
+hudatv	Huda TV	ARAB
+huluoriginals1	Hulu Originals 1	US
+huluoriginals10	Hulu Originals 10	US
+huluoriginals11	Hulu Originals 11	US
+huluoriginals12	Hulu Originals 12	US
+huluoriginals13	Hulu Originals 13	US
+huluoriginals14	Hulu Originals 14	US
+huluoriginals15	Hulu Originals 15	US
+huluoriginals16	Hulu Originals 16	US
+huluoriginals17	Hulu Originals 17	US
+huluoriginals18	Hulu Originals 18	US
+huluoriginals19	Hulu Originals 19	US
+huluoriginals2	Hulu Originals 2	US
+huluoriginals3	Hulu Originals 3	US
+huluoriginals4	Hulu Originals 4	US
+huluoriginals5	Hulu Originals 5	US
+huluoriginals6	Hulu Originals 6	US
+huluoriginals7	Hulu Originals 7	US
+huluoriginals8	Hulu Originals 8	US
+huluoriginals9	Hulu Originals 9	US
+huluoriginalsinfo	Hulu Originals Info	US
+huluscifi	Hulu Sci-Fi	ARAB
+hyatv	Hya TV	ARAB
+i24news	i24NEWS	FR
+iamchannel	I Am Channel	ID
+iasitvlife	IasiTV Life	RO
+ib3	IB3	ES
+ibc13	IBC 13	PH
+ibcbakthi	IBC Bakthi	IN
+iberaliacaza	Iberalia Caza	ES
+iberaliapesca	Iberalia Pesca	ES
+idjkids	IDJ Kids	GR
+idreamofjeannie	I Dream of Jeannie	US
+idx	IDX	ID
+ifilmarabic	iFilm Arabic	ARAB
+ilketv	Ilke TV	TR
+iltv	ILTV	FR
+imeditv	Imedi TV	GE
+indieplex	IndiePlex	US
+infosport	Infosport	FR
+inkmaster	Ink Master	US
+inlivingcolor	In Living Color	US
+intermediatv	Intermedia TV	RO
+intheheatofthenight	In the Heat of the Night	US
+inxprime	INX Prime	AFRICA
+iontv	ION TV	US
+iranefardatv	Iran-E-Farda TV	IR
+iraq24	Iraq 24	ARAB
+irib3	IRIB 3	IR
+iribirankala	IRIB Iran Kala	IR
+iribnamayesh	IRIB Namayesh	IR
+iribnasim	IRIB Nasim	IR
+iribpooya	IRIB Pooya	IR
+iribshoma	IRIB Shoma	IR
+iribtv3	IRIB TV 3	IR
+iribtv4	IRIB TV 4	IR
+iribtv5	IRIB TV 5	IR
+isaiaruvi	Isai Aruvi	IN
+istv	ISTV	TH
+italia1	Italia 1	IT
+itv1	ITV1	GB
+itv1+1	ITV1 +1	GB
+itv2	ITV2	GB
+itv3	ITV3	GB
+itv4	ITV4	GB
+itvn	iTVN	PL
+itvnextra	ITVN Extra	PL
+jackiechanadventures	Jackie Chan Adventures	US
+jaktv	Jak TV	ID
+jewelrytv	Jewelry TV	US
+jimjam	Jim Jam	BG
+jimjam	JimJam	RO
+jojcinema	JOJ Cinema	CZ
+jone	J-One	FR
+jukebox	Jukebox	DE
+justforlaughsgags	Just for Laughs Gags	US
+kanal11	Kanal 11	SE
+kanal5	Kanal 5	SE
+kanal9	Kanal 9	SE
+kanald2	Kanal D2	RO
+kanalddrama	Kanal D Drama	AL
+kcn3	KCN 3	RS
+keepingupappearances	Keeping Up Appearances	US
+keepingupwiththekardashians	Keeping Up With the Kardashians	US
+ketop12	Ketop12	BE
+kimsconvenience	Kim's Convenience	US
+kinomiks	Kinomiks	RU
+kinomix	Kinomix	RU
+kinonova	Kino Nova	BG
+kinosvidanie	Kinosvidanie	RU
+kinowelt	Kinowelt	DE
+kinowelttv	Kinowelt TV	DE
+kix	KIX	AFRICA PH VN
+klankosova	Klan Kosova	AL
+kompastv	KompasTV	ID
+kontv	Kon TV	TR
+kouroutv	Kourou TV	FR
+kplus	K Plus	MY
+kralpop	Kral Pop	TR
+krdcartoon2	KRD Cartoon 2	KURD
+ksport1	K Sport 1	AL
+ksport2	K Sport 2	AL
+ksport3	K Sport 3	AL
+ksport4	K Sport 4	AL
+ktotelecatholique	KTO Tele Catholique	HT
+ktv	K-TV	DE
+ktv	KTV	AFRICA
+ktvalarabi	KTV Al Arabi	ARAB
+ktvethraa	KTV Ethraa	ARAB
+kunskapskanalen	Kunskapskanalen	SE
+kurdmaxshow	KurdMax Show	KURD
+kurdmaxsorani	KurdMax Sorani	KURD
+kurdsatnews	Kurdsat News	KURD
+kuriakostv	Kuriakos TV	PT
+kuwaitsport	Kuwait Sport	ARAB
+kvartaltv	Kvartal TV	UA
+la1	La 1	ES
+la2	La 2	ES
+la3	La 3	AFRICA
+la7	La7	IT
+la7d	La7d	IT
+la8mediterraneo	La 8 Mediterraneo	ES
+laligatvbar	LaLiga TV Bar	ES
+laligatvbar2	LaLiga TV Bar 2	ES
+laligatvhypermotion2	LaLiga TV Hypermotion 2	ES
+laligatvhypermotion3	LaLiga TV Hypermotion 3	ES
+lampfalltv	Lamp Fall TV	SN
+landlusttv	Landlust TV	DE
+laothaitv	Lao Thai TV	TH
+larutatv	La Ruta TV	DO
+lastmanstanding	Last Man Standing	US
+lastofthesummerwine	Last of the Summer Wine	US
+lawandorderspecialvictimsunit	Law and Order Special Victims Unit	US
+lbc2	LBC 2	ARAB
+lci	LCI	FR
+lcp	LCP	FR
+lebrijatv	Lebrija TV	ES
+lemiracledelamour	Le miracle de l'amour	FR
+letsmakeadeal	Let's Make A Deal	US
+levantetv	Levante TV	ES
+libyaalhadath	Libya Al Hadath	ARAB
+libyaalwataniya	Libya Al Wataniya	ARAB
+life	Life	ID
+lifetime	Lifetime	BR MX US
+lifetv	Life TV	HU
+ligue1+	Ligue 1+	FR
+littlehouseontheprairie	Little House on the Prairie	US
+ln24	LN24	BE
+lonestar	Lone Star	US
+lordoftherings	Lord of the Rings	FR
+losarchivosdelfbi	Los archivos del FBI	ES
+lottehomeshopping	Lotte Home Shopping	KR
+louislabrocante	Louis La Brocante	FR
+lovetheplanet	Love the Planet	FR
+loveworldsattv	Love World Sat TV	NG
+ltv1	LTV1	LV
+ludikids	Ludikids	FR
+lupinthe3rd	Lupin the 3rd	US
+m+copadelrey	M+ Copa del Rey	ES
+m+golf2	M+ Golf 2	ES
+m+laligatv	M+ LaLiga TV	ES
+m+ligadecampeones3	M+ Liga de Campeones 3	ES
+m+ligadecampeones4	M+ Liga de Campeones 4	ES
+m+ligadecampeones5	M+ Liga de Campeones 5	ES
+m+ligadecampeones6	M+ Liga de Campeones 6	ES
+m+ligadecampeones7	M+ Liga de Campeones 7	ES
+m2otv	m2o TV	IT
+m4sport	M4 Sport	HU
+maatv	Maa TV	IN
+magentasport	Magenta Sport	DE
+magictv	Magic TV	BG
+majidkids	Majid Kids	ARAB
+malcolminthemiddle	Malcolm in the Middle	US
+malikiatv	Malikia TV	SN
+maschic	Mas Chic	LATAM
+masn2	MASN 2	US
+mastiii	Mastiii	IN
+match	Match!	RU
+match4	Match4	HU
+matcharena	Match! Arena	RU
+matchfutbol1	Match! Futbol 1	RU
+matchfutbol2	Match! Futbol 2	RU
+matchfutbol3	Match! Futbol 3	RU
+matchigra	Match! Igra	RU
+matchnashsport	Match! Nash Sport	RU
+matchplaneta	Match! Planeta	RU
+matchpremier	Match! Premier	RU
+matchstrana	Match! Strana	RU
+matv	MA TV	FR
+mavtv	MAV TV	CA US
+maxsport1	Max Sport 1	HR
+maxsport2	Max Sport 2	HR
+mbc+drama	MBC+ Drama	ARAB
+mbc3	MBC 3	ARAB
+mbc5	MBC 5	ARAB
+mbcmasr1	MBC Masr 1	ARAB
+mbcmasr2	MBC Masr 2	ARAB
+mbcsat	MBC Sat	FR
+mcinen	M.Cine Ñ	ES
+mcmtop	MCM Top	FR
+mcn24	MCN 24	AL
+mcomedia	M.Comedia	ES
+mdeportes6	M. Deportes 6	ES
+mdeportes7	M. Deportes 7	ES
+medi1tv	Medi 1 TV	ARAB
+medmuzik	Med Muzik	KURD
+megapix	Megapix	BR
+mekameleentv	Mekameleen TV	ARAB
+mellotv	Mello TV	LATAM
+menttv	Ment TV	BE
+metropolatv	Metropola TV	RO
+metrotv	Metro TV	ID
+metv+	MeTV+	US
+mggtv	MGG TV	FR
+mgm+drivein	MGM+ Drive-In	US
+miamivice	Miami Vice	US
+milb1	MiLB 1	US
+milb2	MiLB 2	US
+milb3	MiLB 3	US
+milb4	MiLB 4	US
+milb5	MiLB 5	US
+milb6	MiLB 6	US
+milb7	MiLB 7	US
+milb8	MiLB 8	US
+milb9	MiLB 9	US
+mileniotv	Milenio TV	MX
+minikago	Minika Go	TR
+minimax	Minimax	EXYU
+minimini	Minimini	PL
+minimini+	MiniMini+	PL
+minitv	Mini TV	HR
+mir24	Mir 24	RU
+misralzera3eya	Misr Al Zera3eya	ARAB
+missionimpossible	Mission Impossible	US
+misteriossinresolver	Misterios sin resolver	US
+mlaliga4	M. LaLiga 4	ES
+mlbstrikezone	MLB Strike Zone	US
+mnctv	MNCTV	ID
+mnet	M-Net	AFRICA ZA
+mnetmovies1	M-Net Movies 1	AFRICA ZA
+mojalove	Mojalove	AFRICA
+moldovatv	Moldova TV	RO
+moontv	Moon TV	IN
+moozdance	Mooz Dance	RO
+more4	More4	GB
+moriginales	M.Originales	ES
+motortrend	Motor Trend	IT
+motorvision	Motorvision	DE
+motorvisiontv	Motorvision TV	DE NO
+movies	Movies!	US
+movies24	Movies 24	GB
+moviesmartclassic	MovieSmart Classic	TR
+moviespheregold	MovieSphere Gold	US
+movistarlaliga	Movistar LaLiga	ES
+movistarlaliga2	Movistar LaLiga 2	ES
+movistarplus+2	Movistar Plus+ 2	ES
+mrbeananimated	Mr Bean Animated	US
+msg2	MSG 2	US
+msg2plus	MSG 2 Plus	US
+mta1world	MTA1 World	GB
+mtv00s	MTV 00s	MX
+mtv2	MTV2	LATAM US
+mtv2west	MTV2 West	US
+mtv3	MTV3	FI
+mtv80s	MTV 80s	GB NL
+mtvaitio	MTV Aitio	FI
+mtvhits	MTV Hits	MX
+mtvigman	MTV Igman	BA
+mtvrussia	MTV Russia	RU
+mtvviihde	MTV Viihde	FI
+mult	Mult	RU
+multipremier	MultiPremier	MX
+multishow	Multishow	BR
+multisports1	MultiSports 1	FR
+multisports2	MultiSports 2	FR
+multisports3	MultiSports 3	FR
+multisports4	MultiSports 4	FR
+multisports5	MultiSports 5	FR
+multisports6	MultiSports 6	FR
+mundotoro	Mundo Toro	ES
+musicbox	Music Box	RU
+musictop	MusicTop	AR
+mvlao	MV Lao	TH
+mvtvtvbdrama	MVTV-TVB Drama	TH
+mydestinationtv	MyDestination.TV	LATAM
+myfamily	My Family	US
+mylittlepony	My Little Pony	US
+mysports1	MySports 1	CH
+mysports10	MySports 10	CH
+mysports2	MySports 2	CH
+mysports3	MySports 3	CH
+mysports4	MySports 4	CH
+mysports5	MySports 5	CH
+mysports6	MySports 6	CH
+mysports7	MySports 7	CH
+mysports8	MySports 8	CH
+mysports9	MySports 9	CH
+myzen	MyZen	NL
+myzennature	MyZen Nature	FR
+n+foro	N+ FORO	MX
+nasalive	NASA Live	AL
+natgeo	Nat Geo	BE BR FR IN MX RO
+natgeokids	Nat Geo Kids	BR
+natgeomundo	Nat Geo Mundo	US
+natgeowild	Nat Geo Wild	BR FR GB LATAM PT RO SI TR
+naturkanal1	Naturkanal1	NO
+nbclx	NBCLX	US
+nbcsn	NBCSN	US
+nbcuniverso	NBC Universo	LATAM
+nci	NCI	CI
+ncis	NCIS	US
+ndrfernsehenschleswigholstein	NDR Fernsehen Schleswig-Holstein	DE
+ndtv24x7	NDTV 24x7	IN
+ndtvgoodtimes	NDTV Good Times	IN
+neatv	Nea TV	GR
+netalkole	NetAlkole	HT
+netflixvandamme	Netflix van Damme	AL
+newline	Newline	KURD
+news12thebronx	News 12 the Bronx	US
+news18bangla	News18 Bangla	IN
+news18gujarati	News18 Gujarati	IN
+news18kannada	News18 Kannada	IN
+news18kerala	News18 Kerala	IN
+news18lokmat	News18 Lokmat	IN
+news18odia	News18 Odia	IN
+news18punjabi	NEWS18 Punjabi	IN
+news18tamilnadu	News18 Tamil Nadu	IN
+news18uttarpradeshuttarakhand	News18 Uttar Pradesh Uttarakhand	IN
+newsmax2	Newsmax 2	US
+newsnation	NewsNation	US
+newsy	Newsy	US
+nflredzone	NFL RedZone	US
+ngc	NGC	NL
+ngcwild	NGC Wild	NL
+nickelodeon+1	Nickelodeon +1	GB
+nicktoons	Nicktoons	BE DE GB HU NL PL RO US
+nicktoonswest	Nicktoons West	US
+nikijunior	Niki Junior	UA
+nikikids	Niki Kids	UA
+njam	Njam!	BE NL
+noortv	Noor TV	PK
+nostvbonaire	NOS TV Bonaire	LATAM
+notele	Notele	BE
+noursat	Noursat	ARAB
+novabh	Nova BH	BA
+novacinema1	Novacinema 1	GR
+novacinema2	Novacinema 2	GR
+novacinema3	Novacinema 3	GR
+novacinema4	Novacinema 4	GR
+novalife	Novalife	GR
+novasportprime	Nova Sport Prime	GR
+novasportstart	Nova Sport Start	GR
+novelastv	Novelas TV	FR
+novo19	NOVO19	FR
+now70s	Now 70s	GB
+npo1	NPO 1	NL
+npo2	NPO 2	NL
+npo3	NPO 3	NL
+npopolitiek	NPO Politiek	NL
+nrj12	NRJ 12	FR
+nrk1	NRK1	NO
+nrk2	NRK2	NO
+nrk3	NRK3	NO
+nrt3kids	NRT 3 Kids	KURD
+nrwision	NRWision	DE
+ntn24	NTN24	CO US
+oanplus	OAN Plus	US
+obn	OBN	BA
+obntv	OBN TV	BA
+oltv	OL TV	FR
+olympiatv	Olympia TV	FR
+omantvsport	Oman TV Sport	ARAB
+ondrama	On Drama	ARAB
+one	On E	EG
+one	One	ARAB DE
+one2	One 2	IL
+onenews	One News	PH
+onetoro	Onetoro	ES
+onlyfoolsandhorses	Only Fools and Horses	US
+onthebuses	On the Buses	US
+ontimesport1	On Time Sport 1	ARAB
+ontimesport2	On Time Sport 2	ARAB
+ontimesports	OnTime Sports	ARAB
+ontimesports2	OnTime Sports 2	ARAB
+orf1	ORF 1	AT
+orf2	ORF 2	AT
+orf2b	ORF2B	AT
+orf2k	ORF2K	AT
+orf2n	ORF2N	AT
+orf2o	ORF2O	AT
+orf2s	ORF2S	AT
+orf2t	ORF2T	AT
+ortm1	ORTM 1	AFRICA
+ortm2	ORTM 2	AFRICA ML
+osnfatafeat	OSN Fatafeat	ARAB
+osnnickelodeon	OSN Nickelodeon	ARAB
+osnshowcase	OSN Showcase	ARAB
+osnyahala	OSN Yahala	ARAB
+osnyahalabilarabi	OSN Yahala Bil Arabi	ARAB
+otvvalentino	OTV Valentino	BA
+outtv	OUTtv	CA DE NL
+outtvproud	OUTtv Proud	US
+pac12insider	Pac-12 Insider	US
+pakapaka	Pakapaka	AR
+palestinelive	Palestine Live	ARAB
+paramount+originalinfo	Paramount+ Original Info	US
+paramount+withshowtime	Paramount+ with Showtime	US
+parliamenttv	Parliament TV	NZ
+payamjavan	Payam Javan	IR
+peachtreetv	Peachtree TV	CA
+pehtb	PEH TB	RU
+peopleareawesome	People Are Awesome	IT
+peraviavision	Peravia Vision	DO
+perumagico	Peru Magico	PE
+perviykanal	Perviy Kanal	RU
+pescaecaccia	Pesca e Caccia	IT
+pichilemutv	Pichilemu TV	CL
+pinkcrime&mystery	Pink Crime & Mystery	RS
+pinkhaha	Pink Haha	EXYU
+pinklol	Pink LOL	RS
+pinkscifi&fantasy	Pink Sci-Fi & Fantasy	RS
+pinksuperkids	Pink Super Kids	RS
+piratesofthecaribbean	Pirates of the Caribbean	FR
+planetearth	Planet Earth	ARAB
+playerstv	PlayersTV	US
+playmoreblack	Play More Black	BE
+playmorecinema	Play More Cinema	BE
+playmorekicks	Play More Kicks	BE
+plugrtl	Plug RTL	BE
+pntv	PNTV	IR
+pocketwatch	pocket.watch	US
+pokergo	PokerGo	US
+polimertv	Polimer TV	IN
+polsatjimjam	Polsat JimJam	PL
+polsatsportpremiumppv3	Polsat Sport Premium PPV 3	PL
+polsatsportpremiumppv4	Polsat Sport Premium PPV 4	PL
+polsatsportpremiumppv5	Polsat Sport Premium PPV 5	PL
+polsatsportpremiumppv6	Polsat Sport Premium PPV 6	PL
+popoto	Pop Oto	SI
+premiersports1	Premier Sports 1	GB
+premiersports2	Premier Sports 2	GB
+primasport3	Prima Sport 3	RO
+primatv	Prima TV	RO
+primocanale	Primocanale	IT
+prise2	Prise 2	CA
+proarena	Pro Arena	RO
+ptcchakde	PTC Chakde	IN
+ptcpunjabi	PTC Punjabi	GB
+ptv4	PTV 4	PH
+ptvglobal	PTV Global	GB PK
+ptvhome	PTV Home	PK
+puls24	Puls 24	AT
+pulsacht	Puls Acht	CH
+pureflixtv	Pure Flix TV	US
+pursuitup	PursuitUP	US
+pxsports	PX Sports	MX
+pyatnitsa	Pyatnitsa!	RU
+qmusic	Q-Music	BE
+qmusic	Qmusic	NL
+quest+1	Quest +1	GB
+qvc1	QVC1	US
+qvc2	QVC2	US
+qvc3	QVC3	US
+racingcom	Racing.com	AU
+radionl	Radio NL	NL
+radionorbatv	Radio Norba TV	IT
+rai1	Rai 1	IT
+rai2	Rai 2	IT
+rai3	Rai 3	IT
+rai4	Rai 4	IT
+rai5	Rai 5	IT
+rainews24	Rai News 24	IT
+rakutentvfilmdazione	Rakuten TV Film D'Azione	IT
+rashedalmajed	Rashed Almajed	ARAB
+rbb	RBB	DE
+rbbberlin	RBB Berlin	DE
+rbbbrandenburg	RBB Brandenburg	DE
+rds2	RDS 2	CA
+readytelevision	Ready Television	DO
+realitateatv	Realitatea TV	RO
+realtime	Real Time	IT
+recordmg	Record MG	BR
+reelpxaction	Reel PX Action	ARAB
+reelpxunlimited	Reel PX Unlimited	ARAB
+reelz	Reelz	US
+reggiotv	ReggioTV	IT
+rentv	REN TV	RU
+rete4	Rete 4	IT
+reteveneta	Reteveneta	IT
+retrocrush	RetroCrush	US
+retroplex	RetroPlex	US
+retv	RETV	LATAM
+revtv	Rev TV	CA
+rfmtv	RFM TV	FR
+ric	RiC	AT DE
+rickandmorty	Rick and Morty	US
+rifftrax	RiffTrax	US
+rik	RIK	CZ
+riksat	RIK Sat	CY
+risingdamp	Rising Damp	US
+rmcsport1	RMC Sport 1	FR
+rmcsport2	RMC Sport 2	FR
+rmcsportlive5	RMC Sport Live 5	FR
+rmcsportlive6	RMC Sport Live 6	FR
+rok	ROK	ZA
+roya	Roya	ARAB
+rta	RTA	FR
+rtejr	RTE Jr	GB
+rti1	RTI 1	AFRICA CI
+rti2	RTI 2	AFRICA CI
+rtl2	RTL 2	HR
+rtl4	RTL 4	NL
+rtl5	RTL 5	NL
+rtl7	RTL 7	NL
+rtl8	RTL 8	NL
+rtlcrime	RTL Crime	HR NL
+rtlkockica	RTL Kockica	HR
+rtlliving	RTL Living	HR
+rtllounge	RTL Lounge	NL
+rtlpassion	RTL Passion	HR
+rtlplus	RTL Plus	DE
+rtltelevizija	RTL Televizija	HR
+rtlup	RTLup	DE
+rtlz	RTL Z	NL
+rtp1	RTP 1	PT
+rtp2	RTP 2	PT
+rtp3	RTP 3	PT
+rtrs	RTRS	BA
+rts1	RTS 1	AFRICA RS SN
+rts2	RTS 2	RS SN
+rts3	RTS 3	RS
+rtsdrama	RTS Drama	RS
+rtskolo	RTS Kolo	RS
+rtstrezor	RTS Trezor	RS
+rtv2	RTV 2	RS
+rtv21mk	RTV21 MK	AL
+rtv7	RTV-7	NL
+rtvaldi	RTV Aldi	AL
+rtvhb	RTV HB	BA
+rtvislam	RTV Islam	AL
+rtvpendimi	RTV Pendimi	AL
+rtvusk	RTV USK	BA
+rtvzenica	RTV Zenica	BA
+rupaulsdragrace	Rupaul's Drag Race	US
+rushsportsprime	Rush Sports Prime	LATAM
+russiak	Russia K	RU
+russianmusicbox	Russian MusicBox	RU
+rvtv	RVTV	US
+sadaelbaladdrama	Sada el Balad Drama	ARAB
+sanisidrotv	San Isidro TV	DO
+sanjuaneratv	Sanjuanera TV	PE
+sarisari	Sari Sari	PH
+sat1gold	SAT.1 Gold	DE
+sat7arabic	Sat 7 Arabic	ARAB
+sat7kids	Sat 7 Kids	ARAB
+saudi1	Saudi 1	ARAB
+savedbythebell	Saved by the Bell	US
+sbs6classics	SBS6 Classics	NL
+sbs9	SBS 9	NL
+sbtv	SBTV	HR
+schlagerparadiestv	Schlagerparadies.TV	DE
+scienceetvie	Science et Vie	FR
+scientologynetwork	Scientology Network	US
+scooore	Scooore	DE
+screamboxtv	Screambox TV	US
+screenpix	ScreenPix	US
+seetv	See TV	PK
+sentv	SenTV	SN
+servustv	ServusTV	AT DE
+seti	Seti	TW
+shabakeh7	Shabakeh 7	IR
+shahidaflam	Shahid Aflam	ARAB
+sharjahsports	Sharjah Sports	ARAB
+showmax	Show Max	TR
+showtimefamilyzone	Showtime Family Zone	US
+showturk	Show Turk	TR
+showtv	Show TV	TR
+sigmatv	Sigma TV	CY
+sinematvaile2	Sinema TV Aile 2	TR
+sinematvaksiyon	Sinema TV Aksiyon	TR
+sinematvaksiyon2	Sinema TV Aksiyon 2	TR
+sinematvyerli2	Sinema TV Yerli 2	TR
+skycinemadue24	Sky Cinema Due 24	IT
+skycinemascifi	Sky Cinema Sci-Fi	GB
+skycinemauno24	Sky Cinema Uno 24	IT
+skydaznbar	Sky DAZN Bar	IT
+skydisney+cinema	Sky Disney+ Cinema	GB
+skyfolk	Sky Folk	MK
+skyhistory2	Sky History 2	GB
+skyprimafila1	Sky Primafila 1	IT
+skyprimafila10	Sky Primafila 10	IT
+skyprimafila11	Sky Primafila 11	IT
+skyprimafila12	Sky Primafila 12	IT
+skyprimafila13	Sky Primafila 13	IT
+skyprimafila14	Sky Primafila 14	IT
+skyprimafila15	Sky Primafila 15	IT
+skyprimafila16	Sky Primafila 16	IT
+skyprimafila17	Sky Primafila 17	IT
+skyprimafila18	Sky Primafila 18	IT
+skyprimafila2	Sky Primafila 2	IT
+skyprimafila3	Sky Primafila 3	IT
+skyprimafila4	Sky Primafila 4	IT
+skyprimafila5	Sky Primafila 5	IT
+skyprimafila6	Sky Primafila 6	IT
+skyprimafila7	Sky Primafila 7	IT
+skyprimafila8	Sky Primafila 8	IT
+skyprimafila9	Sky Primafila 9	IT
+skyradio	Sky Radio	NL
+skyscifi	Sky Sci-Fi	GB
+skyshowtime1	Sky Showtime 1	ES
+skyshowtime1	SkyShowtime 1	FI SE
+skyshowtime2	SkyShowtime 2	FI SE
+skysports+8	Sky Sports+ 8	GB
+skysports1	Sky Sports 1	MX
+skysports16	Sky Sports 16	MX
+skysports21	Sky Sports 21	MX
+skysports24	Sky Sports 24	MX
+skysports80	Sky Sports 80	MX
+skysports81	Sky Sports 81	MX
+skysports82	Sky Sports 82	MX
+skysports83	Sky Sports 83	MX
+skysports84	Sky Sports 84	MX
+skysports85	Sky Sports 85	MX
+skysports86	Sky Sports 86	MX
+skysports87	Sky Sports 87	MX
+skysportsf1	Sky Sports F1	GB
+skystoreinfo	Sky Store Info	GB
+slam	Slam	NL
+smartzone	Smartzone	LV
+smashfood	Smash Food	MT
+somcabletv	Somcable TV	SO
+sonnenklartv	Sonnenklar TV	DE
+sonyscifi	Sony Sci-Fi	RU
+sos	SOS	RS
+soyummy	So Yummy!	US
+spacetoon	Spacetoon	ARAB
+spectrumbaynews9	Spectrum Bay News 9	US
+spectrumnew1madison	Spectrum New 1 - Madison	US
+spectrumnew1milwaukee	Spectrum New 1 - Milwaukee	US
+spectrumnews1cincinnati	Spectrum News 1 - Cincinnati	US
+spectrumnews1clevelandakron	Spectrum News 1 - Cleveland/Akron	US
+spectrumnews1columbus	Spectrum News 1 - Columbus	US
+spectrumnews1dallasftworth	Spectrum News 1 - Dallas -FT Worth	US
+spectrumnews1dayton	Spectrum News 1 - Dayton	US
+spectrumnews1kansascity	Spectrum News 1 Kansas City	US
+spectrumnews1rotx	Spectrum News 1 Rotx	US
+spectrumnews1socal	Spectrum News 1 - So Cal	US
+spectrumnews1toledolima	Spectrum News 1 - Toledo/Lima	US
+spectrumnewsbuffalo	Spectrum News - Buffalo	US
+spectrumnewscentralny	Spectrum News - Central NY	US
+spectrumnewsny1	Spectrum News NY1	US
+spektrumhome	Spektrum Home	CZ
+spiler2	Spíler 2	HU
+spongebobsquarepants	SpongeBob SquarePants	GB
+sporsmart	Spor Smart	TR
+sporsmart2	Spor Smart 2	TR
+sport1+	Sport1+	DE
+sport2	Sport 2	HU
+sport2	Sport2	CZ
+sport2myteamtv	Sport 2 myTeamTV	DE
+sport3myteamtv	Sport 3 myTeamTV	DE
+sport4myteamtv	Sport 4 myTeamTV	DE
+sport5myteamtv	Sport 5 myTeamTV	DE
+sport7myteamtv	Sport 7 myTeamTV	DE
+sport8myteamtv	Sport 8 myTeamTV	DE
+sport9myteamtv	Sport 9 myTeamTV	DE
+sportitalia	Sportitalia	IT
+sportklub	Sport Klub	EXYU PL
+sportklub2	Sport Klub 2	HR SI
+sportklub4	Sport Klub 4	HR
+sportklub5	Sport Klub 5	HR
+sportklub9	Sport Klub 9	HR
+sportsgrid	SportsGrid	US
+sportskatv	Sportska TV	HR
+sportsnetontario	Sportsnet Ontario	CA
+sportsnetpacific	Sportsnet Pacific	CA
+sportsnetwest	Sportsnet West	CA
+sportsnetworld	Sportsnet World	CA
+sportsnetworldextra4	Sportsnet World Extra 4	CA
+sportstv	Sports TV	TR
+spotv	SPOTV	MY
+spotv2	SPOTV 2	MY
+srfinfo	SRF info	CH
+ssport	S Sport	TR
+ssport2	S Sport 2	TR
+stanevent1	Stan Event 1	AU
+stanevent10	Stan Event 10	AU
+stanevent11	Stan Event 11	AU
+stanevent12	Stan Event 12	AU
+stanevent13	Stan Event 13	AU
+stanevent14	Stan Event 14	AU
+stanevent15	Stan Event 15	AU
+stanevent16	Stan Event 16	AU
+stanevent17	Stan Event 17	AU
+stanevent18	Stan Event 18	AU
+stanevent19	Stan Event 19	AU
+stanevent2	Stan Event 2	AU
+stanevent20	Stan Event 20	AU
+stanevent3	Stan Event 3	AU
+stanevent4	Stan Event 4	AU
+stanevent5	Stan Event 5	AU
+stanevent6	Stan Event 6	AU
+stanevent7	Stan Event 7	AU
+stanevent8	Stan Event 8	AU
+stanevent9	Stan Event 9	AU
+stargoldselect	Star Gold Select	IN
+starlife	Star Life	RS
+starsports1	Star Sports 1	IN
+starsports3	Star Sports 3	IN
+starstv	Stars TV	PL
+starz	Starz	US
+starz1	Starz 1	CA
+starz2	Starz 2	CA
+stcsports1	STC Sports 1	ARAB
+stcsports2	STC Sports 2	ARAB
+stingraycmusic	Stingray CMusic	CZ
+stingrayflashback70s	Stingray Flashback 70's	CA
+stingrayhits	Stingray Hits	CA
+stingrayhotcountry	Stingray Hot Country	CA
+stingrayiconcerts	Stingray iConcerts	DE
+stlouiscardinals	St. Louis Cardinals	US
+story4	Story4	HU
+studiocanal	Studio Canal	CA
+suntv	Sun TV	IN
+super	Super!	IT
+superchannelheart&home	Super Channel Heart & Home	CA
+supersportaction	SuperSport Action	AFRICA ZA
+supersportblitz	SuperSport Blitz	AFRICA
+supersportcricket	SuperSport Cricket	GB ZA
+supersportevents	SuperSport Events	AFRICA
+supersportfootball	SuperSport Football	ZA
+supersportfootballplus	SuperSport Football Plus	ZA
+supersportgolf	SuperSport Golf	ZA
+supersportgrandstand	SuperSport Grandstand	ZA
+supersportkickoff	SuperSport Kickoff	AFRICA
+supersportlaliga	SuperSport LaLiga	AFRICA
+supersportmaximo1	SuperSport Maximo 1	ZA
+supersportmotorsport	SuperSport Motorsport	ZA
+supersportott	SuperSport OTT	AFRICA
+supersportott2	SuperSport OTT 2	AFRICA ZA
+supersportott3	SuperSport OTT 3	ZA
+supersportott4	SuperSport OTT 4	ZA
+supersportott5	SuperSport OTT 5	ZA
+supersportott6	SuperSport OTT 6	ZA
+supersportott7	SuperSport OTT 7	ZA
+supersportpremierleague	SuperSport Premier League	ZA
+supersportpsl	SuperSport PSL	ZA
+supersportrugby	SuperSport Rugby	ZA
+supersportschools	SuperSport Schools	AFRICA
+supersporttennis	SuperSport Tennis	ZA
+supersportvariety1	SuperSport Variety 1	ZA
+supersportvariety2	SuperSport Variety 2	ZA
+supersportvariety3	SuperSport Variety 3	ZA
+supersportvariety4	SuperSport Variety 4	ZA
+supertennis	SuperTennis	IT
+supertv2	Super TV2	HU
+svt1varmland	SVT1 Värmland	SE
+svt1vast	SVT1 Väst	SE
+svt24b	SVT24/B	SE
+svtbarn	SVT Barn	SE
+svtkunskapskanalen	SVT Kunskapskanalen	SE
+syritv	Syri TV	AL
+tabiispor	Tabii Spor	TR
+tabiispor7	TABii Spor 7	TR
+tabtrackside1	TAB Trackside 1	NZ
+tac12	Tac 12	ES
+taevastv7	Taevas TV7	EE
+tagesschau24	Tagesschau 24	DE
+talkingpictures	Talking Pictures	GB
+talktv	TalkTV	GB
+tapactionflix	TAP Action Flix	PH
+tapsports	TAP Sports	PH
+tbc1	TBC1	AFRICA
+tech&co	Tech & Co	FR
+teennick	Teen Nick	AR
+teennick	TeenNick	RO US
+tele1	Tele 1	CH
+tele50	Tele 50	AFRICA
+teleamazonas	Teleamazonas	EC
+teleantillas	Tele Antillas	DO
+teleantioquia	Teleantioquia	CO
+telebasel	Telebasel	CH
+telebiellingue	Telebiellingue	CH
+telecafe	Telecafe	CO
+telecanal12	Telecanal 12	DO
+telecanalsantacruz	Telecanal Santa Cruz	CL
+telecaribe	Telecaribe	CO
+telecuracao	Tele Curacao	NL
+telecuracao	TeleCuracao	LATAM
+teleecole	Tele-Ecole	SN
+telefuturo	Telefuturo	DO
+teleislas	Teleislas	CO
+telelibantv	Teleliban TV	ARAB
+telemax	Telemax	MX
+telemix	Telemix	HT
+telemundo	Telemundo	MX
+telenord12	Telenord 12	DO
+telenord8	Telenord 8	DO
+telenovisa43	Telenovisa43	DO
+teleonce	TeleOnce	PR
+teleone1	Tele One 1	AL
+teleone2	Tele One 2	AL
+teleone3	Tele One 3	AL
+teleone4	Tele One 4	AL
+teleone5	Tele One 5	AL
+teleone6	Tele One 6	AL
+teleonuba	Teleonuba	ES
+telequattro	Tele Quattro	IT
+teleromagna	Teleromagna	IT
+telesur	Tele Sur	LATAM
+telesur	Telesur	VE
+teleticino	TeleTicino	CH
+teletoonfrench	Teletoon French	CA
+teletricolore	Teletricolore	IT
+teleunion	Teleunion	DO
+teleuno	Tele Uno	CR
+televigo	TeleVigo	ES
+tempotv	Tempo TV	TR
+tentv	Ten TV	ARAB
+teve2	Teve 2	TR
+tf1	TF1	FR
+tfx	TFX	FR
+tg4	TG4	IE
+tgrtbelgesel	TGRT Belgesel	TR
+thaipbs	Thai PBS	TH
+thairath	Thairath	TH
+thats60s	That's 60s	GB
+thatstv	That's TV	GB
+theandygriffithshow	The Andy Griffith Show	US
+thedukesofhazzard	The Dukes of Hazzard	US
+thefbi	The FBI	US
+thefirst48hrs	The First 48HRS	US
+theincrediblehulk	The Incredible Hulk	US
+thekingofqueens	The King of Queens	US
+themarytylermooreshow	The Mary Tyler Moore Show	US
+themaskanimated	The Mask Animated	US
+thepriceisright	The Price Is Right	US
+theqyou	The Q You	IN
+therealmccoys	The Real Mccoys	US
+theweathernetwork	The Weather Network	CA
+thmanyah1	Thmanyah 1	ARAB
+thmanyah2	Thmanyah 2	ARAB
+thmanyah3	Thmanyah 3	ARAB
+thrakinettv	Thraki Net TV	GR
+tht4	THT4	RU
+tivibuspor	Tivibu Spor	TR
+tivibuspor1	Tivibu Spor 1	TR
+tivibuspor2	Tivibu Spor 2	TR
+tivibuspor3	Tivibu Spor 3	TR
+tivibuspor4	Tivibu Spor 4	TR
+tivibuspor5	Tivibu Spor 5	TR
+tlnovelas	TL Novelas	ES
+tmc	TMC	FR
+tmtv	TM TV	IR
+tnt4	TNT4	RU
+tntalmaghribia	TNT Al Maghribia	ARAB
+tntseries	TNT Series	LATAM
+tokyomx1	Tokyo MX1	JP
+tokyomx2	Tokyo MX2	JP
+topcalcio24	Top Calcio 24	IT
+topcrime	Top Crime	IT
+toutelhistoire	Toute l'Histoire	FR
+toxictv	Toxic TV	RS
+toyoraljanah	Toyor Aljanah	ARAB
+tpa1	TPA1	AO
+traceayiti	Trace Ayiti	FR
+tracecaribbean	Trace Caribbean	FR
+tracegospel	Trace Gospel	FR
+tracerikora	Trace Rikora	AFRICA
+tracevanilla	Trace Vanilla	FR
+trailerparkboys	Trailer Park Boys	US
+trans7	Trans7	ID
+transtv	Trans TV	ID
+travel+adventure	Travel+Adventure	RU
+travelchannel	Travel Channel	ARAB
+travelmix	Travel Mix	RO
+treehouse	Treehouse	CA
+tringaction	Tring Action	AL
+trotterstv	Trotters TV	FR
+trt2	TRT 2	TR
+trtebatvilkokul	TRT EBA TV Ilkokul	TR
+trtspor2	TRT Spor 2	TR
+true4u	True4U	TH
+trutv	truTV	LATAM US
+tsntheocho	TSN The Ocho	CA
+tudnxtra11	TUDN Xtra 11	LATAM
+turkishdrama2	Turkish Drama 2	IL
+turkishdrama3	Turkish Drama 3	IL
+tv1	TV1	LT
+tv21	TV21	MK
+tv25	TV 25	GE
+tv2charlie	TV 2 Charlie	DK
+tv2comedy	TV2 Comedy	HU
+tv2direkte	TV 2 Direkte	NO
+tv2fri	TV 2 Fri	DK
+tv2gostivar	TV2 Gostivar	AL MK
+tv2kids	TV2 Kids	HU
+tv2livsstil	TV 2 Livsstil	NO
+tv2news	TV 2 News	DK
+tv2nyhetskanalen	TV 2 Nyhetskanalen	NO
+tv2sport	TV 2 Sport	DK
+tv2sportpremium	TV 2 Sport Premium	NO
+tv2sportpremium2	TV 2 Sport Premium 2	NO
+tv2sportx	TV 2 Sport X	DK
+tv2zebra	TV 2 Zebra	NO
+tv2zulu	TV 2 Zulu	DK
+tv3+	TV3+	NO
+tv3cat	TV3CAT	ES
+tv3sport	TV3 Sport	DK SE
+tv4	TV4	SE
+tv4fakta	TV4 Fakta	SE
+tv4film	TV4 Film	SE
+tv4fotboll	TV4 Fotboll	SE
+tv4guld	TV4 Guld	SE
+tv4hits	TV4 Hits	SE
+tv4hockey	TV4 Hockey	SE
+tv4motor	TV4 Motor	SE
+tv4sportkanalen	TV4 Sportkanalen	SE
+tv4sportlive1	TV4 Sport Live 1	SE
+tv4sportlive2	TV4 Sport Live 2	SE
+tv4sportlive3	TV4 Sport Live 3	SE
+tv4sportlive4	TV4 Sport Live 4	SE
+tv4sportlive5	TV4 Sport Live 5	SE
+tv4stars	TV4 Stars	SE
+tv4tennis	TV4 Tennis	SE
+tv5	TV 5	BA
+tv5	TV5	FI PH
+tv5khmer	TV5 Khmer	TH
+tv5monde	TV5 Monde	FR PT VN
+tv6	TV6	LT LV NO PL SE
+tv78	TV78	FR
+tv7eesti	TV 7 Eesti	FI
+tv7elmaarifa	TV7 el Maarifa	ARAB
+tv7plus	TV 7 Plus	FI
+tv8	TV8	IT SE
+tv85	TV 8.5	TR
+tv8montblanc	TV8 Mont-Blanc	FR
+tv9news	TV9 News	IN
+tvari	TV ARI	AL
+tvariviereduloup	TVA Riviere-du-Loup	CA
+tvavicenza	TVA Vicenza	IT
+tvbrasiloeste	TV Brasil Oeste	BR
+tvcanaria	TV Canaria	ES
+tvcineedition	TVCine Edition	PT
+tvden	TV Den	TR
+tvdirect13	TV Direct 13	NL
+tvdirect13	TV direct 13	LATAM
+tvdrenthe	TV Drenthe	NL
+tve	TV E	ME
+tve	TVE	NL
+tvellef	TV Ellef	NL
+tves	TVes	VE
+tvistok	TV Istok	RS
+tvjoj	TV JOJ	CZ
+tvland	TV Land	US
+tvmonaco	TV Monaco	FR
+tvnmoviespinoy	tvN Movies Pinoy	PH
+tvnpremium	tvN Premium	PH
+tvnrewolucjewkuchni	TVN Rewolucje W Kuchni	PL
+tvone	tvOne	ID
+tvpaprika	TV Paprika	RO
+tvpsport	TVP Sport	PL
+ubeat	Ubeat	ES
+uniantv	UNIAN TV	UA
+uniresat	Unire Sat	IT
+univision	Univision	LATAM
+univisiontlnovelas	Univision TLNovelas	US
+unxplainedzone	Unxplained Zone	US
+uptownclassic	Uptown Classic	DK
+usanetwork	USA Network	US
+utv	U TV	RU
+utv	UTV	KURD RO
+vallenuevotv	Valle Nuevo TV	DO
+vendhartv	Vendhar TV	IN
+vevo70s	Vevo '70s	US
+vevo80s	Vevo '80s	US
+vh1	VH1	RO US
+viaplayevent27	Viaplayevent 27	NL
+videorola	Video Rola	MX
+viju+comedy	viju+ Comedy	RU
+viju+megahit	viju+ Megahit	RU
+viju+premiere	viju+ Premiere	RU
+viju+serial	viju+ Serial	RU
+viju+sport	Viju+ Sport	RU
+vintv	VinTV	ES
+vipcomedy	VIP Comedy	RU
+vippremiere	VIP Premiere	RU
+vivaplus	Viva Plus	IL
+vodafonegofilme28	Vodafone Go Filme 28	DE
+voiceofvan	Voice of VAN	AM
+volksmusiktv	Volksmusik TV	DE
+vox	VOX	DE NO
+voxafrica	VOX Africa	NG
+voxmusictv	VOX Music TV	PL
+vseries	V Series	DK NO SE
+vsport	V Sport	SE
+vsport+suomi	V Sport+ Suomi	FI
+vsport1	V Sport 1	SE
+vsportextra	V Sport Extra	SE
+vsportfootball	V Sport Football	SE
+vsportgolf	V Sport Golf	FI SE
+vsportmotor	V Sport Motor	SE
+vsportpremium	V Sport Premium	FI SE
+vsportultra	V Sport Ultra	FI
+vsportvinter	V Sport Vinter	FI SE
+vtc1	VTC1	VN
+vtc13	VTC13	VN
+vtc14	VTC14	VN
+vtc16	VTC16	VN
+vtc2	VTC2	VN
+vtc3	VTC3	VN
+vtc4	VTC4	VN
+vtc5	VTC5	VN
+vtc6	VTC6	VN
+vtc7	VTC7	VN
+vtc8	VTC8	VN
+vtc9	VTC9	VN
+vtm	VTM	BE
+vtm2	VTM 2	BE
+vtm3	VTM 3	BE
+vtm4	VTM 4	BE
+vtv1	VTV1	VN
+vtv10	VTV10	VN
+vtv2	VTV2	VN
+vtv3	VTV3	VN
+vtv4	VTV4	VN
+vtv5	VTV5	VN
+vtv6	VTV6	VN
+vtv7	VTV7	VN
+vtv8	VTV8	VN
+vtv9	VTV9	VN
+waidwerk	Waidwerk	DE
+wapaamerica	Wapa America	PR
+wau	WAU	CZ
+wdrsiegen	WDR Siegen	DE
+weathernation	WeatherNation	US
+weatherspy	WeatherSpy	US
+welcomebackkotter	Welcome Back Kotter	US
+welcometodemonschoolirumakun	Welcome to Demon-School Iruma-KUN	US
+wgn9chicago	WGN 9 Chicago	US
+will&grace	Will & Grace	US
+winetv	Wine-TV	IT
+winsports	Win Sports	CO LATAM
+wion	WION	GB IN
+wipeoutxtra	Wipeout Xtra	US
+wired2fish	WIRED2FISH	US
+wnba2	WNBA 2	US
+wnba3	WNBA 3	US
+wnba4	WNBA 4	US
+wnba5	WNBA 5	US
+wnba6	WNBA 6	US
+wnetwork	W Network	CA
+womenssportsnetwork	Women's Sports Network	US
+xsport	XSport	UA
+xtremochannel	Xtremo Channel	DO
+xtremopremium	Xtremo Premium	DO
+xtrm	XTRM	ES
+yesaction	Yes Action	IL
+yesanimalplanet	Yes Animal Planet	IL
+yesdocu	Yes Docu	IL
+yeseurosport1	Yes Eurosport 1	IL
+yesfoodchannel	Yes Food Channel	IL
+yeshalatv	Yes Hala TV	IL
+yeshistory	Yes History	IL
+yesilcam	Yesilcam	TR
+yesjunior	Yes Junior	IL
+yesmoviesaction	Yes Movies Action	IL
+yesmoviescomedy	Yes Movies Comedy	IL
+yesmoviesdrama	Yes Movies Drama	IL
+yesmovieskids	Yes Movies Kids	IL
+yesnationalgeographic	Yes National Geographic	IL
+yesnetwork	Yes Network	US
+yesnickelodeon	Yes Nickelodeon	IL
+yessport5gold	Yes Sport 5 Gold	IL
+yessport5plus	Yes Sport 5 Plus	IL
+yesteennick	Yes TeenNick	IL
+yesterday+1	Yesterday+1	GB
+yestlc	Yes TLC	IL
+yestvaction	Yes TV Action	IL
+yestvcomedy	Yes TV Comedy	IL
+yestvdrama	Yes TV Drama	IL
+yletv1	Yle TV1	FI
+yletv2	Yle TV2	FI
+yoltv	YOL TV	TR
+youtv	YouTV	VN
+yugioh	Yu-Gi-Oh!	US
+zeebollywood	Zee Bollywood	IN
+zeemarathi	Zee Marathi	IN
+zeetv	Zee TV	RU
+zenlifebystingray	Zenlife by Stingray	US
+zhwandoontv	Zhwandoon TV	AF
+zouktv	Zouk TV	FR
+zutv	ZU TV	RO
+стс	СТС	RU
+عبدالحليمحافظ	عبدالحليم حافظ	ARAB
+عمرودياب	عمر و دياب	ARAB
+مرايا99	مرايا99	ARAB
 # end
