@@ -66,6 +66,9 @@ PLACE|name.
   TAB languages it was made in TAB name TAB original title, "=" for the name TAB years TAB marks TAB marks", the marks short sums of its
   other names, three letters each; a number once; no address; 150,000 and 30,000 at least; no more than a tenth lost; 40 MB at most.
   official_films_new.txt, official_series_new.txt: the same for what is new since; may be empty.
+- official_genres_films.txt, official_genres_series.txt (D-805): what kind of film each is, from Wikidata (CC0). The first line is "# genres"
+  and their names; every entry is "number TAB genres as one number TAB keys", a key a short sum of a name and a year, six letters; a number
+  once; 100,000 and 20,000 at least; no more than a tenth lost; 40 MB at most.
 - games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
   credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
   TAB team TAB state [TAB score TAB score] [TAB record TAB record]", the start in UTC, no more than three days before the
@@ -93,7 +96,10 @@ FEWEST_ORIGINS = {"book": 2_000, "life": 300}
 FEWEST_GEMS = {"gem": 8_000, "gems": 1_500}
 OFFICIAL_FILE = re.compile(r"official_(films|series)(_new)?\.txt$")
 OFFICIAL = "official"
-FEWEST_OFFICIAL = {"official_films.txt": 150_000, "official_series.txt": 30_000}
+GENRES_FILE = re.compile(r"official_genres_(films|series)\.txt$")
+GENRES = "genres"
+GENRES_LINE = re.compile(r"(\d{1,9})\t([1-9]\d{0,6})\t((?:[A-Za-z0-9+/]{6})*)$")
+FEWEST_OFFICIAL = {"official_films.txt": 150_000, "official_series.txt": 30_000, "official_genres_films.txt": 100_000, "official_genres_series.txt": 20_000}
 MOST_OFFICIAL = 40 * 1024 * 1024
 OFFICIAL_LINE = re.compile(r"(\d{1,9})\t([a-z][a-z0-9,-]*)?\t([^\t]*)\t([^\t]*)\t((?:\d{4})(?:,\d{4})*)?\t((?:[A-Za-z0-9+/]{3})*)\t((?:[A-Za-z0-9+/]{3})*)$")
 MADE = re.compile(r"# .* made (\d{4}-\d\d-\d\dT\d\d:\d\d)Z\n")
@@ -165,6 +171,8 @@ def kind_of(name):
         return ORIGINS
     if OFFICIAL_FILE.match(name):
         return OFFICIAL
+    if GENRES_FILE.match(name):
+        return GENRES
     if name == "shown_names.txt":
         return NAMES
     if name == "name_spelling.txt":
@@ -247,6 +255,22 @@ def entries(text, kind):
         return out, faults
     if kind == GAMES:
         return game_lines(text)
+    if kind == GENRES:
+        out, faults = {}, []
+        lines = text.split("\n")
+        if not re.fullmatch(r"# genres [a-z]+(,[a-z]+){9,}", lines[0]):
+            faults.append("the first line does not name the genres")
+        for n, line in enumerate(lines, 1):
+            if not line or line.startswith("#"):
+                continue
+            m = GENRES_LINE.match(line)
+            if not m:
+                faults.append(f"line {n}: not 'number TAB genres TAB keys'")
+            elif m[1] in out:
+                faults.append(f"line {n}: the number stands twice")
+            else:
+                out[m[1]] = ""
+        return out, faults
     if kind == OFFICIAL:
         out, faults = {}, []
         for n, line in enumerate(text.split("\n"), 1):
@@ -512,7 +536,7 @@ def main():
             continue
         raw = open(path, "rb").read()
         faults = []
-        if len(raw) > (MOST_OFFICIAL if kind == OFFICIAL else MAX_BYTES):
+        if len(raw) > (MOST_OFFICIAL if kind in (OFFICIAL, GENRES) else MAX_BYTES):
             faults.append("larger than it may be")
         try:
             text = raw.decode("utf-8")
@@ -565,7 +589,7 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
-            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG, OFFICIAL):
+            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG, OFFICIAL, GENRES):
                 if lost * 10 > len(old):
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
