@@ -70,6 +70,8 @@ PLACE|name.
   and their names; every entry is "number TAB genres as one number TAB keys", a key a short sum of a name and a year, six letters; a number
   once; 100,000 and 20,000 at least; no more than a tenth lost; 40 MB at most.
   official_genres_films_new.txt, official_genres_series_new.txt: the same for what is new or other since; may be empty.
+- official_learned_films.txt, official_learned_series.txt (D-830): names of films and series that homes met, as the keys of the genre files. Every
+  entry is "number TAB keys". The app does not read them; the job that makes the genre files does.
 - official_local_LANGUAGE.txt (D-806): under which name a film or a series airs in another country, from Wikidata (CC0). Every entry is "key
   TAB f or s TAB years TAB number TAB English name (and another after a bar), or =", the key a short sum of the name in that language, six
   letters; sorted, as the app looks a name up in place; 300 at least; no more than a tenth lost; 40 MB at most.
@@ -104,6 +106,9 @@ GENRES_FILE = re.compile(r"official_genres_(films|series)(_new)?\.txt$")
 GENRES = "genres"
 LOCAL_FILE = re.compile(r"official_local_[a-z]{2}\.txt$")
 LOCAL = "local names"
+LEARNED_FILE = re.compile(r"official_learned_(films|series)\.txt$")
+LEARNED = "learned names"
+LEARNED_LINE = re.compile(r"(\d{1,9})\t((?:[A-Za-z0-9+/]{6})+)$")
 LOCAL_LINE = re.compile(r"([A-Za-z0-9+/]{6}\t[fs])\t(\d{4}(?:,\d{4}){0,2})\t(\d{1,9})\t([^\t]+)$")
 FEWEST_LOCAL = 300
 GENRES_LINE = re.compile(r"(\d{1,9})\t([1-9]\d{0,6})\t((?:[A-Za-z0-9+/]{6})*)$")
@@ -183,6 +188,8 @@ def kind_of(name):
         return GENRES
     if LOCAL_FILE.match(name):
         return LOCAL
+    if LEARNED_FILE.match(name):
+        return LEARNED
     if name == "shown_names.txt":
         return NAMES
     if name == "name_spelling.txt":
@@ -280,6 +287,19 @@ def entries(text, kind):
                 faults.append(f"line {n}: the number stands twice")
             else:
                 out[m[1]] = ""
+        return out, faults
+    if kind == LEARNED:
+        out, faults = {}, []
+        for n, line in enumerate(text.split("\n"), 1):
+            if not line or line.startswith("#"):
+                continue
+            m = LEARNED_LINE.match(line)
+            if not m:
+                faults.append(f"line {n}: not 'number TAB keys'")
+            elif m[1] in out:
+                faults.append(f"line {n}: the number stands twice")
+            else:
+                out[m[1]] = m[2]
         return out, faults
     if kind == LOCAL:
         out, faults, last = {}, [], ""
@@ -615,7 +635,7 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
-            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG, OFFICIAL, GENRES, LOCAL):
+            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG, OFFICIAL, GENRES, LOCAL, LEARNED):
                 if lost * 10 > len(old):
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
