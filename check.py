@@ -72,6 +72,8 @@ PLACE|name.
   official_genres_films_new.txt, official_genres_series_new.txt: the same for what is new or other since; may be empty.
 - official_learned_films.txt, official_learned_series.txt (D-830): names of films and series that homes met, as the keys of the genre files. Every
   entry is "number TAB keys". The app does not read them; the job that makes the genre files does.
+- official_posters_films.txt, official_posters_series.txt (D-837): which work a poster belongs to. Every entry is "number TAB keys", a key a short
+  sum of the picture's file name, six letters; a number once; no address; no more than a tenth lost.
 - official_local_LANGUAGE.txt (D-806): under which name a film or a series airs in another country, from Wikidata (CC0). Every entry is "key
   TAB f or s TAB years TAB number TAB English name (and another after a bar), or =", the key a short sum of the name in that language, six
   letters; sorted, as the app looks a name up in place; 300 at least; no more than a tenth lost; 40 MB at most.
@@ -106,7 +108,7 @@ GENRES_FILE = re.compile(r"official_genres_(films|series)(_new)?\.txt$")
 GENRES = "genres"
 LOCAL_FILE = re.compile(r"official_local_[a-z]{2}\.txt$")
 LOCAL = "local names"
-LEARNED_FILE = re.compile(r"official_learned_(films|series)\.txt$")
+LEARNED_FILE = re.compile(r"official_(?:learned|posters)_(films|series)\.txt$")
 LEARNED = "learned names"
 LEARNED_LINE = re.compile(r"(\d{1,9})\t((?:[A-Za-z0-9+/]{6})+)$")
 LOCAL_LINE = re.compile(r"([A-Za-z0-9+/]{6}\t[fs])\t(\d{4}(?:,\d{4}){0,2})\t(\d{1,9})\t([^\t]+)$")
