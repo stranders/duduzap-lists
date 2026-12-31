@@ -1,0 +1,3226 @@
+++6fFi	f	1989	1648	Bill & Ted's Excellent Adventure
++0SdXv	f	2015,2016	336050	Son of Saul|Saul fia
++1SzNQ	f	2012,2013,2014	149427	Journey to the Christmas Star|Reisen til julestjernen
++2TiQD	f	2015	135397	Jurassic World
++2fZFv	f	1943	111333	Chetniks! The Fighting Guerrillas
++2lXly	f	1979	15371	The Castle of Cagliostro|ルパン三世 カリオストロの城
++3wnsu	s	2019	83015	World on Fire
++5JJo+	f	1998,2001	11545	Rushmore
++6Gkan	f	1990,1991,1992	427910	Navy SEALs
++8OKNg	f	1952,1953	288	High Noon
++ABUTn	f	2011,2012	57212	War Horse
++BWYBg	f	2009	259690	The Lika Cinema
++E5B5o	f	2004	11430	The Lion King 1½
++EcRel	f	2012	70160	The Hunger Games|Hunger Games : Le Film
++HB1pV	f	2002	13536	City by the Sea
++HeJR/	f	2006	53850	Basilisk: The Serpent King
++IOhQl	s	1987	12753	Rosa salvaje
++LkB7N	f	2017,2018	389015	I, Tonya
++N1tTr	f	1961	502053	Potraga za zmajem
++ODFYO	s	2021	95205	The Equalizer
++ORqVT	f	2017	263115	Logan
++OoY32	f	1993	100263	Conversation with a Cupboard Man|Rozmowa z człowiekiem z szafy
++QM0R7	f	2005	12700	Dominion: Prequel to the Exorcist
++VIgbw	f	1972,1973	11624	Everything You Always Wanted to Know About Sex*
++W5CPI	f	1930	46594	Earth|Земля
++XEvKf	f	2005	360836	Pušća Bistra
++YQFhW	f	2011	244502	Blurs
++YXZaW	s	1956	28032	Eurovision Song Contest
++YhSzT	f	1979	659	The Tin Drum|Die Blechtrommel
++Zkilb	f	2002	11979	Queen of the Damned
++dIlN2	s	2025	257720	Super Duper Bunny League
++e0PiE	s	1997	731	Un gars, une fille
++fKFL0	f	1993	5503	The Fugitive
++imDCl	f	1989	2756	The Abyss
++meB1/	f	1914	22892	Laughing Gas
++myXcD	f	1983	280938	Zille and Me|Zille und ick
++nXF3d	s	2020	80986	Stargirl
++o/Gy3	f	1976	1379455	Samac
++o5Jpn	f	2003	70526	Cheese and Jam
++oTwew	f	1956	75642	=
++oTwew	f	1997	686	Contact
++oTwew	f	2005,2008	54922	=
++oTwew	s	2021	134068	=
++pD/wg	f	2005,2016	30238	Earthlings
++r7koF	f	1977	691	The Spy Who Loved Me
++sGWqa	f	1969	668	On Her Majesty's Secret Service
++t8XFB	f	2011	78182	=
++t8XFB	f	2012	160859	=
++t8XFB	f	2015	343205	=
++t8XFB	s	1961	319157	=
++t8XFB	s	2010	32786	El Fantasma de Elena
++tehT+	f	1996	271973	At Full Gallop|Cwał
++uEnKW	f	2014	252680	Moms' Night Out
++vdmEz	s	2005	4057	Criminal Minds
++vtITl	s	1990	2025	Beverly Hills, 90210
++wN7fZ	f	2005	259780	Sleep Sweet, My Darling
++x3rIy	f	2002,2003	121	The Lord of the Rings: The Two Towers
++xu1FB	s	2024	219543	Creature Commandos
+/+9EmT	s	2001	2681	Off Centre
+/0uLOW	f	2014	241958	Prisoners of the Sun
+/1BoIu	f	1957,1958,1959	28973	A King in New York
+/1MM3u	f	1996,1997	9819	Marvin's Room
+/1S1i5	f	1955,1956	11700	Smiles of a Summer Night|Sommarnattens leende
+/1j3mg	s	1995	1855	Star Trek: Voyager
+/2EoQb	f	1968	62	2001: A Space Odyssey
+/35vUI	f	1990,1991	11510	Repossessed
+/3Zbqd	f	1971,1972,1973	336	Duck, You Sucker!|Giù la testa
+/3pXnC	s	2008	4194	Star Wars: The Clone Wars|Star Wars
+/44R/X	f	2025	1466085	Friendly Fire
+/5Y28m	f	2012,2013	10679	Iron Sky
+/8tFDi	s	2024	229926	Suicide Squad Isekai|異世界スーサイド・スクワッド
+/9OCDy	f	2024	402431	Wicked
+/BJKej	f	1990	11135	The Rescuers Down Under
+/CRjAY	f	1970	276711	Vuk samotnjak
+/EIbiV	f	2002,2008	425	Ice Age
+/HcXoJ	f	1987	746	The Last Emperor
+/U++5/	f	1948	19974	The Big Clock
+/VcNCt	s	2007	3902	Shaun the Sheep
+/a+0Hd	f	1996	954	Mission: Impossible
+/a/sxc	f	1967	64963	Rough Night in Jericho
+/aVts5	f	1980	128770	Deathquake|地震列島
+/cwhAB	f	2011	1865	Pirates of the Caribbean: On Stranger Tides
+/d/isz	f	1968	283435	Gravitation
+/eKzwK	f	1979	259	Love on the Run|L'Amour en fuite
+/eWbB8	s	2009	46080	Masha and the Bear|Маша и Медведь
+/gz0TL	f	2002,2003	2757	Adaptation
+/hF8Sf	s	1991	4292	Bottom
+/hTrIb	s	2023	125928	My Adventures with Superman|Le mie avventure con Superman
+/huB1r	s	2013	57532	Paw Patrol
+/i58I1	f	1967	9325	The Jungle Book
+/iHHka	f	1993,1994	1689	Little Buddha
+/mFoLU	f	1992	508991	The Stone Gate
+/nq52i	f	2023,2024	678512	Sound of Freedom
+/oIWbC	f	2007	100347	I Have to Sleep, My Angel
+/ojNCF	s	2011	35016	House of Anubis
+/q0Hun	f	2014	287637	Tigers
+/qLB2P	f	2011	67762	The Great Bear|Den kæmpestore bjørn
+/rWEwE	f	1963	502286	Opasni put
+/uX0rS	f	1925	643	Battleship Potemkin|Броненосец «Потёмкин»
+/wFnQr	f	2006	116587	The Melon Route|Put Lubenica
+/wuXYT	s	2014	61852	Henry Danger
+/zCmWT	s	2005	2317	My Name Is Earl
+/zOIu/	f	1955,1956	11219	The Trouble with Harry
+0/hkUv	f	2003	9902	Wrong Turn
+03iZxH	f	2021	634649	Spider-Man: No Way Home
+047aiQ	s	2022	202102	Quantum Leap
+04e4Y4	f	1986,1987	9426	The Fly
+05LCFi	f	2025	911430	F1
+074lba	f	2020	523366	Dragon Rider|Drachenreiter
+0968vu	f	1979	698	Moonraker
+09Q7ho	f	1976,1977,1982	39965	Emanuelle in Bangkok|Emanuelle nera - Orient Reportage
+0AtGLl	f	2008,2009	8944	What Just Happened
+0DKi3i	f	1987,1988	144	Wings of Desire|Der Himmel über Berlin
+0EQYph	f	2003,2009	36658	X2
+0Eu2us	f	1976,1977,1978	5854	Family Plot
+0GNcGT	f	2004	80	Before Sunset
+0Km9Y+	s	1992	13945	Gute Zeiten, schlechte Zeiten
+0LhULz	s	1998	1981	Charmed
+0Rykvr	f	2009	22803	Law Abiding Citizen
+0SEf5x	s	2023	218896	The Law According to Lidia Poet|La legge di Lidia Poët
+0SOgC+	s	2009	18341	Sortilegio
+0UKXN0	s	1943	71494	Golden Globes
+0Uohi+	f	1965	65632	The 10th Victim|La decima vittima
+0V/P7a	s	1992	26296	Fantasy Adventure: Nagagutsu o Haita Neko no Bōken|ファンタジーアドベンチャー 長靴をはいた猫の冒険
+0WsBrP	f	2005	4551	Be Cool
+0Z8rSK	f	2003,2004	122	The Lord of the Rings: The Return of the King
+0ZdIIo	s	2003	3750	Nip/Tuck
+0aTuwt	f	2010	23169	Remember Me
+0bhqBt	s	2010	16997	The Pacific|Band of Brothers : L'Enfer du Pacifique
+0dKN1w	f	2016	335791	When the Bough Breaks
+0f3yd8	f	2025	1316147	Grand Prix of Europe
+0fBZ9e	f	2001	509513	Slow Surrender
+0h7s8B	s	2021	123591	The Smurfs
+0hjwC+	f	1979	266153	That's the Way the Cookie Crumbles|Živi bili pa vidjeli
+0hrsYL	f	2007	2062	Ratatouille
+0iBvP1	f	2010	20504	The Book of Eli
+0jfPKH	f	2017	421452	Endangered Species
+0kRw73	f	1974,1975	16153	Alice Doesn't Live Here Anymore
+0lDdr+	f	1994	628	Interview with the Vampire|Interview with the Vampire: The Vampire Chronicles
+0lGbN0	f	2019	571891	Pokémon: Mewtwo Strikes Back – Evolution|ミュウツーの逆襲 EVOLUTION
+0ma6SP	f	1980	473263	Defiant Delta
+0p8fPQ	f	2006	567619	Tressette: A Story of an Island
+0qndPp	f	1997	495945	Pont Neuf
+0srrp6	f	2007	35	The Simpsons Movie
+0t+/M5	f	2018	526408	Several Conversations About a Very Tall Girl|Câteva conversații despre o fată foarte înaltă
+0v6wLs	f	2010	10192	Shrek Forever After
+0wbEyF	f	1988,1990	8392	My Neighbor Totoro|となりのトトロ
+0xU+uH	s	2024	274555	Operation Sabre|Сабља
+0xXdK4	f	2006	9044	Tristan & Isolde
+0xfxuz	s	2024	129398	The Sympathizer
+0xjnVK	f	2025	1061474	Superman
+0ygORI	f	2017,2018	446354	The Post
+0ygORI	s	2016	68481	=
+10hAVw	f	1986,1987,1989	21309	River's Edge
+10wnrO	f	1948	37347	Fort Apache
+11Q7xU	f	1972	80701	The Master and Margaret|Il maestro e Margherita
+11pvmL	f	1932	785	Kuhle Wampe or Who Owns the World?|Kuhle Wampe oder: Wem gehört die Welt?
+12iW7o	f	1961	20271	Divorce, Italian Style|Divorzio all'italiana
+15rYDU	f	2020	1552869	Djelac
+17AS9T	f	2002	11544	Lilo & Stitch
+17AS9T	f	2025	552524	Lilo & Stitch
+19y/Sf	s	1989	4288	Beetlejuice
+1Ehsgr	f	1961	12491	Accattone
+1EtyXC	f	2004,2005,2006	226072	Sorry for Kung Fu|Oprosti za kung fu
+1EwzvV	f	2010	37799	The Social Network
+1HZbuG	f	2014	131631	The Hunger Games: Mockingjay – Part 1
+1Hbd52	s	2009	8592	Parks and Recreation
+1HoeyS	s	1990	2867	The New Adventures of He-Man
+1IVhUi	f	1998	379275	The Three Men of Melita Žganjer
+1KnHv4	f	1941,1942	43266	How Green Was My Valley
+1Ov11u	f	1987	55131	Tight Skin 2
+1PO0o2	f	2006	950	Ice Age: The Meltdown
+1PYIVq	s	2002	1438	The Wire
+1RRpkd	f	1977,1978	11	Star Wars: Episode IV – A New Hope|Star Wars
+1RVR3U	f	2013,2020	291881	BoOzy’ OS and the Cristal Gem|BoOzy’ OS et la Gemme de Cristal
+1RgRt6	f	1989,1990	10142	Casualties of War
+1S/nYi	f	2004	1997	Two Brothers|Deux Frères
+1TXGDw	s	1988	326	Red Dwarf
+1TvLO2	s	2008	7859	The Mask of Analia|El Rostro de Analía
+1UvBSn	f	2011	110629	Zduhač znači avantura
+1Vblf4	s	2011	34524	Teen Wolf
+1YGK+t	f	2015	340816	Christmas Eve
+1YzxgZ	f	1947	46929	Fun and Fancy Free
+1ZFbNr	f	1985	58627	Madonna Live: The Virgin Tour
+1bGZLy	f	1986	192	The Name of the Rose|Der Name der Rose
+1cIeH+	f	1961	267241	Martin in the Clouds
+1ck13h	f	1973	11886	Robin Hood
+1coyJF	f	1957	531954	=
+1coyJF	f	1988	1099445	=
+1coyJF	f	1997,1998	26124	=
+1coyJF	f	2000	73138	=
+1coyJF	f	2004	23688	=
+1coyJF	f	2009	53520	=
+1coyJF	f	2013	275950	=
+1coyJF	s	2003	37962	=
+1coyJF	s	2011	37680	Suits|A Legal Mind
+1h+b8I	s	2008	7597	House of Saddam
+1jG5fW	f	2026,2027	969681	Spider-Man: Brand New Day|Spider-Man
+1jWMo+	s	2005	2710	It's Always Sunny in Philadelphia|Colgados en Filadelfia
+1jcFLi	s	1997	3111	Operation Good Guys
+1jtLOK	f	1995	427510	See You
+1lm88l	s	2003	15151	Niña Amada Mía
+1lrKkS	f	1992	943	Lethal Weapon 3
+1mDhe8	f	1995,1996	629	The Usual Suspects
+1o2sHs	f	1938,1939,1976	940	The Lady Vanishes
+1p22OE	f	1999	564	The Mummy
+1ubicL	f	2017,2018	406990	What Happened to Monday|Seven Sisters
+1wu/qg	f	1956	381992	Don't Look Back, My Son|Ne okreći se, sine
+1z8ILs	f	1967	10633	In the Heat of the Night
+1zpsFt	f	2007	4858	The Invasion
+2+Lis3	f	1988,1989	623	A Fish Called Wanda
+2+REm4	f	1949,1950	1092	The Third Man
+2/S5ma	f	2004	509404	Accidental Co-Traveller
+2/d8WC	s	2001	2996	The Office
+2/d8WC	s	2005	2316	The Office
+2/fgzC	f	1965	251333	=
+2/fgzC	f	2011	110608	The Enemy
+22u5ja	f	1962	581156	Bang the Drum|Бей, барабан!
+23dygt	f	2019	619239	The Diary of Diana B|Dnevnik Diane Budisavljević
+247idn	f	2016	340666	Nocturnal Animals
+29oe6Y	s	1999	387	SpongeBob SquarePants
+2B+5W3	f	2011	50546	Just Go with It
+2BVakL	s	2001	314	Star Trek: Enterprise|Enterprise
+2BhOG/	f	1968	124597	Genocide
+2CBLSB	f	1931	17687	The Public Enemy
+2CiBJz	f	2002	1894	Star Wars: Episode II – Attack of the Clones
+2E8hC5	f	1983	1892	Star Wars: Episode VI – Return of the Jedi
+2FYTuv	f	1995	406	La Haine
+2JFLut	f	2023	640146	Ant-Man and the Wasp: Quantumania
+2JlK/M	f	2019,2020	422803	A Shaun the Sheep Movie: Farmageddon
+2LN5tE	f	1995,1996	949	Heat
+2McR0w	f	1956	46892	Who Done It?
+2NHGVz	f	1985	10849	The Purple Rose of Cairo
+2NOlvw	f	2007,2008	663	Saw IV
+2QP/ZT	f	2021,2022	681260	Maya the Bee: The Golden Orb
+2RwFnr	s	2002	2322	Mystery Hunters
+2T4EcE	f	2008	4942	Leatherheads
+2VMD6U	f	1967,1968	475	Bonnie and Clyde
+2ah/i3	f	1986,1987,1989	168	Star Trek IV: The Voyage Home
+2cPvdj	f	1994	179590	Summertime Switch
+2dp1P+	f	1932	785	Kuhle Wampe or Who Owns the World?|Kuhle Wampe oder: Wem gehört die Welt?
+2gmnHR	f	1949	364709	Uncle Zvane|Barba Žvane
+2hEgBr	f	1996,1997	4232	Scream
+2hds+i	f	1999	509012	Garcia
+2i6fyd	f	2019	506574	Descendants 3
+2iJTG6	s	2024	226637	High Potential
+2io9aP	f	1989	316415	Hajde da se volimo 2
+2kJLIU	f	2022	1011367	Operation: Nation|Kryptonim: Polska
+2moXtN	f	2022	938436	In the Heart of the Machine|В сърцето на машината
+2pHXJV	f	1968	4993	5 Card Stud
+2pbw14	s	2026	295780	Life, Larry and the Pursuit of Unhappiness
+2rFSmc	f	1948	11016	Key Largo
+2u+JYW	f	1988,1989,2024	37136	The Naked Gun: From the Files of Police Squad!
+2u+JYW	f	2025	1035259	The Naked Gun
+2vAA+M	f	2002	509051	Serafim, the Lighthouse Keeper's Son
+2xCoY1	f	2008	14326	Nights in Rodanthe
+3+EdYt	f	2004	10204	Around the World in 80 Days
+3+jzX5	f	2009	16996	17 Again
+31M+Um	f	2010	34016	She's Out of My League
+3263bV	f	1938	677	Olympia
+34DPyj	f	2002	25853	=
+34DPyj	s	2022	113988	Dahmer – Monster: The Jeffrey Dahmer Story
+34SJDe	s	2026	289560	CIA
+352bn5	f	1972,1973,1974	2000	Aguirre, the Wrath of God|Aguirre, der Zorn Gottes
+35MYR6	f	2012	110911	Crna Zorica
+35oGtP	f	1989	10144	The Little Mermaid
+36XIfY	f	2022	453395	Doctor Strange in the Multiverse of Madness
+37iYO6	f	1994	10510	Miracle on 34th Street
+3BBrTN	f	1981,1982	11281	Halloween II
+3BBrTN	f	2009	24150	Halloween II
+3FWYcZ	f	1999	364269	Madonna
+3GgnPv	f	2011,2012	74998	Seeking Justice
+3HOJgM	f	1974,1975,1977	4176	Murder on the Orient Express
+3Hl9Pl	f	1932	63182	What Scoundrels Men Are!|Gli uomini, che mascalzoni...
+3HuI2M	f	2016	375315	The Salesman|فروشنده
+3IfbdH	f	1995	414	Batman Forever
+3Jkrhl	f	1915	132397	After Death|По́сле сме́рти
+3KC9U5	f	2024	693134	Dune: Part Two
+3QOFeI	f	1960	269	Breathless|À bout de souffle
+3QOFeI	f	2017,2018	407445	Breathe
+3TH4XW	f	2022	438148	Minions: The Rise of Gru
+3VVPh/	f	2007	10760	Sydney White
+3WBjXe	f	1994	341556	Nausikaya
+3ZS3L/	f	1989	351940	=
+3ZS3L/	f	2002,2003	590	The Hours
+3bukVH	f	2009	35173	Love, Bitter|Acı Aşk
+3cS2XT	f	1973,1974,1975	143355	The Battle of Sutjeska|Sutjeska
+3cu//L	f	2011	110637	Together
+3fTbmN	f	1961,1962	750	Murder, She Said
+3fiJV5	f	1961	76868	Posse from Hell
+3gY8vx	f	1957	43236	Peyton Place
+3gpV3C	f	1931,1932	36049	Rich and Strange
+3hMhvk	f	1982	504111	Nemir
+3iXS4e	s	1993	5024	VeggieTales
+3j0Mt5	f	2001	509036	Josephine
+3jXEd/	f	2017	476989	Would You Look at Her|Види ја ти неа
+3lApBQ	f	1984	80704	Unseen Wonder
+3m8vg4	f	1988	11051	The Last Temptation of Christ
+3nFxLI	f	2021	845956	The Staffroom|Zbornica
+3ncCqa	f	1979	9031	Io sto con gli ippopotami
+3opXzN	f	1983,1984	111	Scarface
+3q8h+r	s	1977	36626	Logan's Run
+3qyuxt	f	1981,1982	8810	Mad Max 2
+3s1lll	f	2001	259779	Queen of the Night
+3sx7H6	f	1939	3083	Mr. Smith Goes to Washington
+3uaA/d	f	1999	603	The Matrix
+3vLTcX	s	2007	14766	Super Why!
+3vM/UV	f	1964	39231	Man's Favorite Sport?
+3zUTe3	f	1997	714	Tomorrow Never Dies|Zajtrajšok nikdy nezomiera
+4+FrrL	f	1969	10536	The Italian Job
+4+FrrL	f	2003	9654	The Italian Job
+413294	f	1972	409885	Prvi splitski odred
+43OS9d	s	1991	4565	I'll Fly Away
+44d6Qq	f	1993	341553	Countess Dora
+45TFwI	s	2017	66788	13 Reasons Why|TH1RTEEN R3ASONS WHY
+47OfHz	s	1987	6056	The New Statesman
+47eWsY	s	2006	1447	Psych
+4BWf5U	s	2007	1215	Californication
+4DJWOz	f	2017	429199	The Other Side of Hope|Toivon tuolla puolen
+4DmMx4	s	2000	20575	A Place in the Sun
+4Dwck7	f	1909	894291	Dead Souls|Мёртвые души
+4GeatP	f	1911	193907	Defence of Sevastopol|Оборона Севастополя
+4HWQmn	f	2015,2016	258509	Alvin and the Chipmunks: The Road Chip|Alvin and the Chipmunks: Road Chip
+4J1m3f	f	1956	329043	Hostile Whirlwinds|Вихри враждебные
+4JOJuo	s	2025	249042	Adolescence
+4K3Lgy	f	1995	710	GoldenEye
+4KE5z7	s	2011	65710	Che Dio ci aiuti
+4LADWZ	f	1993	7007	Rising Sun
+4NRzD2	f	1957	268120	Monday or Tuesday|Ponedjeljak ili utorak
+4ONA8G	f	1942	27367	Mrs. Miniver
+4PIV1S	f	2005,2006	215	Saw II
+4PmU0p	f	1984	87	Indiana Jones and the Temple of Doom
+4QDWbj	f	2013,2014	76203	12 Years a Slave
+4QZx1Q	s	2011	39185	Vera
+4TexQ0	f	1916	53417	The Fireman
+4UP1sb	f	2011	114363	Koko and the Ghosts
+4WZcD4	f	1984	504521	Zadarski memento
+4Wg6cy	f	2015	382517	Open Season: Scared Silly
+4YNFV5	f	1986	28152	The Great Mission to Save Princess Peach!|スーパーマリオブラザーズ ピーチ姫救出大作戦!
+4YtJ35	s	2009	18165	The Vampire Diaries
+4a7SOJ	s	2023	236572	The Good Ship Murder
+4dmti0	s	2026	279471	Malcolm in the Middle: Life's Still Unfair
+4fsj8v	s	1998	52	That '70s Show
+4fxERJ	f	2025	1400743	DJ Ahmet
+4grISt	f	1998	115	The Big Lebowski
+4iXIFW	f	1978,1985	16241	The Boys from Brazil
+4jNtnm	f	2006	58	Pirates of the Caribbean: Dead Man's Chest
+4kfNl2	f	2020	454626	Sonic the Hedgehog
+4lkqSQ	s	2020	111111	Blood of Zeus
+4loiWD	s	2025	286822	Winx Club: The Magic Is Back|Winx Club : La magie est de retour
+4m7Quo	f	2014,2015	285027	Love Island|Otok ljubavi
+4nRkiu	f	1984	841	Dune
+4nRkiu	f	2017	432607	=
+4nRkiu	f	2021	438631	Dune
+4qTa6l	f	2026	1538497	Hexed
+4upSs6	f	2020,2021	580175	Another Round|Druk
+4w+xBj	f	1957	269307	It Was Not in Vain|Nije bilo uzalud
+4zqurC	s	1995	9867	The Sylvester & Tweety Mysteries
+5/RHEY	f	1977,1978,1979	28682	Emanuelle in America
+52/lvV	s	2021	120140	Elliott from Earth
+52B+fz	f	2010,2011,2012	53172	Henry's Crime
+57Bwnd	f	1946,1967	910	The Big Sleep
+57hH5t	s	2007	2919	Burn Notice
+58eCe7	f	1997	9427	The Full Monty
+59cxnd	s	2005	11553	Fifi and the Flowertots
+5CmFOt	f	2009	468171	In the Land of Wonders|U zemlji čudesa
+5D1TZS	f	1992	33	Unforgiven
+5E4LNr	s	2025	280945	Bon Appétit, Your Majesty|폭군의 셰프
+5E4d3j	f	2009	13804	Fast & Furious
+5EQoJl	s	1986	1786	Perfect Strangers
+5I5kA2	f	1979	325227	Whatever You Can Spare
+5II8/R	f	1982	50752	A Tight Spot|Tesna koža
+5Mx8O6	f	2014	303021	The Savior
+5O/qby	f	1953	195386	Devil's Canyon
+5Ob7kt	f	2026	1400336	Focker-in-Law
+5Q3xXL	s	1973	2180	Open All Hours
+5QG4qO	f	2024	889737	Joker: Folie à Deux
+5RVmKj	f	2011	77459	A Monster in Paris|Un monstre à Paris
+5UWsyJ	s	2024	132750	Dead Boy Detectives
+5WC0hQ	s	2006	2973	Life on Mars
+5WFXFQ	s	1999	512	Third Watch
+5Wdg8/	f	2008	12581	Shiva|Les Sept Jours
+5Xbasm	f	2004	1913	The Sea Inside|Mar adentro
+5Xif3/	f	2003	310	Bruce Almighty
+5YME/d	f	1984,1985	11368	Blood Simple
+5ZscA/	f	1951,1958	488	The African Queen
+5ZyH5z	f	2026	1315772	Minions & Monsters
+5a2Lcp	f	1970	458675	The Fed One|Hranjenik
+5ckxsZ	f	1978,1979	948	Halloween
+5eZKYx	s	2022	92749	Moon Knight
+5hS5GL	s	2002	16613	Tractor Tom
+5hTcC0	f	1911	438581	Anna Karenina|Анна Каренина
+5hnhaa	f	2021	734796	Don't Kill Me|Non mi uccidere
+5m59fH	s	1987	6056	The New Statesman
+5mcdBM	f	1997	49807	The Perfect Circle|Savršeni krug
+5pbH8d	f	2017	436343	On Body and Soul|Testről és lélekről
+5pe8/g	f	1971	292979	The Pine Tree in the Mountain|U gori raste zelen bor
+5ruiX8	f	1971	251241	Plastic Jesus
+5tHD6Q	f	2017	378236	The Emoji Movie|Emoji: La pel·lícula
+5tmpq7	f	1940	52859	The Long Voyage Home
+5v8EJs	f	2002	509216	24 Hours
+5vQtLS	f	1995,1996	1408	Cutthroat Island
+5w3S6W	s	2002	73964	Mi Gorda Bella
+5y696J	f	2004	13673	Christmas with the Kranks
+5z5an5	f	2005	308	Broken Flowers
+5zI4cp	f	1997	66010	An Air So Pure|Un air si pur...
+6+DafH	s	2020	104714	B Positive
+60uI6M	f	1970	11589	Kelly's Heroes
+617OvT	s	1996	2140	Everybody Loves Raymond
+66s3ll	f	1978,1979	15417	Every Which Way but Loose
+67zAGo	f	1949,1950,1953	15794	White Heat
+68DyCW	f	1915	618	The Birth of a Nation
+69KDog	f	2024	558449	Gladiator II|Gladiator 2
+6AlRbf	f	2007,2008	6973	In the Valley of Elah
+6BID69	f	1959	14698	Suddenly, Last Summer
+6BfBRZ	s	2003	711	Threat Matrix
+6C8ZqV	f	2006,2007	3683	Flags of Our Fathers
+6FDwUk	f	2004	54925	A Wonderful Night in Split|Ta divna splitska noć
+6FQq2z	f	2014	292994	Love or Death
+6G89Oz	f	1915	225038	Children of the Age|Дети века
+6GfgJU	f	1917	47653	The Immigrant
+6H/ScJ	f	2001	9799	The Fast and the Furious
+6ITnS6	f	1953	273433	=
+6ITnS6	f	1959	5544	Hiroshima mon amour
+6ITnS6	f	1995	136130	=
+6ITnS6	f	2009	142084	=
+6ITnS6	s	1995	47178	=
+6IlD2q	f	1936	1167324	=
+6IlD2q	s	1963	15179	Bolek and Lolek|Bolek i Lolek
+6JOBII	s	2003	1593	Joan of Arcadia
+6KSxPi	s	2019	92885	Blue's Clues & You!
+6MU56c	s	1943	71494	Golden Globes
+6MuZrA	s	2023	196454	Queen Charlotte: A Bridgerton Story|La reina Carlota
+6PSOT5	f	1936	17030	The Petrified Forest
+6RCQiC	s	2016	67915	Guardian: The Lonely and Great God|쓸쓸하고 찬란하神-도깨비
+6RIdfA	f	1990	316417	Hajde da se volimo 3
+6S/+fr	f	1944,1950	996	Double Indemnity
+6UE/Hi	f	2004	16131	Undertow
+6UMBbZ	f	2019	330457	Frozen 2
+6Wf/7a	f	1980	32030	Hopscotch
+6YQBzk	f	1964,1965,1967	391	A Fistful of Dollars|Per un pugno di dollari
+6dFyu4	f	1978	504064	Violet
+6fTasj	f	2000,2001	12570	England!
+6htIA1	s	2025	258742	All's Fair
+6iPRJy	f	2012	57800	Ice Age: Continental Drift
+6lt3mA	f	1991	10020	Beauty and the Beast
+6lt3mA	f	1992	280628	The Beauties and the Creep|Das Monster und die Schönen
+6lt3mA	f	2017	321612	Beauty and the Beast
+6mfkx4	f	2012,2013	82690	Wreck-It Ralph
+6n/YY+	f	1914	174102	Silent Witnesses|Немые свидетели
+6nn3Xc	f	2010	259732	Mother of Asphalt
+6nzFl0	f	1972	288832	Murder Case Zernik|Leichensache Zernik
+6pUeEL	s	2020	94372	FBI: Most Wanted
+6qBMQx	f	2019	299537	Captain Marvel
+6s8473	f	2011	118417	7 seX 7
+6uxKQl	f	1995	9560	A Walk in the Clouds
+6vAGT7	f	2022	675353	Sonic the Hedgehog 2|Sonic 2 : Le Film
+7+ajR9	f	1986,1987	11300	Something Wild
+70mzvG	s	2022	201992	The Rookie: Feds
+71EOYO	f	1987	708	The Living Daylights
+71s767	f	2016	283552	The Light Between Oceans
+72ogGG	f	1977	283777	Snowstorm
+75B4ub	f	1969,1970,1971	12529	Boot Hill|La collina degli stivali
+75G/aI	f	2006,2007	3509	A Scanner Darkly
+76xlkq	f	2003	33005	Mimic 3: Sentinel
+78uJUY	f	1989	942	Lethal Weapon 2
+7Acg84	f	2011	51481	Mean Girls 2
+7AmKRW	f	1995	1572	Die Hard with a Vengeance
+7CkALu	f	1984	469	Stranger Than Paradise
+7D06EI	f	2024,2025	661539	A Complete Unknown
+7ECFcw	f	2024,2025	823219	Flow|Straume
+7EI7TC	f	1980,1981	1955	The Elephant Man
+7Ey4/G	f	1913	192041	Uncle's Apartment|Дядюшкина квартира
+7GZ3gM	f	1994,1995	2124	Color of Night
+7GmxmV	s	2016	68073	The Loud House
+7GoivI	s	2021	117910	United States of Al
+7Iksis	f	1983	267180	Medeni mjesec
+7Jy40q	f	1932	691954	Sister Angelika
+7KaLky	f	1984	148034	The Elusive Summer of '68|Варљиво лето '68
+7LafKI	f	1979,1980	583	Monty Python's Life of Brian
+7MQw6K	f	2025	1404172	Sandbag Dam|Zečji nasip
+7OOvLR	f	1951,1952	56719	One Summer of Happiness|Hon dansade en sommar
+7PtFyO	s	2010	5573	Bella Calamidades
+7RSXrq	s	2021	85720	Shadow and Bone
+7UVqSc	f	1999,2000	10401	Girl on the Bridge|La Fille sur le pont
+7VIjVa	f	2005	9522	Wedding Crashers
+7VLKK4	s	2021	116250	Bling Empire
+7VUkni	f	2014	137106	The Lego Movie
+7ZLsKJ	f	1988,1989	380	Rain Man
+7ZnW0S	f	2000	476327	Je li jasno
+7azwNZ	f	1990	861	Total Recall
+7bXnLD	f	1971	681	Diamonds Are Forever
+7cWhIW	f	2000,2001	392	Chocolat
+7dV4TN	f	2014	157851	Maps to the Stars
+7eclF1	s	2016	67136	This Is Us
+7emXsM	f	1996	293830	=
+7emXsM	f	2004	594	The Terminal
+7emXsM	f	2018	385332	=
+7emXsM	s	2011	257147	=
+7emXsM	s	2024	237630	=
+7gx94k	f	1984	841	Dune
+7jxnUy	f	1939	292656	Tractor Drivers|Трактористы
+7k/mXs	s	1985,1986,1994	3266	North and South
+7lbo1c	f	2013	219064	Sickfuckpeople
+7mCU4i	f	1981	373873	High Voltage
+7n5hF9	f	1993	10436	The Age of Innocence
+7oTFRn	f	1943	111333	Chetniks! The Fighting Guerrillas
+7og8xn	f	2009	13475	Star Trek
+7rB5jQ	s	2008	7695	En nombre del amor
+7rXcSZ	f	2013,2014,2015	165463	The Priest's Children|Svećenikova djeca
+7yNwS+	f	2008	15365	Witless Protection
+8+6rw6	f	1998,2015	1283	Torrente, the dumb arm of the law|Torrente, el brazo tonto de la ley
+8+Gx/U	f	1970	1421549	Moji dragi dobrotvori
+8+KCd1	f	1998	944	Lethal Weapon 4
+8/Bm8v	f	2006,2007	1124	The Prestige
+8/JJ7R	f	2010,2011	38757	Tangled
+80xs8Y	f	1989	109393	Kala Bazaar
+82zILd	f	1968	10331	Night of the Living Dead
+838JeP	f	1986,1987	793	Blue Velvet
+84Tj28	f	2015	372385	Picnic|Piknik
+84fqo6	f	1982	269207	Zločin u školi
+869rJB	s	2015	68046	Nature Cat
+86OC9X	f	2006	9513	Garfield: A Tail of Two Kitties
+87k9nJ	f	1999,2000,2001	16112	The Adventures of Elmo in Grouchland
+8AGEiH	s	2018	76773	Station 19
+8APtem	f	2016	461415	Nighthawk
+8BOm1a	s	1960	1996	The Flintstones
+8CKKo3	f	2000,2001	146	Crouching Tiger, Hidden Dragon
+8EfNsB	s	2007	13091	Acorralada|Acorraladisqui
+8HHwi5	f	2005	20077	The Batman vs. Dracula
+8Hl/Ju	f	1955,1956	221	Rebel Without a Cause
+8J+gHt	f	1988,1989	859	Dangerous Liaisons
+8JU8Wr	f	1989,1990	249	The War of the Roses
+8JqpJp	f	1939	43838	Young Mr. Lincoln
+8KePFy	f	1986,1987	11873	The Color of Money
+8LxVvq	f	2006,2008	36617	The Hairy Tooth Fairy|El Ratón Pérez
+8NLX4O	f	1925	2981	The Lost World
+8NZsl/	s	2006	4626	Ugly Betty
+8OTmZW	f	2025,2026	1465563	A Poet
+8OdpJd	f	2000,2001	14805	Bait
+8RVNZ4	s	2003	11245	Angels in America
+8RzXBy	f	2026	1117898	The Cat in the Hat
+8SER/S	f	1997	330	The Lost World: Jurassic Park
+8Su+w8	f	2015,2016	263472	Knock Knock
+8U8hHA	f	2005,2006	25	Jarhead
+8UXBoa	f	2000,2001	63607	27 Missing Kisses
+8WBiOI	f	1990	28761	White Hunter Black Heart
+8XThpP	f	1955	267214	The Girl and the Oak|Djevojka i hrast
+8YgamY	s	2008	17035	Generation Kill
+8YxTXh	f	1947,1948,1950	30588	Monsieur Verdoux
+8ZPgiN	f	1979	474455	The Return
+8cFOWZ	s	2024	274556	Distant City|Uzak Şehir
+8czv1q	f	1915	618	The Birth of a Nation
+8d5yQH	f	1990,1991	12157	Green Card
+8dc6So	f	1978	20087	Dinner for Adele|Adéla ještě nevečeřela
+8dtNZe	f	2016	245913	Pelé: Birth of a Legend|Pele
+8e7Lkt	f	1936	2761	Secret Agent
+8eVLME	f	1996,1997	9716	Everyone Says I Love You
+8ftCdF	s	2024	225634	Monsters: The Lyle and Erik Menendez Story
+8gJP0s	f	1938	43155	Test Pilot
+8hBGX9	f	2021	597316	My Little Pony: A New Generation
+8iuD25	f	2001	15601	Scooby-Doo and the Cyber Chase
+8l3OGa	f	1981	127250	The Melody Haunts My Memory|Samo jednom se ljubi
+8m8T4W	f	2012,2013	141614	Little Brother, Big Trouble: A Christmas Adventure|Niko 2 – lentäjäveljekset
+8nAlOI	f	2013	109451	Cloudy with a Chance of Meatballs 2
+8nYgr1	f	1968	127083	It Rains in My Village
+8na0AO	s	2021	133490	Yargı
+8oPcSt	f	2026	1297842	Goat
+8ox95b	f	1910	567342	Peter the Great|Пётр Великий
+8rOzLn	f	1973	15171	Charlotte's Web
+8wWn6F	s	2024	253361	The Life You Wanted|La vita che volevi
+8yjSqI	f	2006,2007	1247	The Good Shepherd
+9/pmhL	s	1992	10959	Later... with Jools Holland
+908g6L	f	1974,1975,1976	8333	The Taking of Pelham One Two Three
+908g6L	f	2009	18487	The Taking of Pelham 123
+926J3o	f	2018	495193	Benji
+92lIH9	f	2006,2007	1523	The Last King of Scotland
+92tXCz	f	1991	280	Terminator 2: Judgment Day|Terminator 2
+935UR8	f	2018	260513	Incredibles 2
+94DDcT	f	1964	266091	Prometheus of the Island|Prometej s otoka Viševice
+96M/Dv	f	2003	10735	What a Girl Wants
+96YLek	f	1988	197514	My Uncle's Legacy|Život sa stricem
+97Il0v	f	2011	41513	The Smurfs
+99LKDF	f	1982	6217	Cat People
+99Zk/t	s	2007	34901	Angel's Friends
+99g/UT	f	2016	394645	De Premier
+9D9m3p	f	2008	10527	Madagascar: Escape 2 Africa
+9DEJVH	s	2022	92783	She-Hulk: Attorney at Law
+9EHR8K	f	1993,1994	25466	Acción mutante
+9FIoJ4	f	2004,2005	10625	Mean Girls
+9H0vr1	f	1970	502544	The Way to Paradise
+9Imw3S	f	1980	11977	Caddyshack
+9JBgld	f	2021	550205	Wish Dragon
+9KGDTv	s	1993	580	Star Trek: Deep Space Nine
+9Kz0u8	s	2020	93741	Jurassic World Camp Cretaceous
+9PYUXD	f	1982,1983	24226	The Verdict
+9QfZcD	f	2021,2022	681260	Maya the Bee: The Golden Orb
+9Qk6qf	f	1993,1994	1245	The Remains of the Day
+9T7R/m	f	2002	509008	Remembrance of Georgia
+9U9luL	f	1946	932	Murderers Among Us|Die Mörder sind unter uns
+9VF7zd	f	1997,1998	489	Good Will Hunting
+9X5MCx	f	1998,1999	9732	The Lion King II: Simba's Pride
+9YiNjO	f	2004	140	Bad Education|La mala educación
+9b1oK5	s	2001	4601	Law & Order: Criminal Intent
+9bDtOt	f	2016	368940	Robinson Crusoe
+9bdfeY	s	2001	4601	Law & Order: Criminal Intent
+9cZ7lx	f	1980	11977	Caddyshack
+9fPXyp	f	1963	419578	The Man in the Photograph|Čovjek sa fotografije
+9gsZ3l	f	1980,1981	525	The Blues Brothers
+9iYWba	s	1995	205775	Acapulco, cuerpo y alma
+9ki1Mf	f	2014	301932	Number 55
+9lY4kl	f	2021	598331	Rumble
+9lY4kl	s	1995	314949	=
+9mAlM7	f	1977,1978,1979	11586	Exorcist II: The Heretic
+9mOgd8	f	1995,1996	11359	The Indian in the Cupboard
+9p7WK1	f	1992	812	Aladdin
+9p7WK1	f	2009	25868	=
+9pK6I9	f	1953	804	Roman Holiday
+9q4yGr	f	2012	95775	Clip|Klip
+9r6naj	f	1927,1929	939	The Jazz Singer
+9vPecM	f	1992,1993	766	Army of Darkness
+9vzflu	s	2023	221486	Bookie
+9y3iXW	f	1994,1995	2164	Stargate
+A+KCS3	f	2017	448779	The Jungle Bunch|Les As de la jungle
+A+XQdU	f	1978,1979	11327	Midnight Express
+A+ynTU	f	2016	1067125	It Was All Just a Good Dream
+A/bwud	f	2015	227973	The Peanuts Movie
+A2gL9C	f	1996	12123	Chain Reaction
+A2n6Ej	f	1912	285951	The Beautiful Lukanida|Прекрасная Люканида, или Борьба рогачей съ усачами
+A4BsIy	f	1976	38817	Train in the Snow|Vlak u snijegu
+A544zA	s	2013	59375	Liv and Maddie
+A5jLcO	f	1910	190782	The Water Nymph|Русалка
+A5uM+x	s	1991	2617	Step by Step
+A6I97C	f	1966,1969	13377	Dr. Seuss' How the Grinch Stole Christmas!
+A6I97C	f	2000	8871	How the Grinch Stole Christmas|Dr. Seuss' How the Grinch Stole Christmas
+A6TBkf	f	2007,2008	4347	Atonement
+A7lO+d	f	1998,2000	51300	The Barber of Siberia|Сибирский цирюльник
+A8A7My	f	2002,2003	2755	About Schmidt
+A9IRxd	f	1983,1984	11050	Terms of Endearment
+A9kJ4X	f	2022,2023	932083	How I learned to fly|Leto kada sam naučila da letim
+AA+2Cb	f	2005	116	Match Point
+AA+2Cb	s	2005	1450	The Closer
+AAqMjI	f	1992	364	Batman Returns|Batman : Le Défi
+ABUAsK	f	1951,1952	2769	An American in Paris
+ADqjNX	f	1958	84079	A Time to Love and a Time to Die
+AEqnne	f	1995	246384	Crime that Changed Serbia
+AFLK8Z	f	2007,2008	7345	There Will Be Blood
+AHC61R	s	2023	156819	Rabbit Hole
+ALkLjw	f	1915	132446	Daydreams|Грёзы
+AMx6XY	f	1910	160528	Life and Death of Pushkin
+ANUwXE	f	1990,1991	28090	Maniac Cop 2
+AO7nvz	f	1998	13151	Scooby-Doo on Zombie Island
+APEVo7	f	1983	1642694	=
+APEVo7	f	2002	423	The Pianist
+APo1iI	f	1991	341552	Story from Croatia
+AQOxkT	f	2016	408436	Quit Staring at My Plate
+ASmuOM	f	2008	217	Indiana Jones and the Kingdom of the Crystal Skull
+AV0Vnv	s	2017	84903	A Year to Remember|Oh, wat een jaar!
+Aa/bec	f	1970,1971	26617	Five Easy Pieces
+AaqoST	f	2026	1318621	Descendants: Wicked Wonderland
+AcbgM9	f	2004,2006	55135	When I Grow Up, I'll Be a Kangaroo|Kad porastem biću Kengur
+AdPrEU	f	1948,1949	5156	Bicycle Thieves|Ladri di biciclette
+AdhyNg	f	2016	379990	Anything for Love
+AeRGhu	f	1961	248	Pocketful of Miracles
+AhuRnd	f	1970,1971	10112	The Aristocats
+Ainwzt	s	1993	2352	The Nanny
+Ak0SYy	f	1937	31530	Shall We Dance
+AkvilQ	s	1993	657	Rocko's Modern Life
+AlBEYA	f	1987	24787	Scooby-Doo Meets the Boo Brothers
+AlUT/A	f	2023,2024	939338	Epic Tails|Pattie et la Colère du Dragon
+AlqJVo	f	1987	267185	A Little Bit of Soul
+Alxy+r	f	2026	1083381	Backrooms
+AmYKy0	f	1941,1946	15	Citizen Kane
+AoDVYp	f	2010	18823	Clash of the Titans
+AofT1F	f	1997	330	The Lost World: Jurassic Park
+ApP0SW	s	2014	46648	True Detective
+As2btY	s	2024	265156	Deceitful Love
+Aud8sJ	f	1986,1987	11120	The Mosquito Coast
+Aw2fG3	s	2005	246	Avatar: The Last Airbender
+AwvXpc	f	1966,1967	6644	El Dorado
+Awx25P	f	2013,2014	152601	Her
+AxG91k	f	2013	59859	Kick-Ass 2
+AytkVw	f	1976,1977	37774	The Last Tycoon
+B//4hf	f	1964,1965	757	Murder Most Foul
+B/Y7gS	s	2026	295780	Life, Larry and the Pursuit of Unhappiness
+B0q63L	f	1992	772	Home Alone 2: Lost in New York
+B3isP6	f	2025	991494	The SpongeBob Movie: Search for SquarePants
+B4vWq8	f	1978,1979,1980	31657	Coming Home
+B55Qic	f	2017	443873	The Dissidents|Sangarid
+B5RTgl	f	1967,1968	37247	The Graduate
+B67hiU	f	1944	13321	Lifeboat
+B7jEU9	s	2011	1399	Game of Thrones
+BBs79t	f	2011	48988	Hall Pass
+BCBtNl	s	2013	60625	Rick and Morty
+BD2rjV	f	2001	9397	Evolution
+BDE/Tz	f	1991	377002	Providence
+BEz034	f	1982	78	Blade Runner
+BFVgBs	f	2014	287100	Don't Breathe
+BH332N	f	2021	527774	Raya and the Last Dragon
+BHqwrV	f	2018	551476	Good Day's Work
+BIOcpg	s	2018	79744	The Rookie
+BIRx8K	f	2003	10715	Looney Tunes: Back in Action
+BIZaMg	f	1999	404	The Straight Story
+BJutvG	f	2006,2007	9948	The Fox and the Hound 2
+BK+gIX	f	2003	6466	Freddy vs. Jason
+BK9O2Q	f	2010	20352	Despicable Me
+BKkOHq	f	1988	9013	Midnight Run
+BLTeXU	s	2004	3428	Super Robot Monkey Team Hyperforce Go!
+BM+m+n	f	2022,2023	1053812	Thomas & Friends: The Mystery of Lookout Mountain
+BMusrv	s	2010	44308	The Scent of Rain in the Balkans
+BQX5vP	f	2006,2007	1165	The Queen
+BQX5vP	s	2022	130950	=
+BTCrPt	f	1986	9994	The Great Mouse Detective
+BUISw7	f	1914	151491	The Girl from the Street|Дитя большого города
+BVnzP0	f	2000	10468	28 Days
+BXBEuA	f	1997,1998	2255	Chasing Amy
+BYU3bO	f	2001,2002,2003	129	Spirited Away|千と千尋の神隠し
+BYaYTG	f	2006,2007	1372	Blood Diamond
+BZF/qb	s	2010,2011	33765	My Little Pony: Friendship Is Magic
+BZrw8q	f	2005,2022	674	Harry Potter and the Goblet of Fire
+Bd+gA0	f	2004	163	Ocean's Twelve
+BeIyOs	s	2012	34391	Ultimate Spider-Man
+BeJ14D	f	2010	10193	Toy Story 3
+BgBOKi	s	1977	19649	Jesus of Nazareth
+Bgi4Wd	f	1999,2000	8649	Bringing Out the Dead
+BiIPHm	f	2000,2001	3981	What Women Want
+BoQtP8	s	2001	14853	O Clone
+Br6i8y	f	2005	458176	Two Players from the Bench
+BrSrLu	f	2011	8967	The Tree of Life
+BsSpRV	f	2007	5176	3:10 to Yuma
+Bt7Tqm	f	2002	2675	Signs
+BvO5tI	f	1973,1974,1975	11561	Sleeper
+BwQXDF	f	2023	447365	Guardians of the Galaxy Vol. 3
+Bx/lhY	f	2024	1019317	Stolen|Stöld
+ByekzN	f	1915	618	The Birth of a Nation
+C2Rug0	f	1956	187790	Gunslinger
+C40wC6	f	2014	157353	Transcendence
+C4i8wH	f	1985,2005	50063	He-Man & She-Ra: A Christmas Special|He-Man & She-Ra
+C4noKw	f	1982,1983	262	The King of Comedy
+C5izAz	f	2006	773	Little Miss Sunshine
+C6/fVg	s	2011	31586	La Reina del Sur
+C7tjbE	f	2013	146239	Delivery Man
+C8b2UC	f	2011	259735	Daddy
+CAI+/t	f	1985,1986,1987	62429	Peter-No-Tail in Americat|Pelle Svanslös i Amerikatt
+CBGmZt	f	1943	74713	Forces occultes
+CBejZK	f	1969	13675	Frosty the Snowman
+CFalk2	f	2021,2022	663260	Black Box|Boîte noire
+CGjzt0	f	1997	38816	Lapitch the Little Shoemaker|Čudnovate zgode šegrta Hlapića
+CJ5wCy	s	2009	18165	The Vampire Diaries
+CJ74ts	f	2012	218419	Ace of Spades: Bad Destiny|As pik - loša sudbina
+CKJC4X	f	2024	1156966	Beautiful Rebel|Sei nell'anima
+CL+Ggv	f	2013	138843	The Conjuring
+CLYwnh	f	2001	644	A.I. Artificial Intelligence
+CPovu6	f	2013,2014	152532	Dallas Buyers Club
+CSVf6R	f	1964	4727	The Gendarme of Saint-Tropez|Le Gendarme de Saint-Tropez
+CTIq7j	f	1978,1979	15867	Interiors
+CTM+Qs	f	1957	266685	Master of His Own Body|Svoga tela gospodar
+CTqQQC	f	2004,2005	4935	Howl's Moving Castle|ハウルの動く城
+CViR93	f	1994,1995,1996	2292	Clerks
+CVjmvI	f	1992,1993	9361	The Last of the Mohicans
+CVv7+9	s	2025	271855	Sandokan
+CWUvHK	s	2011	35094	Wild Kratts|Go Wild! Mission Wildnis
+CY0BsU	f	2016	259693	The Conjuring 2|The Conjuring 2: The Enfield Poltergeist
+CaG0bN	f	1989,1990	2978	Ghostbusters II
+CcPlVt	f	2026	1170608	Dune: Part Three
+CeCan4	s	2009	5148	Stargate Universe
+CflznW	f	2007,2010	74994	Armin
+ChMuVy	f	2010	12155	Alice in Wonderland
+CkyDmA	s	2020	96462	It's Okay to Not Be Okay|사이코지만 괜찮아
+CnGLrR	s	2025	286801	Monster: The Ed Gein Story
+CovyGN	f	1959	213	North by Northwest
+CpuipD	f	2017	274862	The Lego Ninjago Movie
+CqJyAy	f	1997	78694	The Fearless Four|Die furchtlosen Vier
+CsagYX	s	2005	13093	La Madrastra
+Cuy4J1	f	1981	86285	Hard Country
+CvO9MR	s	1990	3020	The Little Flying Bears|Mali leteći medvjedi
+CwSTH+	f	2009	23128	The Cove
+Cwabk0	f	2000	5551	Space Cowboys
+Cww2zZ	f	1998	857	Saving Private Ryan
+Cwxm1u	f	1996	9566	The Fan
+Cx81fJ	f	2002,2003	1809	The Rules of Attraction
+CxaKfs	f	2023,2024	676575	Cricket & Antoinette|Cvrčak i mravica
+CzCmmU	s	2011	34307	Shameless
+CzSYBQ	f	1968	69355	Kekec's Tricks|Kekčeve ukane
+D+If8V	f	2000	125696	Cashier Wants to Go to the Seaside
+D/oT8W	s	2013	78542	Fırıldak Ailesi
+D0oBKZ	s	1990	1892	The Fresh Prince of Bel-Air
+D1Sm53	f	1985	493045	Love Letters with Intent
+D3Rxxl	f	1998	2671	Ring|リング
+D3qctl	f	1980,1981	16619	Ordinary People
+D5jdQ7	f	2023	1114901	Take Care of Maya
+D6+q2z	f	2009	17654	District 9
+D86F7K	f	1939	770	Gone with the Wind
+D8KcxI	f	1992	34490	The Freddie Mercury Tribute Concert for AIDS Awareness
+D9dcpI	f	2015	342927	3-Headed Shark Attack
+DAqPmW	f	1991	274	The Silence of the Lambs
+DB2/qw	f	1963	1837989	Zapruder film
+DCwLAA	f	1989	365354	A Man Who Liked Funerals
+DD+9Y5	f	2016	330459	Rogue One|Rogue One: A Star Wars Story
+DDehQ6	f	2016	408267	Godless|Безбог
+DGO7RO	f	1964	24192	The Gospel According to St. Matthew|Il Vangelo secondo Matteo
+DH3TOA	f	1988	356035	Sokol Did Not Love Him
+DIaKxl	f	2016	234004	Ratchet & Clank
+DLwkOv	f	2009	397481	The Man Under the Table
+DMTAeb	s	2024	240932	Wild Cards
+DQ/RbK	f	2023	980078	Winnie-the-Pooh: Blood and Honey
+DQTRV/	f	1999	550	Fight Club
+DSjgZL	f	2012	100183	Outpost: Black Sun
+DUqIjL	f	2005,2006	1546	Thumbsucker
+Dg6EK0	f	2022	862965	Emily the Criminal
+DgR/L8	f	2005	14097	The 9th Company|9 рота
+DhVO84	f	2017	137116	Smurfs: The Lost Village
+DkzKvh	f	2017,2018	467675	Memoir of War|La Douleur
+DmQ2+u	s	2006	204496	Mundo de Fieras
+DoVnf1	f	1949,1950	18712	Sands of Iwo Jima
+Doum4r	s	2022	110492	Peacemaker
+Dr3ahu	s	2019	94796	Crash Landing on You|사랑의 불시착
+DrtVFr	f	2006	582	The Lives of Others|Das Leben der Anderen
+DszJ1J	f	2005,2025	1895	Star Wars: Episode III – Revenge of the Sith|Star Wars Episode III
+Du55UK	f	1940	10895	Pinocchio
+Dwpzqb	s	2021	93749	Dr. Death
+DyCtGD	f	1987	197512	Officer with a Rose
+Dz9nsF	f	1980	694	The Shining
+DzhlzU	f	2011,2012	79777	In the Land of Blood and Honey
+E/lDaZ	f	1920,1921,1922	402625	=
+E/lDaZ	f	1930	266265	=
+E/lDaZ	f	1931	460688	=
+E/lDaZ	f	1943	325815	=
+E/lDaZ	f	1944	43501	=
+E/lDaZ	f	1955	4822	=
+E/lDaZ	f	1967	670235	=
+E/lDaZ	f	1969	1020227	=
+E/lDaZ	f	1980	1261621	=
+E/lDaZ	f	1999	289502	=
+E/lDaZ	f	2024	1365744	=
+E/lDaZ	s	2007	21595	Dudaktan Kalbe
+E2o18A	f	1927,1929	28966	Wings
+EA2jtf	f	1977	11834	Jabberwocky
+EE4b0z	f	2002	341256	Headnoise
+EEgYpm	f	1999,2000	863	Toy Story 2
+EF8awc	f	1961	284217	The Emperor's New Clothes
+EIJ2y4	f	1941	24197	Mr. & Mrs. Smith
+EIJ2y4	f	2005	787	Mr. & Mrs. Smith
+EIh9qI	f	2010,2011	41211	Heartbreaker|L'Arnacœur
+EKLhzM	f	1968	283442	I Have Two Mothers and Two Fathers|Imam dvije mame i dva tate
+EKa3Vz	s	2003	5405	Pretty Guardian Sailor Moon
+EKgZaG	f	1965	213104	Pinocchio in Outer Space|Pinocchio dans l'espace
+ELE0Uj	f	2003	364878	The One Who Will Stay Unnoticed
+EO8tku	s	2024	271050	Rise of the Raven|Hunyadi
+EP9Jr8	s	2014	73038	Kate & Mim-Mim|Kate et Mim-Mim
+ER7thR	f	2009,2010	8952	I Love You Phillip Morris
+ESK4Zo	f	1969	3116	Midnight Cowboy
+EURVI7	f	1993,1994	7984	In the Name of the Father
+EVGaze	f	1983	1892	Star Wars: Episode VI – Return of the Jedi
+EVHQeF	s	1999	1398	The Sopranos
+EVVGbO	f	1942	18790	Across the Pacific
+EWODDM	f	2007,2009	7347	Elite Squad|Tropa de Elite
+EWqer4	f	1971,1972,1999	39993	Short Night of Glass Dolls|La corta notte delle bambole di vetro
+EYlKVu	f	2012	150709	The Christmas Consultant
+EaJJGR	f	2005	921766	Freedom from Despair
+Eabot6	f	1972	90617	Walter Defends Sarajevo|Valter brani Sarajevo
+Ebfyoq	f	1997	714	Tomorrow Never Dies|Zajtrajšok nikdy nezomiera
+EdT7WT	f	2006,2007	2295	Clerks II
+EeELQ/	f	1968,1969	335	Once Upon a Time in the West
+Eei/iF	f	2016	335796	Ouija: Origin of Evil
+Ef34R3	f	2014	289483	These Are the Rules
+EhdSDg	f	1996	2045	Unforgettable
+Ejjan9	s	2003	63202	Alarm für Cobra 11 – Einsatz für Team 2
+EnwAcG	f	2004	2791	The Chronicles of Riddick: Dark Fury
+EoQrgB	f	2016	283521	Falsely Accused
+EpfstB	f	2015	263109	Shaun the Sheep Movie
+EpxklM	f	1971	31648	The Twelve Chairs|12 стульев
+Eqg+qA	f	1991,1992	1598	Cape Fear
+EsHJiS	f	1996	14646	Family Resemblances|Un air de famille
+EyArrT	f	1972	573	Frenzy
+EzT183	f	1985,1986	546981	Ne daj se, Floki
+EzbH6Z	f	2022,2025	76600	Avatar: The Way of Water
+EzdfuY	s	2020	85949	Star Trek: Picard
+EzwDEb	f	1941,1942	43266	How Green Was My Valley
+F0BNql	f	2001	65364	Sexual Predator
+F0EZ5a	s	2021	116179	Il commissario Ricciardi
+F0K9Vl	f	1971	142148	One More Train to Rob
+F164KO	f	2015,2026	332349	The Little Gangster|De Boskampi's
+F2KRHB	s	2003	4835	Frauentausch
+F39qOE	f	2005,2016	30238	Earthlings
+F3F5Uk	f	2004,2005	18701	Being Julia
+F3XNss	f	2016	316023	Mike and Dave Need Wedding Dates
+F51SpV	f	1979,2019	28	Apocalypse Now
+F5GQX6	s	1987	4239	Married... with Children
+F5RVLZ	f	1995	807	Seven
+F8Zkbb	f	1989	11895	Police Academy 6: City Under Siege
+F9yv6z	s	1995	9867	The Sylvester & Tweety Mysteries
+FA86he	f	1946	372682	Guard 13|13. revír
+FAwQHA	f	1997	1639	Speed 2: Cruise Control
+FCGGOl	f	1940,1942,1952	756	Fantasia
+FCiBLJ	f	2018	446894	Smallfoot
+FD4fx7	f	2007	2252	Eastern Promises
+FDK4Ss	s	2016	67175	Elena of Avalor
+FE0Zu8	f	2007	4512	The Assassination of Jesse James by the Coward Robert Ford
+FEYvB7	s	2020,2021,2022	101048	Doc - Nelle tue mani|Doc
+FFFsxN	s	2003	2284	Teenage Mutant Ninja Turtles
+FFFsxN	s	2012	51817	Teenage Mutant Ninja Turtles
+FFaSCH	f	2004	435	The Day After Tomorrow
+FGai/z	f	1980,1985	10935	Heaven's Gate
+FGai/z	s	2009	117926	Paraíso
+FGwDIz	s	2024	254344	Marconi - L'uomo che ha connesso il mondo
+FIOgqW	f	1977	503896	Fliers of the Open Skies
+FJfBvM	s	1990	549	Law & Order
+FKIb6U	f	2012	50620	The Twilight Saga: Breaking Dawn – Part 2
+FMNhnY	f	1977	11834	Jabberwocky
+FNkZox	f	1996,1997	409	The English Patient
+FOZJKc	s	2023	236921	Vuelve a mí
+FPu+1I	f	2006	13364	Deliver Us from Evil
+FQvSPE	s	2017	66292	Big Little Lies
+FR52ob	f	2017	417320	Descendants 2
+FRN0ee	f	1966	381995	Looking Into the Eyes of the Sun|Pogled u zjenicu sunca
+FRRwbM	f	1964,1965	26782	Shadows of Forgotten Ancestors|Тіні забутих предків
+FSqdpT	s	2026	224263	Stranger Things: Tales from '85|Stranger Things
+FTGKr5	f	1955,1956	10340	Lady and the Tramp
+FWzTNy	f	2018	537681	Giant Little Ones
+FXYkm0	f	1969	27375	Salesman
+FYRoDj	f	1971,1972,1973	167286	Romance of a Horsethief|Il romanzo di un ladro di cavalli
+FaQId3	f	2007,2008,2010	1268	Mr. Bean's Holiday
+FaaejQ	f	2014	227783	The Nut Job
+FeEckx	s	1989	2685	Family Matters
+Ff0saf	f	1979	100205	Baby Snakes
+FgA5SG	f	1995,1996	4584	Sense and Sensibility
+FgCN2Y	f	2002,2003	9932	Analyze That
+Fhd4rW	f	2003	12	Finding Nemo
+FjSgjG	s	2025	252193	Last Samurai Standing|イクサガミ
+FmFAR9	f	2025	1497970	Tom and Jerry: Forbidden Compass|猫和老鼠：星盘奇缘
+FmNLWH	f	1998	341558	Transatlantic
+FpY29T	s	2014	61565	The Brokenwood Mysteries
+FsSMfS	f	1999,2000	1715	The Cider House Rules
+FtP++S	f	2010	41439	Saw 3D
+FuKqGK	f	1961	497082	The Rejected
+FvpEPQ	f	2012	76492	Hotel Transylvania
+FwKdRM	f	1992,1994	9264	Poison Ivy
+Fwkvwn	s	2024	194764	The Penguin
+Fz9jwt	f	1985	444115	From One Friday to the Next
+Fzqf3Q	f	1992,1993	6114	Bram Stoker's Dracula
+G+btsI	f	1987,1988	865	The Running Man
+G2L1+i	f	2003	21250	Charlotte's Web 2: Wilbur's Great Adventure
+G2bvSU	f	1989	8491	Weekend at Bernie's
+G3fQzu	f	1986,1987	10776	Little Shop of Horrors
+G3frgr	s	2021	153459	Silence
+G56vEj	f	1960	43031	Devi|দেবী
+G5K/ug	f	1996	27681	Wish Upon a Star
+G77lnu	f	1959	261032	Jons und Erdme
+G7AuOh	f	2018,2019	324857	Spider-Man: Into the Spider-Verse|Spider-Man
+G8AOpf	s	2013	1429	Attack on Titan|進撃の巨人
+G8tdYw	f	2024	1125311	Imaginary
+G9Hp6Z	s	1985	1678	The Golden Girls
+G9MZ7n	f	1985	31410	My Sweet Little Village|Vesničko má středisková
+G9uqlG	f	2012	59962	This Means War
+GALW1i	s	1999	688	The West Wing
+GCqtPQ	f	2003	44181	National Lampoon's Gold Diggers
+GEJX0n	f	2011	70057	Dragon|武俠
+GGR0mB	f	1993,1994	9559	A Perfect World
+GIMWhG	f	2003	269231	Infection
+GIRcaH	f	1977,1978	11009	Saturday Night Fever
+GIjMLj	f	2022	997659	Safe Place|Sigurno mjesto
+GJ/qBg	f	2009	18239	The Twilight Saga: New Moon
+GJOpTJ	s	2015	62650	Chicago Med
+GJSFfH	f	1981	699	For Your Eyes Only
+GJv7Sh	f	2000	19349	Up in Smoke Tour
+GKzpoZ	f	1987,1991	19933	The Brave Little Toaster
+GL8G2s	f	2015	252838	The Wedding Ringer
+GLQCBm	s	1998	105	Sex and the City
+GLrVpg	f	2011,2013	59238	Jesse Stone: Innocents Lost
+GMZKnn	f	1925,1926,1927	64398	The Pleasure Garden
+GMo57p	f	1978	283413	Court Martial
+GN3UcU	f	1917	95242	The Dying Swan|Умирающий лебедь
+GNDQRV	f	2001,2002	1999	In the Bedroom
+GNaslF	f	2007,2008	8267	The Pope's Toilet|El baño del Papa
+GOBtoN	f	2011	74328	Ice Road Terror
+GOq5lP	f	1918	174895	Be Silent, My Sorrow, Be Silent|Молчи, грусть, молчи
+GQM/zz	s	2013	58981	The Thundermans
+GQRaIS	f	2014	243683	Step Up: All In
+GQZ8u1	s	2024	271014	Valley of Hearts|Siyah kalp
+GRpdJ8	s	2009	21494	V
+GS4K79	s	2019	83677	The Pleasure Principle|Princip slasti
+GSdKn1	f	1994	1637	Speed
+GSu+13	f	1995,1996	63	12 Monkeys
+GU0Eva	f	2012,2013	96724	Anna Karenina
+GUAsOX	f	1998	51022	The Wounds|Ране
+GUkfHZ	f	2016	209112	Batman v Superman: Dawn of Justice
+GWqW4M	f	2025	950387	A Minecraft Movie
+Gb73Uu	f	2001	8835	Legally Blonde
+Gbthn8	f	1985	10849	The Purple Rose of Cairo
+GbzBB+	f	1980	1891	Star Wars: Episode V – The Empire Strikes Back|Star Wars: Episode V
+GdTUnX	f	2014,2015,2016	285191	Captain Sabertooth and the Treasure of Lama Rama|Kaptein Sabeltann og skatten i Lama Rama
+Gf+0xh	f	2008	24411	The Shepherd: Border Patrol
+GhOco8	f	2010	11324	Shutter Island
+Ghaifl	f	2005	10320	The Ring Two
+GiLVsQ	s	2011	230632	Krv nije voda
+GifKQ/	f	1982	9387	Conan the Barbarian
+GifKQ/	f	2011	37430	Conan the Barbarian
+GimFaf	s	2015	67098	Shimmer and Shine
+GkujXW	s	2010	1402	The Walking Dead
+GlpdMk	f	1993	2019	Hard Target
+Gp7WJH	f	2000,2023	98	Gladiator
+GpeSaI	f	1958	4412	Les Misérables
+GpeSaI	f	2012,2013	82695	Les Misérables
+GpvZ2P	f	2011,2012,2013	82448	Simon and the Oaks|Simon och ekarna
+Gs/+vk	f	1964,1965	10604	Zorba the Greek
+GsVsyc	f	2023,2024	459003	Mavka: The Forest Song|Мавка. Лісова пісня
+Gsg8d6	f	2013,2014	205048	Oggy and the Cockroaches: The Movie|Oggy et les Cafards, le film
+Gsg8d6	s	1998	2777	Oggy and the Cockroaches|Oggy et les Cafards
+Gskd7o	f	2001,2002	120	The Lord of the Rings: The Fellowship of the Ring
+Gu+Vs2	s	2004	4607	Lost
+GxhKwy	f	2006	9836	Happy Feet
+Gzj+In	f	1956,1957	43261	The Benny Goodman Story
+H/l67e	f	2000	2123	Me, Myself & Irene
+H/mopm	f	2017,2018	406997	Wonder
+H1QlGX	f	2018	451877	I Think We're Alone Now
+H2PC4c	f	2005,2006	1830	Lord of War
+H4kAE3	f	1979,1980,1983	202433	Battle of the Eagles|Partizanska eskadrila
+H61Yk1	f	1997,2008	1281	Bean
+H7R46l	f	1948	1580	Rope
+HBG1lv	f	1966,1967	789	Closely Watched Trains|Ostře sledované vlaky
+HGStur	f	1999,2000,2001	1893	Star Wars: Episode I – The Phantom Menace
+HKq8VQ	f	2002	9533	Red Dragon
+HLGHel	s	2015	67098	Shimmer and Shine
+HLOmuG	f	2005	953	Madagascar
+HOoeE/	f	2014	225565	That Awkward Moment
+HPIRe5	f	2009	8355	Ice Age: Dawn of the Dinosaurs
+HQLRul	f	2003,2004	14926	Uptown Girls
+HQmZNc	f	2001	260495	The Last Will
+HSUhwT	f	2024	762509	Mufasa: The Lion King
+HSbCGE	f	2014	287505	The Reaper
+HUPrGb	s	2008	51301	Hal a tortán
+HVFuDn	s	2003	75184	The adventures of Marco & Gina
+HXPzfs	f	1973,1976	203	Mean Streets
+HZFs82	f	1999	36643	The World Is Not Enough
+HZTsKl	f	2004,2005	9675	Sideways
+HabMfO	f	2024	1127166	The Tearsmith|Fabbricante di lacrime
+Hah3fZ	f	2009	14160	Up
+Hdh/LD	f	1994,1995	8011	Highlander III: The Sorcerer|Highlander III
+HdjU5U	f	1962	1628	Jules and Jim|Jules et Jim
+HeckCI	f	1999,2000	334	Magnolia
+HedC8T	s	1990	4327	Mr. Bean
+HefHcC	f	1951,1952	828	The Day the Earth Stood Still
+HefHcC	f	2008	10200	The Day the Earth Stood Still
+HfYVkx	s	1983	7246	Blackadder
+HhnTbF	f	1979	337280	Slow Motion
+HhpEYl	f	1987,1989,1990	314008	Hajde da se volimo
+HiAcsR	f	2020	719410	Your Name Engraved Herein|刻在你心底的名字
+HkdJ3v	f	2012,2013	141614	Little Brother, Big Trouble: A Christmas Adventure|Niko 2 – lentäjäveljekset
+HmAmGK	f	1978	467628	Arrive Before Daybreak
+Hnf+gp	s	2023	120998	Poker Face
+HonVUi	f	2000	10641	Autumn in New York
+HonfaN	f	1954	17729	The Glenn Miller Story
+HpOPk2	s	2007	14929	Heartland
+HsM/kF	s	2007	49601	Elveda Derken
+HsxD35	f	1995	8963	Crimson Tide
+HtrhZQ	s	2014	64198	Blaze and the Monster Machines
+HvVFWH	f	2015	285783	The Walk
+HvcTZB	f	1993,1994	329	Jurassic Park
+HwaxEj	f	1997	508998	Treća žena
+I+R+cD	f	1969	364276	When You Hear the Bells
+I0wwt9	f	1979	221007	The Man to Destroy|Čovjek koga treba ubiti
+I1loh/	f	1974	1641994	Pravednik
+I1xKG/	f	1999	9946	End of Days
+I22kjB	f	1959	239	Some Like It Hot
+I2T/Fm	f	1917	174735	To Happiness|За счастьем
+I4/ERG	f	2014	375865	The Little Gypsy Witch|Duh babe Ilonke
+I5LVfr	f	1961	363029	Pustolov pred vratima
+I5nMCK	s	2006	5463	Just the Two of Us
+I5nMCK	s	2007	322653	=
+I6MGp3	f	2005	9738	Fantastic Four
+I6aqsD	f	2015,2016	334922	Sparrows|Þrestir
+I7ABSp	f	1971,1972	185	A Clockwork Orange
+I7iV4H	f	2025	1247811	Wind, Talk To Me
+I7kV0G	f	2011	10195	Thor
+I9GKXC	s	2003	2566	Dead Like Me
+I9TFXd	s	2014	61565	The Brokenwood Mysteries
+IEXzJV	f	1977,1978	840	Close Encounters of the Third Kind
+IH1qOp	s	2020	110283	The Sea Beyond|Mare fuori
+IIBUl7	f	1981	10948	The Fox and the Hound
+IIQ7j2	s	2025	228689	Genie, Make a Wish|다 이루어질지니
+IJABDo	s	2022	113988	Dahmer – Monster: The Jeffrey Dahmer Story
+IKQGpX	s	2006	11721	La Fea Más Bella
+ILvjbY	f	2007,2008	3902	I'm Not There
+IO9Yvu	f	2016,2017	335797	Sing
+IOTSA4	f	2007,2008	6023	P.S. I Love You
+IOi1Gv	f	1977	503898	Daredevil's Time
+IQ4t2X	f	1990,1991	581	Dances with Wolves
+IRXPfg	f	1979	239622	=
+IRXPfg	f	1983	92060	Michael Jackson's Thriller
+IRXPfg	f	2018	541100	=
+IRXPfg	s	1960	12272	=
+IRXPfg	s	1973	136	=
+IRYpcK	f	2012	733048	Inspector Martin and the Gang of Snails
+IVp6wj	f	2010	43930	Tomorrow, When the War Began
+IWnXQ+	f	1972	502824	Poslijepodne jednog fazana
+IWuBv9	s	2021	96580	Resident Alien
+IX9OIM	f	2024	939243	Sonic the Hedgehog 3
+IXsfRc	f	1990	123772	Mister Johnson
+IbQDno	s	2026	224372	A Knight of the Seven Kingdoms
+IcjgI2	f	1969	20873	The Diamond Arm|Бриллиантовая рука
+IeGZ9s	f	2012	87827	Life of Pi
+Ieuqbo	f	1968	426459	Three Hours to Love
+IfTvoG	f	2026	1552079	The Last Roman God|Diocles
+IjtWlM	s	2025	298629	Halef: Köklerin Çağrısı|Halef
+ImDKNi	f	1974,1975	14683	The Nine Lives of Fritz the Cat
+IptyOT	f	1962	11697	The Man Who Shot Liberty Valance
+IqICMx	f	1968	12105	Yellow Submarine
+IsDcuv	f	1999,2001	194941	Marshal Tito's Spirit
+ItE7db	s	2021	96658	Masters of the Universe: Revelation
+IwE+Vi	f	2009,2010	10315	Fantastic Mr. Fox
+Iy1uZl	f	1989	490703	Sophie the Witch
+IzO/eJ	f	2009	468156	Love Life of a Gentle Coward
+J/W6SG	f	2022	508947	Turning Red
+J0oeaQ	f	1998,1999	10663	The Waterboy
+J2NlBd	f	1995,1996	36834	Total Eclipse
+J2VzAe	f	2025	1403885	Wondrous Is the Silence of My Master
+J3zKsP	f	2012	86837	Amour
+J4ZnZ4	s	2022	211779	The Really Loud House
+J68oKY	f	2014,2016	285200	Operation Arctic|Operasjon Arktis
+J7SQVi	f	1961,1962	164	Breakfast at Tiffany's
+J8JFjL	f	1967	8075	Weekend
+J8oa2y	f	2016	267193	Grimsby
+J9V80Y	f	2007,2008	2284	Mr. Magorium's Wonder Emporium
+JAtmLE	s	2000	4586	Gilmore Girls
+JAuoAr	f	1986,1987	11416	The Mission
+JD9tfD	f	1972,1973,1974	10669	Deliverance
+JG5+xF	f	1952	38732	Bend of the River
+JIOgg1	f	2003	509407	Below the Line
+JIlru8	s	2017	74494	Tempo de Amar
+JJMxsI	f	1955	50363	Summertime
+JNuWH3	s	2020	89393	9-1-1: Lone Star
+JPN+eS	f	1953	6529	Hondo
+JTFdb6	f	1989	1643188	Leo i Brigita
+JVdAP4	s	2015	62122	Crno-bijeli svijet (TV series)
+JWb8a4	s	2020	88408	The New Pope
+JXGaJk	f	2024	1353086	Beautiful Evening, Beautiful Day
+JbAHgr	f	1962	19972	The 300 Spartans
+JbaDhF	s	2026	298168	The Shards
+Jc+V7n	f	1962	488988	A Minute for Murder|Minuta za umor
+JiPz+5	s	2003	2691	Two and a Half Men
+Jj4Bz+	f	2009	13475	Star Trek
+Jml0+e	f	2018,2019	495673	Belleville Cop|Le Flic de Belleville
+Jns+BS	s	2018	89387	44 Cats
+Jpr4oj	f	1971	33583	The Decameron|Il Decameron
+JuJhjc	f	1952,1953	872	Singin' in the Rain
+JunhVo	f	2002	1894	Star Wars: Episode II – Attack of the Clones
+JxKaj6	s	2008	62957	Der Bergdoktor
+Jy9BJw	f	1969	240926	Handcuffs|Lisice
+JyyouV	f	2006	509055	Slow Days
+JzocF+	f	2023	609681	The Marvels
+K+FTpy	f	1969	42329	The Valley of Gwangi
+K2knq7	f	2021	459151	The Boss Baby: Family Business
+K4FieD	f	1950	266079	The Magic Sword|Čudotvorni mač
+K4SLEw	f	1981	9725	Friday the 13th Part 2
+K7B6lw	f	1990	47223	The Sun Also Shines at Night|Il sole anche di notte
+K7aQWC	f	1959	43103	Room at the Top
+KCz6Hu	f	1976,1977,1978	5879	In the Realm of the Senses|愛のコリーダ
+KEXlaL	s	1992	3570	=
+KEXlaL	s	2003	5405	Pretty Guardian Sailor Moon
+KEfUZp	f	1984	927	Gremlins
+KEjpzn	f	1971,1972	1051	The French Connection
+KFfQI1	s	2022	215629	Glitter|Brokat
+KHbvuZ	f	1990	482945	Stela
+KIagtd	s	2017	73490	Mahakali– Anth hi Aarambh hai
+KJxwwN	f	1977	503894	Pucanj
+KLjkZS	s	1999	2666	The Tribe
+KMWM3K	f	1915	43678	The Champion
+KP6BNc	s	2025	228878	Common Side Effects
+KVCE1U	f	1982,1983	5961	Fanny and Alexander|Fanny och Alexander
+KZ8QCj	f	2008	13179	Tinker Bell
+Kb9VlH	f	2014,2015,2016	254024	The Face of an Angel
+KbUyRc	f	2006	79139	Stealth|Comme des voleurs
+KhFzlG	s	1987	4207	The Shoe People
+KjqfjT	f	1981	53179	Le Maître d'école
+KjtyhU	f	1994	854	The Mask
+KjtyhU	f	2007	1642438	=
+KjtyhU	f	2009	81087	=
+KjtyhU	f	2020	686919	=
+KkaBVj	f	2011	55301	Alvin and the Chipmunks: Chipwrecked
+KkgMxj	f	2001	18269	Lady and the Tramp II: Scamp's Adventure
+KlBFGB	f	1959	109641	Train Without a Timetable|Vlak bez voznog reda
+KlalaK	f	1998	509006	Agonija
+KpolyW	f	2021	379686	Space Jam: A New Legacy
+Kq0bQv	s	2010	32778	Cuando Me Enamoro
+Kqx5UL	f	2005	10320	The Ring Two
+Ks/HhU	f	2011	1771	Captain America: The First Avenger
+Kssam+	f	2008	12113	Body of Lies
+KuWXue	f	1984,1985	81	Nausicaä of the Valley of the Wind|風の谷のナウシカ
+KvBMXj	f	1987	117	The Untouchables
+KvBMXj	f	2011,2012	77338	The Intouchables|Intouchables
+KwVL2+	f	2013	62211	Monsters University
+KxAH09	s	2005	1100	How I Met Your Mother
+KxRi2n	f	2009	534	Terminator Salvation
+L/Fyb4	f	1992,1993	10412	Romper Stomper
+L0rmJg	f	2017	268531	Captain Underpants: The First Epic Movie|Captain Underpants
+L2sElT	s	2014	64198	Blaze and the Monster Machines
+L5P9Sc	f	2008	13053	Bolt
+L5ihqb	f	2002,2003	9557	Boat Trip
+L5sMO8	s	1993	3137	Babylon 5
+LDC7aE	f	1966	396	Who's Afraid of Virginia Woolf?
+LErnME	s	2005	1416	Grey's Anatomy
+LHFApe	f	2011	61791	Rise of the Planet of the Apes
+LI3LGG	f	2004	11247	A Cinderella Story
+LJEnMN	f	2025	1234821	Jurassic World Rebirth
+LLrwI0	f	2020	508439	Onward
+LM9kae	f	1984,1985	377	A Nightmare on Elm Street
+LMvw1z	f	2006	49917	The Great Warming
+LNklOU	f	1923	28974	A Woman of Paris
+LRKql4	f	1973,1974,1975	3133	Badlands
+LRa9kS	f	2002,2003,2024	598	City of God|Cidade de Deus
+LRd67W	f	1999,2000	622	The Ninth Gate
+LRf/Om	f	1989	89	Indiana Jones and the Last Crusade
+LRig+r	f	2003	470	21 Grams
+LRoJDK	f	2004,2005	866	Finding Neverland
+LTFR2q	f	2002,2003	65	8 Mile
+LVax6L	f	1973,1974	838	American Graffiti
+LWUKVy	f	2010,2011,2012	36696	Space Dogs|Белка и Стрелка. Звёздные собаки
+LWVxeR	f	2018	550518	South Wind|Јужни ветар
+LX5P6x	f	2002	12536	Home Alone 4
+LYTgI2	f	1996	40890	How the War Started on My Island
+LamOQU	f	2006	82	Miami Vice
+LamOQU	s	1984	1908	Miami Vice
+LbjE9y	f	1999	566741	Wish I Were a Shark
+LdKGOT	s	2007	9907	Chowder
+Lf11HX	f	1951	69784	Anne of the Indies
+LfrVHM	f	1927,1929	939	The Jazz Singer
+LjhmZa	f	2013,2014	171658	Casper and Emma: Best Friends|Karsten og Petra blir bestevenner
+Ljttx1	f	1967	262220	The Birch Tree|Breza
+LlOvbm	f	1998	18937	Quest for Camelot
+Lm94JE	f	2004	11025	New York Minute
+LmSsMA	f	2008,2010	16899	Easy Virtue
+Ln5LEH	f	1995,1997	11902	Underground|Podzemlje
+LpVn1x	f	2002,2003	65	8 Mile
+Lq20CT	f	2004,2005	1640	Crash
+LqQxJ4	f	1996,1997	7863	Shine
+Lr6mQl	s	2021	124004	Buongiorno, mamma!
+LrQTbI	f	2019	605502	Half-Sister
+Ltrqjv	s	2007	1104	Mad Men
+Ltv/MV	f	2002	509518	Winter in Rio
+LujRVS	f	2015	131634	The Hunger Games: Mockingjay – Part 2
+Lvq8rY	f	2021	522478	Peter Rabbit 2: The Runaway|Peter Rabbit 2
+LwPGul	f	2026	1226863	The Super Mario Galaxy Movie
+LwiwPK	f	1918	36208	A Dog's Life
+LzcYQv	f	2008	142456	No One's Son
+M0Mm3J	s	2013	61511	Father Brown
+M2+AKk	f	1968	372501	Naked person
+M2eOKW	f	1999,2000,2001	1893	Star Wars: Episode I – The Phantom Menace
+M40jNA	f	1985	79380	20,000 Leagues Under the Sea
+M4DgUT	f	2005	533	Wallace & Gromit: The Curse of the Were-Rabbit
+M4tBLC	f	1989	490390	Povratak Katarine Kožul
+M6admj	f	1999	566741	Wish I Were a Shark
+M96sd1	f	2004	615	The Passion of the Christ
+M9vvzV	f	1986,1987	8388	Three Amigos
+MBoIEc	f	2004,2005	11774	Lemony Snicket's A Series of Unfortunate Events
+MDuC8R	f	1951,1958	488	The African Queen
+MEKzFm	f	1915	415827	The Picture of Dorian Grey|Портрет Дориана Грея
+MEUkF/	f	2014,2016	254905	Manglehorn
+MI913r	f	2003,2004	6964	Something's Gotta Give
+MIGs5F	s	1998	52	That '70s Show
+MJ/uPz	f	1968	283442	I Have Two Mothers and Two Fathers|Imam dvije mame i dva tate
+MLbKtw	f	2002	4547	Panic Room
+MMylqu	f	1989,1990	9618	Tango & Cash
+MNIdRV	s	2023	218577	Dew Drop Diaries
+MNwS8B	f	2006	112095	Tomorrow Morning|Сутра ујутру
+MOYaZZ	s	1987	126	Unsolved Mysteries
+MRQOLv	f	1999,2000,2001	1893	Star Wars: Episode I – The Phantom Menace
+MRYyAr	f	2017	440336	Into the Blue|U plavetnilo
+MRbfS5	f	1991	504832	The Time of Warriors
+MSiMv3	f	1999,2000	2668	Sleepy Hollow
+MTiORr	f	2021	675445	PAW Patrol: The Movie
+MX+GIp	f	2025	1084242	Zootopia 2
+MY2GSm	f	2009	45341	Metastases
+MY7rD1	f	2011	369379	The Box
+MZj8gH	f	2027	1401586	Sonic the Hedgehog 4
+MaErhV	f	2010,2011	74658	Winx Club 3D: Magical Adventure|Winx Club 3D - Magica avventura
+McUhrZ	f	1993,1994	1607	A Bronx Tale
+Mcoy+9	f	2004	652	Troy
+MdUgQf	f	2016	332567	The Shallows
+MdbdYe	f	2011	103528	God Is the Bigger Elvis
+MhvUXy	s	2024	94028	Ripley
+MiWl0K	s	1999	12895	Terra Nostra
+MkTN3U	f	2019,2020	566213	Honeyland|Медена земја
+MmFWlm	f	1950	599	Sunset Boulevard
+MmV3++	f	1980,1981,1982	41972	=
+MmV3++	f	1995	77169	=
+MmV3++	f	1996	119292	=
+MmV3++	f	1999	9423	=
+MmV3++	f	2019	585261	=
+MmV3++	f	2025	607845	=
+MmV3++	s	2014	47640	The Strain
+MnUsvw	f	1934,1935	8208	The Man Who Knew Too Much
+MnUsvw	f	1956	574	The Man Who Knew Too Much
+Mo9LQc	f	2011,2012	65754	The Girl with the Dragon Tattoo
+MokUES	f	2012	85887	A Taste of Romance
+MqqkaX	f	1997	13982	8 Heads in a Duffel Bag
+MrOXgQ	f	1925	962	The Gold Rush
+MrcZlJ	f	1928	28978	The Circus
+MrcZlJ	f	2022	755045	=
+Ms2io3	f	2012	170898	Sonja and the Bull
+Mv/kZO	f	2016	380139	The Liberation of Skopje|Ослободувањето на Скопје
+Mx8kP0	f	1995,1996	862	Toy Story
+Mz37lm	f	1963	571	The Birds
+N0gwsH	f	2015,2016	336206	The High Sun|Zvizdan
+N0jAQL	f	2010	75170	Third Star
+N19i4f	f	2022	338953	Fantastic Beasts: The Secrets of Dumbledore
+N1YtFw	f	2005	194944	What Iva Recorded
+N1v36C	f	1963	385460	Double Circle|Dvostruki obruč
+N2QkZl	s	2004	6589	KikoRiki|Смешарики
+N65/xg	f	1982	264052	Servantes iz Malog Mista
+N8c2/W	f	1946	545723	The Three Musketeers|Los tres mosqueteros
+NB+xCM	f	2017,2018	406990	What Happened to Monday|Seven Sisters
+NBd2e8	s	2005	2547	Afterlife
+NE6jTn	f	2014	102651	Maleficent
+NE9wbd	f	2007,2008	1273	=
+NE9wbd	s	2012	51817	Teenage Mutant Ninja Turtles
+NIw1ds	f	2006,2007	214	Saw III
+NKIJSj	f	2000	4247	Scary Movie
+NKqDNE	f	2025	575265	Mission: Impossible – The Final Reckoning
+NLmSub	f	1984,1985	15927	A Passage to India
+NMK982	f	1919	53424	Sunnyside
+NMLESI	s	1993	82	Animaniacs
+NN2u48	f	2016	127380	Finding Dory
+NQ5NdT	s	2022	157282	Sister Boniface Mysteries
+NQJLL8	f	2021	654974	Home Sweet Home Alone
+NQONNk	f	2005	18816	Dragon Squad|猛龙
+NUumhJ	f	2014	300371	The Chicken
+NVLU4y	f	1989,1998,2004	16859	Kiki's Delivery Service|魔女の宅急便
+NWmLHX	f	1988	1370	Rambo III
+NXfBFu	f	2023	832502	The Monkey King
+NYiDCz	f	2023	848326	Rebel Moon — Part One: A Child of Fire|Rebel Moon
+NZOmDC	f	2008	16436	North Face|Nordwand
+NgIP80	s	1966	253	Star Trek: The Original Series|Star Trek
+NgK350	f	1920	234	The Cabinet of Dr. Caligari|Das Cabinet des Dr. Caligari
+NgQsx/	f	2020	508442	Soul
+NguQbi	f	2018,2019	400650	Mary Poppins Returns
+Ni8uMj	f	1915	402708	The Portrait|Портрет
+Nibbp+	f	1985	707	A View to a Kill
+NiqctS	s	2022	154911	Além da Ilusão
+NjHfv7	f	2024	1199651	My Late Summer
+NnYIw0	f	2021	385128	F9
+Nou6SN	f	2010	12444	Harry Potter and the Deathly Hallows – Part 1
+Ns/gKx	s	2026	296756	President Curtis
+NtMcz+	f	2012,2013	68718	Django Unchained
+NuU3U/	f	1999,2000	1213	The Talented Mr. Ripley
+NyDWkq	s	1980	1430	Cosmos: A Personal Voyage|Cosmos
+O+fmGJ	f	2007	1267	Meet the Robinsons
+O+uOb6	f	2007	100347	I Have to Sleep, My Angel
+O/XqJZ	f	2004,2022	673	Harry Potter and the Prisoner of Azkaban
+O/jUvE	s	2021	127841	Drag Race Italia
+O2zmmX	f	2013	75612	Oblivion
+O3+q3S	f	2011,2012	81534	The Parade|Parada
+O7OCwN	f	1956	28528	The Harder They Fall|Storstadsdjungel
+O7dSV4	f	1995	394844	Anđele moj dragi
+O9nP61	f	2003	478073	Ledina
+OAERPu	f	2016	284052	Doctor Strange
+OApK86	f	1914	22941	The New Janitor
+OD1tdN	f	2021	501929	The Mitchells vs. The Machines
+ODD7B0	s	2001	4601	Law & Order: Criminal Intent
+OFk6iC	f	2000	10898	The Little Mermaid II: Return to the Sea
+OGfwyp	f	1972,1973	1643	Last Tango in Paris|Ultimo tango a Parigi
+OGllWN	f	1956,1957	1712	Giant
+OGllWN	f	2009	39488	=
+OJffQ0	f	2022,2023	939210	Blue's Big City Adventure
+ONIJpl	f	1986	42024	Dancing in Water
+OOCn8b	f	2012	132551	Cannibal Vegetarian|Ljudožder vegetarijanac
+OPniV/	f	1986	59442	Bolek and Lolek in the Wild West|Bolek i Lolek na Dzikim Zachodzie
+OQFM5K	f	2001	24940	Head over Heels
+OT5U+Y	f	1982,1983	154	Star Trek II: The Wrath of Khan|Star Trek II
+OTr+SA	f	1912,1913,1914	139231	The Grasshopper and the Ant|Стрекоза и муравей
+OTxOky	f	1997	11970	Hercules
+OU7Ux0	s	2024	231738	Deliver Me|I Dina Händer
+OUg1st	s	2024	236235	The Gentlemen
+OVU6/I	s	2024	202282	Rick and Morty: The Anime
+OW5gPR	f	1981	49934	Do You Remember Dolly Bell?|Sjećaš li se Dolly Bell?
+OWJgF3	f	1997	597	Titanic
+OXYnrD	f	1986	12118	Police Academy 3: Back in Training|Police Academy 3
+OXZlyV	f	2014	273169	Sous les jupes des filles
+OXum/q	f	2002,2003	16646	Russian Ark|Русский ковчег
+OYz8JN	f	1970,1984	27371	Crimes of the Future
+OYz8JN	f	2022,2023	819876	Crimes of the Future
+Ob8sa5	s	2012	49887	Dila Hanım
+ObBQCs	f	2021	796821	Love around the world|Ljubav oko svijeta
+OduC4x	f	1949	13909	She Wore a Yellow Ribbon
+Okdtct	f	2018	512445	Breathing into Marble|Kvėpavimas į marmurą
+OkzLM/	f	1997,1998	9714	Home Alone 3
+OlwvSn	f	2004	37641	Elvis Has Left the Building
+OmRtFs	f	2019	454640	The Angry Birds Movie 2
+Omu6Es	f	1994	680	Pulp Fiction
+OpNxK8	f	1977,1978,1980	61280	The Turning Point
+Opu0EX	s	2006	656	Curious George
+OqCwzp	f	2011	417859	Puss in Boots
+OqlnD3	f	1947,1948	31667	The Paradine Case
+OrP/AI	f	2022	539681	DC League of Super-Pets
+OsbIEp	f	2004,2005	70	Million Dollar Baby
+OtVzhf	f	2016	294272	Pete's Dragon
+OtYw9i	s	2008	12786	Murdoch Mysteries
+Ots++A	s	2025	281004	Beyond the Bar|에스콰이어: 변호사를 꿈꾸는 변호사들
+OvQYao	s	2015	64379	Golden Life|Aranyélet
+OvXprc	f	1966	284160	The Seventh Continent
+OzCCvd	f	2003	8619	Master and Commander: The Far Side of the World
+P+CEPz	f	2008	1724	The Incredible Hulk
+P5WDfn	f	2022	877269	Strange World
+P7xALP	f	1963	369904	Thundering Mountains
+P83PVF	f	1916	174552	A Life for a Life|Жизнь за жизнь
+P8NMvV	f	1988	11825	Police Academy 5: Assignment Miami Beach
+P9s07Y	f	1965,1966,1967	938	For a Few Dollars More
+PA4pqp	f	1940,1945,1958	914	The Great Dictator
+PAMiuo	f	2013	77931	The Smurfs 2
+PAbtbq	s	2009	31418	Mar de amor
+PArAut	f	2024	1365049	Joachim and the Apocalypse|Il Monaco che vinse l'Apocalisse
+PBySgm	f	1988	14240	Maniac Cop
+PEK5sY	f	1972	283501	Živa istina
+PEsH5d	f	2024	839033	The Lord of the Rings: The War of the Rohirrim
+PEwRyK	s	1997	1682	Teletubbies
+PK6n9Z	s	2021	111803	The White Lotus
+PQN9E4	f	2000,2001	10393	The Replacements
+PQQN75	f	2012	180960	Celestial Wives of the Meadow Mari|Небесные жёны луговых мари
+PR0fuw	f	1960,1961	5165	L'Avventura
+PRPgcm	f	1962	58701	The Two Colonels|I due colonnelli
+PUXzwG	f	1988	364716	The Orchid Villa
+PX05bF	f	1995	12106	The Quick and the Dead
+PXPGsE	f	1979	12102	Kramer vs. Kramer
+PXTT8+	f	1963	751	Murder at the Gallop
+PYYMEc	s	2008	5522	Doña Bárbara
+PZG470	s	2026	287620	Stuart Fails to Save the Universe
+PZyIQG	f	1965	498615	Back of the Medal
+PdpMk/	s	2019	81947	The InBetween
+PePWJr	f	1993,1994	10443	Fearless
+PfoV5l	s	2001	3793	Invader Zim
+PhLVQ5	f	2004,2005	693	Meet the Fockers
+PkHWfV	f	1937	28345	=
+PkHWfV	f	1952	58757	=
+PkHWfV	f	1965	94995	=
+PkHWfV	f	1968	38427	=
+PkHWfV	f	1995	109420	=
+PkHWfV	f	2001,2002	230061	=
+PkHWfV	f	2005	43625	=
+PkHWfV	f	2005	456114	=
+PkHWfV	f	2015	365045	=
+PkHWfV	s	1974	29452	Heidi, Girl of the Alps|アルプスの少女ハイジ
+PkHWfV	s	1978	29354	=
+PkHWfV	s	1993	74902	=
+PkHWfV	s	2015	62475	=
+PkaE35	f	2001	18269	Lady and the Tramp II: Scamp's Adventure
+PlZSed	f	1977	267280	Hajka
+PmzJfe	f	2004	15722	Sherlock Holmes and the Case of the Silk Stocking
+Pri1gA	s	2021	136658	Cuori
+Ps1dms	s	1998	34151	Incantesimo
+Pt1/nX	f	1935	12311	Mutiny on the Bounty
+Pt1/nX	f	1962	11085	Mutiny on the Bounty
+Pu52hc	s	2026	270572	Lord of the Flies
+Pw1xe9	f	2026	1084244	Toy Story 5
+PwJZmd	f	1988	175	The Big Blue|Le Grand Bleu
+Q2T5bj	f	2010	12444	Harry Potter and the Deathly Hallows – Part 1
+Q5Tm/x	f	2005	1635	The Island
+Q5Tm/x	f	2006	22358	The Island|Ostrov
+Q5rG3j	s	2002	2345	Kim Possible
+Q7I0/K	f	2025	83533	Avatar: Fire and Ash
+Q8Npnb	f	1979	337280	Slow Motion
+Q8orwR	f	2010	57186	Skinning
+Q91b9f	s	2013	57532	Paw Patrol
+Q9nU82	f	2024	1022789	Inside Out 2
+QBP/mU	s	1987	4313	Full House
+QDq2x2	f	2015	286217	The Martian
+QEEnni	s	2011	68337	Croatian Kings
+QEPEzu	f	1980	17909	Who's Singin' Over There?|Ко то тамо пева
+QEPEzu	s	2024	284502	=
+QFhUrh	f	1965	363027	=
+QFhUrh	f	2007	49708	The Key|La Clef
+QG1aQ0	f	2015	509487	Tall Tales: Now You Are, Now You're Gone
+QGR4AQ	f	2013	109424	Captain Phillips
+QGYdmH	f	2008,2009,2010	12429	Ponyo
+QGt+3F	f	2010	23168	The Town
+QH0euV	s	2019	85552	Euphoria
+QK4BuY	s	2003	13027	Amor real
+QRvCOh	f	1995,1996	8012	Get Shorty
+QUU4B1	f	2018	584602	The Overcoat
+QV+oYH	f	2003	78292	Ladies' Night
+QVouvt	f	1923	47703	Glumov's Diary|Дневник Глумова
+QWPNCJ	s	2009	18048	Mi pecado
+QXemi2	f	2014	293444	Garden Lovers
+QbOxiM	s	2012	118185	Montevideo, Bog te video!
+Qc+358	f	1999,2000,2001	1893	Star Wars: Episode I – The Phantom Menace
+QdtqoP	f	1989	165	Back to the Future Part II
+QeYY/m	f	2001	9705	Swordfish
+QfINXb	f	1993	9593	Last Action Hero
+Qfbo6/	f	2013	101299	The Hunger Games: Catching Fire
+QgmuZ8	f	1967	364273	Black Birds
+Qhh5fY	f	2007	4964	Knocked Up
+QkFH4q	f	2010,2012	73680	Just Between Us|Neka ostane među nama
+QkxVSF	s	2003	5405	Pretty Guardian Sailor Moon
+Qkz0/N	s	2009	17638	Más Sabe el Diablo
+Qm2Dqv	f	2013	313106	The Day of the Doctor
+QnmBz0	f	2004	10555	Shark Tale
+QoKisi	f	1957	19426	Nights of Cabiria|Le notti di Cabiria
+QqDFyS	s	2003	1509	Hope & Faith
+QqFd3q	f	1966	396	Who's Afraid of Virginia Woolf?
+QqZojR	f	1970	11657	Le Cercle rouge
+QqpHD2	f	2014	292821	Thomas & Friends: Tale of the Brave|Tale of the Brave
+Qw/sFy	s	2006	4906	Sıla
+QwgVo7	f	2013	124972	Generation Um...
+QyWjQj	f	1910	160532	The Queen of Spades|Пиковая дама
+Qypq52	f	2011	51052	Arthur Christmas
+Qzzzch	f	1927,1929	939	The Jazz Singer
+R/JsQA	s	1996	1338	Alarm for Cobra 11 – The Highway Police|Alarm für Cobra 11 – Die Autobahnpolizei
+R0mhvX	f	2003	9471	Charlie's Angels: Full Throttle
+R2xHzI	s	2022	124010	How I Met Your Father
+R3Z8W6	f	2000	1597	Meet the Parents
+R46iTl	f	1980	4488	Friday the 13th
+R85E1x	f	1993,1994	9479	The Nightmare Before Christmas
+R8u/Rs	s	2024	235779	Brigands: The Quest for Gold|Briganti
+RABUZb	f	1998	10153	Sphere
+RAQ0oK	f	2010	57186	Skinning
+RFJQEa	s	2000	4586	Gilmore Girls
+RGSvmj	f	1932	506422	The Melody of Thousand Islands
+RGynja	f	2004,2005	4935	Howl's Moving Castle|ハウルの動く城
+RJwKuI	f	2008	12193	Four Christmases
+RNH4Nu	f	2014	253006	Casper and Emma's winter vacation|Karsten og Petra på vinterferie
+ROIbsK	f	2015	354148	Winter Song
+ROn6X4	f	1967	2984	A Countess from Hong Kong
+RPNdxV	f	1986	38832	The Elm-Chanted Forest|Čudesna šuma
+RPuWPS	f	1968	127083	It Rains in My Village
+RUcrNf	f	2004	31389	Miss Cast Away and the Island Girls
+RV0zJI	s	2024	82452	Avatar: The Last Airbender
+RVzVt+	f	2012,2013	241140	My Beautiful Country|Die Brücke am Ibar
+RW7/pP	f	1997,1998	4824	The Jackal
+RXBgXx	f	1994,1996	22586	The Swan Princess
+RZNGOW	f	2014	198663	The Maze Runner
+RgVxno	f	2003	73634	Witnesses|Svjedoci
+RgY9G4	f	1992	478915	Luka
+RhJ2MZ	f	1986	5143	Hannah and Her Sisters
+Rj5RFV	f	1996	12656	Feeling Minnesota
+Rm2lNJ	f	1909	399646	Ukhar Kupets
+Rn2yOQ	f	2006,2007	1730	Inland Empire
+RnfWUz	f	1985,1986	10843	After Hours
+RpJG6c	f	1909	929348	Song About the Merchant Kalashnikov|Песнь про купца Калашникова
+RtPTLw	f	2012,2013	84344	Teddy Bear
+RuK0EH	f	2005,2006	3291	Good Night, and Good Luck.
+RuVh8+	f	2016	278154	Ice Age: Collision Course
+RwiKq+	f	1995	688	The Bridges of Madison County
+Rx/cAv	f	2006,2007	1255	The Host|괴물
+RyOZOI	f	1959,1969	10882	Sleeping Beauty
+Ryr0NG	f	2008	25432	Soccer Mom
+RzDfmR	f	2008	402995	Where the Penguins Fly
+S+Th9f	f	1977	279408	Crazy Days
+S+i7VO	f	1984	266699	In the Jaws of Life|U raljama života
+S/aYJh	f	2014	258893	Scooby-Doo! WrestleMania Mystery
+S/v0Nk	s	2008	6754	Packed to the Rafters
+S07yZa	s	2010	31917	Pretty Little Liars
+S0cJTG	f	1954	521	Dial M for Murder
+S1I6Y9	f	2008,2009	2253	Valkyrie
+S49mLn	f	1967	260127	The King's Pirate
+S4Yqmy	s	2007	6697	Pasión
+S5yD81	f	1999,2000,2001	1893	Star Wars: Episode I – The Phantom Menace
+S7RA4y	f	1955	169776	Texas Lady
+S8xApx	s	1991	9101	Mr. Bogus
+S91MIG	f	2014	284289	The Reach
+S9K6gS	f	1983	1621	Trading Places
+SAOtVP	s	2022	157409	Signora Volpe
+SAbFq+	f	2015	337208	Cowboys vs. Dinosaurs
+SC3I9W	f	2011	38356	Transformers: Dark of the Moon
+SC9A5v	f	2019,2020,2021	506517	My Grandpa is an Alien|Moj dida je pao s Marsa
+SCtK/V	f	1999	99	All About My Mother|Todo sobre mi madre
+SEevVb	f	2014	284288	Mary Kom
+SFY5y2	f	2020	780154	All My Friends Are Dead|Wszyscy moi przyjaciele nie żyją
+SGhVpR	f	1920	234	The Cabinet of Dr. Caligari|Das Cabinet des Dr. Caligari
+SIW21D	f	1987,1988	10110	Empire of the Sun
+SKsRX9	f	1977,1978,1979	28324	Emanuelle and the Last Cannibals|Emanuelle e gli ultimi cannibali
+SO5GDP	f	2007	298	Ocean's Thirteen
+SO6vIk	s	2018	78154	My Brilliant Friend|L'amica geniale
+SOoTi9	f	1977,1978,1979	28325	Emanuelle Around the World|Emanuelle - Perché violenza alle donne?
+SOt+Ql	f	1983	265854	The Third Key
+SR3d8C	f	1990	861	Total Recall
+SRo70h	f	1983	62803	Hero
+SRo70h	f	2002,2003,2004	79	Hero|英雄
+SVndpx	s	1998,2017	74321	Will & Grace
+SWOedR	f	2007	90324	The English Surgeon
+SY8pjP	f	1987	378	Raising Arizona
+SY9KNr	f	1988	38966	The Night Before
+SYCK/a	f	1989,1990	207	Dead Poets Society
+Sa/k/J	f	1993	11971	Much Ado About Nothing
+SbmxQq	f	1909	567341	The Death of Ivan the Terrible|Смерть Иоанна Грозного
+SbxiKS	f	1987	505850	Marjuča ili smrt
+Sequd7	s	1997	40753	Die Rettungsflieger
+Shlc1c	f	1982,1983	9728	Friday the 13th Part III
+Siw622	f	2005,2025	1895	Star Wars: Episode III – Revenge of the Sith|Star Wars Episode III
+SiyICA	f	1992	9609	Of Mice and Men
+SjwN+p	f	1994	419039	Śmierć jak kromka chleba
+Sl6jtc	f	2011	38356	Transformers: Dark of the Moon
+SloecV	f	2023	385687	Fast X
+Sndcg/	f	2016	329865	Arrival
+Srhppc	f	1998	9837	The Prince of Egypt
+Ss0Ocf	f	1997	508997	Christmas in Vienna
+SsfyUv	f	2007	21501	Christmas Story|Joulutarina
+StfOOb	f	2013	283863	Zur Sache, Macho!
+SuSNSO	f	2007	13394	Shrek the Halls
+SuqvDt	f	2023,2024	1022796	Wish
+SveR+B	s	2004	3582	Instant Star
+SvzdoX	f	2009	8284	The Limits of Control
+Sx8JbP	f	1967,1968,1970	106922	Argoman the Fantastic Superman|Come rubare la corona d'Inghilterra
+T/pruv	f	2012	369340	So Hot Was the Cannon
+T1mMKj	f	1984	31400	Balkan Spy|Balkanski špijun
+T2pcwf	f	2010	81703	White White World|Beli, beli svet
+T4wRNd	f	2016	271110	Captain America: Civil War
+T55txM	f	1908	894280	The Marriage of Krechinsky|Свадьба Кречинского
+T55umy	f	1990	481742	The Murmur of the Shell
+T5rFo2	f	1997	11210	Robinson Crusoe
+T9H3RH	f	1987	11649	Masters of the Universe
+T9H3RH	f	2026	454639	Masters of the Universe
+T9O2HE	f	2016	339984	Miracles from Heaven
+TAZxIx	s	2024	237512	Jurassic World: Chaos Theory
+TBJZ7k	f	2024	1079485	Winnie-the-Pooh: Blood and Honey 2
+TD5b+7	f	1965	15121	The Sound of Music
+TFtnNR	f	1991	1541	Thelma & Louise
+TH3hsl	s	2022	90802	The Sandman
+THEHOn	f	1922	175597	Polikushka|Поликушка
+THPg+X	f	1909	419744	Boyarin Orsha|Боярин Орша
+THPozM	s	2022	208878	Viola come il mare
+TJaUDS	f	1975,1976	762	Monty Python and the Holy Grail
+TKUtC+	f	1916	3059	Intolerance
+TNBFMY	f	1963	266638	Face to Face|Licem u lice
+TPJqwn	f	1998,1999	3600	I Still Know What You Did Last Summer
+TPP9q8	f	2024	975056	Cabrini
+TRUiJ2	f	1994	341554	Vukovar: The Way Home
+TRy1tm	s	2023	129552	The Night Agent
+TSTIDa	f	1981,1982,1983	250629	Visitors from the Galaxy|Gosti iz galaksije
+TSeAXf	f	2022	997659	Safe Place|Sigurno mjesto
+TTJbV6	f	1970,1971,1972	9394	They Call Me Trinity|Lo chiamavano Trinità…
+TTRCjG	s	2011	34891	Jake and the Never Land Pirates
+TUrfBE	s	2013	329084	Tajne
+TVUXvP	f	2023	1081291	Faraway
+TVtDTT	f	1991,1992,1994	20421	Rock-a-Doodle
+TXU6fw	f	2001	509229	Alone
+TatROP	f	2008,2022	155	The Dark Knight
+TbjIJY	s	1984	2304	Thomas & Friends
+Tdockq	f	1999	341559	Red Dust
+TeG3pN	f	1982	601	E.T. the Extra-Terrestrial
+Tgk0EH	f	1974,1975,1976	6916	Watch Out, We're Mad!|...altrimenti ci arrabbiamo!
+TgsuBe	f	2017	339877	Loving Vincent
+Ti7Jfj	s	2001	4630	The Fairly OddParents
+TiSjvH	f	2008,2009	14976	Rachel Getting Married
+Tig8up	f	1957,1958	389	12 Angry Men
+Tig8up	f	1997	12219	12 Angry Men
+Tk8hrm	f	1995	1572	Die Hard with a Vengeance
+TkPlI3	f	1915	53405	In the Park
+Tnsrm3	f	2006	377382	The Ghost in the Swamp|Duh u močvari
+ToYOt6	f	1967	502327	Fourth Companion
+Tq785O	f	1975,1976,1977	40348	Black Emanuelle|Emanuelle nera
+TqJ9i2	s	2012	62488	Letzte Spur Berlin
+Ts8bzv	s	2014	79865	Game of Chefs
+TvWfPO	f	2022	843847	Jerry and Marge Go Large
+TvnLo6	f	1999	143136	Reptilian
+TwlzKt	f	2002	509216	24 Hours
+TwwP1D	f	1970	42539	The Birch Wood|Brzezina
+Tzv2CZ	s	2025	229513	When No One Sees Us
+U/ve1f	f	1971,1972,1973	15393	Play Misty for Me
+U2+ILj	f	2011	1865	Pirates of the Caribbean: On Stranger Tides
+U5DaqJ	f	1987,1988	765	Evil Dead II
+U5jWrN	f	2001,2002	855	Black Hawk Down
+U5ozSP	f	1955	381252	Millions on the Island|Milijuni na otoku
+U7XkHb	f	2004	259728	Long Dark Night
+U8cdYO	f	1985	9626	Red Sonja
+U8h5mu	f	2026	1477654	The Crystal Planet
+UBDJXb	s	1983	5394	The Biskitts
+UBER/J	f	1940	52859	The Long Voyage Home
+UBpZt1	f	1980	5689	The Blue Lagoon
+UCXQwN	f	1964	354249	Svanuće
+UGSemw	s	2021	108291	Snowdrop|설강화
+UGnSpf	f	2024	1301337	It All Ends Here|Svemu dodje kraj
+UHuRXm	f	2010	27578	The Expendables
+UIOEff	s	2017	67198	Star Trek: Discovery
+UIq7AN	f	2017,2018	181808	Star Wars: Episode VIII – The Last Jedi|Star Wars: The Last Jedi
+UJPFIY	f	2008	88437	Will Not End Here
+UJWuZT	s	2018	77606	The Boss Baby: Back in Business
+UJe0nP	s	2011	47711	Adını Feriha Koydum
+UK0TUm	s	1996	92477	Kangoo
+UNJaFY	s	1969	502	Sesame Street
+UQcmgB	s	2024	250162	The Decameron
+UR45fs	f	2022	970943	The Conversation
+US1fTX	f	2001	671	Harry Potter and the Philosopher's Stone
+UU/cyd	f	1972	238	The Godfather
+UUHKDe	f	1961	990	The Hustler
+UVUWim	f	2013,2014	64686	47 Ronin
+UVusuW	f	2006	10049	Attack Force
+UW/Kqh	f	1996	11543	Kingpin
+UWgsk2	f	1971,1972,1973	9267	And Now for Something Completely Different
+UWmGjr	s	2025	259909	Dexter: Resurrection
+UXTKVD	f	2021,2022,2023	793937	School of Magical Animals|Die Schule der magischen Tiere
+UZRJ7Q	f	2016	363676	Sully
+Ubv/ug	f	2006	2044	The Lake House
+Ucy6U/	f	1961	269036	Sreća dolazi u 9
+Ud0LSB	f	1913	191909	The Night Before Christmas|Ночь передъ Рождествомъ
+Uf7gp4	f	2018	426543	The Nutcracker and the Four Realms
+UfJpvT	f	1972,1973,1974	12593	Fritz the Cat
+UfnflZ	f	1961	373871	Veliko suđenje
+UgvkOe	f	1992	40082	The Mambo Kings
+UjF7gm	f	2001,2002	768	From Hell
+Uk4DgI	f	1981	6399	Who Finds a Friend Finds a Treasure|Chi trova un amico, trova un tesoro
+Ul2P1M	f	1916	53416	The Floorwalker
+UmAhMm	f	1970	221244	One Song a Day Takes Mischief Away
+Unz4cn	f	1967	3053	The Fearless Vampire Killers
+UoEgh7	f	2003	584	2 Fast 2 Furious
+UpgLFO	f	2016	283366	Miss Peregrine's Home for Peculiar Children
+Uphsyv	f	1989	321142	That Summer of White Roses
+Ur2gMS	s	2026	250505	Seven Dials Mystery|Agatha Christie's Seven Dials
+UsI9eW	f	2027	1403836	The Bluey Movie
+UseBM5	f	1956	28528	The Harder They Fall|Storstadsdjungel
+UwfCf1	f	1954,1956,1965	346	Seven Samurai|七人の侍
+UxP7kc	s	1997	3218	Caillou
+UxV0rP	f	2014	284995	Scooby-Doo! Frankencreepy
+UxsB/k	s	2005	1911	Bones
+UxsB/k	s	2016	65498	=
+UyIfoi	f	1997	507606	Tranquilizer Gun
+UysVPT	s	2022	110531	Pretty Little Liars
+V+LuNz	s	2009	18165	The Vampire Diaries
+V0egs8	f	1986	363205	Dreaming the Rose
+V4IgOe	f	1973,1974,1975	11901	High Plains Drifter
+V4N2tY	s	2002	30877	Brigada|Бригада
+V5OXzv	f	2013	76338	Thor: The Dark World
+V6xmpD	f	2008	1266	Street Kings
+V8+FTB	f	1990,1991	242	The Godfather Part III
+V8GLHq	f	2015	168259	Furious 7
+VCIShB	f	1986,1987	4978	An American Tail
+VFaHu3	f	2010,2011	44129	The Company Men
+VHtSxJ	f	1963	266	Contempt|Le Mépris
+VKViLN	f	2008,2009	8055	The Reader
+VL8tvC	s	1995	3611	Cow and Chicken
+VLGuCp	s	2009	21510	White Collar
+VLNbW/	f	2012,2013	97434	Gambit
+VNefLm	f	1990	251	Ghost
+VPmHwf	f	1974,1975	592	The Conversation
+VQb0zl	f	1990	3101	I Love You to Death
+VSOfcp	f	1989,1990,1991	10493	Dead Calm
+VTtYDk	f	1989	33587	The Fall of Rock and Roll
+VX6gDA	f	1940	17801	The Letter
+VXvXAj	s	1972	33673	=
+VXvXAj	s	2002	652	What's New, Scooby-Doo?
+VYwlnG	s	2002	19515	Juana, la virgen
+VZBm6u	f	2021,2022	588182	Compartment No. 6|Hytti nro 6
+VaYviF	f	2002	1894	Star Wars: Episode II – Attack of the Clones
+Vaw/SJ	f	1958	43273	Another Time, Another Place
+VbYkMO	f	1998	1878	Fear and Loathing in Las Vegas
+Vd4D5z	f	1986	10068	9½ Weeks
+Vd6vum	s	2007	1418	The Big Bang Theory
+VeErQ5	f	2017	451273	Birds Like Us
+Vf87J0	f	2012	83666	Moonrise Kingdom
+Vh33e7	f	2016	425247	Ministry of Love|Ministarstvo ljubavi
+Vhr1Tq	f	2011	50619	The Twilight Saga: Breaking Dawn – Part 1
+ViJv9z	f	2009,2010	23082	The Invention of Lying
+VjJIhQ	f	2021	618162	The Harder They Fall
+VkTiwX	f	1995	9323	Ghost in the Shell|攻殻機動隊
+Vkv3/q	f	2016	425664	Unwanted Guest
+Vlb1OT	f	2019	496243	Parasite|기생충
+VmWq43	f	1935	229	Bride of Frankenstein
+Vmm4DP	f	2009	767	Harry Potter and the Half-Blood Prince
+VnSKyF	f	1998,1999	9882	The Siege
+Voah1L	f	1999,2000	14	American Beauty
+VocFF/	f	2005	53129	The Turkish Gambit|Турецкий гамбит
+VtHVSQ	f	2007	9408	Surf's Up
+VuG80q	f	2022	993234	Borders of Love|Granice miłości
+VxkFfU	f	1969	34449	Battle of Neretva|Bitka na Neretvi
+Vy+U68	f	2014,2015	254005	Land of Storms|Viharsarok
+W0J5Ss	f	2004	377682	The Society of Jesus
+W1Iwr7	f	1996	145	Breaking the Waves
+W2jH55	f	2012	120961	Brammetje Baas
+W3zMWY	f	1991	356040	Charuga
+W6NUd5	f	1980	460289	Lost Homeland
+W9Hk+O	f	2004,2005	866	Finding Neverland
+WBO9mN	f	2006,2007	1781	An Inconvenient Truth
+WEOdfu	f	1985	285094	Three for Happiness
+WGLYI4	f	2018	338952	Fantastic Beasts: The Crimes of Grindelwald
+WGiiS4	f	1991,1992	10380	An American Tail: Fievel Goes West|An American Tail
+WM134h	s	2008	15666	Querida Enemiga
+WMMoL6	s	1967	101525	Professor Balthazar|Profesor Baltazar
+WMUkt7	f	1985,1986,1990	9340	The Goonies
+WMnV+x	s	2002	3035	He-Man and the Masters of the Universe
+WOOcWL	f	2007	675	Harry Potter and the Order of the Phoenix
+WPutpH	f	2024	748783	The Garfield Movie
+WQQEDF	f	2001	1921	Sweet November
+WQUhjG	f	2002,2003	65	8 Mile
+WROD9E	f	2010	22971	Dear John
+WRWa7x	f	2006,2007	13967	Miss Potter
+WTae5n	s	2007	4813	Dame chocolate
+WWD5C8	f	2008,2010	9381	Babylon A.D.
+WZg/Ye	f	1968	805	Rosemary's Baby
+WZu/oZ	f	1995	9691	Assassins
+WahYT3	s	1988	2005	The New Adventures of Winnie the Pooh
+WeiJno	s	2011	1407	Homeland
+WfrFMu	f	1961	10911	The Guns of Navarone
+Wg2Aed	f	2014	265195	Wild Tales|Relatos salvajes
+WhKIjB	s	2016	135581	Slumbering Concrete
+Wi+cSJ	f	1954	36522	Private Hell 36
+Wj9F1E	f	1976,1977,1978	10803	Logan's Run
+WlLqop	f	1986	62768	Flying
+WpUeD1	f	2001,2002	20857	Hardball
+Wpwnba	f	2013	165820	Belleville Baby
+Wq1wH+	s	2023	221291	Mute|El silencio
+Wtv3/a	f	2017,2018	406990	What Happened to Monday|Seven Sisters
+WuRLbK	f	2016	296524	Deepwater Horizon
+Wv5DZx	f	1999	9032	Big Daddy
+WxS/Dw	f	2000	2787	Pitch Black
+X/nSp0	s	2021	103768	Sweet Tooth
+X/xzZD	f	1975,1976	578	Jaws
+X1zXwI	f	1969	411505	Love and Some Swear Words|Ljubav i poneka psovka
+X3rnm7	f	1970	1021033	Passing Days
+X4vKFI	f	2026	936075	Michael
+X4yjAu	f	1953	83099	Escape from Fort Bravo
+X5/0pH	f	1992	402	Basic Instinct
+X5rx+N	f	2013,2020	291881	BoOzy’ OS and the Cristal Gem|BoOzy’ OS et la Gemme de Cristal
+X6e/96	f	2004,2005	9550	House of Flying Daggers|十面埋伏
+X6hYa/	f	1983	1892	Star Wars: Episode VI – Return of the Jedi
+X6tbPx	f	1962	32041	Hell Is for Heroes
+X7QROu	f	1999,2000	745	The Sixth Sense
+X9AiQu	s	2006	14471	You Are the One|Sos mi vida
+XB99lo	s	1982,1985	20475	Pat & Mat|Pat a Mat
+XBempi	f	2006	7484	Open Season
+XBempi	f	2013	77663	Killing Season
+XCYsZs	f	1985	505841	Na istarski način
+XDBSx7	f	2014,2015	177572	Big Hero 6
+XID80f	f	2003	22	Pirates of the Caribbean: The Curse of the Black Pearl
+XKqhjd	f	1974,1975	240	The Godfather Part II
+XL8FgG	f	2011	110560	Beli lavovi
+XLl3NH	s	2006	17915	Binbir Gece
+XO+IJv	f	2018	550036	A Midnight Kiss
+XOJbM8	s	2002	4046	Spooks
+XQXcs8	f	2023	695721	The Hunger Games: The Ballad of Songbirds and Snakes
+XRK+A8	f	2014	120467	The Grand Budapest Hotel
+XRcPx9	f	2007	9966	The Messengers
+XV0RDS	f	1956,1958,1960	6844	The Ten Commandments
+XVRkZn	s	2001	2808	Totally Spies!
+XVThLs	f	2014	170522	Asterix: The Land of the Gods|Astérix : Le Domaine des dieux
+XYtw2Q	s	2011	1411	Person of Interest
+XZ1mbG	s	2007	1395	Gossip Girl
+XawvSv	s	1989	456	The Simpsons
+Xcu3qQ	f	2005,2006	142	Brokeback Mountain
+Xdls2m	s	2024	316875	Heart World
+XfXacT	s	2022	157282	Sister Boniface Mysteries
+XhOfjV	f	2021	588921	Ainbo: Spirit of the Amazon
+Xjppob	f	1995,1996	687	Dead Man Walking
+XnNjoi	f	1980,1981,1982	42148	Pixote|Pixote, a Lei do Mais Fraco
+Xoj5Rr	f	2001	11371	The Score
+Xp+bLo	f	1964,1965	758	Murder Ahoy!
+XqN9ua	f	2023,2024	676575	Cricket & Antoinette|Cvrčak i mravica
+XqNqSF	f	1977	287205	Don't Lean Out the Window|Ne naginji se van
+XqOm+g	f	1961	284153	The Bag of Luck
+Xt+BXp	s	2004	1848	Winx Club
+Xt10iO	f	1972	4593	The Discreet Charm of the Bourgeoisie|Le Charme discret de la bourgeoisie
+XtK8iw	f	1987	1641974	Olujna noć
+Xu/jHt	s	2008	5459	Don't Mess with an Angel
+XuUR80	f	1936	3082	Modern Times
+XuW+pl	f	2018	360920	The Grinch
+XuuW/w	f	1956	350086	Charlie Strap, Froggy Ball and Their Friends|Kalle Stropp, Grodan Boll och deras vänner
+Xw0IFk	f	1994,1995	8467	Dumb and Dumber
+Xzagz0	f	2009	16869	Inglourious Basterds
+Y+gQas	s	2013	39107	Bubble Guppies
+Y/H0PK	f	1983	262463	Nešto između
+Y/KWrc	f	2004	10096	13 Going on 30
+Y0L/E/	s	2024	220801	Fool Me Once
+Y2CLKT	s	2014	58474	Cosmos: A Spacetime Odyssey|Cosmos
+Y2dKmC	f	2020	481848	The Call of the Wild
+Y4BcMJ	f	1997	376153	=
+Y4BcMJ	f	2001,2002	36563	=
+Y4BcMJ	f	2009,2010	44282	=
+Y4BcMJ	f	2010	34806	The Back-up Plan
+Y4BcMJ	f	2017	441542	=
+Y4BcMJ	f	2019	582165	=
+Y4BcMJ	f	2021	743599	=
+Y4BcMJ	s	2015	329317	=
+Y4BcMJ	s	2017	69222	=
+Y4BcMJ	s	2018	118323	=
+Y4BcMJ	s	2021	124343	=
+Y54sLu	s	1997	95	Buffy the Vampire Slayer
+Y5XDQV	f	2000	25014	Harrison's Flowers
+Y5fhhU	f	2010	24021	The Twilight Saga: Eclipse
+Y5wVA+	f	2024	519182	Despicable Me 4
+Y6x5G2	f	1991	280	Terminator 2: Judgment Day|Terminator 2
+Y75nyK	f	2006	15420	The Plague
+YBtVpW	f	1998	54514	The Country of Deaf|Страна глухих
+YEQHtI	s	2020	108261	Mr. Queen|철인왕후
+YFHH+l	s	2014	60867	Ex on the Beach
+YGXBek	s	2014	61418	Jane the Virgin
+YHpVP3	f	1931	3019	Dr. Jekyll and Mr. Hyde
+YHwDjN	f	1944	22584	To Have and Have Not
+YIsaeo	f	1996	10545	The Hunchback of Notre Dame
+YJ0RSu	s	1957	44256	The Little Mole|Krteček
+YLdIWA	f	2002	504617	The Sunken Cemetery
+YMPcQ5	s	2023	218539	My Demon|마이데몬
+YMX4uk	s	2005	252	Everybody Hates Chris
+YPG0RA	f	2010	123828	Forest Creatures
+YPHT/e	f	2011	272321	Lea and Darija|Lea i Darija
+YSpqOo	f	2004	1954	The Butterfly Effect
+YWYed5	f	1978,1979,1980	31657	Coming Home
+YYzsuT	f	1914	22936	Mabel's Strange Predicament
+YZ1I0o	f	2025	447273	Snow White|Disney's Snow White
+YaG8T+	f	1966,1967	874	A Man for All Seasons
+YaZNm/	f	1973	502827	Timon
+Ye80QW	s	2022	197588	Man vs. Bee
+YfuqBL	f	2006	341560	Libertas
+Yg8mpe	f	1991	8010	Highlander II: The Quickening|Highlander II
+YhSltP	f	2017	324849	The Lego Batman Movie
+Yhx6eE	f	1988,1989,2024	37136	The Naked Gun: From the Files of Police Squad!
+YkE+6i	f	2024	693134	Dune: Part Two
+Ykelvv	f	2005	259725	I Love You
+YlHRzq	f	1963	5769	Tom Jones
+YoK6N5	f	1997,1998	1813	The Devil's Advocate
+YpD4+1	f	2010	37645	22 Bullets|L'Immortel
+YpIfcN	s	2001,2026	4556	Scrubs
+Yr1Rm/	f	1988	55132	Tesna koža 3
+Ys1g2k	s	2023	212907	La promesa
+Ysr5Fr	s	2019	89671	Afili Aşk
+YstBT4	f	1933	28293	Flying Down to Rio
+Z+OW5u	f	2012	231551	Night Boats|Noćni brodovi
+Z+QerE	f	2008	13676	The Little Mermaid: Ariel's Beginning
+Z1ce14	f	1957	30054	The Tin Star
+Z2ofXC	f	2016	296096	Me Before You
+Z3F9s5	f	2005,2006	9388	Thank You for Smoking
+Z42Apo	f	1967	443565	Protest
+Z4d4MG	f	2000	955	Mission: Impossible 2|Mission: Impossible II
+Z57eiL	f	1979	294287	Pakleni otok
+Z5hM+9	f	1988	70528	My Dad, the Socialist Kulak
+Z72lsb	s	2014,2017	61222	BoJack Horseman
+Z9mm/F	f	2007	13186	Wrong Turn 2: Dead End
+ZADC9X	f	2009	23398	Alvin and the Chipmunks: The Squeakquel
+ZCJsGD	s	1984	799	Sherlock Holmes
+ZDALcc	f	1998	490173	Delusion
+ZDL3qF	f	2017,2018	354912	Coco
+ZE76YC	f	2001	41839	The War Bride
+ZEe4uy	f	1989,1990	403	Driving Miss Daisy
+ZFDGxB	f	1980	1891	Star Wars: Episode V – The Empire Strikes Back|Star Wars: Episode V
+ZFomZE	f	1978	266238	The Last Mission of Demolitions Man Cloud
+ZGoWhz	f	2012	82696	Hope Springs
+ZIxBh8	f	1985	1369	Rambo: First Blood Part II|Rambo
+ZJlNy/	f	2019,2020,2021	589982	Spread Your Wings|Donne-moi des ailes
+ZLJDHV	f	1994	384609	The Price of Life
+ZP6SuD	s	2015	62017	The Man in the High Castle
+ZRvpej	f	2007	13022	Rogue
+ZS1IIE	f	2001	38874	Don't Tempt Me|Sin noticias de Dios
+ZSzOXg	f	1982	11816	On Golden Pond
+ZXVV3l	f	1974,1975,1980	47406	Arabian Nights|Il fiore delle Mille e una notte
+ZYHjE2	f	1985,1986	19386	The Secret of the Sword
+ZcuIXB	f	2006,2007	1417	Pan's Labyrinth|El laberinto del fauno
+ZdsGh+	f	1969	1199093	American yacht in Split harbor|Američka jahta u splitskoj luci
+Zeiz6q	s	2005	21998	Loveless
+Zf/Y+g	f	2021	554230	The Lost Daughter
+ZiGXMM	f	2011	12445	Harry Potter and the Deathly Hallows – Part 2
+ZjEShO	s	2011	38693	Ninjago
+ZjTRQx	f	2000,2001	20410	Scooby-Doo and the Alien Invaders
+ZlwVNF	s	1995	3534	Space: Above and Beyond
+ZoeY5j	f	2026	1204680	Coyote vs. Acme
+ZrCPMK	f	1962,1963,1964	595	To Kill a Mockingbird
+ZrNJ7K	f	1974	829	Chinatown
+Zrj3uS	s	2004	3764	Hustle
+Zrv7ZV	f	1963	11533	Jason and the Argonauts
+ZsTmrq	f	2008,2009	11917	Saw V
+ZseOpd	f	1994,1995	278	The Shawshank Redemption
+ZvJviI	s	2013	50236	Karagul
+ZxbYmI	f	2024	1314762	Dražen
+ZyRXzL	f	1950	25430	All the King's Men
+a/9rW0	f	2006,2026	920	Cars
+a/CSU3	f	2012	80321	Madagascar 3: Europe's Most Wanted
+a0LYHe	s	2016	68735	Ice
+a0gCHq	f	1947	16227	Dark Passage
+a24tWd	f	1993	50687	Maniac Cop III: Badge of Silence
+a5k/wv	s	2008	1409	Sons of Anarchy
+a5v7nc	f	1967	54011	Waterhole No. 3
+a6pXxj	f	1994	9495	The Crow
+a7G0lw	f	1990	41374	The First Power
+aA2/o6	f	2004	315828	100 Minutes of Glory
+aAC3z7	f	2018	439079	The Nun
+aAcRCP	f	2000	125696	Cashier Wants to Go to the Seaside
+aAh1cb	s	2020	79680	Snowpiercer
+aDWSkL	f	1918	174873	The Last Tango|Последнее танго
+aDXZcs	f	2004,2005	613	Downfall|Der Untergang
+aGZ70U	f	2008	129253	Mom, Dad and Her
+aGjYcb	s	2000	4546	Curb Your Enthusiasm
+aGvktG	f	2006	9615	The Fast and the Furious: Tokyo Drift
+aHHmFZ	f	1997	638	Lost Highway
+aHa3QI	s	2007	12612	Roary the Racing Car
+aJ8kdE	f	2016,2017	355066	Bad Cat|Kötü Kedi Şerafettin
+aLAlgS	f	2008	4944	Burn After Reading
+aMHZLr	f	1966	266407	Rondo
+aOgu9t	f	1995,1996	38414	The Bait|L'Appât
+aOgu9t	f	2000,2001	14805	Bait
+aPKT6i	f	2021	875628	Thomas & Friends: Race for the Sodor Cup
+aQ2dmU	f	1991,1992	10333	The Prince of Tides
+aQMmWF	f	1997	20735	That Darn Cat
+aSV3zH	f	1930	228	The Blue Angel|Der blaue Engel
+aWXn4i	f	1981,1982,1983	250629	Visitors from the Galaxy|Gosti iz galaksije
+aWvWtb	f	1960,1961	439	La Dolce Vita
+aXioHM	f	2020,2021	641662	Pieces of a Woman
+aYBpZj	f	1991,1992	79927	The Pope Must Die
+aYP6Vq	f	1985,1986	546981	Ne daj se, Floki
+aZPQjH	f	2025	617126	The Fantastic Four: First Steps
+aZdWHZ	f	2021	846167	In for a Murder|W jak morderstwo
+aaB6mA	f	1996	9894	The Cable Guy
+ab0nsl	f	2019	359724	Ford v Ferrari
+afqrYm	f	1995,1998	201137	=
+afqrYm	f	2003,2004	338	Good Bye Lenin!
+afqrYm	f	2009	583620	=
+afqrYm	f	2011	87408	=
+afqrYm	f	2022	817866	=
+afqrYm	s	2024	275289	=
+ai8VlU	s	2014	61056	How to Get Away with Murder
+amJd/W	s	2017	71712	The Good Doctor
+amU4Xp	f	2025,2026	1181107	The King of Kings
+ap04pI	f	2026	1368337	The Odyssey
+apvETL	f	1979,1980	9659	Mad Max
+aqdCKU	s	2023	202308	Alert: Missing Persons Unit
+aqgyZ3	f	2003,2004	2289	Cold Mountain
+as7+E4	f	1993,1994	34444	Even Cowgirls Get the Blues
+asmxOS	f	2022	899082	Harry Potter 20th Anniversary: Return to Hogwarts
+athXFe	f	1994	10449	When a Man Loves a Woman
+auYI3v	s	2009	1422	The Middle
+avZDhu	s	2022	103786	The Cuphead Show!
+avr3RG	f	1912	160550	Departure of a Grand Old Man|Уход великого старца
+b+eyBp	f	2014	315587	Autumn Tingles – Speed dating for Silver Hairs|Altersglühen
+b0FcqR	f	2014,2015	254201	The Absent One|Fasandræberne
+b1kR0K	f	1914	283318	Drama in the Futurists' Cabaret No. 13|Драма в кабаре футуристов № 13
+b2Zs95	f	1915,1916	227238	Mirages|Миражи
+b2Zs95	f	1965	19661	=
+b2Zs95	f	1972,1973	267676	=
+b2Zs95	f	1979,1982,2001	276735	=
+b2Zs95	f	1987	164086	=
+b2Zs95	f	1995	226229	=
+b2Zs95	f	2004	108827	=
+b2Zs95	f	2007	74475	=
+b2Zs95	f	2008	62647	=
+b2Zs95	f	2012	133592	=
+b2Zs95	f	2014	287503	=
+b2Zs95	f	2018	529216	=
+b2Zs95	f	2019	645443	=
+b2Zs95	s	1983	70472	=
+b2Zs95	s	2020	99119	=
+b3ekzv	f	1960	539	Psycho
+bFu0BZ	f	1999,2000	10137	Stuart Little
+bH+9YN	f	2005	13919	The Chumscrubber
+bHCd41	f	2009	259690	The Lika Cinema
+bJwlUF	f	2001	10865	Atlantis: The Lost Empire
+bKw7dJ	s	2010	33984	Jerseylicious
+bMCOEv	s	1988	3480	You Rang, M'Lord?
+bN6vGi	f	2011	1104678	Albatros
+bZiEjC	f	2004	13700	Home on the Range
+bce2Kt	f	1990	769	Goodfellas
+bfx/su	f	1957	476849	We're Going Separate Ways|Naši se putovi razilaze
+bgftba	f	1968	283442	I Have Two Mothers and Two Fathers|Imam dvije mame i dva tate
+bhrsZv	f	1980,1982,1984	8393	The Gods Must Be Crazy
+bl60Y5	f	2005	4442	The Brothers Grimm
+br7CaM	f	1977	363037	Operation Stadium
+bsKnJO	f	2008,2009	4922	The Curious Case of Benjamin Button
+bvGQ3E	s	2023	230372	Absolute Beginners|Absolutni debiutanci
+byU0vs	f	2009	22832	Ninja Assassin
+bzYIhk	f	2015	349112	Thomas & Friends: Sodor's Legend of the Lost Treasure|Sodor's Legend of the Lost Treasure
+c/L39J	f	2017	295693	The Boss Baby
+c/fNuV	f	1965,1966	660	Thunderball
+c1PCW7	f	1965	29715	Major Dundee
+c3PX87	f	2011,2012	57157	Young Adult
+c3vJmk	s	2008	6998	Lark Rise to Candleford
+c4sDnl	f	2016,2017	309886	Blood Father
+c4xJlS	f	2011,2012	60308	Moneyball
+c6kFOe	f	1906,1909	613647	Drama in Moscow|Драма в Москве
+c7Bshb	f	1990,1991	10729	Quick Change
+c7Uk74	f	2015	228165	The SpongeBob Movie: Sponge Out of Water
+c8yrL1	f	1986	283495	Evening Bells|Večernja zvona
+c9rDV9	f	2011	63749	Swamp Shark
+cB274f	f	2002,2003	3131	Gangs of New York
+cBtb9v	f	1991	1089	Point Break
+cCQaou	f	1996	2320	Executive Decision|Boeing 747 v ohrožení
+cEg96K	f	2002,2003	640	Catch Me If You Can
+cEkWXO	f	1998	8838	Mercury Rising
+cEyaKC	s	2005	4605	The Suite Life of Zack & Cody
+cHNMSA	f	1998	260490	When the Dead Start Singing
+cJbHre	f	1991,1992	2742	Naked Lunch
+cKFQr5	s	2015	66636	Love Island
+cL36nk	f	2004	9806	The Incredibles
+cLnjWC	f	1974	682	The Man with the Golden Gun
+cMOvC+	f	2011	50646	Crazy, Stupid, Love.
+cR7AgK	f	1937	408	Snow White and the Seven Dwarfs
+cSpVzV	s	2015	64752	The Lion Guard
+cTwfEB	f	2011	51497	Fast Five
+cV4cNM	f	1956	127564	The Last Hunt
+cVF359	s	2025	246461	Sherlock & Daughter
+cVGTBy	s	1998	4184	La usurpadora
+cVmdJR	f	2001,2002	9428	The Royal Tenenbaums
+cX7pQo	f	1910	415794	Idiot
+cXFERg	s	1979	19141	Worzel Gummidge
+cXNwfa	s	2011	41622	Puppy in My Pocket: Adventures in Pocketville|Cuccioli cerca amici – Nel regno di Pocketville
+cXd9Mz	f	1998,1999	58098	The Way We Laughed|Così ridevano
+cZN78B	s	2003	4506	I'm with Her
+cZwu4J	f	2016	142611	Houston, We Have a Problem!
+caFd6j	f	2015	159824	Hotel Transylvania 2
+caylxJ	f	1992	9349	Universal Soldier
+cd3lLW	f	2008	13027	Eagle Eye
+cgghaw	f	2014	261375	Flying Home
+chZp8Q	f	2006	57784	Glass House: The Good Mother|The Good Mother
+cj6OAf	s	2025	250307	The Pitt
+cjHuno	f	2026	1408207	Zero A.D.: The Birth of Christ
+cldLHv	f	2004,2005	2288	Closer
+clr0Sr	f	2004,2005	2567	The Aviator
+cmqox+	s	2006	39014	Yaprak Dökümü
+cows2Y	f	1982,1983	154	Star Trek II: The Wrath of Khan|Star Trek II
+cqhmhh	f	2017	166426	Pirates of the Caribbean: Dead Men Tell no Tales
+crdqDs	s	2005	557	Camp Lazlo
+csHTeh	f	1988	12477	Grave of the Fireflies|火垂るの墓
+ctiW5j	f	2003	246355	Saw
+ctiW5j	f	2003,2004,2005	176	Saw
+cvwv7V	s	2010	44807	Fatmagül'ün Suçu Ne?
+cx8l3F	s	2000	2004	Malcolm in the Middle
+cz0cS6	s	2015	62650	Chicago Med
+cz7BYz	f	1995	269393	The Death of Yugoslavia
+cz7BYz	s	1995	8943	The Death of Yugoslavia
+cz8CIk	f	1981	10948	The Fox and the Hound
+d+eYFd	s	2025	228305	Task
+d/6Asw	f	1985,1986	546981	Ne daj se, Floki
+d0OxMj	f	1983	1892	Star Wars: Episode VI – Return of the Jedi
+d3ZSJz	f	2004	177155	Days and Hours|Kod amidže Idriza
+d4+YPA	f	2022	939475	Too Old for Fairy Tales|Za duży na bajki
+d4ZLzz	f	2026	1003596	Avengers: Doomsday
+d7WRmW	f	1959	326036	Heaven Without Love
+d7bGTb	f	1962	63304	Hussar Ballad|Гусарская баллада
+d7jbkf	f	2005,2006	752	V for Vendetta
+d7xZv1	f	2018,2019	426563	Holmes & Watson
+d81GbA	f	1973	253	Live and Let Die
+d8Njka	f	2017	476755	The Miner|Rudar
+dAXHG/	f	1916	53419	Behind the Screen
+dApHx2	s	2021	130273	Annika
+dEvliq	f	1997,1998	2898	As Good as It Gets
+dGEZRS	f	1967	268124	Kaya
+dJ46is	f	1954	24973	The Egyptian
+dM4bfm	f	2005	74	War of the Worlds
+dMS7eJ	f	2004	1577	Resident Evil: Apocalypse
+dMhbTo	s	1993	580	Star Trek: Deep Space Nine
+dNHcG1	f	2021,2022	681260	Maya the Bee: The Golden Orb
+dNQVl1	s	2002	107154	Between Love and Hatred
+dP3911	f	1964	935	Dr. Strangelove
+dRPsOQ	f	2006,2007	10420	Das Fräulein
+dRRsYI	s	1999	2734	Law & Order: Special Victims Unit
+dRrk4J	s	2011	34899	Magnificent Century|Muhteşem Yüzyıl
+dWDAGB	f	2008,2009	8966	Twilight
+dWEQ88	f	2021	587807	Tom & Jerry
+dZg8sD	f	2010	38055	Megamind
+dhc800	f	2011	49013	Cars 2
+djTIJm	f	1981,1983,1984	178222	The Falcon|Banović Strahinja
+dnrAby	f	1960	24014	Let's Make Love
+doVvjk	f	1984,1985	620	Ghostbusters
+dqSL7t	f	1943,1944	2202	Lassie Come Home
+drO4Xm	s	2017	69050	Riverdale
+dul319	f	2022,2023	315162	Puss in Boots: The Last Wish
+dwsT7c	f	2009	19908	Zombieland
+e/vqGM	f	1960	354876	The Lost Pencil
+e2QBpV	f	2022	957258	What Is a Woman?
+e36TpI	s	2017	65817	The Deuce
+e4od3b	f	1951	20853	Detective Story
+e5xLrE	f	2010,2011	45269	The King's Speech
+e8aLl3	f	1993,1994	1587	What's Eating Gilbert Grape
+e9R2H3	s	2015	60059	Better Call Saul
+eDApsE	f	2014	170687	The Boxtrolls
+eDWawK	f	2012,2013	110356	Ustanička ulica|Устаничка улица
+eFjDHb	f	2007,2008	6538	Charlie Wilson's War
+eJDwR4	f	1989,1990	11497	All Dogs Go to Heaven
+eJtxnF	f	2023,2024	893723	PAW Patrol: The Mighty Movie
+eLbjbb	s	2005	16291	Piel de otoño
+eLxaDs	f	1988	259731	The Glembays
+eNE2wU	f	2011,2012	60243	A Separation|Jodāyi-e Nāder az Simin
+eNVM0l	s	2025	255719	The Seduction|Merteuil
+eOYN2A	f	2010	365101	=
+eOYN2A	f	2015,2017	258363	Desierto
+eQT3z5	f	1998,1999	58098	The Way We Laughed|Così ridevano
+eR2C16	f	2015	309063	The Ouija Experiment 2: Theatre of Death
+eTdB1U	f	1919	73705	The Professor
+eTjsbX	f	1999,2000	497	The Green Mile
+eUjYL6	f	2019	280217	The Lego Movie 2: The Second Part
+eW9fG2	f	1965	21027	Shenandoah
+eWb2eJ	s	2004	9311	Seconds From Disaster
+eWvQDY	f	2005	2800	Rumor Has It
+eXGZru	f	2016	277834	Moana
+easZIR	s	2012	40050	Daniel Tiger's Neighborhood
+ebc92l	f	2008,2009	13090	Sunshine Cleaning
+ebg3fZ	s	2024	209332	Boy Swallows Universe
+ecVF4+	f	2013,2014	109445	Frozen
+edW5xS	f	2008,2010	64130	The Rainbow Tribe
+eefGZG	f	1997,1998	8197	Midnight in the Garden of Good and Evil
+egrTM8	f	1974	267250	The Dervish and Death|Derviš i smrt
+el6T/e	f	1946,1947	887	The Best Years of Our Lives
+enXoEb	f	1999	367017	In the Name of Father and Son
+epSTt+	s	2005	1622	Supernatural
+epbfTD	f	2025	1022787	Elio
+er1TTa	s	1984	1759	The Cosby Show
+esBJtd	s	2013	49011	Mom
+euRwaP	s	2011	1413	American Horror Story
+ewQsFh	s	1982	141	Cheers
+eyAsqh	f	1999	10366	Universal Soldier: The Return
+eypSlF	f	1965	907	Doctor Zhivago
+ezk+kp	f	2026	1300926	The Angry Birds Movie 3
+ezsTh5	s	2008	1705	Fringe
+f+l5E1	f	2009,2010	22794	Cloudy with a Chance of Meatballs
+f0YuvF	f	1956	384312	The Siege
+f2G3p4	f	2001	10016	Ghosts of Mars
+f2l5ZQ	s	2024	243875	Georgie & Mandy's First Marriage
+f2lKN7	f	2009,2010	4475	The Private Lives of Pippa Lee
+f2phDx	f	2021	585245	Clifford the Big Red Dog
+f52sgA	f	1969	128409	Accidental Life
+f5bBAo	f	2003,2005	11423	Memories of Murder|살인의 추억
+f7lmxz	s	2025	254653	The Thundermans: Undercover
+f7uIrq	f	1996	428048	Prepoznavanje
+fA/15K	f	1921	10098	The Kid
+fAnGCC	f	2005	533	Wallace & Gromit: The Curse of the Were-Rabbit
+fCH9p3	f	1999,2000,2001	1893	Star Wars: Episode I – The Phantom Menace
+fDQt+h	f	1996,1997	199	Star Trek: First Contact
+fDqxnS	f	1962,1963	947	Lawrence of Arabia
+fF4gRC	s	2011	41956	Death in Paradise
+fFgQLG	f	1986	9318	Asterix in Britain|Astérix chez les Bretons
+fFyZ8C	f	1917	174724	The King of Paris|Король Парижа
+fH6qoj	f	2003	12	Finding Nemo
+fHeFHF	f	1983	117314	It's an Adventure, Charlie Brown
+fIlDAo	f	2015	198184	Chappie
+fIpAC9	f	1914	415439	Anna Karenina|Анна Каренина
+fLYUuC	f	1941	27725	High Sierra
+fLhAey	f	2006,2007	1251	Letters from Iwo Jima
+fMgKB9	f	1986	1554	Down by Law
+fNIT+W	f	2019	551332	The Two Popes
+fPkrju	f	1969	18972	The Undefeated
+fQhBwn	f	2004,2005	205	Hotel Rwanda
+fSYRRo	f	2016,2017	340487	Certain Women
+fYGjAA	f	2004,2005	2567	The Aviator
+faVVQU	s	2010	49482	Aşk ve Ceza
+fbrRN7	f	1988,1989	12144	The Land Before Time
+fdrCSt	s	2012	42272	Baby Daddy
+fdv0ZG	s	1994	1668	Friends
+fe6CpW	f	1998,1999	104	Run Lola Run|Lola rennt
+fePLe/	s	2026	299939	Monster: The Lizzie Borden Story
+feQRam	s	2021	139309	Blanca
+ff4TBw	f	1960	43039	Never on Sunday|Ποτέ την Κυριακή
+ffVlQ+	s	2023	205072	Beyond Paradise
+ffy1rl	f	1989,1990	1552	Parenthood
+fggV7D	f	1978,1979	16642	Days of Heaven
+fhmy/Y	f	2005	6439	Racing Stripes
+fiDQDY	s	2017	66788	13 Reasons Why|TH1RTEEN R3ASONS WHY
+fiVNaS	f	1993,1994	9479	The Nightmare Before Christmas
+fiiiEr	f	1959	17664	The Horse Soldiers
+fjO/SV	s	2019	94931	Imma Tataranni: Deputy Prosecutor
+fkYw0x	f	1948	29244	3 Godfathers
+fludLb	f	2007	131381	Olsenbanden jr. Sølvgruvens hemmelighet
+fmFORH	f	2006	116587	The Melon Route|Put Lubenica
+fmIuZZ	s	2022	204684	Oddballs
+fmey/K	f	1981	127250	The Melody Haunts My Memory|Samo jednom se ljubi
+fnc4vY	f	2002,2003	1555	L'Auberge espagnole
+fpbvdY	f	1984,1985	625	The Killing Fields|La Déchirure
+fqVWPL	f	1991	1649	Bill & Ted's Bogus Journey
+fr7X3o	f	1995	448880	Putovanje tamnom polutkom
+frMacv	f	1963,1964	9078	The Sword in the Stone
+fuE/A7	f	1989,1990	60276	Scenes from the Class Struggle in Beverly Hills
+fuQ/zA	s	2016	69919	World of Winx
+fuwXwb	f	2011,2012	65057	The Descendants
+fuwXwb	f	2015	277217	Descendants
+fv2gF6	f	2008,2009,2010	25741	The Flight Before Christmas|Niko – Lentäjän poika
+fv2gF6	s	2008,2009,2010	40134	The Flight Before Christmas|Niko – Lentäjän poika
+fxQeMq	f	2005	16548	Ellie Parker
+fxfF4t	f	1966,1967,1968	429	The Good, the Bad and the Ugly|Il buono, il brutto, il cattivo
+fxn3B7	f	1965,1966,1967	938	For a Few Dollars More
+fxp0Gc	f	2001	331	Jurassic Park III
+fz/W5m	f	2011	59965	Abduction
+g+C3M+	f	1982,1983	15764	Sophie's Choice
+g029WD	f	2006	17379	Last Holiday
+g1MRNZ	f	1961	12230	One Hundred and One Dalmatians
+g1wj1G	s	2023	230370	Feedback|Informacja zwrotna
+g3HYDD	f	1969	363033	Wild Angels
+g458eP	f	2001	9816	Save the Last Dance
+g6yT2f	s	2020	84503	Close Enough
+g7mtWx	f	2003,2004,2005	3635	Girl with a Pearl Earring
+g90cVD	f	1975,1976	510	One Flew Over the Cuckoo's Nest
+g9k/MP	f	1986	42025	Project A-ko|プロジェクトA子
+gAUtHj	f	1993	6075	Carlito's Way
+gAYxwq	f	2023	1104601	The Diary of Paulina P.|Dnevnik Pauline P.
+gAp45Z	f	2005	340	Everything Is Illuminated
+gBdylN	s	2025	247732	NCIS: Tony & Ziva
+gF5PTq	f	1981,1982	18254	Reds
+gHLwsn	s	2003	2171	Cold Case
+gIW07r	f	1989,1990	20006	Pink Cadillac
+gK9YX7	f	1952,1953	3109	The Quiet Man
+gKXa94	s	2013	61520	Sanjay and Craig
+gL/Lnq	f	2003	33598	Horseman
+gLf3J+	f	1984,1985	11368	Blood Simple
+gMiJ9A	f	1969	251210	The Bridge|Most
+gNIDdG	f	1978,1980	40132	Emanuelle and the White Slave Trade|La via della prostituzione
+gOeVH5	f	2012	187864	Halima's Path
+gQ0P2x	f	1934	3078	It Happened One Night
+gQKIIi	f	2014	287915	One Night in Istanbul
+gQUs7t	f	1979,1980,1981	59405	Ten Tigers from Kwangtung|廣東十虎與後五虎
+gRzEsA	f	2014	480585	Evliya Çelebi: The Fountain of Youth|Evliya Çelebi ve Ölümsüzlük Suyu
+gTKmGc	f	2003	391234	Anatomy of t.A.T.u.|Анатомия «Тату»
+gZ1cmi	s	1969	849	Monty Python's Flying Circus
+gZ5iE8	s	2002	6759	La mujer de Judas
+gZFZLq	f	2017,2018	399055	The Shape of Water
+gZUk8A	f	2000,2001	8358	Cast Away
+gb1ekZ	f	2020	706687	Accidental Luxuriance of the Translucent Watery Rebus|Slučajna raskoš prozirnog vodenog rebusa
+gb22xu	f	1995,1996,1997	41097	The Seventh Brother|A hetedik testvér
+gbZIPp	f	1980,1981	1578	Raging Bull
+gc1LC4	f	1998	83489	Susan's Plan
+ge9fCC	s	2011	44931	Superbook
+gjQyjW	f	1953,1987	11426	From Here to Eternity
+gjQyjW	s	2008	7537	Mañana es para siempre
+gmUGaR	s	1998	4238	The King of Queens
+gmamMF	f	1979	504065	Priko sinjeg mora
+golWBn	f	1997,2001	164563	Tiny Heroes
+gpET9+	f	1968	282319	The Girl in the Park
+gqhqQ9	s	2003	5405	Pretty Guardian Sailor Moon
+gv59uu	s	2016	66280	I Want My Wife Back
+gw1/Tn	f	2003,2004	153	Lost in Translation
+gw1V1w	f	1975,1976	5336	Salò, or the 120 Days of Sodom|Salò o le 120 giornate di Sodoma
+gyRRtE	f	1985	10849	The Purple Rose of Cairo
+gzAUxb	f	1999	505896	Dubrovnik Twilight
+gzr4lO	s	2021	135908	An Astrological Guide for Broken Hearts
+gzwFCr	f	1955	381	To Catch a Thief
+h+QBM3	s	1999	59574	Laberintos de pasión
+h+zNq3	f	1989	709	Licence to Kill
+h0N7t+	f	2007	100347	I Have to Sleep, My Angel
+h0UkAY	f	1997	9446	Jungle 2 Jungle
+h15dvc	s	2018	82063	My Only One|하나뿐인 내편
+h1LI0p	f	1982	1091	The Thing
+h2XOjr	s	2004	1812	Peep and the Big Wide World
+h2hI79	f	1952	199467	Flamenco|Duende y misterio del flamenco
+h4OROy	s	2006	2260	H₂O: Just Add Water
+h4hkUj	f	2005	11096	Hide and Seek
+h4slfd	f	1981,1984	764	The Evil Dead
+h7kZiR	f	1957,1958,1959	490	The Seventh Seal|Det sjunde inseglet
+h8cnTj	f	2024	1241982	Moana 2
+h90hXe	f	1985	8868	Asterix Versus Caesar|Astérix et la Surprise de César
+h92dvU	f	2006	350	The Devil Wears Prada
+h9X1Dv	f	1998,1999	1934	Shakespeare in Love
+hCdWkx	s	1997	3050	The Practice
+hGfm0M	f	2022	718789	Lightyear
+hIequH	f	1967	361753	Illusion
+hLf+8O	f	1976,1977	103	Taxi Driver
+hN/45n	f	2017,2018	451955	L'Amant double
+hN2oqN	f	2027	1666089	Fragments of Belonging
+hOK27j	f	2016	300669	Don't Breathe
+hOKTif	f	1958	261	Cat on a Hot Tin Roof
+hSyKMv	f	1980	282391	Fisheye|Riblje oko
+hT4iRL	f	2019	412117	The Secret Life of Pets 2
+hUTTF8	s	1995	4616	Xena: Warrior Princess
+hVDTM3	f	1986	81774	Exploits of a Young Don Juan|Les Exploits d'un jeune Don Juan
+hVSfYq	f	1978	198509	Occupation in 26 Pictures|Okupacija u 26 slika
+hWs8Kd	f	1981,1982	9443	Chariots of Fire
+hg6YU3	s	2017	71446	Money Heist|La casa de papel
+hhNXkV	f	1984	45039	The Snowdrop Festival|Slavnosti sněženek
+hitK5M	f	1993	320822	The Golden Years
+hjilt9	f	1941	963	The Maltese Falcon
+hjkzcY	s	2023	231503	Yabani
+hjwlPU	s	2024	117830	Tomb Raider: The Legend of Lara Croft
+hkCfjU	f	2004,2005	693	Meet the Fockers
+hl+9jT	f	1998,1999	9452	Bulworth
+hlyKHJ	f	2024	840705	Blink Twice
+hnNOnR	f	1996	9303	Bound
+hpXXG1	f	2012	202549	Plötzlich 70!
+hta0Gl	f	1973	364274	To Live on Love
+huOVgE	f	2000	16110	Thomas and the Magic Railroad
+hvjdix	f	1993	137	Groundhog Day
+hwNXNx	f	1912	46744	1812|1812 год
+hwgfsO	f	2017	396422	Annabelle: Creation
+hxDn0l	f	1963,1964	657	From Russia with Love
+hy6glH	s	2011	41622	Puppy in My Pocket: Adventures in Pocketville|Cuccioli cerca amici – Nel regno di Pocketville
+hyB/6q	f	2024	1301337	It All Ends Here|Svemu dodje kraj
+hzmhWS	s	2016	72541	Inside the World's Toughest Prisons
+i/5Ijh	f	2006	15005	One Night with the King
+i0hTDH	s	2019	88367	Scooby-Doo and Guess Who?
+i2T5E3	f	2005,2025	1895	Star Wars: Episode III – Revenge of the Sith|Star Wars Episode III
+i2Vony	f	1993	858	Sleepless in Seattle
+i3SMLc	f	2011	17578	The Adventures of Tintin
+i3uNvH	s	2003	269	One Tree Hill
+i3xV62	f	2010	27205	Inception
+i6pgUl	s	2017	74647	Shadow Over Balkans|Сенке над Балканом
+i7HzUU	f	1985,1986	606	Out of Africa
+i8BsDj	f	1968	22176	The Heart is a Lonely Hunter
+iAQ4ct	f	2004	8920	Garfield: The Movie
+iBGcQh	f	2008	8321	In Bruges
+iCKQu3	f	2002	83505	El bonaerense
+iETDdA	f	1997	2118	L.A. Confidential
+iEWOuv	f	1979	100205	Baby Snakes
+iG7mXO	f	1958	43118	Ivan the Terrible. Part II|Иван Грозный. Вторая серия
+iG90Qw	f	1981	267175	Vlakom prema jugu
+iGdxwm	f	2003,2004	10009	Brother Bear
+iGqL2M	f	2005,2025	1895	Star Wars: Episode III – Revenge of the Sith|Star Wars Episode III
+iI1kLs	s	2021	138523	Thomas & Friends: All Engines Go
+iIZwwl	f	1959	40423	Black Orpheus
+iIwkdz	f	2017	324852	Despicable Me 3
+iKMBa7	f	2014	119450	Dawn of the Planet of the Apes
+iKSaTb	f	1979	10322	Being There
+iM3v7j	f	1976,1977	10774	Network
+iM4F7o	f	2002	11870	Big Fat Liar
+iONOPI	f	2002	4147	Road to Perdition
+iR6r1u	s	2023	114472	Secret Invasion
+iS85+D	s	2023	261145	The Amazing Digital Circus
+iVcaNt	f	1986,1987	24657	The Sacrifice|Le Sacrifice
+iVs54j	f	1985	58903	Creature
+iZMxwU	s	1997	60572	Pokémon|ポケットモンスター
+iZY7ns	f	1977,1978	11319	The Rescuers
+iaU1M9	f	2005	67928	VH1 Storytellers
+idAnDm	f	1986,1987,1989	8009	Highlander
+ijLRTp	s	2021	116074	Mrkomir Prvi
+iknO5l	f	1940	16933	They Drive by Night
+ilpkXD	f	2009,2010	60949	Toys in the Attic
+ipP5i7	s	2009	1422	The Middle
+irBJEJ	f	2010	44115	127 Hours
+isI3UB	s	2005	2262	The War at Home
+isumqZ	f	1957	13320	Funny Face
+itXVU8	f	2013,2014	157354	Fruitvale Station
+iuRgg4	f	2004	267947	=
+iuRgg4	f	2015	264644	Room
+ivvFXs	f	1999	9535	Analyze This
+ixAeF4	s	2020	82596	Emily in Paris
+izJw7P	s	2000	902	Yu-Gi-Oh! Duel Monsters|遊☆戯☆王デュエルモンスターズ
+j/r5F5	f	1996	29927	Pretty Village, Pretty Flame|Лепа села лепо горе
+j1+JUu	f	2014	100402	Captain America: The Winter Soldier
+j4vnOi	s	2022	158155	Hold Tight|Zachowaj spokój
+j6LYr2	s	2021,2025	131927	Dexter: New Blood
+j7Ndog	f	2021	423108	The Conjuring: The Devil Made Me Do It
+j8+xTz	s	2020	97274	The archivist|Archiwista
+jAe1Bq	s	2003	1428	MythBusters
+jBgmF+	f	1987	941	Lethal Weapon
+jFWyBX	f	2007	298	Ocean's Thirteen
+jFzKjO	f	1994,1995	4476	Legends of the Fall
+jGRLLE	s	1969	6138	Well, Just You Wait!|Ну, погоди!
+jGa3KA	f	1971,1972,1973	6619	Death in Venice|Morte a Venezia
+jHk2dB	f	1967	1654	The Dirty Dozen
+jHoeZ6	f	2012,2013	134375	Home Alone: The Holiday Heist|Home Alone
+jJfqTn	f	2018	567176	Moments
+jJr+Pr	f	1986	505848	The Promised Land
+jLL6OB	f	1981	204415	The Fall of Italy
+jRVVuj	f	1916	158718	The Queen of Spades|Пиковая дама
+jS6srB	s	2013	94075	Doki
+jT7Z1F	f	1989	173999	Les Maris, les Femmes, les Amants
+jVhQBW	f	1939	630	The Wizard of Oz
+jYfVh6	s	2023	209708	Princess Power
+jaHMJL	s	2023	217211	The Irrational
+jezQgv	s	2008	4884	Cashmere Mafia
+jfF1dN	s	2019	91425	Infinity Train
+jgKTII	s	1978	16088	Hospital at the End of the City
+jiFUYf	s	2015	65334	Miraculous: Tales of Ladybug & Cat Noir|Miraculous, les aventures de Ladybug et Chat Noir
+jj8t18	f	2009	15512	Monsters vs. Aliens
+jn0INP	f	2004	2502	The Bourne Supremacy
+jntYvZ	f	2015	76341	Mad Max: Fury Road
+jo4VbQ	f	1914	273090	Glory to Us, Death to the Enemy|Слава — нам, смерть — врагам
+jpyBBu	f	2002,2003	12093	Lilya 4-ever|Lilja 4-ever
+jt0U6+	f	2016	399268	Thomas & Friends: The Great Race
+jvJPHT	f	1981	85	Raiders of the Lost Ark
+jvyYUb	f	1982	22765	The Shadow Riders
+jxcP4E	f	1990,1991	379	Miller's Crossing
+jzBf/v	f	2007	1858	Transformers
+jzMrWN	s	2005	1999	Room and Bored|The Comeback
+k1eMrd	s	2022	158697	Deepa & Anoop
+k1tc7A	f	2001	808	Shrek
+k38TrU	f	1984	45039	The Snowdrop Festival|Slavnosti sněženek
+k4FLfF	f	2004	11836	The SpongeBob SquarePants Movie
+k52+uR	f	1996	378375	Djed i baka se rastaju
+k63FDN	f	1979,2019	28	Apocalypse Now
+k6l2Q8	f	2007,2008	6977	No Country for Old Men
+kAfdOb	f	2024	1314762	Dražen
+kAukrQ	f	2006	58	Pirates of the Caribbean: Dead Man's Chest
+kCtpOa	f	2005	445137	First Class Thieves
+kDj0VT	f	1995	18205	Midaq Alley|El callejón de los milagros
+kEQqPY	f	2025	936108	Smurfs
+kJ4qZo	f	2001,2002	8007	Behind Enemy Lines
+kJdGdp	s	2022	124834	Heartstopper
+kJqCMw	f	1934	28288	The Gay Divorcee
+kKh8WZ	f	1997	607	Men in Black
+kNf43D	s	1998	338378	Perro Amor
+kNpVCR	f	2014	222899	About Last Night
+kNrWtN	f	2018,2019	491418	Instant Family
+kNv9Vh	f	1942	3087	Yankee Doodle Dandy
+kPO/B0	f	2008,2009,2010	25741	The Flight Before Christmas|Niko – Lentäjän poika
+kPO/B0	s	2008,2009,2010	40134	The Flight Before Christmas|Niko – Lentäjän poika
+kQwiFZ	s	2025	300388	Güller ve Günahlar
+kRWN18	f	1982	50752	A Tight Spot|Tesna koža
+kWhK0I	f	2011,2012	70670	Headhunters|Hodejegerne
+kX7Mpl	f	1978	12185	Heaven Can Wait
+kYCUQ0	f	1980	1891	Star Wars: Episode V – The Empire Strikes Back|Star Wars: Episode V
+kZ9ekj	f	1998	929	Godzilla
+kZle82	f	2009	10198	The Princess and the Frog
+ka9cId	f	2005	319632	What Is a Man Without a Moustache?|Što je muškarac bez brkova?
+kajEui	s	2009	16420	Boys Over Flowers|꽃보다 남자
+kbD+1M	f	1994	341554	Vukovar: The Way Home
+kbhhXj	s	2022	202306	DI4RIES|DI4RI
+kdrDlr	s	2022	128010	Welcome to Eden|Benvenuti a Eden
+ke3+92	f	1937	219454	Šešir
+kgod2G	f	2006,2007	659694	The Cemetery Club|מועדון בית הקברות
+kiaN6Q	s	2008	17635	Aşk-ı Memnu
+kjDKWf	f	1913	191914	The Little House in Kolomna|Домик в Коломне
+kkkchz	f	2008	10764	Quantum of Solace
+klbLmm	f	1931	901	City Lights
+kloooy	f	2012,2013	110356	Ustanička ulica|Устаничка улица
+knAoKD	s	2005	1891	Rome
+ko7nT4	f	2001,2002	161	Ocean's Eleven
+koDh1N	s	1997	731	Un gars, une fille
+kol4fj	f	1987	10587	Police Academy 4: Citizens on Patrol|Police Academy 4
+kpYMt9	f	1973,1974	9552	The Exorcist
+kphJcI	f	2008	7446	Tropic Thunder
+kvY7S3	f	2021,2022	438695	Sing 2
+kwYhES	f	1975,1976	968	Dog Day Afternoon
+kxLxpW	f	2008,2009	14359	Doubt
+kxNYQB	f	1987	478615	Osuđeni
+kzsq1I	f	1971	502814	Gold, Frankincense and Myrrh
+l+GWh0	f	2005,2006	612	Munich
+l/no/G	f	2003	296	Terminator 3: Rise of the Machines
+l0ReEj	f	2016,2017	255160	On the Milky Road
+l0sE4l	f	1945,1946	4174	Spellbound
+l2WXg8	f	2023	643215	Asterix & Obelix: The Middle Kingdom|Astérix et Obélix : l'Empire du Milieu
+l3pnBE	f	1957	14168	3:10 to Yuma
+l8QK5G	f	1981,1982,1983	9538	Scanners
+l8jUrf	s	1989	116843	Ernest le Vampire
+l9VY5B	f	1929	626	Un Chien Andalou
+l9rYt1	f	2008,2009,2010	25741	The Flight Before Christmas|Niko – Lentäjän poika
+l9rYt1	s	2008,2009,2010	40134	The Flight Before Christmas|Niko – Lentäjän poika
+lDBn1F	s	2003	679	Xiaolin Showdown
+lDKC0E	f	2004	38517	The Brooke Ellison Story
+lDpt3B	s	1960	1996	The Flintstones
+lFovij	f	1972	373870	The Deer Hunt
+lG8cmY	f	2015	308160	Jönssonligan – Den perfekta stöten
+lHY2RF	s	2018	86846	Na granici
+lIwiKk	f	2013	191502	The Unbelievers
+lJ0V8u	f	2004	11058	Godsend
+lJNZNb	s	1993	4087	The X-Files
+lKJRiB	f	1997	81048	Running Time
+lLdkxH	s	2001	4630	The Fairly OddParents
+lLuk6E	s	2006	1691	Studio 60 on the Sunset Strip
+lNaMA6	f	1950	11224	Cinderella
+lNaMA6	f	2004	11247	A Cinderella Story
+lNnTLP	f	1985	10157	Police Academy 2: Their First Assignment|Police Academy 2
+lSv/hZ	f	2012	73723	The Lorax
+lX6nCv	f	1998,1999	73	American History X
+laM0Rl	f	1947	33667	Gentleman's Agreement
+labFh3	s	2023	155779	Tiny Toons Looniversity
+lanBV7	s	2021	117162	Go, Dog. Go!
+ld+OgR	f	2004	163	Ocean's Twelve
+lemUPu	f	1980	1891	Star Wars: Episode V – The Empire Strikes Back|Star Wars: Episode V
+ljuAJV	f	1975	506832	Passion According to Matthew
+ljv2pY	f	1995	1642	The Net
+llIK/U	f	1935	315047	...and Life Goes On...
+lpNp0F	f	1992	11386	The Crying Game
+lqKaLT	f	2007	86999	It's Hard to Be Nice
+lrL30D	f	1984	157	Star Trek III: The Search for Spock
+lrf8pc	f	1993	50687	Maniac Cop III: Badge of Silence
+lv+ItR	f	1961,1962	164	Breakfast at Tiffany's
+lvVNxc	f	2013	293002	The Brave Adventures of a Little Shoemaker
+lw26jp	f	2013	233423	The Legend of Sarila|La Légende de Sarila
+lxkbeb	f	1989	89	Indiana Jones and the Last Crusade
+lz4vzp	f	1981	490662	The Time of Crisis
+lzoJ0H	f	2003	1428	Once Upon a Time in Mexico
+m+KMKf	f	2006,2007,2008	9075	Black Book|Zwartboek
+m29nbf	f	1992	55122	Žikina ženidba
+m47DT3	f	1999,2001	22267	Ride with the Devil
+m6qaNw	f	1981	555094	Rano sazrijevanje Marka Kovača
+m6y53d	f	1998,1999	9445	Apt Pupil
+m7MqMQ	f	2018	381719	Peter Rabbit
+m7z+r5	s	2004	20941	Padre Coraje
+m9TuK1	f	2012	110892	Professor Kosta Vujic's Hat|Šešir profesora Koste Vujića
+m9VonX	f	1926	1143992	=
+m9VonX	f	1960,1962	967	Spartacus
+m9VonX	s	2010	46296	Spartacus
+mAOFcG	f	2005	533	Wallace & Gromit: The Curse of the Were-Rabbit
+mBtqNw	f	1917	53420	The Cure
+mCM2dA	f	2016	95610	Bridget Jones's Baby
+mG2BQE	f	1932	607235	=
+mG2BQE	f	1954	405	La Strada
+mIFyCV	f	2017	335360	My Little Pony: The Movie
+mJ2CEm	s	1996	605	Sabrina the Teenage Witch
+mJyK1l	f	2001	453	A Beautiful Mind
+mKRpBw	f	1929	26317	Man with a Movie Camera|Человек с киноаппаратом
+mMAQGb	f	2005	10064	Edison
+mQX4dY	f	2002	259738	God Forbid a Worse Thing Should Happen
+mVICfs	f	2024,2025	549509	The Brutalist
+mWAqOX	f	1994	28697	Fatal Fury: The Motion Picture|餓狼伝説 -THE MOTION PICTURE-
+mXwbw7	f	2013	138832	We're the Millers
+mYjTG4	f	2000	284157	Celestial Body
+mbdhVM	f	2004,2005	3040	Night Watch|Ночной Дозор
+mczcer	f	2017	337339	The Fate of the Furious
+mdcYmm	s	2017	72002	Dynasty
+meUfHy	f	1969	364863	Sunday|Nedjelja
+mgF7Jl	f	1960	283778	Signal Over the City
+mgrD7r	f	1959	301	Rio Bravo
+mimtAc	f	1998	1389	Out of Sight
+mjUzZg	f	1994	11546	Police Academy: Mission to Moscow|Police Academy
+mjbrX+	f	1990,1991	242	The Godfather Part III
+mkI3rA	f	1964	935	Dr. Strangelove
+mkr1+8	f	1992,1993	9475	Scent of a Woman
+mo1fnh	f	2014	354245	The Man Who Defended Gavrilo Princip
+moXbag	f	1984,1985,1987	218	The Terminator
+moq/Jm	s	2010	34436	Edwardian Farm
+mqFZzQ	s	1998	40996	Medicopter 117 – Jedes Leben zählt
+msBNjx	s	1996	35544	Martian Successor Nadesico|機動戦艦ナデシコ
+msSrsU	f	1955	220	East of Eden
+mscpCa	f	1986,1987	11873	The Color of Money
+mtGOJm	f	1982	773740	Let Poland Be Poland
+mtPNHs	f	2002	10590	We Were Soldiers
+mtlnz2	s	2025	271267	The Chair Company
+mu3Zbe	f	2007	810	Shrek the Third
+myCsCz	f	2007,2008	7972	Before the Devil Knows You're Dead
+n/nwuF	f	2012,2013	114150	Pitch Perfect
+n/stoQ	s	2023	211863	Sex O´Clock
+n07Awj	f	1986	5143	Hannah and Her Sisters
+n1fGt6	f	2010	35690	The Last Song
+n2lEDm	f	2006	34747	All for Free|Sve džaba
+n3Fgz5	f	2016	269149	Zootopia
+n3lu53	s	2010	33234	The Pillars of the Earth
+n5hQmz	f	1970	258	Bed and Board|Domicile conjugal
+n5okhb	f	1990	1573	Die Hard 2
+n69M9u	f	1989,1990,1995	1483	Begotten
+n6maYQ	f	2014	269576	Holidays in the Sun|Атомски здесна
+n7jYQp	f	2025	1559711	The Thing to Be Done
+nEaJQX	f	2012	618176	Anna Bond|ಅಣ್ಣ ಬಾಂಡ್
+nEgH7j	f	2002	1894	Star Wars: Episode II – Attack of the Clones
+nEtrJ8	f	1991,1992	879	Hook
+nEtrJ8	f	2007	70965	=
+nFuIf9	f	1997	34941	The Last Time I Committed Suicide
+nGpo/8	f	2008,2009	12163	The Wrestler
+nJ7ckU	f	2011	58574	Sherlock Holmes: A Game of Shadows
+nJtWxa	f	2026	1116201	Iron Lung
+nKmpZ7	f	2005,2006	69	Walk the Line
+nLayjT	f	1978,1979,1980	31657	Coming Home
+nMKts0	s	2015	73362	Il paradiso delle signore
+nN+gQD	f	1997	508700	Russian Meat
+nOZRDO	f	1949	13465	The Adventures of Ichabod and Mr. Toad
+nOmC9O	s	2025	290652	Gerri
+nPFafl	f	1988,1989	12233	Oliver & Company
+nPPuIV	f	2025	803796	KPop Demon Hunters
+nQVFLI	s	2007	1877	Phineas and Ferb
+nRKnNJ	f	1996	784	Kolya|Kolja
+nXM2CC	f	2006	33591	The Border Post|Karaula
+nYSIQT	f	2015	385654	Life Is a Trumpet
+nZ2ObF	f	1981,1982	17360	Escape to Victory
+na0uYV	s	2024	223447	Jentry Chau vs. The Underworld
+nan773	s	2007	1877	Phineas and Ferb
+nccV1Y	s	2022	103516	Star Trek: Strange New Worlds
+ndFsvX	f	2014	82702	How to Train Your Dragon 2
+nfnf4l	f	2019	552178	Dark Waters
+nfsdDf	f	1972,1973	10238	Cries and Whispers|Viskningar och rop
+ngf6Vh	f	2001	10778	The Man Who Wasn't There
+nmsaVK	f	1954	78852	Nineteen Eighty-Four
+nmsaVK	f	1984	9314	Nineteen Eighty-Four
+nnnNua	f	1979	152	Star Trek: The Motion Picture
+nqyKD7	f	1998	13935	When Trumpets Fade
+nqziHa	f	2016	345911	Lights Out
+nrFo+P	s	1991	1558	Home Improvement
+nt4C4u	f	1961	268243	Alphabet of Fear
+nuRYdx	f	2016	188927	Star Trek Beyond
+nuSZjB	f	1910	567342	Peter the Great|Пётр Великий
+nve8iE	f	2017	399404	Darkest Hour
+nwh309	f	2002	28486	The Hound of the Baskervilles
+nxU0OS	f	1982	361736	Cyclops
+nyCd/i	f	2023	496450	Ladybug & Cat Noir: The Movie
+nyQdnf	f	1985	9281	Witness
+nyjXFA	f	2015	346723	Home Care|Domácí péče
+nz/PvE	s	2021	153282	Sisi
+o+oSMP	f	1964	389347	Pravo stanje stvari
+o/yzEW	f	2015	342550	You Carry Me
+o0Ev2D	f	1990	50349	The Magician's Hat|Čarobnjakov šešir
+o13aOd	f	2011,2012,2020	74643	The Artist
+o1aqI5	f	1951	702	A Streetcar Named Desire
+o2blCq	f	1960	286985	Point 905
+o3XsAW	f	1980	27958	Cruising
+o3mDBe	s	2017	71712	The Good Doctor
+o4bO07	f	2012	24428	The Avengers
+o4sVun	f	1963	69354	Good Luck, Kekec|Srečno, Kekec
+o5GuFV	f	1997,2001	128	Princess Mononoke|もののけ姫
+o5IyXY	s	2010	15842	El Clon
+o5gu9u	f	1993	10433	Mad Dog and Glory
+o5vJ5x	s	2022	94997	House of the Dragon
+o6J1hX	f	2007	285	Pirates of the Caribbean: At World's End
+oApabL	f	2001	461485	The Miroslav Holding Co.
+oBJw+d	f	2025	1280282	Gabby's Dollhouse: The Movie
+oDFAfI	s	1963,1964	19866	The Enchanted Pencil
+oDJqN+	f	1983	356836	S.P.U.K.
+oERxcF	f	1997,1998	586	Wag the Dog
+oEjEew	s	2009	18347	Community
+oFybZd	s	2003	4614	NCIS
+oIRy03	f	2021	819098	A Blue Flower|Plavi cvijet
+oIhiio	f	1976	10747	The Outlaw Josey Wales
+oJXZ/C	s	2009	17631	League of Super Evil
+oNVoK8	f	2022	585083	Hotel Transylvania: Transformania|Hotel Transsilvània 4
+oQlwLf	f	2008,2009	2309	Inkheart
+oR8+8J	f	2002	2501	The Bourne Identity
+oRSUeQ	s	1991	14729	Captain Zed and the Zee Zone
+oRUamg	f	1992	478864	Deserter
+oS7IzM	f	2001	13503	Texas Rangers
+oSC4WH	f	2022	938436	In the Heart of the Machine|В сърцето на машината
+oShYzU	f	1954	35580	The Bridges at Toko-Ri
+oU18V8	s	2004	3531	The Apprentice
+oWTyuL	f	2006	13355	Scooby-Doo! Pirates Ahoy!
+oWqqUv	s	1990	4396	Northern Exposure
+oaZi8P	f	2014	118340	Guardians of the Galaxy
+ob9ccQ	f	1958,1961	202756	The Road a Year Long|Cesta duga godinu dana
+od7YMz	f	1957,1958	37257	Witness for the Prosecution
+od8RKA	f	2013	93456	Despicable Me 2
+od9ydX	f	2008,2009	13389	Righteous Kill
+oeDHhQ	s	2010	32218	Soy tu dueña
+ofWy6T	s	2022	157372	Why Didn't They Ask Evans?
+oh92vc	f	1994	8587	The Lion King
+oh92vc	f	2019,2021	420818	The Lion King
+okqSO8	s	1984	5150	Around the World with Willy Fog|La vuelta al mundo de Willy Fog
+ol/aKR	f	1952,1954	28971	Limelight
+omGH6p	s	1969	6138	Well, Just You Wait!|Ну, погоди!
+ooA/Gv	f	1977	207412	Around the World with Bolek and Lolek|Wielka podróż Bolka i Lolka
+ooeUa5	s	2011	41571	Un passo dal cielo
+oovs5o	s	2003	13871	The Koala Brothers
+orAyMc	f	2015	99861	Avengers: Age of Ultron
+ouOwGz	f	1964	49687	Marriage Italian-Style|Matrimonio all'italiana
+ov0PCI	s	2013	53677	Merhamet
+ovlaK+	f	2022	505642	Black Panther: Wakanda Forever
+ovtsAT	s	2007	2755	Rules of Engagement
+ow5NI6	f	1966	263944	=
+ow5NI6	f	2003	11190	The Return|Возвращение
+owIFj7	s	2009	18689	Camaleones
+oxAe8u	s	2011	37606	The Amazing World of Gumball
+oyVQbs	f	2007	71617	The Living and the Dead|Živi i mrtvi
+p2AsMI	f	2015	325358	Superfast!
+p3Euzh	s	2017	69478	The Handmaid's Tale
+p4MKky	f	2017	513908	The Last Well
+p57FTU	s	2022	158479	Il re
+p5yjOy	s	2003	52832	Junior Eurovision Song Contest
+p6DrPn	f	1925	964	The Phantom of the Opera
+p6DrPn	f	2004	9833	The Phantom of the Opera
+p81noI	f	2003,2004	199283	Babuschka|Бабуся
+p8gv25	f	1974,1975	240	The Godfather Part II
+pBJ8Tu	f	2011,2013	110693	Practical Guide to Belgrade with Singing and Crying
+pFfILP	f	2016,2017	428754	Upstream|En amont du fleuve
+pGN/nS	s	2008	7859	The Mask of Analia|El Rostro de Analía
+pI4ybX	f	2011	51162	Winnie the Pooh
+pJJqit	f	1998,1999	9487	A Bug's Life
+pJTEIB	f	1995	9087	The American President
+pL7p9y	s	2003	5405	Pretty Guardian Sailor Moon
+pLZ4MV	f	2004,2005	70	Million Dollar Baby
+pLZYJ2	f	2021	637693	Spirit Untamed
+pMBgEh	s	2015	91871	È arrivata la felicità
+pMGyYQ	f	1995,1996,1997	902	The City of Lost Children|La Cité des enfants perdus
+pMT6/g	f	1945	32430	The Bells of St. Mary's
+pPOIGP	f	1982,1986	37917	Honkytonk Man
+pQiiNs	f	2011	114363	Koko and the Ghosts
+pT+MlX	s	2019	86848	Evil
+pTzbwv	s	2010	33761	Triumph of Love
+pVD0Hj	f	1986,1987	792	Platoon
+pW0nG7	f	2005,2006	12920	Dreamer
+pW1tKm	f	2002,2003	20616	Swimfan
+pYInvD	f	1988,1989	369775	The Prince of Pennsylvania
+pdXigT	f	1974	503841	Captain Mikula, the Kid|Kapetan Mikula Mali
+pfEqqg	f	1983,1984,1986	9549	The Right Stuff
+pg+pk/	f	1991	55133	Tight Skin 4
+pgFPZ1	f	1988,1989	8337	They Live
+pgMGxJ	f	2007	7737	Resident Evil: Extinction
+piZXqy	f	2019	466272	Once Upon a Time in Hollywood
+pjWSW5	f	2006	7518	Over the Hedge
+pmCnhy	f	1981	85	Raiders of the Lost Ark
+pmO3Ua	f	2004,2005,2006	226072	Sorry for Kung Fu|Oprosti za kung fu
+poDjPY	f	2022	886365	Beanie|Kapa
+pqC7ze	f	1969	576	The Wild Bunch
+prRFSJ	s	2024	225385	Black Doves
+prVrig	f	1978,1985	16241	The Boys from Brazil
+prlr/+	f	2003	508	Love Actually
+prqa+Q	f	2007	34869	Cargo 200|Груз 200
+pt81p/	s	2021	107113	Only Murders in the Building|Only Murders in London
+ptf3Wf	f	1917	31819	The Adventurer
+pw6Sqz	f	1989,1990	2604	Born on the Fourth of July
+pwzGs3	s	2017	82428	All American
+pxTTMl	f	2006	496	Borat|Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan
+pycEJX	s	2026	315563	Guerrieri - La regola dell'equilibrio
+q+Zd7J	f	1985	105	Back to the Future
+q/7cMV	f	1964,1965	26638	Red Desert|Il deserto rosso
+q/zjLF	s	2001	4613	Band of Brothers
+q0vGTO	s	2004	11252	Gitanas
+q17QoA	f	2001,2002	10950	I Am Sam
+q2AnBv	s	2010	36901	Glass Home
+q2k6oG	f	1994,1995	11450	Quiz Show
+q5oNyn	f	1997	415	Batman & Robin
+q6kQh2	s	2023	205072	Beyond Paradise
+q7uqoF	f	1998,1999	8741	The Thin Red Line
+qABz/i	s	2004	12225	Peppa Pig
+qACZJf	s	2005	1606	Ghost Whisperer
+qBO0dj	f	1990	40495	Blond Ambition World Tour Live
+qE6ZGR	f	2004	11026	Exorcist: The Beginning
+qFFJQY	s	1985	1998	Moonlighting
+qFWhPO	s	1987	13889	Saber Rider and the Star Sheriffs
+qFsW7r	s	2011	55077	Red Caps
+qJ1J4l	f	2023	569094	Spider-Man: Across the Spider-Verse
+qJEdSP	s	2021	139628	Love Me
+qL5Iem	f	2016	278924	Mechanic: Resurrection
+qLhHz0	f	1977	514280	Motel Moonlight
+qMOtHu	f	1981	36819	Time Bandits
+qNyUEc	f	2016	297761	Suicide Squad
+qOdbA9	f	2020,2021	400160	The SpongeBob Movie: Sponge on the Run|Spongebob an Scannán: Rith, Spúinse, Rith!
+qPy/X5	f	1968	364267	Mount of Lament
+qRoqCY	s	2021	119374	Lolita Lobosco|Le indagini di Lolita Lobosco
+qSBZ3V	s	1980	14705	The Tom and Jerry Comedy Show
+qSTNVh	f	1979	10654	Hair
+qTj10O	f	1991	468	My Own Private Idaho
+qTkFlE	f	2015	150540	Inside Out|Del revés
+qUmUwf	f	2000	291726	Running Mates
+qVICwE	s	2023	155495	Then You Run
+qZiUsy	f	1955	504070	Little Jole|Mala Jole
+qaiNnf	f	2016	415356	Les enfants de la chance
+qbX4UF	f	1984	385836	The Silent Scream
+qcx6uU	f	1937	292251	The Yellow Flag|Die gelbe Flagge
+qd0m70	f	2016	328111	The Secret Life of Pets
+qdCjiR	s	2005	2693	Extras
+qhEk+X	f	1981	504107	Find a Way, Comrade (1981)|Snađi se, druže
+qiEW5T	f	2003	322	Mystic River
+qjQnFN	f	1993,1994	695	Short Cuts
+qlEeY1	f	1994	2636	The Specialist
+qn97WY	s	2021	97175	Fate: The Winx Saga
+qqHDct	f	1978,1979,1980	38731	An Unmarried Woman
+qqTq7j	f	1946	303	Notorious
+qruxmq	f	1974	490051	Whichever Way the Ball Bounces
+qsJaVc	f	2023,2024	940551	Migration
+qtuKYJ	f	2004	121950	Cavedweller
+qvxmgc	s	1990	3020	The Little Flying Bears|Mali leteći medvjedi
+qwBcyZ	f	2012	133491	The Delay|La demora
+qyTyPD	f	2009,2010	22947	Up in the Air
+r+Bkj/	f	2005	10320	The Ring Two
+r2DqdQ	f	2007	2270	Stardust
+r3d0lp	f	2019,2020	331482	Little Women
+r4tqpy	s	2006	1568	'Til Death
+r6iYJn	f	1992	507553	Dok nitko ne gleda
+rAptmG	s	2000	79	Dora the Explorer
+rCeWmU	f	1969,1970,1971	12529	Boot Hill|La collina degli stivali
+rFDAti	f	2000	14181	Boiler Room
+rG2tFw	f	1996	507567	The Seventh Chronicle
+rJc9+/	f	2000	110366	Sky Hook
+rMSMnf	s	2025	255055	Doc
+rMv8/x	f	1968	18988	The Lion in Winter
+rOGcen	f	1994	91023	Woman of Desire
+rOtAQg	f	2007	209375	Play Me a Love Song
+rPDvs6	f	2018,2019	404368	Ralph Breaks the Internet
+rQE2nP	f	2002	1894	Star Wars: Episode II – Attack of the Clones
+rV1oNL	s	1999	5263	Crashbox
+rWI3d+	f	2016,2017	388399	Patriots Day
+rXGGgj	s	2024	217522	Detective Forst|Forst
+rXkPFu	f	1967	667	You Only Live Twice
+rY66Lh	f	1983	4543	Monty Python's The Meaning of Life
+ra+Dpq	f	1969,1970,1971	12529	Boot Hill|La collina degli stivali
+ra0Mwh	f	2010	110942	He Ain't Like That
+ra18nw	f	1998	17644	Barney's Great Adventure
+ra6iWk	s	2024	219937	Dexter: Original Sin
+rb4P4p	f	2000	1597	Meet the Parents
+rcFmBV	f	2018	490132	Green Book
+rfSFL4	f	2015	293863	The Age of Adaline
+rguff8	f	1948	419946	The Flower with Seven Colors|Цветик-семицветик
+ri8OC8	f	2016	295699	Everybody Wants Some!!|That's What I'm Talking About
+rk/67L	f	2013	49521	Man of Steel
+rmXk4L	f	2016	316727	The Purge: Election Year
+rnpzI8	f	1968	5335	Teorema
+rqii6C	s	2017	69851	Feud
+rrCFYM	f	1910	604349	At Midnight in the Graveyard|В полночь на кладбище
+rrqFt7	f	2011	110651	Kako su me ukrali Nemci
+rs9sEw	f	2012	70981	Prometheus
+rsNjNJ	s	2020,2021	99588	Kamp Koral: SpongeBob's Under Years
+rw0fpz	f	2013,2014	152603	Only Lovers Left Alive
+rwGqiq	f	1959,1960,1961	93	Anatomy of a Murder
+rxanDT	f	1983	230570	How I Was Systematically Destroyed by an Idiot|Како сам систематски уништен од идиота
+rz+IUH	s	2023	103416	The Lying Life of Adults|La vita bugiarda degli adulti
+s/mxmM	s	2023	219476	Perdona nuestros pecados
+s1Kq8V	f	1984	504513	Early Snow in Munich
+s1U1Mb	f	2001,2003	8342	No Man's Land|Ničija zemlja
+s2BY85	f	2006	53850	Basilisk: The Serpent King
+s3IowU	f	1998	364240	Kanjon opasnih igara
+s8HEaF	f	2024	693134	Dune: Part Two
+s9Mfn7	f	1979	321155	Little Orbit the Astrodog and the Screechers from Outer Space|Pluk, naufragé de l'espace
+sC+ko+	f	1980	51444	The Secret of Nikola Tesla
+sF52Lu	f	1995	76	Before Sunrise
+sG6PEV	s	1997	4629	Stargate SG-1
+sHb7zX	f	1997,1998,1999	637	Life Is Beautiful|La vita è bella
+sK1tON	s	2014	288686	The Lost Treasure of Aquila|Piratskattens hemlighet
+sKdJ3K	s	2026	295170	A Woman of Substance
+sKztSz	s	2008	10545	True Blood
+sMslwF	f	1954,1956,1965	346	Seven Samurai|七人の侍
+sPLeDg	f	1991,1992,1993	18183	Like Water for Chocolate|Como agua para chocolate
+sQ3S0X	f	1969	296912	An Event
+sRE/D7	f	2016	308266	War Dogs
+sU9p39	f	1990,1991	771	Home Alone
+sUZ/ET	f	1928	343436	Father Vojtech
+sV+rU2	f	1939	995	Stagecoach
+sWe5k/	s	2004	693	Desperate Housewives
+sc1COX	s	1994	994	Inspector Rex|Il commissario Rex
+sfG8n6	f	2018	505204	Liliane Susewind - Ein tierisches Abenteuer
+sg3Qay	s	2009	30778	Dinosaur Train
+sgOGd5	f	1958,1959	426	Vertigo
+sjvsp0	f	1993	10423	Dragon: The Bruce Lee Story
+sl0gzs	f	1939	27972	Dark Victory
+sn6hun	s	1988	2294	China Beach
+soxQ6B	s	2000	14902	Just for Laughs Gags
+spD1cj	f	2012	62177	Brave
+spmZAV	f	1985	8879	Pale Rider
+sr5VCj	s	2018	75219	9-1-1
+sx6oj+	s	2026	95350	Lanterns
+sxbHgo	f	2012,2013	82693	Silver Linings Playbook
+szPGks	f	2005	8643	The Exorcism of Emily Rose
+t+Yy2m	f	1956,1958	11706	War and Peace
+t+Yy2m	f	1965,1967	29266	War and Peace (film series)|Война и мир
+t+uOel	f	1965	2428	The Greatest Story Ever Told
+t21K0f	s	1993	580	Star Trek: Deep Space Nine
+t4UyUs	s	1999	2349	The League of Gentlemen
+t6zbeM	f	2010	110936	An Early Frost
+t7++8f	f	1954	654	On the Waterfront
+t8ZWzH	f	2016,2017	324786	Hacksaw Ridge
+tAaVia	s	1943	71494	Golden Globes
+tCsden	f	1971	202343	Songs of the Years of Fire
+tDqjVS	f	2015	211672	Minions
+tF7vPX	f	1985	1449344	Samoubojica
+tGArTg	f	1998	37165	The Truman Show
+tHBdyk	f	2001	10646	Tomcats
+tIKF4k	f	1957,1958,1959	614	Wild Strawberries|Smultronstället
+tKO09I	f	2011,2012	75229	The Monitor|Babycall
+tNfGaB	s	1995	4616	Xena: Warrior Princess
+tOKAM9	f	1939	37698	The Roaring Twenties
+tP4SUK	s	2021	117648	Clarkson's Farm
+tPrAhf	f	2002	11362	The Count of Monte Cristo
+tQ88wU	f	1994,1995	19155	Before the Rain
+tRRSzP	f	1997	13982	8 Heads in a Duffel Bag
+tTEgoQ	f	1966	1641388	Prikupljanje hrabrosti
+tTmpZ0	s	2025	200875	It: Welcome to Derry
+tXkKHi	f	2021	568124	Encanto
+tXsr1Q	f	1971	266412	The Scene of the Crash
+tYHQw+	f	1967	1654	The Dirty Dozen
+tYrTqF	f	2008	12085	Mad Money
+tZr0zH	f	1984	9730	Friday the 13th: The Final Chapter
+tZzlY8	f	2013,2014	106646	The Wolf of Wall Street
+tajAjs	f	2009	13475	Star Trek
+tbpaU4	s	2014	60797	Scorpion
+tbzU5A	f	2014,2015	87492	Foxcatcher
+teFb1R	f	2017	359940	Three Billboards Outside Ebbing, Missouri
+tf1WBw	f	1985,1986	11557	St. Elmo's Fire
+tgWO78	f	2000	134	O Brother, Where Art Thou?
+toAC87	f	2026,2027	1765072	You Can See Everything
+tow3UW	f	1992,1993,1994	881	A Few Good Men
+tr/t1B	f	1990	483	Wild at Heart
+trlOlX	f	1918	47190	Father Sergius|Отец Сергий
+tu7HMS	f	1973	264722	Acting Hamlet in the Village of Mrdusa Donja
+tvBlYv	f	2016	333484	The Magnificent Seven
+tvknei	f	2002	59387	The Powerpuff Girls Movie
+txLEII	f	2006	1452	Superman Returns
+tzoTAU	f	2007	6477	Alvin and the Chipmunks
+u+T6AT	f	2013	54138	Star Trek Into Darkness
+u+TStu	f	2019,2020,2021	506517	My Grandpa is an Alien|Moj dida je pao s Marsa
+u+qPfn	f	1948	3090	The Treasure of the Sierra Madre
+u09BdZ	f	2019	166428	How to Train Your Dragon: The Hidden World
+u1E6A0	f	2023	913673	Nefarious
+u1X384	f	1962	474842	Did a Good Man Die?
+u3AyE6	f	2023	1162322	After Death
+u4xLcF	f	1993,1994	9479	The Nightmare Before Christmas
+u6nfx3	f	2005	9007	Just like Heaven
+u7+Zf0	f	2026	1551025	Guarding Stars
+u8WWTW	f	2011	47327	Drive Angry
+u9eAP0	f	1946,1947	1585	It's a Wonderful Life
+uAyF1S	s	2021	96677	Lupin
+uBmOrU	s	2022	202297	Fire Country
+uCB1G3	s	2012	54613	Cachito de Cielo
+uCbB82	f	1913	159878	Twilight of a Woman's Soul|Сумерки женской души
+uCwJT+	f	1911	613648	Eugene Onegin|Евгений Онегин
+uD9X0W	s	1981	1588	Postman Pat
+uDoIyQ	f	1984	365373	Angel's Bite
+uEP6t1	f	2003	2832	Identity
+uErLsb	f	2002,2003	672	Harry Potter and the Chamber of Secrets
+uFiaU8	s	2006	341	Brothers & Sisters
+uFqKkP	f	2001	1921	Sweet November
+uHE4Rv	f	2015,2016	140607	Star Wars: Episode VII – The Force Awakens|Star Wars: The Force Awakens
+uISP3x	f	2006,2007	1440	Little Children
+uIgmHm	s	1987	655	Star Trek: The Next Generation
+uIjcMG	f	2008,2009	12405	Slumdog Millionaire
+uTAMn/	s	1996	4229	Dexter's Laboratory
+uTnxxg	s	2011	39340	2 Broke Girls
+uVa1+z	f	2006	58	Pirates of the Caribbean: Dead Man's Chest
+uVkfYY	f	1950,1951	4467	Die Sünderin
+uXBT39	f	1910	415795	Korobeiniki
+uYyIcq	f	1975,1976	38201	Framed
+uZAKJo	f	1980	1891	Star Wars: Episode V – The Empire Strikes Back|Star Wars: Episode V
+ubFDO/	f	1990,1991	1498	Teenage Mutant Ninja Turtles
+ubyVYC	f	1938,1965	13696	Angels with Dirty Faces
+ufHG26	f	1960,1961	284	The Apartment
+ug1mjM	f	2010,2011	45317	The Fighter
+uhOc7z	f	1956	43258	Friendly Persuasion
+uhYhwd	f	1918	174905	The Lady and the Hooligan|Барышня и хулиган
+ujURGQ	f	2004	325319	Sex, Drink and Bloodshed
+ulv7M0	f	1953	28696	The Wild One
+umDgFS	s	1988	86487	Djekna jos nije umrla, a ka' ce ne znamo
+umrATT	f	1930	278595	Tojin Okichi|唐人お吉
+unTHwD	f	2000	4327	Charlie's Angels
+uo33ZO	f	1984	9336	Police Academy
+uo33ZO	s	1988	5645	Police Academy
+uo33ZO	s	1997	4719	Police Academy: The Series
+uoR6b4	f	2001,2002	585	Monsters, Inc.
+upaFLQ	s	2008	208655	Juro Que Te Amo
+uq59qz	f	1984	14746	Streets of Fire
+usQ+Kw	s	2020	99123	South Wind|Јужни ветар
+uv67y9	s	1983	931	He-Man and the Masters of the Universe
+uv67y9	s	2021	96659	He-Man and the Masters of the Universe
+uvn4JP	f	1961	365597	Collision on the Parallels
+uwHZLs	f	1971,1972,1973	264870	Teenage Sex Report|Mädchen beim Frauenarzt
+v+w+Op	f	2004,2005	613	Downfall|Der Untergang
+v/ZDuO	f	2012	49051	The Hobbit: An Unexpected Journey
+v0V2z7	f	1975,1976,1977	289303	The Day That Shook the World|Sarajevský atentát
+v1WSmz	s	2011	34967	Falling Skies
+v1aZ/l	f	1979,1989,1990	10161	My Left Foot
+v3CwkZ	f	1959	118898	Listen To My Song|Escucha mi canción
+v55UpF	f	1985,1986	873	The Color Purple
+v5uclN	f	1981,1982,1983	9538	Scanners
+v6gatY	f	1936	201967	Somewhere in Dreamland
+v7nJlZ	f	2015	756954	Lilly and the Magic Pearl|Пук
+v7piuj	f	2016	332210	Storks
+v8gqWT	f	1958	40739	The Young Lions
+v9TlN4	f	2025	1114894	Star Trek: Section 31
+vB2v5H	f	2012	260385	Lara's Choice: The Lost Prince
+vB707B	f	1995	197	Braveheart
+vDvxA+	f	2005	272	Batman Begins
+vG8KqU	s	1982	2211	'Allo 'Allo!
+vHmGCK	f	2010	10191	How to Train Your Dragon
+vMkoZm	s	2010	32218	Soy tu dueña
+vOhIy1	s	2023	212989	Ninjago: Dragons Rising
+vQ2jco	f	2018,2020	534789	Thomas & Friends: Big World! Big Adventures!|Thomas & Friends: Big World! Big Adventures! The Movie
+vQEHAt	s	1989	4386	Baywatch
+vSLWY7	f	1973	15171	Charlotte's Web
+vSLWY7	f	2006,2007	9986	Charlotte's Web
+vSSxBu	f	2023	466420	Killers of the Flower Moon
+vSrIwp	f	1990	196	Back to the Future Part III
+vSv2QJ	f	2000	509023	The Old Oak Blues
+vU3eI7	s	2003	11250	Pasión de Gavilanes
+vUav/e	f	1998,1999	297	Meet Joe Black
+vV4Lky	f	2004	17047	Agent Cody Banks 2: Destination London
+vXo0HV	s	2005	246	Avatar: The Last Airbender
+vazgjT	f	2006	1422	The Departed
+vb1knX	f	1965	39387	Loves of a Blonde|Lásky jedné plavovlásky
+vdyFbj	s	2011	42099	Kuzey Güney
+veiNnf	s	2016	66088	Hayat Şarkısı
+vek8FF	f	2007,2008	13885	Sweeney Todd: The Demon Barber of Fleet Street
+vgWGf/	f	1988	14240	Maniac Cop
+vgqT2n	f	1979,1980	17443	...And Justice for All
+vgsa33	f	1959	213	North by Northwest
+vhhGB6	f	1983	1892	Star Wars: Episode VI – Return of the Jedi
+vjhSoo	f	2007	73133	I Am from Titov Veles
+vmDIfB	s	2026	250220	The Miniature Wife
+voKyYc	f	2003	8409	A Man Apart
+vqsd87	f	1954	13368	White Christmas
+vrGOaH	s	1994	4588	ER
+vrg3C0	f	2016	153518	The Angry Birds Movie
+vsayTT	f	2003	12	Finding Nemo
+vugpA8	f	2009	11322	Public Enemies
+vv2wx3	f	2006,2007	9992	Arthur and the Minimoys
+vwA7qI	f	1950	25392	Destination Moon
+vzIK1J	s	2022	202307	So Help Me Todd
+w+LFo7	f	2010	52320	Home for Christmas|Hjem til jul
+w/e6LF	f	2007	2503	The Bourne Ultimatum
+w3nlWH	f	2003	433447	The Doctor of Craziness
+w5Nf30	s	1997	764	Midsomer Murders
+w5Pef6	f	2017,2018	394117	The Florida Project
+w6VoD/	f	1999	1946	Existenz
+w70JTS	f	1914	226932	Chrysanthemums|Хризантемы
+wAGTFq	f	2016,2017,2018	422791	Santa Swap: Merry Christmas Mr. Andersen|Snekker Andersen og Julenissen
+wAaTgZ	f	2012	83542	Cloud Atlas
+wAmhA+	f	2023	502356	The Super Mario Bros. Movie
+wDfnf6	s	2008	7072	Las Tontas No Van al Cielo
+wE+OYu	f	1971,1972,1973	984	Dirty Harry
+wG81rL	f	1978,1979	11778	The Deer Hunter
+wGtP6k	f	1996	9208	Broken Arrow
+wHzIbT	s	2012	44006	Chicago Fire
+wJVkxP	f	1987	69840	Crystal Triangle
+wJcglM	f	1954,1955,1995	567	Rear Window
+wMOzCm	f	1993,1994	424	Schindler's List
+wMQl56	f	1986,1987	1890	Children of a Lesser God
+wQZWQF	f	1987	10023	Dragnet
+wS6dYm	f	1999	15198	Mystery, Alaska
+wSEEc8	s	1989	14613	The Super Mario Bros. Super Show!
+wVvmW+	f	2004	12902	Scooby-Doo! and the Loch Ness Monster
+wXXVBJ	f	2004	45881	The Bridge of San Luis Rey
+wYOxxO	f	1992	1923	Twin Peaks: Fire Walk with Me
+wYueuc	s	1998	607	The Powerpuff Girls
+wYueuc	s	2016	66149	The Powerpuff Girls
+wbgAEv	f	2022,2023	983883	Marry My Dead Body|關於我和鬼變成家人的那件事
+wcHWAf	f	1997,1998	9922	The Postman
+wcv6Yv	s	2003	5405	Pretty Guardian Sailor Moon
+wdZX0X	s	2025	286801	Monster: The Ed Gein Story
+wdvyt+	f	2006	6877	Failure to Launch
+weVt6g	f	2009	18947	Pirate Radio|The Boat That Rocked
+wgBS8w	f	1988	1642510	Rasprodaja
+whFn7G	f	2014,2015	295804	High Performance|High Performance – Mandarinen lügen nicht
+whrxjQ	f	1988,1989	1632	Mississippi Burning
+wiN2pz	f	2018	476926	The Titan
+wj0RYg	f	2013	168766	A Stranger
+wkkgGQ	s	1981	72	Only Fools and Horses
+wklYkc	s	2019	89247	Batwoman
+wkqIrm	f	2002	36586	Blade II
+wlEjF2	s	2005	13039	Contra viento y marea
+wmImuB	f	2012,2013	84175	Beasts of the Southern Wild
+woaL/1	s	2024	90228	Dune: Prophecy
+wsJE4z	f	1994	507555	Each Time We Part Away
+wt34F3	f	1942	29882	The Black Swan
+wtwTKw	f	2019	616384	Extracurricular
+wuBPIg	f	2010,2011	70745	The Woman with a Broken Nose|Žena sa slomljenim nosom
+wwGn62	f	2019	384018	Hobbs & Shaw|Fast & Furious Presents
+wwo0wr	f	1968	871	Planet of the Apes
+wwo0wr	f	2001	869	Planet of the Apes
+wz8YU8	f	1948	3089	Red River
+x+RFE/	f	2013	82992	Fast & Furious 6
+x/9UsO	f	2009	14869	G.I. Joe: The Rise of Cobra
+x0BY8n	f	2012	72545	Journey 2: The Mysterious Island
+x259SR	s	2015	61889	Daredevil
+x2NLGc	s	2024	108545	3 Body Problem
+x3vfbs	f	2016	291805	Now You See Me 2
+x4O+wV	f	1982,1983	11541	The Year of Living Dangerously
+xAu+AZ	s	2021	120954	Màkari
+xCjiyu	f	2003	509407	Below the Line
+xD4WG0	s	2009	18846	Victorinos
+xEFyQU	f	2002	36669	Die Another Day
+xEbru1	f	2009	173352	Donkey
+xGLY12	f	1964	42791	The Americanization of Emily
+xJ3qE+	f	2017	419430	Get Out
+xJm3eo	s	1981	3769	Dynasty
+xK6Ix4	f	1974,1975,1976	191767	The Republic of Užice|Užička republika
+xKDa/y	f	2006,2007	2269	Day Watch|Дневной Дозор
+xMBhmT	f	2016	259316	Fantastic Beasts and Where to Find Them
+xMOzqV	f	2019,2020,2021	606149	Captain Sabertooth and the Magic Diamond|Kaptein Sabeltann og den magiske diamant
+xMS/WP	f	1912	90056	The Cameraman's Revenge|Месть кинематографического оператора
+xSUtOQ	f	1982	249578	=
+xSUtOQ	f	1987	463332	=
+xSUtOQ	f	2012	446877	=
+xSUtOQ	f	2012	93858	=
+xSUtOQ	s	1986	316148	=
+xSUtOQ	s	2017	65708	Taboo
+xU15Pl	f	1999,2000	9008	The Insider|El dilema
+xUBZBP	f	2018	400155	Hotel Transylvania 3: Summer Vacation|Hotel Transylvania 3
+xY0bTd	f	2016,2017,2018	333667	Rock Dog
+xYtcHS	f	1950,1951,1952	548	Rashomon|羅生門
+xaEj5B	f	2009	20943	The Ugly Truth
+xayRyj	s	2024	243006	NCIS: Origins
+xeIPqQ	f	1956,1957	11549	Invasion of the Body Snatchers
+xgazr5	s	2006	4608	30 Rock
+xivslM	f	1975	268122	Anno Domini 1573|Seljačka buna 1573.
+xk/TZc	s	1995	9867	The Sylvester & Tweety Mysteries
+xk0fpw	f	2014,2015	244786	Whiplash
+xkyi/H	f	1977	250480	The Many Adventures of Winnie the Pooh
+xlG80F	f	1995	54648	The Pebble and the Penguin
+xlSryY	f	1990	483642	A Summer to Remember
+xorzQ+	f	1950,1951	705	All About Eve
+xrVbFK	f	2019,2020	515789	StarDog and TurboCat
+xrXRnY	f	2000	10501	The Road to El Dorado
+xtpAfy	f	1997,1998	2639	Deconstructing Harry
+xuJVQY	f	1988	562	Die Hard
+xuZgpB	f	2016,2017,2018	396535	Train to Busan|부산행
+xufUSC	f	1957,1958	826	The Bridge on the River Kwai
+xv2IFq	f	1988,1989	10396	Tequila Sunrise
+y+sYS6	f	2008,2009,2010	12162	The Hurt Locker
+y+xm6C	f	1973,1974	931	Don't Look Now|A Venezia... un dicembre rosso shocking
+y0LDNC	s	2023	230371	Infamy|Infamia
+y1fOOR	f	2005,2006	9982	Chicken Little
+y1viMd	s	2006	4709	Man vs. Wild
+y3TBg0	f	1976	460174	=
+y3TBg0	f	2016,2017,2022	408197	=
+y3TBg0	f	2024	1243381	Mary
+y5cgOS	f	1980	560553	A Mess in the House
+y5kZos	f	2001	2034	Training Day
+y8VzNE	s	2017	76605	Top Wing
+yCjAHQ	s	1972	168	Are You Being Served?
+yCn+i8	s	1974	15244	Otpisani
+yD2X89	s	1965	301137	Intervision Song Contest|Конкурс песни «Интервидение»
+yFYKZr	f	1984	478056	The Ambassador
+yHtcDl	f	2007	1571	Live Free or Die Hard
+yMJwhC	f	2011	186024	Am Ende die Hoffnung
+yOdl5I	f	1976,1977,1978	237876	Everyone Dies Alone|Jeder stirbt für sich allein
+yQNaOp	s	2001	1274	Six Feet Under
+yVNf2J	s	2020	95888	Dead Still
+yVraxA	f	1965	8785	The Saragossa Manuscript|Rękopis znaleziony w Saragossie
+yXBDKt	f	2008	402995	Where the Penguins Fly
+yYAKVZ	f	2018	552845	The Most Beautiful Country in the World|Das schönste Land der Welt
+yZcXsl	f	2000	186315	The Geography of Fear|Pelon maantiede
+ydy7OC	s	2009	1421	Modern Family
+yeuhQo	s	2014	64401	Dora and Friends: Into the City!
+yfbNNA	f	2007	29792	Fire Serpent
+yg58Jw	f	1952	4460	The Snows of Kilimanjaro
+yg7MVs	s	2024	247246	The Fairly OddParents: A New Wish
+ygC47Y	f	1950	103119	Two Flags West
+yhIjWE	f	2019	301528	Toy Story 4
+yjTqiX	s	2007	12568	Destilando Amor
+ylq7Oe	f	1997	8916	Antz
+ym8t84	f	1984	311	Once Upon a Time in America|C'era una volta in America
+ymluho	f	1955	364688	The Jubilee of Mr Ikel
+ypHsvM	f	2024	831815	Saving Bikini Bottom: The Sandy Cheeks Movie
+yqyiFE	f	2001	325327	Go, Yellow
+ys6CKe	s	1943	71494	Golden Globes
+yu32CA	f	2016	376659	Bad Moms
+yvCjhZ	f	2019	399579	Alita: Battle Angel
+ywe4oD	s	2005	2288	Prison Break
+yy2w2D	f	1938	246864	=
+yy2w2D	f	1986	114657	=
+yy2w2D	f	2000,2023	98	Gladiator
+yyJYQz	f	1984	9610	Conan the Destroyer
+yz1Amz	f	2011	313580	Kotlovina
+yzJt8r	f	1974	434605	=
+yzJt8r	f	2005	9928	Robots
+yzq64e	f	2006	9655	She's the Man
+z/r+0p	f	1979	348	Alien
+z2LG2r	f	1979	363200	Journalist
+z8PBuG	f	1909	160516	A 16th Century Russian Wedding|Русская свадьба XVI столетия
+z9FJST	f	2019	400157	Wonder Park
+z9d9LZ	f	2007	5559	Bee Movie
+zB4qhV	s	2021	93405	Squid Game|오징어 게임
+zDV1s/	f	2010	46332	Of Gods and Men|Des hommes et des dieux
+zDh8bg	f	2005,2025	1895	Star Wars: Episode III – Revenge of the Sith|Star Wars Episode III
+zDjI6P	f	1909	790122	The Fountain of Bakhchisaray|Бахчисарайский фонтан
+zNboDK	s	2023	154385	Beef
+zQ0Hbc	s	1943	71494	Golden Globes
+zRSnxI	f	2019,2020,2021	506517	My Grandpa is an Alien|Moj dida je pao s Marsa
+zSqUs8	s	2012	46262	Doc McStuffins
+zVgjcZ	f	1973	270170	Razmeđa
+zYgT7e	f	1945,1946	28580	The Lost Weekend
+zZFEB3	f	2004	9372	Super Size Me
+zZjJSD	f	2002	28486	The Hound of the Baskervilles
+zZyqd8	f	2011	1865	Pirates of the Caribbean: On Stranger Tides
+zauf0p	f	2012	124217	The Ice Dragon|Isdraken
+zg4S4t	f	2015,2016	342878	One Wild Moment|Un moment d'égarement
+zhgK/x	s	2023	208397	School Spirits
+zjJaAv	f	1956	3114	The Searchers
+zl1793	f	2015,2016	290751	The Secret in Their Eyes
+zmi0AD	f	1957	283122	Only People|Samo ljudi
+znzz1i	f	1997	18	The Fifth Element|Le Cinquième Élément
+zuGFKt	f	1917	227506	Satan Triumphant|Сатана ликующий
+zv9HON	f	2016	313297	Kubo and the Two Strings
+zxlsdi	f	2003	4464	Seabiscuit
+zxlsdi	f	2013	96721	Rush
+zykXSJ	f	2009	16871	Drag Me to Hell
+zzKUGA	f	2012,2022	49026	The Dark Knight Rises
+# end
