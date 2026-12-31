@@ -69,6 +69,7 @@ PLACE|name.
 - official_genres_films.txt, official_genres_series.txt (D-805): what kind of film each is, from Wikidata (CC0). The first line is "# genres"
   and their names; every entry is "number TAB genres as one number TAB keys", a key a short sum of a name and a year, six letters; a number
   once; 100,000 and 20,000 at least; no more than a tenth lost; 40 MB at most.
+  official_genres_films_new.txt, official_genres_series_new.txt: the same for what is new or other since; may be empty.
 - official_local_LANGUAGE.txt (D-806): under which name a film or a series airs in another country, from Wikidata (CC0). Every entry is "key
   TAB f or s TAB years TAB number TAB English name (and another after a bar), or =", the key a short sum of the name in that language, six
   letters; sorted, as the app looks a name up in place; 300 at least; no more than a tenth lost; 40 MB at most.
@@ -99,7 +100,7 @@ FEWEST_ORIGINS = {"book": 2_000, "life": 300}
 FEWEST_GEMS = {"gem": 8_000, "gems": 1_500}
 OFFICIAL_FILE = re.compile(r"official_(films|series)(_new)?\.txt$")
 OFFICIAL = "official"
-GENRES_FILE = re.compile(r"official_genres_(films|series)\.txt$")
+GENRES_FILE = re.compile(r"official_genres_(films|series)(_new)?\.txt$")
 GENRES = "genres"
 LOCAL_FILE = re.compile(r"official_local_[a-z]{2}\.txt$")
 LOCAL = "local names"
