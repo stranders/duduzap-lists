@@ -1097,7 +1097,7 @@ evrokino	Evrokino	RU
 ewestern	E Western	AL
 exhamiaetabakeve	E Xhamia e Tabakeve	AL
 extremadurasat	Extremadura Sat	ES
-exxensport4	EXXEN Sport 4	TR
+exxensport4	Exxen Sport 4	TR
 f1tv	F1 TV	US
 f3corseviastella	F3 Corseviastella	FR
 failarmy	FailArmy	US
@@ -1122,12 +1122,12 @@ film4+1	Film 4 +1	GB
 filma24drame	Filma24 Drame	AL
 filma24mister	Filma24 Mister	AL
 filma24netflix	Filma24 Netflix	AL
-filmbox+love&crime	FilmBox+ Love & Crime	BG
-filmboxextra	Filmbox Extra	CZ PL RO RS
-filmboxfamily	Filmbox Family	CZ PL
-filmboxpremium	Filmbox Premium	HU PL RS
-filmboxstars	Filmbox Stars	CZ MK
-filmboxyesilcam	Filmbox Yesilcam	TR
+filmbox+love&crime	FILMBOX+ Love & Crime	BG
+filmboxextra	FilmBox Extra	CZ PL RO RS
+filmboxfamily	FilmBox Family	CZ PL
+filmboxpremium	FilmBox Premium	HU PL RS
+filmboxstars	FilmBox Stars	CZ MK
+filmboxyesilcam	FilmBox Yesilcam	TR
 filmcafe	Film Cafe	RO
 filmcafe	Filmcafé	HU
 filmdy	Film Dy	AL
@@ -1814,7 +1814,7 @@ rtvislam	RTV Islam	AL
 rtvpendimi	RTV Pendimi	AL
 rtvusk	RTV USK	BA
 rtvzenica	RTV Zenica	BA
-rupaulsdragrace	Rupaul's Drag Race	US
+rupaulsdragrace	RuPaul's Drag Race	US
 rushsportsprime	Rush Sports Prime	LATAM
 russiak	Russia K	RU
 russianmusicbox	Russian MusicBox	RU
@@ -2034,7 +2034,7 @@ svtbarn	SVT Barn	SE
 svtkunskapskanalen	SVT Kunskapskanalen	SE
 syritv	Syri TV	AL
 tabiispor	Tabii Spor	TR
-tabiispor7	TABii Spor 7	TR
+tabiispor7	Tabii Spor 7	TR
 tabtrackside1	TAB Trackside 1	NZ
 tac12	Tac 12	ES
 taevastv7	Taevas TV7	EE
@@ -2303,7 +2303,7 @@ vtv7	VTV7	VN
 vtv8	VTV8	VN
 vtv9	VTV9	VN
 waidwerk	Waidwerk	DE
-wapaamerica	Wapa America	PR
+wapaamerica	WAPA America	PR
 wau	WAU	CZ
 wdrsiegen	WDR Siegen	DE
 weathernation	WeatherNation	US
