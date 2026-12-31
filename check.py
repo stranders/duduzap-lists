@@ -267,7 +267,7 @@ def entries(text, kind):
     if kind == GENRES:
         out, faults = {}, []
         lines = text.split("\n")
-        if not re.fullmatch(r"# genres [a-z]+(,[a-z]+){9,}", lines[0]):
+        if not re.fullmatch(r"# genres [a-z]+(,[a-z]+[0-9]?){9,}", lines[0]):
             faults.append("the first line does not name the genres")
         for n, line in enumerate(lines, 1):
             if not line or line.startswith("#"):
