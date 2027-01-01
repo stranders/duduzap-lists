@@ -5441,7 +5441,7 @@ US|spectrumnews1rochester	spectrum.news.-.(new.york).rochester.stva.us2
 US|spectrumnews9bay	spectrum.bay.news.9.tampa.us2
 US|spectrumnewsaustin	spectrum.news.1.-.austin.us2
 US|spectrumnewssanantonio	spectrum.news.1.-.san.antonio.us2
-US|spectrumsportsnet	spectrum.sportsnet.la.dodgers.hd.us2
+US|spectrumsportsnet	spectrum.sportsnet.lakers.hd.us2
 US|spectrumsportsnetla	spectrum.sportsnet.la.dodgers.hd.us2
 US|spikeparamount	paramount.network.hd.us2
 US|sportnbccalifornia	nbc.sports.california.sat.us2

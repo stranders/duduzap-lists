@@ -95,6 +95,7 @@
 1741429	uk	Pause	Пауза	2027	RX/	Qc9
 1751226	no	Velkommen til familien	=	2026		
 1759179		Silver Express				
+1766439	en	Dolphins: My Close Encounters	=	2026		
 1767020		Vidiyum Kaathiru				
 1767120		Father				
 1770238		The Reception				
