@@ -2049,6 +2049,7 @@ AU5ENG	f	2017	274857	King Arthur: Legend of the Sword
 AUlXp8	f	1985,1987	266943	Looking for a Husband for Mum|Търси се съпруг за мама
 AUtJk2	f	1973,1975	40682	The Train Robbers
 AVVntf	f	1939	3083	Mr. Smith Goes to Washington
+AVb2Cq	s	2013	44570	Golden Boy
 AWHz2v	f	2002,2003	640	Catch Me If You Can
 AXgegw	f	2001	9476	A Knight's Tale
 AXy61+	s	2015	68197	Be-Be-Bears|Ми-ми-мишки
@@ -3278,6 +3279,7 @@ I/P4O9	f	1970	149136	Landscape After the Battle|Krajobraz po bitwie
 I/Pmv5	f	1987,1988	10110	Empire of the Sun
 I/SH/Q	f	2023	640146	Ant-Man and the Wasp: Quantumania
 I/ZSNi	f	2017	417830	Diary of a Wimpy Kid: The Long Haul
+I00pBz	f	2025	950387	A Minecraft Movie
 I03BQh	f	2002	9533	Red Dragon
 I0Go0k	f	1959	452623	Mon pote le gitan
 I0aUmq	f	1984,1985	655	Paris, Texas
@@ -6545,6 +6547,8 @@ byC1Cc	f	2016	409122	Scooby-Doo! and WWE: Curse of the Speed Demon
 byIlMK	f	2017,2018	354912	Coco
 bylaOp	f	1999	345	Eyes Wide Shut
 bzdUEL	f	2004	38	Eternal Sunshine of the Spotless Mind
+c+EeWh	s	2011	43424	=
+c+EeWh	s	2019	86942	Undercover
 c+RNLH	f	1977	5902	A Bridge Too Far
 c/f7E9	f	1895	270714	Performing Animals; or, Skipping Dogs
 c0fUm0	f	1966	15598	Alfie

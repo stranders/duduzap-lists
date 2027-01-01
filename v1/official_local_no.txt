@@ -718,6 +718,7 @@
 2OubKv	f	2023	1085218	Dark Land II|Underverden II
 2PggKx	s	1972	12516	La Linea
 2QTGsw	f	1983,1984	5622	And the Ship Sails On|E la nave va
+2QwpCE	f	2010	106456	Olsen Gang jr. Master Thief tax|Olsenbanden jr. – Mestertyvens skatt
 2Rvvau	f	1931	4540	Emil and the Detectives|Emil und die Detektive
 2S3wdW	s	1996	1863	Quack Pack
 2S4eGU	f	1970	545890	My good Dad|Мой добрый папа
@@ -1094,6 +1095,7 @@
 4hr4E+	f	2021	782724	Beck – Den förlorade sonen
 4iOwlB	f	1987	204039	Plumbum|Плюмбум, или Опасная игра
 4iVzso	f	2013	221737	Robocroc
+4j6eL1	s	2023	220252	Dumsday|Dummedag
 4jjG0l	s	2018	114286	Juleølkalenderen
 4kfMn7	f	1922	305559	The Circle of Death|Der Todesreigen
 4knajC	f	1987,1988	13446	Withnail and I
@@ -1123,6 +1125,7 @@
 4tlU5M	f	2015	370902	The Land of Oz|Страна ОЗ
 4to7b/	f	1980,1981	341291	Life and Death|Liv & død
 4u95S2	f	1946	459322	The Vow|Клятва
+4uYAzo	f	2025	927254	The Twits
 4urBpB	f	1978,1979,1983	11144	They Called Him Bulldozer|Lo chiamavano Bulldozer
 4vNvc6	f	2026	1052577	Nation's Gambit|En nasjon i sjakk
 4wgCcN	f	1968	160986	To love|Любить...
@@ -1374,6 +1377,7 @@
 6V80Ek	f	2003	4997	Wonderland
 6VUojj	f	1984	42092	The Home and the World|ঘরে বাইরে
 6WYD5t	f	2025	1175942	The Bad Guys 2
+6WmDdd	f	1974	24672	The Olsen gang meets the King and Jack|Olsenbanden møter Kongen & Knekten
 6X0dob	f	1916	2077	The Rink
 6XTZHA	s	2011	60100	Monty Don's Italian Gardens
 6XmDYF	f	1974,1975	55368	Lacombe, Lucien
@@ -2432,6 +2436,7 @@ CnX3GB	f	2000	29937	Divided We Fall|Musíme si pomáhat
 Cns0l4	f	1998	199934	Når mor kommer hjem
 Cnupxu	f	1921	1403774	What's Your Reputation Worth?
 Co5wCS	f	2009	31162	Black Lightning|Чёрная Молния
+CoLdH2	f	2006	119670	Olsen Gang jr. at Cirkus|Olsenbanden jr. på Cirkus
 CoaOKG	f	1919	501716	Around the World in Eighty Days|Die Reise um die Erde in 80 Tagen
 CorRWp	f	2001,2002	28171	Kandahar
 CpUCfH	f	1979	137997	Pay or Die
@@ -2656,6 +2661,7 @@ E7zvtj	f	1954	196303	Ring of Fear
 E86ipo	f	1974	409736	Vanyushin's Children|Дети Ванюшина
 E8uIKO	f	1902	108273	The Shadow-Girl|La Clownesse fantôme
 EAFmZD	f	2021	650031	The Shadow in My Eye|Skyggen i mit øje
+EALgK4	f	2012	111422	Varg Veum – De døde har det godt
 EBPj8Y	f	1975	163843	The Big Space Travel|Большое космическое путешествие
 EC3BMP	f	1936	888977	Adventure|Äventyret
 EC71Ui	f	2004	8920	Garfield: The Movie
@@ -3238,6 +3244,7 @@ HgMXu7	f	1980	7988	The Island
 HgMYiU	f	2006	62678	Bastards|Сволочи
 Hgs+KF	f	2022	926889	Mother and Son|Un petit frère
 HguHdu	f	1981	15537	The Olsen Gang Long Gone|Olsen-banden over alle bjerge
+HhGg+T	f	2025	1173147	Stargate
 HhK0Oe	f	2006	950	Ice Age: The Meltdown
 HhcJdS	f	2001,2002,2003	129	Spirited Away|千と千尋の神隠し
 HjNEOP	f	1962	56727	Stompa & Co
@@ -3403,6 +3410,7 @@ If4Zaa	f	1982	52556	Yol
 IfkJ05	f	1979,1980	95103	The Shark Hunter
 IgRTPM	f	1920,1922	1619140	Women Men Forget
 Ih/b2D	f	1963	76541	The Yellow Car|Den gula bilen
+IhD/Xb	f	2007	16686	Bitter Flowers|Varg Veum – Bitre blomster
 Ihk861	f	1966	20620	Seconds
 Ii9y+R	f	2014	1743651	Towards Freedom
 IiSc4X	f	1924	732156	Flowing Gold
@@ -3767,6 +3775,7 @@ KtqDAY	f	1939	265103	Hello Janine!|Hallo Janine
 KuHeBX	f	1958	11815	=
 KuHeBX	f	1986,1987	9426	The Fly
 Kuxoh9	f	2010	37034	True Legend
+KvDge0	f	2009	89358	Olsen Gang jr. The black gold|Olsenbanden jr. Det sorte gullet
 Kvfl9W	f	1974,1975	592	The Conversation
 Kw1XcB	f	1975	36129	Hedgehog in the Fog|Ёжик в тумане
 KweRwI	f	1929	30631	The Kiss
@@ -4245,6 +4254,12 @@ Ncf3MJ	f	1968,1969	74596	Don't Raise the Bridge, Lower the River
 NcmdE8	s	1959	2618	Ivor the Engine
 Nd51ix	f	1948	63583	First-Year Student|Первоклассница
 Ne4P23	f	2006	118565	Mayak|Маяк
+NeRiXd	f	1975	194592	=
+NeRiXd	f	1982	702739	=
+NeRiXd	f	2012	110354	=
+NeRiXd	f	2023	1076535	=
+NeRiXd	s	1992	4975	=
+NeRiXd	s	2013	67581	Side om side
 NeeFFW	f	1944,1945	533719	The Last Hill|Малахов курган
 NeiDt9	f	1975	63571	Car, Violin and Blot the Dog|Автомобиль, скрипка и собака Клякса
 Neyd37	f	1915	612143	The False Asta Nielsen|Die falsche Asta Nielsen
@@ -4334,6 +4349,7 @@ O7gJQP	f	1928	190157	Song|Schmutziges Geld
 O7n4Yy	f	1993	409734	Drumroll|Барабаниада
 O7tn2o	f	1999	974094	The King That Wanted More Than A Crown
 O8Fj2K	s	2004	2309	Danny Phantom
+O8kVo6	f	2025	1453538	Dancing Queen in Hollywood
 O9AWgJ	f	1997,1998,1999	39780	Oscar and Lucinda
 OAolWL	f	1981	46445	Buddy Goes West|Occhio alla penna
 OB0EYv	f	1938	115425	The Buccaneer
@@ -4646,6 +4662,7 @@ Q+w4pz	f	1946	20343	Make Mine Music
 Q+wbEd	f	1931	28257	The Maltese Falcon
 Q/2w9R	f	1987	379974	The Pathfinder|Следопыт
 Q/UQLY	f	1952,1953	872	Singin' in the Rain
+Q/VyzP	f	2019	619706	Mummy Operation
 Q/bUBM	f	1921	42511	Orphans of the Storm
 Q/pBrd	f	1967	20879	Wedding in Malinovka|Свадьба в Малиновке
 Q04lv7	s	2020	105349	Cleopatra in Space
@@ -4687,6 +4704,7 @@ QKsQsu	f	1914	226932	Chrysanthemums|Хризантемы
 QLCzIU	f	2006	39501	Long Flat Balls|Lange flate ballær
 QLePo+	f	1978,1979	11778	The Deer Hunter
 QNWUB9	f	1918	53423	Shoulder Arms
+QO016r	f	2018	489691	Karsten and Petra Go Treasure Hunting|Karsten og Petra på skattejakt
 QOC2Hm	f	1934	122154	Lieutenant Kijé|Поручик Киже
 QPNzov	f	1936	210621	Seekers of Happiness|Искатели счастья
 QPnuWP	f	2022	778970	Disobedient|Непослушник
@@ -4849,6 +4867,7 @@ RDH/0U	f	1980	71337	The Casket of Maria Medici|Ларец Марии Медич�
 RDLfpC	s	2020	98494	Glitch Techs
 RDR8cP	f	1919	53761	Male and Female
 RE1SP1	f	1939	72920	Doctor Kalyuzhnyy|Доктор Калюжный
+REPjiI	f	2025	1173147	Stargate
 REeWGK	f	1932	290611	The Company's in Love|Die verliebte Firma
 RF0b1W	f	1949	306744	Happy Flight|Счастливый рейс
 RG4fVW	s	2006	3934	Mickey Mouse Clubhouse
@@ -6189,6 +6208,7 @@ YyVUGS	f	1991	11364	Regarding Henry
 YyX0MP	f	2011	49520	The Change-Up
 Yya3f3	f	1980,1981	21629	Stir Crazy
 Yyb05s	f	2011,2012	75227	King Curling|Kong Curling
+YywiES	f	2009	89358	Olsen Gang jr. The black gold|Olsenbanden jr. Det sorte gullet
 YzpzYK	f	1969	42594	Scream and Scream Again
 Z+1wgY	f	1909	419744	Boyarin Orsha|Боярин Орша
 Z+87C8	f	1908	821806	Tribulation or the Misfortunes of a Cobbler|Épreuves ou les malheurs d'un savetier
@@ -6207,6 +6227,7 @@ Z2inov	f	1998,1999	9732	The Lion King II: Simba's Pride
 Z2kiV5	f	1983	150288	Without Witness|Без свидетелей
 Z2yHqn	f	2005	533	Wallace & Gromit: The Curse of the Were-Rabbit
 Z30DSh	f	1966	77770	Women|Женщины
+Z3YQxO	f	2007	131381	Olsenbanden jr. Sølvgruvens hemmelighet
 Z3gLeK	f	1919	53761	Male and Female
 Z4/MUL	f	1974	514573	Crash
 Z4GZo7	f	1911	292141	The Right of Youth|Ungdommens Ret
@@ -6245,6 +6266,8 @@ ZJPnXo	f	1973	87417	Slither
 ZJnIKo	f	1929	99767	Their Own Desire
 ZK7gOA	s	2004	318952	Björn Bear
 ZK9IUf	f	2020,2021	633515	The Forgotten Battle|De Slag om de Schelde
+ZKX63D	f	1913	191999	=
+ZKX63D	s	2020	108668	Grandfather|Farfar
 ZKfisS	f	1923	18987	The Hunchback of Notre Dame
 ZKfisS	f	1939	31685	The Hunchback of Notre Dame
 ZKfisS	f	1996	10545	The Hunchback of Notre Dame
@@ -6258,6 +6281,7 @@ ZOsnmm	f	1998,1999	104	Run Lola Run|Lola rennt
 ZP+eSl	f	1985	723179	Leader (1984 film)|Лидер
 ZQFB5N	f	2005	7276	Northeast|Nordeste
 ZQGG4Q	f	1961	204194	Peace to Him Who Enters|Мир входящему
+ZQMCnL	s	2026	249597	Jo Nesbø's Detective Hole|Jo Nesbøs Harry Hole
 ZQUPEH	f	1972,1973	75262	Big School-Break|Большая перемена
 ZQUPEH	s	1972,1973	85252	Big School-Break|Большая перемена
 ZQc91E	f	2016	393277	The Icebreaker|Ледокол
@@ -6738,6 +6762,7 @@ cLJgBO	f	1979	73990	G.I. Samurai|戦国自衛隊
 cLJgBO	s	1970	10803	=
 cLMaZv	f	1998	9313	The Man in the Iron Mask
 cLTUCr	f	1992	54997	Linnea in Monet's Garden|Linnea i målarens trädgård
+cLkkZd	f	2008	15973	Fallen Angels
 cLyG5D	f	2010	38318	Burnt by the Sun 2：Escape|Утомлённые солнцем 2: Предстояние
 cMJDaA	f	2003	121740	Details|Detaljer
 cMW4z1	f	2001,2003	8342	No Man's Land|Ničija zemlja
@@ -7665,6 +7690,7 @@ hrlYvk	f	1981	263568	Twenty Six Days from the Life of Dostoyevsky|Двадцат
 hrlj8l	f	2007	4523	Enchanted
 hsUtCQ	f	1973	464429	Much Ado About Nothing|Много шума из ничего
 hse8mj	f	2022,2023	315162	Puss in Boots: The Last Wish
+hsqQ08	f	1969	24667	Olsenbanden
 huM82r	f	2025	1385670	Lotte & Totte: Min første ven|Lotte & Totte
 huS99I	f	2006	206624	The Knot|雲水謠
 hvvc8w	s	2018	82003	Who Killed Birgitte?
@@ -7865,6 +7891,8 @@ j7pNK1	s	2010	37472	Octonauts|The Octonauts
 j7v8nM	f	1965	547568	The Bridge Is Built|Строится мост
 j8SECY	f	2002	9533	Red Dragon
 j8evm7	f	2023	650036	Rabies|Бешенство
+j8ovXa	f	2023	1031251	=
+j8ovXa	s	2018	76482	Heimebane
 j9XmVj	f	1936	120357	Craig's Wife
 j9c0pD	f	1949	56690	Boys from the Streets|Gategutter
 j9geCl	f	2010	48161	Nokas
@@ -9623,6 +9651,7 @@ uBT1tc	f	2000	179384	The Virginian
 uBiiTe	f	2001,2002	585	Monsters, Inc.
 uBvULl	f	1920,1921	953141	45 Minutes from Broadway
 uBxsR5	f	1923	70734	The White Sister
+uCN6Bv	f	2011	55612	Black Sheep|Varg Veum – Svarte får
 uCb5pK	f	1992	352217	Over the Dark Water|Над тёмной водой
 uD0CkK	f	1993	9593	Last Action Hero
 uDtR4q	f	2009	24256	Pettson & Findus IV Forget-Abilities|Pettson & Findus – Glömligheter
@@ -9741,6 +9770,7 @@ uthB27	f	2008,2009	8681	=
 uthB27	s	2002	2432	=
 uthB27	s	2017	68006	=
 utnSRd	f	1993	34527	Murder at the Savoy|Polis polis potatismos
+utoDUW	f	2010	106456	Olsen Gang jr. Master Thief tax|Olsenbanden jr. – Mestertyvens skatt
 uuCkNE	f	1933	476169	Op med hodet!
 uusnZv	f	1951,1952	845	Strangers on a Train
 uuzhyo	f	2011	48138	Unknown
@@ -9846,6 +9876,7 @@ vXZycv	f	2006	44501	A Little Tiger|En liten tiger
 vXxL1v	f	1903	108297	The Marvellous Wreath|La Guirlande merveilleuse
 vYJElJ	f	2003,2004	1807	Elephant
 vaMI/R	f	1989	75376	The Feasts of Belshazzar, or a Night with Stalin|Пиры Валтасара, или Ночь со Сталиным
+vaf5Rc	f	2011	76304	Varg Veum – I mørket er alle ulver grå
 vanOl+	f	2013,2014	282134	Wallander – Sorgfågeln
 vbIbkw	f	1947	430267	Miklukho-Maklai|Миклухо-Маклай (фильм)
 vbKJdB	f	1952,1954,1969	84944	The White Reindeer|Valkoinen peura

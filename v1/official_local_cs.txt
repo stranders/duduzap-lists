@@ -2666,6 +2666,7 @@ CCJohL	s	2015	61662	Schitt’s Creek
 CCeVaM	f	2017	432877	Das doppelte Lottchen
 CCjDhW	s	2016	66330	W|더블유
 CCxIAv	f	1966	9628	Winnetou and the Crossbreed|Winnetou und das Halbblut Apanatschi
+CDE0J8	f	2002	61320	Fimfárum Jana Wericha
 CDFWsj	s	2013	39107	Bubble Guppies
 CDPAov	f	2013	272224	Tender Waves|Něžné vlny
 CDkcPY	f	2013	146238	Runner, Runner
@@ -6367,6 +6368,8 @@ VQwmNb	f	1949	13465	The Adventures of Ichabod and Mr. Toad
 VRmZ1p	f	1967	45613	Kristove roky
 VSpABx	f	2016,2017	390584	King Cobra
 VTxkIC	f	2008,2009	14574	The Boy in the Striped Pajamas
+VUVChV	f	1991	55636	Kouř
+VUVChV	s	2014	62866	=
 VUduOA	f	1952,1953	288	High Noon
 VV2J6Z	f	1956	109980	Doggie and Three|Obušku, z pytle ven!
 VVmHLH	f	1989,1990	41936	Life and Nothing But|La Vie et rien d'autre
@@ -6467,6 +6470,7 @@ W7m/u3	f	1960,1961	966	The Magnificent Seven
 W7m/u3	f	2016	333484	The Magnificent Seven
 W8J4OL	f	2008	41922	On the Other Hand
 W8i7+c	f	1971,1972,1973	59881	Taking Off
+W90KbF	f	1968,1969,1977	5589	Šíleně smutná princezna
 W9XTUv	f	2021	550205	Wish Dragon
 W9Y3AO	f	2010,2011	45094	Conviction
 WA5RTH	f	1980,1981	1578	Raging Bull
@@ -8314,9 +8318,11 @@ gGnsaB	f	2006	44085	The Yacoubian Building|عمارة يعقوبيان
 gGrIZb	s	2021	106393	Star Trek: Prodigy
 gH5lxs	f	2024	967847	Ghostbusters: Frozen Empire
 gHYgZ6	f	2011,2012	43959	Soul Surfer
+gHhBex	f	1960	201267	Vyšší princip
 gHn2n0	f	1999	2900	The Astronaut's Wife
 gI76yd	s	2016	65766	Lab Rats: Elite Force
 gIxjsl	s	2012	39510	Touch
+gJ84J9	f	1978	36891	Jak dostat tatínka do polepšovny
 gJGzGM	s	2002	14747	Jamie's Kitchen
 gJMaNB	f	2017	458759	Interlude in Prague
 gJO6Z9	f	2021,2022	780382	The Wolf and the Lion|Le loup et le Lion
@@ -10037,6 +10043,7 @@ pr888f	f	1993	70908	The Groundhogs|Les marmottes
 pt+Anb	f	2005	1826	Russian Dolls|Les Poupées russes
 ptSp8T	f	2019	637856	Women at the Peak|Ženská na vrcholu
 puLuRg	s	2009	15819	Warehouse 13
+puy1fx	f	1976	75026	Seclusion Near a Forest|Na samotě u lesa
 pvBioQ	f	1964	115243	The Cry|Křik
 pvU5oB	f	2024	1453979	Far Between Us
 pvwldh	f	2009	521654	The Slave Huntress 2
@@ -11829,6 +11836,7 @@ z4L/j2	f	1901	190609	Off to Bloomingdale Asylum|L'Omnibus des toqués blancs et 
 z4V1/s	f	1968	18988	The Lion in Winter
 z4V1/s	f	2003	37945	The Lion in Winter
 z56JyD	f	2025,2026	587370	Tales from the Magic Garden
+z577g+	f	1978	20087	Dinner for Adele|Adéla ještě nevečeřela
 z5XWwc	f	2010	67404	The Autobiography of Nicolae Ceaușescu|Autobiografia lui Nicolae Ceausescu
 z5diZe	f	1965	1870	Fantômas se déchaîne
 z6DLAO	f	1936	471376	Forty Little Mothers|Le Mioche
@@ -11916,6 +11924,7 @@ zZfeNl	f	2004	11195	The Ninth Day|Der neunte Tag
 zZgjcr	f	1954	654	On the Waterfront
 zaSyk2	f	1998	73961	Richie Rich's Christmas Wish
 zah54T	f	2025	1576166	I Wish You Had Told Me
+zd2Obp	f	1982	50873	I Enjoy the World With You
 zdCipB	f	2010	489607	Red Shirley
 zdGUuX	f	1931	187306	Men Offside
 zeFyXo	f	2019	582895	Perfect Nanny|Chanson douce
