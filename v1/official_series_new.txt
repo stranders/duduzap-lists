@@ -14,17 +14,24 @@
 86255	he	Big Brother		2008	dbv	0yOAacGa8I6xOGye8LejXf2VrmQvpO
 95826	ja	D-Video Special: Kamen Rider 4		2015	BtdSpK	LlFc+1eXnfdWmKMrCqvIz
 111186	it	Baciato dal sole		2016		
+112902	en	Moran's the Man		1974		
 114798	en,ko	Baby Shark's Big Show!	=	2020		3Th59LA7aBFrCF5DKmGFBGT+JYaQfyReVWDTX+ga3eazme1bkvzlPjmXyq2bquDwWPyyU
 116863	en	Border Interceptors		2018		
 131410	ja	~Taika no Kaishin	大化改新	2005		
 203483	zh-cn	River of No Return	两京十五日	2026		l4P
 204755	en	Kaand		2022		
+218865	no	The Architect	=	2023		awi
+220252	no	Dumsday	=	2023		cNA
 222266	es	Pienso en ti	=	2023		Mw3
 223395	ko	Cheers to Me	나에게 건배	2015		HtUnEn
+242980	nl	Winteruur				
 281114	en	Wisconsin Life		2014		
 302464	fr		'Oro			
+302985	ko	Full Count		2027		mYhmmG
+332708	en	Adventures of Captain Marvel	=	1941		18n3qv4FHCNpCuINXcNifO2/Rqcgcep1rpmOv2GzOp
 345306		Calvin Klein: Inside Out				
 346290	id	Roh Halu	=	2026		
 347608	mr	Lapandav		2025		
+347622		This Sitcom Is...Not to Be Repeated		2001		
 347641	ko	The End of Carbon Civilization		2021		
 # end
