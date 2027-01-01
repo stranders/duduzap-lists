@@ -1592,6 +1592,8 @@ CZ|galaxy4	galaxy.4.sk
 CZ|galaxy4	galaxy4.hu
 CZ|galaxy4	galaxy4.ro
 CZ|kinobarrandov	kino.barrandov.hd.sk
+CZ|kinobarrandov	barrandov.kino.cz
+CZ|kinobarrandov	barrandovkino.cz
 CZ|m4	m4.hu
 CZ|rtlharom	rtl.három.hd.ro
 CZ|rtlharom	rtl.három.hu
@@ -6988,4 +6990,14 @@ MY|bbcworldnews	bbc.world.news.de
 GB|bbcworldnews	bbc.world.news.at
 GB|bbcworldnews	bbc.world.news.de
 US|bbcworldnews	bbc.news.(north.america).hd.us2
+RS|pink2	red.tv.(pink.2.hd).rs
+US|abckevn	kevn-ld.us_locals1
+PE|exitosa	exitosa.tv.ott.pe
+GT|canal11	canal11-teleonce.gt
+UY|vtvplus	[vtvmur].vtv.plus.uy
+HU|davincilearning	da.vinci.tv.hu
+HU|davincilearning	davincitv.hu
+RU|fox	fox.ru
+PL|discovery	discovery.channel.pl
+PL|discovery	discoverychannel.pl
 # end

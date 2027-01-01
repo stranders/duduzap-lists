@@ -1882,4 +1882,5 @@ PT|rtparena	rtpaçores.pt
 PT|stvnoticias	sicnotícias.pt
 IT|skycinemadueplus24	sky.cinema.due.+24.it
 RU|m1global	mma‑tvcom.ru
+US|cbskgbt	loc.cbs (kgbt) harlingen, tx
 # end
