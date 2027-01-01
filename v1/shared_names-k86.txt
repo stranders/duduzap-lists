@@ -1,6 +1,6 @@
 # DuduZap: names more than one channel of iptv-org's public channel database carries (the part of a channel's key after
 # the bar), then "PLACE|name" where such a name is a run of words of another channel's name in that place.
-# made 2026-12-30
+# made 2027-01-01
 10
 11
 12канал
@@ -6366,6 +6366,7 @@ US|flashback
 US|flowers
 US|fort
 US|four
+US|fox6
 US|frasier
 US|friends
 US|front
@@ -6502,6 +6503,7 @@ US|newdetectives
 US|news9
 US|newsfirst
 US|newslive
+US|newsplus
 US|nickelodeonbobesponja
 US|nickelodeondora
 US|nickelodeontortuesninja

@@ -2,7 +2,7 @@
 # "key TAB id", and "TAB logo" where that list has no logo of the channel; "@" after the id: carried from abroad. Lines that begin with # say nothing.
 # "key*end,end TAB id": the keys key+end. "PLACE=COUNTRY TAB name,name": PLACE|name is the channel the logo list has as COUNTRY|name.
 # "id|name,name TAB PLACE? [TAB logo]": names of the channel a row's key may carry only with that id as its own guide ID.
-# made 2026-12-30
+# made 2027-01-01
 AD|cineespanolpormovistarplusplus	cineespanolpormovistarplusplus.es@
 AD|cinepormovistarplusplus	cinepormovistarplusplus.es@
 AD|clasicospormovistarplusplus	clasicospormovistarplusplus.es@
@@ -144,6 +144,8 @@ ARAB|salahalddin	salahalddintv.iq
 ARAB|sheikhyoussefftouni	sheikhyoussefftounitv.lb
 ARAB|spedadrama	spedadrama.iq
 ARAB|spilebanon	spilebanon.lb
+ARAB|starzplaycomedy	starzplaycomedy.ae
+ARAB|starzplayseries	starzplayseries.ae
 ARAB|swarnavahiniuae	swarnavahiniuae.lk@
 ARAB|syriadrama24	syriadrama24.sy
 ARAB|tamazghamonde	tamazghamondetv.ca@
@@ -534,6 +536,7 @@ CA|canada1	canadaone.ca
 CA|canadachinese	canadachinesetelevision.ca
 CA|channelpunjabi	channelpunjabi.ca
 CA|ciitdt	ciitdt.ca
+CA|citynews24 7	citynews247.ca
 CA|cooking	cookingchannel.ca	t:commons/b/bd/Cooking_Channel_Canada.png/960
 CA|discoverykids	discoverykids.ca	i:YFss1ul.png
 CA|discoveryscience	discoveryscience.ca	t:commons/8/8b/Discovery_science_new_logo_2017.png/960
@@ -547,6 +550,18 @@ CA|espnclassic	espnclassic.ca	i:mUaIMOI.png
 CA|family	familychannel.ca	i:zG18942.png
 CA|familyjunior	familyjr.ca	i:6xbK9lv.png
 CA|ghcanada	ghcanadatv.ca
+CA|globalnewscalgary	globalnewscalgary.ca
+CA|globalnewsedmonton	globalnewsedmonton.ca
+CA|globalnewshalifax	globalnewshalifax.ca
+CA|globalnewskingston	globalnewskingston.ca
+CA|globalnewslethbridge	globalnewslethbridge.ca
+CA|globalnewsmontreal	globalnewsmontreal.ca
+CA|globalnewsokanagan	globalnewsokanagan.ca
+CA|globalnewspeterborough	globalnewspeterborough.ca
+CA|globalnewsregina	globalnewsregina.ca
+CA|globalnewssaskatoon	globalnewssaskatoon.ca
+CA|globalnewstoronto	globalnewstoronto.ca
+CA|globalnewswinnipeg	globalnewswinnipeg.ca
 CA|goltvcanada	goltvcanada.ca	i:6iv6eri.png
 CA|haiti	haitihd.ca	i:TxzJ8L6.png
 CA|hollywoodsuite2010splus	hollywoodsuite2010splus.ca
@@ -1450,6 +1465,7 @@ FR|weo	weo.fr	i:qtpclVj.png
 FR|weopicardie	weopicardie.fr	i:LUjrSOK.png
 FR|zdf	zdf.de@
 FR|zhejianginternational	zhejianginternationalchannel.cn@
+FR|zika	zikatv.fr
 FR|zitata	zitatatv.mq@
 FR|zouk	zouktv.mq@
 FR|ztvworld	ztvworld.cn@
@@ -2687,6 +2703,7 @@ RO|traceurban	traceurban.fr@
 RO|tralaladsn	tralaladsn.ro
 RO|tv5mondeeurope	tv5mondeeurope.fr@
 RO|tvrmoldova	tvrmoldova.md@
+RO|vatra	vatratv.ro
 RO|vh1	vh1.ro	https://static.wikia.nocookie.net/logopedia/images/9/93/VH1_2013.svg/revision/latest/scale-to-width-down/500
 RO|vp	vptv.ro
 RO|welt	welt.de@
@@ -3361,6 +3378,7 @@ US|ctvscifi	ctvscifichannel.ca@
 US|decades	decades.us	t:commons/d/de/Decades_Logo.svg/960|p
 US|dejaview	dejaview.ca@
 US|depeliculaclasico	depeliculaclasico.mx@
+US|detroitsportsnet	detroitsportsnet.us
 US|directvsportfight	directvsportsfight.us	t:commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960
 US|discoverycivilizationlatinamerica	discoverycivilizationlatinamerica.us	i:FkRWEBQ.png
 US|discoveryscience	discoveryscience.us	t:commons/8/8b/Discovery_science_new_logo_2017.png/960
@@ -3395,24 +3413,84 @@ US|euronews en	euronewsenglish.fr@
 US|euronews fr	euronewsfrench.fr@
 US|fairchild2	fairchildtv2.ca@
 US|fanatiz1	fanatiz1.us
+US|fanduelsport	fanduelsportsnetwork.us	t:commons/9/94/FanDuel_Sports_Network_logo.svg/960|p
 US|fanduelsportdetroit	fanduelsportsnetworkdetroit.us	t:commons/b/b2/FanDuel_Sports_Network_Detroit_logo.svg/500|p
+US|fanduelsportdetroitextra	fanduelsportsnetworkdetroitextra.us	i:FXw3v4u.png
 US|fanduelsportflorida	fanduelsportsnetworkflorida.us	i:V1XSgDr.png
+US|fanduelsportfloridaplus	fanduelsportsnetworkfloridaplus.us	i:jNfU9hF.png
 US|fanduelsportgreatlakes	fanduelsportsnetworkgreatlakes.us	i:OyZZ2J5.png
 US|fanduelsportindiana	fanduelsportsnetworkindiana.us	i:HrtNQLu.png
+US|fanduelsportindianaplus	fanduelsportsnetworkindianaplus.us	i:35Y585h.png
 US|fanduelsportkansascity	fanduelsportsnetworkkansascity.us	i:RKM4iKv.png
+US|fanduelsportkansascityplus	fanduelsportsnetworkkansascityplus.us	i:BjxESsw.png
 US|fanduelsportmidwest	fanduelsportsnetworkmidwest.us	i:EjqmI1v.png
+US|fanduelsportmidwestcentraldownstateillinois	fanduelsportsnetworkmidwestcentraldownstateillinois.us	i:nFN89Lu.png
+US|fanduelsportmidwestiowa	fanduelsportsnetworkmidwestiowa.us	i:0k1Y11G.png
+US|fanduelsportmidwestnebraska	fanduelsportsnetworkmidwestnebraska.us	i:0k1Y11G.png
+US|fanduelsportmidwestplus	fanduelsportsnetworkmidwestplus.us	i:g7AezNk.png
+US|fanduelsportmidwestsoutheastmissouri	fanduelsportsnetworkmidwestsoutheastmissouri.us	i:0k1Y11G.png
+US|fanduelsportmidwestsouthwestmidmissouri	fanduelsportsnetworkmidwestsouthwestmidmissouri.us	i:0k1Y11G.png
+US|fanduelsportmidweststlouis	fanduelsportsnetworkmidweststlouis.us	i:0k1Y11G.png
 US|fanduelsportnorth	fanduelsportsnetworknorth.us	i:VCy962a.png
+US|fanduelsportnorthextra	fanduelsportsnetworknorthextra.us	i:uXQODir.png
+US|fanduelsportnorthplus	fanduelsportsnetworknorthplus.us	i:3YRyFMy.png
 US|fanduelsportohio	fanduelsportsnetworkohio.us	i:dcNrFyg.png
+US|fanduelsportohiocincinnati	fanduelsportsnetworkohiocincinnati.us	i:x7fV2C2.png
+US|fanduelsportohiocleveland	fanduelsportsnetworkohiocleveland.us	i:7SLneBF.png
+US|fanduelsportohioplus	fanduelsportsnetworkohioplus.us	i:sxh7uFD.png
 US|fanduelsportoklahoma	fanduelsportsnetworkoklahoma.us	i:iUZ7jIx.png
+US|fanduelsportoklahomaplus	fanduelsportsnetworkoklahomaplus.us	i:MUfCsVE.png
 US|fanduelsportsocal	fanduelsportsnetworksocal.us
+US|fanduelsportsocalplus	fanduelsportsnetworksocalplus.us	i:J80y1dA.png
 US|fanduelsportsouth	fanduelsportsnetworksouth.us	i:gU37xzJ.png
+US|fanduelsportsouthalabama	fanduelsportsnetworksouthalabama.us	i:K0nmdtq.png
 US|fanduelsportsoutheast	fanduelsportsnetworksoutheast.us	i:BUmngwB.png
+US|fanduelsportsoutheastalabama	fanduelsportsnetworksoutheastalabama.us	i:sMJ23eb.png
+US|fanduelsportsoutheastgeorgia	fanduelsportsnetworksoutheastgeorgia.us	i:u1aehLm.png
+US|fanduelsportsoutheastkentucky	fanduelsportsnetworksoutheastkentucky.us	i:u1aehLm.png
+US|fanduelsportsoutheastmississippi	fanduelsportsnetworksoutheastmississippi.us	i:u1aehLm.png
+US|fanduelsportsoutheastnorthcarolina	fanduelsportsnetworksoutheastnorthcarolina.us	i:u1aehLm.png
+US|fanduelsportsoutheastplus	fanduelsportsnetworksoutheastplus.us	i:Bsgt2m6.png
+US|fanduelsportsoutheastsouthcarolina	fanduelsportsnetworksoutheastsouthcarolina.us	i:u1aehLm.png
+US|fanduelsportsoutheasttennessee	fanduelsportsnetworksoutheasttennessee.us	i:u1aehLm.png
+US|fanduelsportsouthgeorgia	fanduelsportsnetworksouthgeorgia.us	i:HE0h13u.png
+US|fanduelsportsouthkentucky	fanduelsportsnetworksouthkentucky.us	i:HE0h13u.png
+US|fanduelsportsouthmississippi	fanduelsportsnetworksouthmississippi.us	i:HE0h13u.png
+US|fanduelsportsouthnorthcarolina	fanduelsportsnetworksouthnorthcarolina.us	i:HE0h13u.png
+US|fanduelsportsouthplus	fanduelsportsnetworksouthplus.us	i:kD4PYYB.png
+US|fanduelsportsouthsouthcarolina	fanduelsportsnetworksouthsouthcarolina.us	i:HE0h13u.png
+US|fanduelsportsouthtennessee	fanduelsportsnetworksouthtennessee.us	i:HE0h13u.png
 US|fanduelsportsouthwest	fanduelsportsnetworksouthwest.us	i:fuGKMAP.png
+US|fanduelsportsouthwestarkansas	fanduelsportsnetworksouthwestarkansas.us	i:7kdTMgW.png
+US|fanduelsportsouthwestdallasfortworth	fanduelsportsnetworksouthwestdallasfortworth.us	i:zsQOT6O.png
+US|fanduelsportsouthwesthouston	fanduelsportsnetworksouthwesthouston.us	i:zsQOT6O.png
+US|fanduelsportsouthwestplus	fanduelsportsnetworksouthwestplus.us	i:TZpzm3d.png
+US|fanduelsportsouthwestsanantonio	fanduelsportsnetworksouthwestsanantonio.us	i:zsQOT6O.png
 US|fanduelsportsun	fanduelsportsnetworksun.us	i:TvrHLaH.png
+US|fanduelsportsunplus	fanduelsportsnetworksunplus.us	i:pjNEx6D.png
 US|fanduelsportwest	fanduelsportsnetworkwest.us	i:0s0Vc5X.png
+US|fanduelsportwestplus	fanduelsportsnetworkwestplus.us	i:FaMVqFa.png
 US|fanduelsportwisconsin	fanduelsportsnetworkwisconsin.us	i:w7pVHNW.png
+US|fanduelsportwisconsinplus	fanduelsportsnetworkwisconsinplus.us	i:v5Z5LSY.png
 US|fast	fasttv.us	https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250
 US|fave	favetv.us
+US|fox10localphoenix	fox10localphoenix.us
+US|fox11locallosangeles	fox11locallosangeles.us
+US|fox13localseattle	fox13localseattle.us
+US|fox13localtampabay	fox13localtampabay.us
+US|fox26localhouston	fox26localhouston.us
+US|fox29localphiladelphia	fox29localphiladelphia.us
+US|fox2localdetroit	fox2localdetroit.us
+US|fox2localsanfrancisco	fox2localsanfrancisco.us
+US|fox32localchicago	fox32localchicago.us
+US|fox35localorlando	fox35localorlando.us
+US|fox4localdallasfortworth	fox4localdallasfortworth.us
+US|fox5localatlanta	fox5localatlanta.us
+US|fox5localnewyork	fox5localnewyork.us
+US|fox5localwashington	fox5localwashingtondc.us
+US|fox6localmilwaukee	fox6localmilwaukee.us
+US|fox7localaustin	fox7localaustin.us
+US|fox9localminneapolis	fox9localminneapolis.us
 US|foxfamilymovie	foxfamilymovies.us	i:TnPN4nP.png
 US|foxlife	foxlife.us	i:O2miSLA.png
 US|foxmoviemiddle	foxmoviesmiddleeast.us	t:commons/9/93/Fox_Movies_%28Asia%29_logo.svg/960|p
@@ -3463,12 +3541,14 @@ US|jewelry2	jewelrytv2.us
 US|jpopsuki	jpopsukitv.us
 US|juce	jucetv.us	i:GX27bHU.png
 US|k18drd5	k18drd5.us
+US|kabcdt1 24 7news	kabcdt1247news.us
 US|kbcw44 1	kbcw441.us
 US|kbpsport	kbpsports.us
 US|kddcld23 6	kddcld236.us
 US|kdglld23 6	kdglld236.us
 US|kdguld23 6	kdguld236.us
 US|kegsld30 1	kegsld301.us	i:6qxO4bc.png
+US|kfsndt1 24 7news	kfsndt1247news.us
 US|kgbscd19 5	kgbscd195.us
 US|kgngld26 5	kgngld265.us
 US|kidsclick	kidsclick.us	i:yg7MHn9.png
@@ -3478,6 +3558,7 @@ US|kocowa	kocowa.us
 US|kong16 1	kong161.us
 US|kool	kooltv.us	i:6T2M9ND.png
 US|kqrold45 3	kqrold453.us
+US|ktrkdt1 24 7news	ktrkdt1247news.us
 US|kvqtld21 10	kvqtld2110.us
 US|kvqtld21 12	kvqtld2112.us
 US|kvqtld21 13	kvqtld2113.us
@@ -3596,6 +3677,17 @@ US|nbaleaguepass27	nbaleaguepass27.us
 US|nbaleaguepass28	nbaleaguepass28.us
 US|nbaleaguepass29	nbaleaguepass29.us
 US|nbaleaguepass30	nbaleaguepass30.us
+US|nbc10bostonnews	nbc10bostonnews.us
+US|nbc10philadelphianews	nbc10philadelphianews.us
+US|nbc4losangelesnews	nbc4losangelesnews.us
+US|nbc4newyorknews	nbc4newyorknews.us
+US|nbc4washingtonnews	nbc4washingtonnews.us
+US|nbc5chicagonews	nbc5chicagonews.us
+US|nbc5dallasfortworthnews	nbc5dallasfortworthnews.us
+US|nbc6southfloridanews	nbc6southfloridanews.us
+US|nbc7sandiegonews	nbc7sandiegonews.us
+US|nbcbayareanews	nbcbayareanews.us
+US|nbcconnecticutnews	nbcconnecticutnews.us
 US|nbclx	nbclx.us	i:5iT7hEa.png
 US|nbcsportchicago	nbcsportschicago.us	t:commons/0/01/NBC_Sports_Chicago_Logo.svg/500|p
 US|nbcsportchicagoplus	nbcsportschicagoplus.us	i:AzgFCLl.png
@@ -3659,6 +3751,7 @@ US|qubestocksbusinessnews	qubestocksbusinessnews.us	i:gCjaY0F.png
 US|qubetimeweather	qubetimeweather.us	i:gCjaY0F.png
 US|rahenejat	rahenejattv.us
 US|rainews24	rainews24.it@
+US|rangerssport	rangerssportsnetwork.us
 US|redboxcomedy	redboxcomedy.us
 US|relaxingrain	relaxingrain.us
 US|request	requesttv.us	i:P8DWUUF.png
@@ -3689,6 +3782,24 @@ US|sonycanalnovelas	sonycanalnovelas.us
 US|spacecityhome	spacecityhomenetwork.us
 US|spacecoastgovernment	spacecoastgovernmenttelevision.us
 US|sparklepower	sparklepower.us
+US|spectrumnews1austin	spectrumnews1austin.us
+US|spectrumnews1buffalo	spectrumnews1buffalo.us
+US|spectrumnews1capitalregion	spectrumnews1capitalregion.us
+US|spectrumnews1centralnewyork	spectrumnews1centralnewyork.us
+US|spectrumnews1dallasfortworth	spectrumnews1dallasfortworth.us
+US|spectrumnews1elpaso	spectrumnews1elpaso.us
+US|spectrumnews1hudsonvalley	spectrumnews1hudsonvalley.us
+US|spectrumnews1kansascity	spectrumnews1kansascity.us
+US|spectrumnews1kentucky	spectrumnews1kentucky.us
+US|spectrumnews1massachusetts	spectrumnews1massachusetts.us
+US|spectrumnews1northcarolina	spectrumnews1northcarolina.us
+US|spectrumnews1ohio	spectrumnews1ohio.us
+US|spectrumnews1rochester	spectrumnews1rochester.us
+US|spectrumnews1sanantonio	spectrumnews1sanantonio.us
+US|spectrumnews1southerncalifornia	spectrumnews1southerncalifornia.us
+US|spectrumnews1wisconsin	spectrumnews1wisconsin.us
+US|spectrumnewsplus	spectrumnewsplus.us
+US|spectrumnewsstlouis	spectrumnewsstlouis.us
 US|splayevent	splayevent.us	https://i.postimg.cc/5y6t70Mz/In-Shot-20260908-113231556.png
 US|sportnewshighlights	sportsnewshighlights.us	https://play-lh.googleusercontent.com/9w-Zd77j2DRRcviMIXebnKknar_E1Ykj0a42TAFFX6xmpHKMi_v4yp2w5_fqAm7GvU0
 US|sportsmancanada	sportsmanchannelcanada.ca@
@@ -3838,6 +3949,7 @@ US|voaglobal	voatvglobal.us
 US|voaindianocean	voatvindianocean.us
 US|voalatinamerica	voatvlatinamerica.us
 US|vogue	vogue.us
+US|wabcdt1 24 7news	wabcdt1247news.us
 US|wanf46 1	wanf461.us
 US|wapaamerica	wapaamerica.us
 US|weqtld9 1	weqtld91.us
@@ -3855,10 +3967,12 @@ US|wownowkids	wownowkids.us
 US|wpcw19 1	wpcw191.us
 US|wpde15 4	wpdetv154.us
 US|wpsg57 1	wpsg571.us
+US|wpvidt1 24 7news	wpvidt1247news.us
 US|wpvncd24 5	wpvncd245.us
 US|wqxtcd22 2	wqxtcd222.us
 US|wtgl	wtgl.us
 US|wttv4 2	wttv42.us
+US|wtvddt1 24 7news	wtvddt1247news.us
 US|wtxf57 3	wtxftv573.us
 US|wwj62 4	wwjtv624.us
 US|yahoosport	yahoosportsnetwork.us
@@ -4207,9 +4321,7 @@ ARAB|beinmovie1	beinmovies1premiere.qa
 ARAB|beinmovie2	beinmovies2action.qa
 ARAB|beinmovie3	beinmovies3drama.qa
 ARAB|beinmovie4	beinmovies4family.qa
-ARAB|beinsport1 fr	beinsportsfrench1.qa
 ARAB|beinsport1xtra	beinsportsxtra1.qa
-ARAB|beinsport2 fr	beinsportsfrench2.qa
 ARAB|beinsport2xtra	beinsportsxtra2.qa
 ARAB|beinstarmovie	starmoviesmiddleeast.ae
 ARAB|beinstarworld	starworldmiddleeast.ae
@@ -7165,7 +7277,6 @@ DK|vsport	vsportultrahd.se@
 DK|vsportultra	vsportultrahd.se@
 DO|canalcascara	cascaratv.do@
 DO|digital809	digital809tv.do@
-DO|lavozdemaria	lavozdemaria.do@	i:Zv8CxZX.png
 DO|telenordcanal8	telenord8.do@
 EC|animalplanet	animalplanet.uk@
 EC|cinemadinamita	cinemadinamita.mx@
@@ -9764,6 +9875,7 @@ BO|unitepc*cochabamba,lapaz	unitepctv.bo@
 BY|belarus4*brest,gomel,grodno,minsk,mogilev,vitebsk	belarus4.by@
 BY|belarus5*internet	belarus5.by@
 CA|cartoon*west	cartoonnetwork.ca@
+CA|citynews24 7*west	citynews247.ca@
 CA|ctvcomedy*west	ctvcomedychannel.ca@
 CA|disney*west	disneychannel.ca@
 CA|fairchild1*west	fairchildtv1.ca@
@@ -9955,6 +10067,7 @@ JP|tvuyamagata*jowidtv	tvuyamagata.jp@
 JP|yomiuri*joixdtv	yomiuritv.jp@
 KR|arirang*korea	arirangtv.kr@
 MN|mongol*plus1	mongoltv.mn@
+MT|morningshow*themorningshow	themorningshowtv.mt@
 MX|15*xhsddtdt	15tv.mx@
 MX|azteca7*coahuila,mexicocity,nuevoleon,tamaulipas	azteca7.mx@
 MX|aztecauno*plus1,plus2	aztecauno.mx@
@@ -10135,7 +10248,7 @@ US|filmrisetruecrime*us	filmrisetruecrime.us@
 US|filmrisewestern*us	filmrisewestern.us@
 US|flix*west	flix.us@
 US|food*west	foodnetwork.us@	t:commons/f/f9/Food_Network_New_Logo.png/960
-US|fox*kaas,kabb,kadn,kaefdt2,kaii,kard,kayu,kbfx,kbim,kbrr,kbsi,kcit,kcpq,kdfw,kdltdt2,kdsm,kdvr,kecy,keqi,kevn,kfbbdt2,kfct,kfjx,kfnb,kfne,kfnr,kfox,kfqx,kfta,kftc,kfxk,kfxl,kfxo,kfxv,kfyrdt2,kgandt2,khaw,khmt,khon,kidy,kidz,kiit,kimadt3,kjnb,kjne,kjrr,kjtl,kkfx,kkrp,kljb,klrt,klsr,klwy,kmbh,kmph,kmsb,kmsp,kmss,kmvu,kndx,knin,knpn,knrr,koamdt2,kocw,kokh,kpej,kpth,kptm,kptp,kptv,kqds,kqfx,krbk,krcrdt2,kriv,krqe,krxi,ksas,ksaz,kscc,kstu,ksvt,kswb,ktbc,ktby,ktmj,kttv,ktuldt2,ktvi,ktvu,ktxl,kubn,kvct,kvhp,kvrr,kvvu,kwkt,kwyf,kxiidt3,kxlt,kxnd,kxof,kxpidt2,kxrm,kxva,kyou,wach,waga,wala,wbff,wbrc,wccu,wchsdt2,wcov,wcybdt3,wdaf,wdbd,wdfx,wdky,wdrb,west,weux,wevvdt2,wfff,wfft,wfld,wflx,wfox,wfqx,wftx,wfup,wfvx,wfxb,wfxg,wfxl,wfxp,wfxr,wfxt,wfxv,wgbc,wggbdt2,wghp,wgmb,wgmedt2,wgxa,whbq,whizdt2,whns,whpm,wicz,witi,wjbk,wjkt,wjzy,wkefdt2,wlax,wluk,wmsn,wnac,wntz,wnyf,wnyw,wofl,wogx,wolf,wova,wpbi,wpgh,wpgx,wpmt,wqrf,wraz,wrlh,wrsp,wsbtdt2,wsfx,wsmh,wsvf,wsvn,wsym,wsyt,wsyxdt3,wtat,wtgs,wthidt2,wtic,wtnz,wtovdt2,wttg,wtvcdt2,wtvt,wtwcdt2,wtxf,wuhf,wupw,wutv,wvbt,wvfx,wvue,wwcp,wwtvdt2,wxin,wxix,wxmi,wxtx,wxxa,wxxv,wydc,wyfx,wyzz,wzaw,wzdx,wztv	fox.us@
+US|fox*kaas,kabb,kadn,kaefdt2,kaii,kard,kayu,kbfx,kbim,kbrr,kbsi,kcit,kcpq,kdfw,kdltdt2,kdsm,kdvr,kecy,keqi,kevn,kfbbdt2,kfct,kfjx,kfnb,kfne,kfnr,kfox,kfqx,kfta,kftc,kfxk,kfxl,kfxo,kfxv,kfyrdt2,kgandt2,khaw,khmt,khon,kidy,kidz,kiit,kimadt3,kjnb,kjne,kjrr,kjtl,kkfx,kkrp,kljb,klrt,klsr,klwy,kmbh,kmph,kmsb,kmsp,kmss,kmvu,kndx,knin,knpn,knrr,koamdt2,kocw,kokh,kpej,kpth,kptm,kptp,kptv,kqds,kqfx,krbk,krcrdt2,kriv,krqe,krxi,ksas,ksaz,kscc,kstu,ksvt,kswb,ktbc,ktby,ktmj,kttv,ktuldt2,ktvi,ktxl,kubn,kvct,kvhp,kvrr,kvvu,kwkt,kwyf,kxiidt3,kxlt,kxnd,kxof,kxpidt2,kxrm,kxva,kyou,wach,waga,wala,wbff,wbrc,wccu,wchsdt2,wcov,wcybdt3,wdaf,wdbd,wdfx,wdky,wdrb,west,weux,wevvdt2,wfff,wfft,wfld,wflx,wfox,wfqx,wftx,wfup,wfvx,wfxb,wfxg,wfxl,wfxp,wfxr,wfxt,wfxv,wgbc,wggbdt2,wghp,wgmb,wgmedt2,wgxa,whbq,whizdt2,whns,whpm,wicz,witi,wjbk,wjkt,wjzy,wkefdt2,wlax,wluk,wmsn,wnac,wntz,wnyf,wnyw,wofl,wogx,wolf,wova,wpbi,wpgh,wpgx,wpmt,wqrf,wraz,wrlh,wrsp,wsbtdt2,wsfx,wsmh,wsvf,wsvn,wsym,wsyt,wsyxdt3,wtat,wtgs,wthidt2,wtic,wtnz,wtovdt2,wttg,wtvcdt2,wtvt,wtwcdt2,wtxf,wuhf,wupw,wutv,wvbt,wvfx,wvue,wwcp,wwtvdt2,wxin,wxix,wxmi,wxtx,wxxa,wxxv,wydc,wyfx,wyzz,wzaw,wzdx,wztv	fox.us@
 US|freeform*west	freeform.us@
 US|fuse*west	fuse.us@
 US|fx*west	fx.us@
@@ -10223,7 +10336,7 @@ US|ntd*west	ntdtv.us@
 US|onepiece*us	onepiece.us@
 US|oxygentruecrime*west	oxygentruecrime.us@
 US|paramount*west	paramountnetwork.us@
-US|pbs*kacv,kaet,kaft,kaid,kakm,kamu,kawb,kawe,kbab,kbgs,kbhe,kbin,kbme,kbtc,kcdt,kcge,kcka,kcos,kcpt,kcsd,kcts,kcwc,kcwt,kdck,kdin,kdsd,kdse,kedt,keet,kemv,kepb,kera,kesd,keta,ketc,ketg,kets,ketz,kfme,kfts,kgfe,kgtf,khet,khin,khne,kiin,kipt,kisu,kixe,kjhp,kjre,klcs,klne,klpa,klpb,klrn,klru,kltl,kltm,klts,klvx,kmde,kmeb,kmne,kmos,knme,knpb,koab,koac,koce,kodg,koed,koet,kood,kopb,kozj,kozk,kpbs,kpbt,kpne,kpsd,kptw,kqed,kqet,kqin,kqsd,krin,krma,krmj,krmu,krmz,krne,krwg,ksin,ksmn,ksmq,ksps,ksre,kswk,ksys,ktca,ktej,ktin,ktne,ktnw,ktoo,ktsc,ktsd,kttz,ktvr,ktwu,kuac,kuas,kuat,kued,kues,kuew,kufm,kugf,kuhm,kuht,kuid,kukl,kuon,kusd,kusm,kvcr,kvie,kvpt,kwcm,kwet,kwks,kwse,kwyp,kxgn,kxne,kyin,kyne,kyuk,kyus,kyve,wabe,wabw,wacs,waiq,wbgu,wbiq,wbra,wcbb,wces,wcet,wcfe,wciq,wcml,wcmu,wcmv,wcmw,wcny,wcpb,wcte,wcve,wcvn,wcvw,wdcq,wdiq,wdpb,wdse,weao,weba,wedh,wedn,wedu,wedw,weiq,wekw,wenh,west,weta,wetk,wetp,wfiq,wfpt,wfsg,wfsu,wfwa,wfyi,wgbh,wgby,wgcu,wgiq,wgpt,wgte,wgtv,wgvk,wgvu,whiq,whla,whmc,whrm,whro,whtj,whwc,whyy,wiiq,will,wipb,witf,witv,wjct,wjpm,wjsp,wjwj,wkar,wkas,wkgb,wkha,wkle,wkma,wkmr,wkmu,wkno,wkoh,wkon,wkop,wkpc,wkpd,wkpi,wkso,wkyu,wkzt,wled,wlef,wliw,wljt,wlpb,wlrn,wlvt,wmab,wmae,wmah,wmao,wmau,wmav,wmaw,wmea,wmeb,wmec,wmed,wmem,wmht,wmpb,wmpn,wmpt,wmum,wmvs,wned,wneh,wneo,wnet,wngh,wnin,wnit,wnjb,wnjs,wnjt,wnmu,wnpb,wnpi,wnpt,wnsc,wntv,wosu,woub,wouc,wpan,wpbs,wpbt,wpne,wpsx,wptd,wpto,wqec,wqed,wqln,wqpt,wret,wrja,wrlk,wrpt,wsbe,wsec,wsiu,wska,wskg,wswp,wtci,wtiu,wtjx,wttw,wtvi,wtvp,wtvs,wucf,wuft,wund,wunf,wung,wunj,wunk,wunl,wunu,wusi,wvan,wver,wvia,wviz,wvpb,wvpt,wvpy,wvta,wvtb,wwpb,wxel,wxga,wxxi,wyes	pbs.us@
+US|pbs*kacv,kaet,kaft,kaid,kakm,kamu,kawb,kawe,kbab,kbgs,kbhe,kbin,kbme,kbtc,kcdt,kcge,kcka,kcos,kcpt,kcsd,kcts,kcwc,kcwt,kdck,kdin,kdsd,kdse,kedt,keet,kemv,kenw,kepb,kera,kesd,keta,ketc,ketg,kets,ketz,kfme,kfts,kgfe,kgtf,khet,khin,khne,kiin,kipt,kisu,kixe,kjhp,kjre,klcs,klne,klpa,klpb,klrn,klru,kltl,kltm,klts,klvx,kmde,kmeb,kmne,kmos,knme,knpb,koab,koac,koce,kodg,koed,koet,kood,kopb,kozj,kozk,kpbs,kpbt,kpne,kpsd,kpts,kptw,kqed,kqet,kqin,kqsd,krin,krma,krmj,krmu,krmz,krne,krwg,ksin,ksmn,ksmq,ksps,ksre,kswk,ksys,ktca,ktej,ktin,ktne,ktnw,ktoo,ktsc,ktsd,kttz,ktvr,ktwu,kuac,kuas,kuat,kued,kues,kuew,kufm,kugf,kuhm,kuht,kuid,kukl,kuon,kusd,kusm,kvcr,kvie,kvpt,kwcm,kwet,kwks,kwse,kwyp,kxgn,kxne,kyin,kyne,kyuk,kyus,kyve,wabe,wabw,wacs,waiq,wbgu,wbiq,wbra,wcbb,wces,wcet,wcfe,wciq,wcml,wcmu,wcmv,wcmw,wcny,wcpb,wcte,wcve,wcvn,wcvw,wdcq,wdiq,wdpb,wdse,weao,weba,wedh,wedn,wedu,wedw,weiq,wekw,wenh,west,weta,wetk,wetp,wfiq,wfpt,wfsg,wfsu,wfwa,wfyi,wgbh,wgbx,wgby,wgcu,wgiq,wgpt,wgte,wgtv,wgvk,wgvu,whiq,whla,whmc,whrm,whro,whtj,whwc,whyy,wiiq,will,wipb,witf,witv,wjct,wjpm,wjsp,wjwj,wkar,wkas,wkgb,wkha,wkle,wkma,wkmr,wkmu,wkno,wkoh,wkon,wkop,wkpc,wkpd,wkpi,wkso,wkyu,wkzt,wled,wlef,wliw,wljt,wlpb,wlrn,wlvt,wmab,wmae,wmah,wmao,wmau,wmav,wmaw,wmea,wmeb,wmec,wmed,wmem,wmht,wmpb,wmpn,wmpt,wmum,wmvs,wmvt,wned,wneh,wneo,wnet,wngh,wnin,wnit,wnjb,wnjs,wnjt,wnmu,wnpb,wnpi,wnpt,wnsc,wntv,wosu,woub,wouc,wpan,wpbs,wpbt,wpne,wpsx,wptd,wpto,wqec,wqed,wqln,wqpt,wret,wrja,wrlk,wrpt,wsbe,wsec,wsiu,wska,wskg,wswp,wtci,wtiu,wtjx,wttw,wtvi,wtvp,wtvs,wucf,wuft,wund,wunf,wung,wunj,wunk,wunl,wunu,wusi,wvan,wver,wvia,wviz,wvpb,wvpt,wvpy,wvta,wvtb,wwpb,wxel,wxga,wxxi,wyes	pbs.us@
 US|pbswisconsin*wisconsin	pbswisconsin.us@
 US|petcollective*us	thepetcollective.us@
 US|plutoaction*us	plutotvaction.us@
@@ -11111,6 +11224,7 @@ deportes6pormovistarplus.es|movistardeportes6	ES?
 deportes7pormovistarplus.es|movistardeportes7	ES?
 deportes8pormovistarplus.es|movistardeportes8	ES?
 deportespormovistarplusplus.es|canalplusdeporte2,canalplusdeportes,movistardeportes1	ES?
+detroitsportsnet.us|detroitsport,dsn	US?
 dijlahzaman.iq|قناةدجلةزمان	ARAB?
 disneychannel.de|disney	DE?	t:commons/3/3d/2022_Disney_Channel_logo.svg/500|p
 disneytv.de|disney	DE?	https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest/scale-to-width-down/500
@@ -11139,6 +11253,10 @@ fcpstelevision.us|fcps	US?	i:jDfHxkn.png
 fctv.us|fc	US?	i:N5Canf3.png
 foodnetwork.us|food	US?	t:commons/f/f9/Food_Network_New_Logo.png/960
 foodtv.us|food	US?	i:WGUPTnL.png
+fox2localsanfrancisco.us|fox2localbayarea,foxktvu	US?
+fox4localdallasfortworth.us|fox4localdallasftworth	US?
+fox5localwashingtondc.us|fox5localwashingtondc	US?
+fox9localminneapolis.us|fox9localminnesota	US?
 foxcrime.au|foxcrime	AU?	t:en/e/e4/FoxCrimeAU-Logo.svg/960|p
 foxlife.si|foxlife	SI?	i:O2miSLA.png
 foxsportsnews.au|foxsportnews	AU?	i:FhMQrJk.png
@@ -11174,8 +11292,10 @@ jewelrytv2.us|jtv2	US?
 jiangsusatellitetv.cn|江苏卫视	CN?
 joiasvip.br|joias	BR?
 jtv.kr|jtv	KR?	i:byss0Ld.png
+kabcdt1247news.us|abc7losangeles24 7,eyewitnessnewslosangeles24 7	US?
 kagoshimanews24.jp|鹿児島ニュース24	JP?
 kanalhayatinternational.uk|kanalhayatuluslararası	GB?
+kfsndt1247news.us|abc30fresno24 7	US?
 kgngld265.us|ctvlv	US?
 kinopokaz.ru|kinopokaz	RU?
 kirantv.in|kiran	IN?
@@ -11186,6 +11306,7 @@ knnchannel.iq|کەیئێنئێن	ARAB?
 kong161.us|kong	US?
 kongresstv.ru|конгресств	RU?
 kstvsport.ua|sport	UA?	i:OlED6mf.png
+ktrkdt1247news.us|abc13houston24 7	US?
 kvqtld2110.us|nowm	US?
 kvqtld2116.us|ccn,cowboychristian	US?
 kvqtld219.us|voz	US?
@@ -11256,6 +11377,17 @@ nagoriktv.bd|নগরক	BD?
 nahaltv.ir|شبکهکودکونوجوان	IR?
 nashe.ru|nashe	RU?
 nashetv.ru|nashe	RU?
+nbc10bostonnews.us|wbts24 7news	US?
+nbc10philadelphianews.us|wcau24 7news	US?
+nbc4losangelesnews.us|knbc24 7news	US?
+nbc4newyorknews.us|nbcnewyorknews,wnbc24 7news	US?
+nbc4washingtonnews.us|nbcwashingtonnews,wrc24 7news	US?
+nbc5chicagonews.us|nbcchicagonews,wmaq24 7news	US?
+nbc5dallasfortworthnews.us|kxas24 7news,nbc5dfwnews,nbcdfwnews	US?
+nbc6southfloridanews.us|nbcmiaminews,wtvj24 7news	US?
+nbc7sandiegonews.us|knsd24 7news,nbcsandiegonews	US?
+nbcbayareanews.us|kntv24 7news,nbcsfbayareanews	US?
+nbcconnecticutnews.us|nbc30connecticutnews,wvit24 7news	US?
 nbcsportscaliforniaplus.us|nbcscaplus	US?
 nbntv.kr|내외경제	KR?
 nctv.us|nc	US?
@@ -11303,6 +11435,7 @@ radioparsifalradiovisione.it|canale98	IT?
 radioromaniaantenasatelor.ro|rras	RO?
 radioromaniaiasi.ro|rri	RO?
 radioromaniaresita.ro|rrr	RO?
+rangerssportsnetwork.us|rsn	US?
 rbtv.us|rb	US?	i:yd4p1YW.png
 rchannel.th|r	TH?	https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/R%20Channel.png
 rctv.us|rc	US?	i:DWwequ0.png
@@ -11343,6 +11476,13 @@ skymoviesclassics.nz|mgm	NZ?
 smotrimchestnyydetektiv.ru|смотримчестныйдетектив	RU?
 spacecityhomenetwork.us|schn	US?
 spacecoastgovernmenttelevision.us|scg	US?
+spectrumnews1austin.us|spectrumnewsaustin	US?
+spectrumnews1capitalregion.us|spectrumnews1albany	US?
+spectrumnews1centralnewyork.us|spectrumnews1central,spectrumnews1syracuse	US?
+spectrumnews1dallasfortworth.us|spectrumnews1dallas,spectrumnews1dfw	US?
+spectrumnews1northcarolina.us|spectrumnews1carolinas,spectrumnews1charlotte,spectrumnews1raleigh	US?
+spectrumnews1sanantonio.us|spectrumnewssanantonio	US?
+spectrumnews1southerncalifornia.us|spectrumnews1socal	US?
 spedachannel.iq|speda	ARAB?	i:a5obr88.png
 spedatv.iq|speda	ARAB?	i:va3TVSd.jpg
 spiegeltv.de|spiegel	DE?
@@ -11425,6 +11565,7 @@ voapersian.us|voapersian	US?
 voatvpersian.us|voapersian	US?	i:TmqComb.png
 vptv.ro|valeaprahovei	RO?
 w.ie|w	IE?	t:commons/f/fd/W_%28UKTV%29_2022.svg/960|p
+wabcdt1247news.us|abc7newyork24 7,eyewitnessnewsnewyork24 7	US?
 wanf461.us|atlantanewsfirst,wanf	US?
 wanzhousanxiayiminchannel.cn|三峡移民频道	CN?
 wciutv261.us|u	US?
@@ -11439,8 +11580,10 @@ wlyh491.us|wlyh49 1	US?
 wnetwork.ca|w	CA?	i:t7XdBh8.png
 wotftv261.us|wapa,wapaorlando	US?
 wpsg571.us|philly57,wpsg	US?
+wpvidt1247news.us|6abcactionnews24 7,6abcphiladelphia24 7	US?
 wttv42.us|dot	US?
 wtv.iq|wtv	ARAB?
+wtvddt1247news.us|abc11northcarolina24 7	US?
 wwxyld193.pr|maranatharadioministries	PR?
 xeipntdt.mx|xeipntdt	MX?	i:K0351vF.png
 xininglifestylechannel.cn|西宁生活频道	CN?
@@ -11472,6 +11615,7 @@ zal6.ru|некрасиваяподружка	RU?
 zal7.ru|летающиезвери	RU?
 zal8.ru|агентнациональнойбезопасности	RU?
 zeetamilnews.in|zeenewstamil,zeeதமழnews,ஜநயஸதமழ	IN?
+zikatv.fr|zikamansle	FR?
 zonatudn.us|tudnzona	US?
 zoopark.ru|zooпарк	RU?
 AL|cinemax	cinemax.us@
@@ -11499,6 +11643,7 @@ SR|cinemax	cinemax.us@
 TH|cinemax	cinemax.us@
 US|arirangworld	arirangworld.kr@
 US|cinemaxwest	cinemax.us@
+US|foxktvu	fox.us@
 UY|cinemax	cinemax.us@
 ajmantv.ae|ajman	ARAB?	i:hVNIwgE.png
 alyaumtv.ae|alyaum	ARAB?	i:rBixF3P.png

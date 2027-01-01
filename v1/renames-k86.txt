@@ -9,7 +9,8 @@ AU|skynewsweather	News24 Weather	i:HkBec1e.png	Sky News Weather Channel	2026-07-
 BA|federalna	Federalna televizija	i:astdRrE.png	Federalna TV	-
 BE|canvas	VRT Canvas	i:nMQE1jh.png	Canvas	-
 BE|een	VRT 1	i:wPAGbNb.png	Één	-
-BE|rtcteleliege	Qu4tre Liège Média	i:GHFuvmZ.png	RTC Télé Liège	-
+BE|rtcliege	QU4TRE Liege Media	i:GHFuvmZ.png	RTC Liège	-
+BE|rtcteleliege	QU4TRE Liege Media	i:GHFuvmZ.png	RTC Télé Liège	-
 BG|foxcrime	Star Crime	t:commons/4/40/Star_Crime_2023.svg/960|p	Fox Crime	2023-10-01
 BG|foxlife	Star Life	t:commons/f/f9/Star_Life_2021.svg/960|p	Fox Life	2023-10-01
 BR|gefast	ge TV	https://i.ibb.co/WGXHDnF/logo-ge-fast.png	ge Fast	-
@@ -100,18 +101,27 @@ IE|realityxtra	True Crime Xtra	i:17govRf.png	RealityXtra	2023-11-22
 IE|skysportarena	Sky Sports+	https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png	Sky Sports Arena	2024-08-08
 IN|ddpodhigai	DD Tamil	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PHOTO-_HD_2000_X_1125_Transpharent.png	DD Podhigai	2023-01-19
 IN|dhinchaak2	Goldmines Bollywood	i:6mNQ9mM.png	Dhinchaak 2	2023-04-01
+IN|etvmusicfast	ETV Beats	https://d3bd0tgyk368z1.cloudfront.net/etvimages/etvbeats/LG/Logowithtransparentbackground400%C3%97200.png	ETV Music FAST	2026-08-24
 IN|geminicomedy	Sun Gemini Comedy	https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Comedy.png	Gemini Comedy	2026-03-19
 IN|geminilife	Sun Gemini Life	https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Life.png	Gemini Life	2026-03-19
 IN|maagold	Star Maa Gold	https://dtil.tmsimg.com/assets/s143822_ld_h15_aa.png?lock=720x540	Maa Gold	-
 IN|maamovie	Star Maa Movies	https://dtil.tmsimg.com/assets/s143825_ld_h15_aa.png?lock=720x540	Maa Movies	-
 IN|maamusic	Star Maa Music	https://dtil.tmsimg.com/assets/s143828_ld_h15_aa.png?lock=720x540	Maa Music	-
+IN|news18jklh	News18 Delhi NCR JK	https://jiotvimages.cdn.jio.com/dare_images/images/News18JKLH.png	News18 JKLH	2026-04-14
 IN|sony10 4	Sony Sports Ten 4	i:dVRMHM4.png	Sony Ten 4	-
 IN|sony6	Sony Sports Ten 5	https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540	Sony Six	-
 IN|starjalshamovie	Jalsha Movies	https://dtil.tmsimg.com/assets/s143218_ld_h15_aa.png?lock=720x540	Star Jalsha Movies	-
+IN|starvijaysuper	Vijay Super	https://dtil.tmsimg.com/assets/s144077_ld_h15_aa.png?lock=720x540	Star Vijay Super	-
 IN|surya	Sun Surya	https://sund-images.sunnxt.com/194398/300x300_SunSurya_194398_f62d9cbc-0fd2-4a49-9da4-1a0fe8521aaa.png	Surya TV	-
+IN|suryacomedy	Sun Surya Comedy	https://jiotvimages.cdn.jio.com/dare_images/images/Surya_Comedy.png	Surya Comedy	-
+IN|suryamovie	Sun Surya Movies	https://jiotvimages.cdn.jio.com/dare_images/images/Surya_Movies.png	Surya Movies	-
+IN|suryamusic	Sun Surya Music	https://jiotvimages.cdn.jio.com/dare_images/images/Surya_Music.png	Surya Music	-
 IN|ten1	Sony Sports Ten 1	https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540	Ten 1	-
 IN|tensport	Sony Sports Ten 1	https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540	Ten Sports	-
 IN|udaya	Sun Udaya	https://sund-images.sunnxt.com/193239/300x300_SunUdaya_193239_bc806bb9-e348-4cbf-a152-48a2abd0a7c5.png	Udaya TV	-
+IN|udayacomedy	Sun Udaya Comedy	https://jiotvimages.cdn.jio.com/dare_images/images/Udaya_Comedy.png	Udaya Comedy	-
+IN|udayamovie	Sun Udaya Movies	https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Udaya%20Movies.png	Udaya Movies	-
+IN|udayamusic	Sun Udaya Music	https://jiotvimages.cdn.jio.com/dare_images/images/Udaya_Music.png	Udaya Music	-
 IN|utvaction	Star Gold Thrills	https://dtil.tmsimg.com/assets/s158822_ld_h15_aa.png?lock=720x540	UTV Action	2023-03-15
 IN|utvmovie	Star Gold Romance	https://dtil.tmsimg.com/assets/s158298_ld_h15_aa.png?lock=720x540	UTV Movies	2023-03-15
 IN|vijay	Star Vijay	-	Vijay TV	-
@@ -190,6 +200,8 @@ US|hbosignature	HBO Drama	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/
 US|hbozone	HBO Movies	https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/HBO_Movies_Logo.svg/960px-HBO_Movies_Logo.svg.png	HBO Zone	2025-09-04
 US|msnbc	MS NOW	t:commons/c/c2/MS_NOW_logo.svg/960|p	MSNBC	2025-11-15
 US|news12thebronx	News12 Bronx	i:d6xQiaf.png	News 12 The Bronx	-
+US|spectrumnewsaustin	Spectrum News 1 Austin	-	Spectrum News Austin	-
+US|spectrumnewssanantonio	Spectrum News 1 San Antonio	-	Spectrum News San Antonio	-
 US|viceland	VICE TV	t:commons/d/dc/Vice_TV_logo.svg/960|p	Viceland	-
 UY|montecarlo	Canal 4	i:E4gotbu.png	Monte Carlo Televisión	-
 VN|haugiang	Can Tho TV 2	https://i.ibb.co/JjVvkMsf/cantho2-2025.png	Hau Giang TV	2025-06-30

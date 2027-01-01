@@ -1,6 +1,6 @@
 # DuduZap: channels' logos from the tv-logos collection (github.com/tv-logo/tv-logos), where the public channel database gives none.
 # "@PLACE TAB folder TAB letters" heads a folder; then "file" or "name TAB file": the key PLACE|name, the picture folder/file-letters.png.
-# made 2026-12-30
+# made 2027-01-01
 # tree d32e347bb7c4c640dceec23957802ad9182f58a6
 @AL	albania	al
 abc
@@ -3395,20 +3395,35 @@ ballysport	bally-sports
 ballysportdetroit	bally-sports-detroit
 ballysportdetroitplus	bally-sports-detroit-plus
 ballysportflorida	bally-sports-florida
+ballysportfloridaplus	bally-sports-florida-plus
 ballysportgreatlakes	bally-sports-great-lakes
 ballysportindiana	bally-sports-indiana
+ballysportindianaplus	bally-sports-indiana-plus
 ballysportkansascity	bally-sports-kansas-city
+ballysportkansascityplus	bally-sports-kansas-city-plus
 ballysportmidwest	bally-sports-midwest
+ballysportmidwestplus	bally-sports-midwest-plus
 ballysportnorth	bally-sports-north
+ballysportnorthextra	bally-sports-north-extra
+ballysportnorthplus	bally-sports-north-plus
 ballysportohio	bally-sports-ohio
+ballysportohioplus	bally-sports-ohio-plus
 ballysportoklahoma	bally-sports-oklahoma
+ballysportoklahomaplus	bally-sports-oklahoma-plus
 ballysportsocal	bally-sports-socal
+ballysportsocalplus	bally-sports-socal-plus
 ballysportsouth	bally-sports-south
+ballysportsouthplus	bally-sports-south-plus
 ballysportsoutheast	bally-sports-southeast
+ballysportsoutheastplus	bally-sports-southeast-plus
 ballysportsouthwest	bally-sports-southwest
+ballysportsouthwestplus	bally-sports-southwest-plus
 ballysportsun	bally-sports-sun
+ballysportsunplus	bally-sports-sun-plus
 ballysportwest	bally-sports-west
+ballysportwestplus	bally-sports-west-plus
 ballysportwisconsin	bally-sports-wisconsin
+ballysportwisconsinplus	bally-sports-wisconsin-plus
 bbc-america
 beauty	beauty-channel
 beinsport2	bein-sports-2
@@ -3947,12 +3962,10 @@ star-series
 star-world
 @ARAB	world-middle-east/bein-sports	mea
 beinsportglobal	bein-sports
-beinsport1 fr	bein-sports-1-french
 beinsport1max	bein-sports-1-max
 beinsport1premium	bein-sports-1-premium
 beinsport1xtra	bein-sports-1-xtra
 beinsport2france	bein-sports-2
-beinsport2 fr	bein-sports-2-french
 beinsport2max	bein-sports-2-max
 beinsport2premium	bein-sports-2-premium
 beinsport2xtra	bein-sports-2-xtra

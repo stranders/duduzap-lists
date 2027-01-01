@@ -8,7 +8,7 @@ book	Shrek	2001	113
 book	Frozen	2013	110
 book	Dumbo	1941	109
 book	The Shawshank Redemption	1994	107
-book	Cinderella	1950	104
+book	Cinderella	1950	105
 book	The Silence of the Lambs	1991	103
 book	Fight Club	1999	102
 book	Schindler's List	1993	102
@@ -20,14 +20,14 @@ book	Gone with the Wind	1939	97
 book	The Lord of the Rings: The Fellowship of the Ring	2001	97
 book	The Rescuers	1977	97
 book	Charlotte's Web	1973	96
+book	One Hundred and One Dalmatians	1961	95
+book	The Jungle Book	1967	95
 book	Harry Potter and the Chamber of Secrets	2002	94
-book	One Hundred and One Dalmatians	1961	94
-book	The Jungle Book	1967	94
 book	The Lord of the Rings: The Return of the King	2003	93
+book	Sleeping Beauty	1959	91
 book	2001: A Space Odyssey	1968	90
 book	Harry Potter and the Goblet of Fire	2005	90
 book	Harry Potter and the Prisoner of Azkaban	2004	90
-book	Sleeping Beauty	1959	90
 book	Slumdog Millionaire	2008	90
 book	Harry Potter and the Half-Blood Prince	2009	89
 book	Harry Potter and the Order of the Phoenix	2007	89
@@ -39,24 +39,24 @@ book	Blade Runner	1982	85
 book	Brokeback Mountain	2005	85
 book	Harry Potter and the Deathly Hallows – Part 1	2010	83
 book	Oppenheimer	2023	82
+book	The Princess and the Frog	2009	82
 book	Harry Potter and the Deathly Hallows – Part 2	2011	81
-book	The Princess and the Frog	2009	81
+book	Alice in Wonderland	1951	79
 book	No Country for Old Men	2007	79
 book	Skyfall	2012	79
 book	The Green Mile	1999	79
+book	The Hunchback of Notre Dame	1996	79
 book	12 Years a Slave	2013	78
 book	Ben-Hur	1959	78
 book	Die Hard	1988	78
 book	Lawrence of Arabia	1962	78
 book	One Flew Over the Cuckoo's Nest	1975	78
 book	Psycho	1960	78
+book	Tarzan	1999	78
 book	The Pianist	2002	78
 book	The Prestige	2006	78
 book	12 Angry Men	1957	77
-book	Alice in Wonderland	1951	77
-book	Tarzan	1999	77
 book	The Great Mouse Detective	1986	77
-book	The Hunchback of Notre Dame	1996	77
 book	Catch Me If You Can	2002	76
 book	Dr. No	1962	76
 book	The Godfather Part III	1990	76
@@ -64,6 +64,7 @@ book	The Hobbit: An Unexpected Journey	2012	75
 book	The Shining	1980	75
 book	The Wolf of Wall Street	2013	75
 book	Troy	2004	75
+book	Alice in Wonderland	2010	74
 book	Pirates of the Caribbean: On Stranger Tides	2011	74
 book	The Social Network	2010	74
 book	Twilight	2008	74
@@ -72,7 +73,6 @@ book	Life of Pi	2012	73
 book	The Hunger Games	2012	73
 book	The Revenant	2015	73
 book	A Clockwork Orange	1971	72
-book	Alice in Wonderland	2010	72
 book	Dr. Strangelove	1964	72
 book	Jaws	1975	72
 book	Memento	2000	72
@@ -117,6 +117,7 @@ book	Vertigo	1958	66
 book	Maleficent	2014	65
 book	The Lost World: Jurassic Park	1997	65
 book	The Many Adventures of Winnie the Pooh	1977	65
+book	The Nightmare Before Christmas	1993	65
 book	The Prince of Egypt	1998	65
 book	The Theory of Everything	2014	65
 book	Apollo 13	1995	64
@@ -126,7 +127,6 @@ book	How to Train Your Dragon	2010	64
 book	Meet the Robinsons	2007	64
 book	Midnight in Paris	2011	64
 book	The Curious Case of Benjamin Button	2008	64
-book	The Nightmare Before Christmas	1993	64
 book	Treasure Planet	2002	64
 book	Downfall	2004	63
 book	Eyes Wide Shut	1999	63
@@ -343,6 +343,7 @@ book	Seven Years in Tibet	1997	50
 book	The 39 Steps	1935	50
 book	The Fault in Our Stars	2014	50
 book	The Girl with the Dragon Tattoo	2011	50
+book	The Golden Compass	2007	50
 book	The Hunger Games: Mockingjay – Part 1	2014	50
 book	The Last King of Scotland	2006	50
 book	The Last of the Mohicans	1992	50
@@ -365,6 +366,7 @@ book	Little Women	2019	49
 book	Memoirs of a Geisha	2005	49
 book	Mortal Engines	2018	49
 book	Ordinary People	1980	49
+book	Oz the Great and Powerful	2013	49
 book	Poor Things	2023	49
 book	Song of the South	1946	49
 book	Stand by Me	1986	49
@@ -374,7 +376,6 @@ book	The Age of Innocence	1993	49
 book	The Blue Lagoon	1980	49
 book	The Boy in the Striped Pajamas	2008	49
 book	The Color Purple	1985	49
-book	The Golden Compass	2007	49
 book	The Grapes of Wrath	1940	49
 book	The Hunt for Red October	1990	49
 book	The Perks of Being a Wallflower	2012	49
@@ -394,7 +395,6 @@ book	Hidden Figures	2016	48
 book	I Know What You Did Last Summer	1997	48
 book	Jumanji: The Next Level	2019	48
 book	Murder on the Orient Express	1974	48
-book	Oz the Great and Powerful	2013	48
 book	Red Dragon	2002	48
 book	Shooter	2007	48
 book	The Great Beauty	2013	48
@@ -453,9 +453,12 @@ book	Sunrise: A Song of Two Humans	1927	46
 book	The Adjustment Bureau	2011	46
 book	The Asphalt Jungle	1950	46
 book	The Bourne Legacy	2012	46
+book	The Chronicles of Narnia: The Voyage of the Dawn Treader	2010	46
+book	The Constant Gardener	2005	46
 book	The Ghost Writer	2010	46
 book	The Hunger Games: Mockingjay – Part 2	2015	46
 book	The Ninth Gate	1999	46
+book	The Princess Diaries	2001	46
 book	The Treasure of the Sierra Madre	1948	46
 book	A Good Year	2006	45
 book	Backrooms	2026	45
@@ -472,14 +475,11 @@ book	Papillon	1973	45
 book	Revolutionary Road	2008	45
 book	Rise of the Guardians	2012	45
 book	The Big Sleep	1946	45
-book	The Chronicles of Narnia: The Voyage of the Dawn Treader	2010	45
-book	The Constant Gardener	2005	45
 book	The Lady Vanishes	1938	45
 book	The Legend of Tarzan	2016	45
 book	The Little Mermaid	2023	45
 book	The Man in the Iron Mask	1998	45
 book	The Motorcycle Diaries	2004	45
-book	The Princess Diaries	2001	45
 book	The Towering Inferno	1974	45
 book	Three Days of the Condor	1975	45
 book	We Were Soldiers	2002	45
@@ -508,6 +508,7 @@ book	The Time Machine	2002	44
 book	The Wages of Fear	1953	44
 book	The Zone of Interest	2023	44
 book	Wild at Heart	1990	44
+book	Willy Wonka & the Chocolate Factory	1971	44
 book	Wuthering Heights	1939	44
 book	1408	2007	43
 book	Absolute Power	1997	43
@@ -525,6 +526,7 @@ book	Primal Fear	1996	43
 book	Quo Vadis	1951	43
 book	Sophie's Choice	1982	43
 book	The Dreamers	2003	43
+book	The Guns of Navarone	1961	43
 book	The Jackal	1997	43
 book	The Killing	1956	43
 book	The Last Picture Show	1971	43
@@ -536,7 +538,6 @@ book	The Town	2010	43
 book	This Boy's Life	1993	43
 book	Tinker Tailor Soldier Spy	2011	43
 book	Unknown	2011	43
-book	Willy Wonka & the Chocolate Factory	1971	43
 book	Wonka	2023	43
 book	Z	1969	43
 book	A Bridge Too Far	1977	42
@@ -563,7 +564,6 @@ book	Stuart Little	1999	42
 book	Suspicion	1941	42
 book	The Basketball Diaries	1995	42
 book	The Blue Angel	1930	42
-book	The Guns of Navarone	1961	42
 book	The Lovely Bones	2009	42
 book	The Other Boleyn Girl	2008	42
 book	The Sorcerer's Apprentice	2010	42
@@ -1724,6 +1724,7 @@ book	The Pillow Book	1996	24
 book	The Promised Land	2023	24
 book	The Rage: Carrie 2	1999	24
 book	The Secret Garden	1993	24
+book	The Snow Queen	1957	24
 book	The Snow Queen	2012	24
 book	The Testament of Dr. Mabuse	1933	24
 book	The Three Musketeers: D'Artagnan	2023	24
@@ -1840,7 +1841,6 @@ book	The Mouse That Roared	1959	23
 book	The Osterman Weekend	1983	23
 book	The Prize	1963	23
 book	The Shack	2017	23
-book	The Snow Queen	1957	23
 book	The Stepford Wives	1975	23
 book	The Vanishing	1988	23
 book	The Wings of the Dove	1997	23
@@ -3169,6 +3169,7 @@ book	The Sealed Room	1909	14
 book	The Secret Scripture	2016	14
 book	The Secret: Dare to Dream	2020	14
 book	The Sentinel	1977	14
+book	The Shaggy Dog	1959	14
 book	The Snowman	1982	14
 book	The Sorrows of Satan	1926	14
 book	The Sunday Woman	1975	14
@@ -3403,7 +3404,6 @@ book	The Republic of ShKID	1966	13
 book	The Romance of Tarzan	1918	13
 book	The Sea Wolf	1941	13
 book	The Sense of an Ending	2017	13
-book	The Shaggy Dog	1959	13
 book	The Shamer's Daughter	2015	13
 book	The Snapper	1993	13
 book	The Sons of Great Bear	1966	13
@@ -4047,6 +4047,7 @@ book	Forest of the Hanged	1965	10
 book	France	2021	10
 book	Gardes-Marines, Ahead!	1987	10
 book	Gerusalemme liberata	1957	10
+book	Gideon's Day	1958	10
 book	Go Tell the Spartans	1978	10
 book	Goya or the Hard Way to Enlightenment	1971	10
 book	Great Expectations	1917	10
@@ -4351,7 +4352,6 @@ book	Frozen Land	2005	9
 book	Funny People	1978	9
 book	Galveston	2018	9
 book	Geography Club	2013	9
-book	Gideon's Day	1958	9
 book	Gor	1987	9
 book	Green Light	1937	9
 book	Gulliver returns	2021	9
@@ -4483,7 +4483,7 @@ book	Tall Tales from the Magical Garden of Antoon Krings	2017	9
 book	Tarzan the Mighty	1928	9
 book	Tenderness	2009	9
 book	Tennessee's Partner	1955	9
-book	Territory	2015	9
+book	Territory	2014	9
 book	That Was Then... This Is Now	1985	9
 book	Thaïs	1917	9
 book	The Adventures of Tom Sawyer and Huckleberry Finn	1981	9
@@ -6288,6 +6288,7 @@ book	Life Eternal	2015	5
 book	Life of a Woman	1953	5
 book	Little Dorrit	1924	5
 book	Little Ida	1981	5
+book	Little Mountain Boy	2015	5
 book	Little Red Riding Hood	1954	5
 book	Live Dangerously	1944	5
 book	Looking for Alibrandi	2000	5
@@ -7126,6 +7127,7 @@ life	Backbeat	1994	16
 life	Christine	2016	16
 life	Django	2017	16
 life	Druids	2001	16
+life	Elsinore	2026	16
 life	Experimenter	2015	16
 life	Francis of Assisi	1961	16
 life	Great Balls of Fire!	1989	16
@@ -7148,7 +7150,6 @@ life	Amundsen	2019	15
 life	Anna Boleyn	1920	15
 life	Becoming Astrid	2018	15
 life	Coco Chanel & Igor Stravinsky	2009	15
-life	Elsinore	2026	15
 life	Elvis	1979	15
 life	Gagarin: First in Space	2013	15
 life	Giant	2017	15
@@ -7537,6 +7538,7 @@ gem	Aloha	2014	34
 gem	American Pie Presents: The Naked Mile	2006	34
 gem	An American Tail	1986	34
 gem	Anna Karenina	1997	34
+gem	Argylle	2024	34
 gem	Army of Shadows	1969	34
 gem	Austin Powers in Goldmember	2002	34
 gem	Awaara	1951	34
@@ -7554,6 +7556,7 @@ gem	Brother	1997	34
 gem	Caesar Must Die	2012	34
 gem	Captain Blood	1935	34
 gem	Cats	2019	34
+gem	Challengers	2024	34
 gem	Cheaper by the Dozen 2	2005	34
 gem	Chronicle	2012	34
 gem	Cinderella III: A Twist in Time	2007	34
@@ -7610,6 +7613,7 @@ gem	How Do You Know	2010	34
 gem	I Am a Fugitive from a Chain Gang	1932	34
 gem	I Now Pronounce You Chuck and Larry	2007	34
 gem	I Vitelloni	1953	34
+gem	I'm Still Here	2024	34
 gem	Imitation of Life	1959	34
 gem	In the Fade	2017	34
 gem	Inland Empire	2006	34
@@ -7701,6 +7705,7 @@ gem	The Dawns Here Are Quiet	1972	34
 gem	The Dead Zone	1983	34
 gem	The Defiant Ones	1958	34
 gem	The Delta Force	1986	34
+gem	The Fall Guy	2024	34
 gem	The Family Man	2000	34
 gem	The French Dispatch	2021	34
 gem	The Garden of the Finzi-Continis	1970	34
@@ -7754,6 +7759,7 @@ gem	365 Days	2020	33
 gem	42nd Street	1933	33
 gem	8mm	1999	33
 gem	A Letter to Three Wives	1949	33
+gem	A Real Pain	2024	33
 gem	A Shot in the Dark	1964	33
 gem	A Special Day	1977	33
 gem	A Woman Is a Woman	1961	33
@@ -7765,6 +7771,7 @@ gem	Alive	1993	33
 gem	America's Sweethearts	2001	33
 gem	American Pie Presents: Band Camp	2005	33
 gem	Amsterdam	2022	33
+gem	Anastasia	1956	33
 gem	Anomalisa	2015	33
 gem	Another Cinderella Story	2008	33
 gem	Armour of God	1986	33
@@ -7844,6 +7851,7 @@ gem	John Tucker Must Die	2006	33
 gem	Julieta	2016	33
 gem	Julius Caesar	1953	33
 gem	Kickboxer	1989	33
+gem	Kinds of Kindness	2024	33
 gem	Kiss the Girls	1998	33
 gem	L'Arroseur Arrosé	1895	33
 gem	La Piscine	1969	33
@@ -7982,7 +7990,6 @@ gem	Always	1989	32
 gem	American Fiction	2023	32
 gem	American Made	2017	32
 gem	Analyze That	2002	32
-gem	Anastasia	1956	32
 gem	Anchorman 2: The Legend Continues	2013	32
 gem	Anonymous	2011	32
 gem	Arthur	1981	32
@@ -7996,6 +8003,7 @@ gem	Bitter Rice	1949	32
 gem	Black	2005	32
 gem	Blackhat	2015	32
 gem	Blackmail	1929	32
+gem	Bob Marley: One Love	2024	32
 gem	Boyz n the Hood	1991	32
 gem	Breaking Away	1979	32
 gem	Brick Mansions	2014	32
@@ -8045,6 +8053,7 @@ gem	Fright Night	2011	32
 gem	Funny Games	1997	32
 gem	Germany, Year Zero	1948	32
 gem	Ghost in the Shell 2: Innocence	2004	32
+gem	Ghostbusters: Frozen Empire	2024	32
 gem	God's Own Country	2017	32
 gem	Goosebumps 2: Haunted Halloween	2018	32
 gem	Grudge Match	2013	32
@@ -8053,6 +8062,7 @@ gem	Haywire	2011	32
 gem	Heaven Can Wait	1978	32
 gem	Help!	1965	32
 gem	Henry V	1944	32
+gem	Heretic	2024	32
 gem	High Crimes	2002	32
 gem	Hotel Mumbai	2018	32
 gem	Hour of the Wolf	1968	32
@@ -8224,11 +8234,13 @@ gem	Thirteen	2003	32
 gem	Those Magnificent Men in their Flying Machines	1965	32
 gem	Three Little Pigs	1933	32
 gem	Tokyo Godfathers	2003	32
+gem	Trap	2024	32
 gem	Twenty Minutes of Love	1914	32
 gem	Ugetsu	1953	32
 gem	UglyDolls	2019	32
 gem	Valley of the Wolves: Iraq	2006	32
 gem	Valzer	2007	32
+gem	Wallace and Gromit: Vengeance Most Fowl	2024	32
 gem	Wanderlust	2012	32
 gem	War Dogs	2016	32
 gem	Wrong Turn 2: Dead End	2007	32
@@ -8366,6 +8378,7 @@ gem	Marry Me	2022	31
 gem	Maurice	1987	31
 gem	May December	2023	31
 gem	Me & Earl & the Dying Girl	2015	31
+gem	Megalopolis	2024	31
 gem	Mercury Rising	1998	31
 gem	Mimino	1977	31
 gem	Monkey Business	1952	31
@@ -8403,6 +8416,7 @@ gem	Poison Ivy	1992	31
 gem	Prey	2022	31
 gem	RV	2006	31
 gem	Raja Harishchandra	1913	31
+gem	Ready or Not	2019	31
 gem	Reign of Fire	2002	31
 gem	Religulous	2008	31
 gem	Repulsion	1965	31
@@ -8444,6 +8458,7 @@ gem	Teenage Mutant Ninja Turtles: Mutant Mayhem	2023	31
 gem	That Man from Rio	1964	31
 gem	The 15:17 to Paris	2018	31
 gem	The American	2010	31
+gem	The Apprentice	2024	31
 gem	The Babysitter	2017	31
 gem	The Ballad of Buster Scruggs	2018	31
 gem	The Big Chill	1983	31
@@ -8509,6 +8524,7 @@ gem	To Die For	1995	31
 gem	Top Secret!	1984	31
 gem	Tremors	1990	31
 gem	True Crime	1999	31
+gem	Twisters	2024	31
 gem	Under Capricorn	1949	31
 gem	Under Siege 2: Dark Territory	1995	31
 gem	Untraceable	2008	31
@@ -8532,6 +8548,7 @@ gem	3-Iron	2004	30
 gem	3:10 to Yuma	1957	30
 gem	A Free Soul	1931	30
 gem	A King in New York	1957	30
+gem	A Quiet Place: Day One	2024	30
 gem	A Royal Affair	2012	30
 gem	A Star Is Born	1976	30
 gem	A Thousand Words	2012	30
@@ -8562,6 +8579,7 @@ gem	Bloodshot	2020	30
 gem	Bobby	2006	30
 gem	Boccaccio '70	1962	30
 gem	Booksmart	2019	30
+gem	Borderlands	2024	30
 gem	Boys Town	1938	30
 gem	Braindead	1992	30
 gem	Burlesque	2010	30
@@ -8595,6 +8613,7 @@ gem	Extremely Wicked, Shockingly Evil and Vile	2019	30
 gem	Fail-Safe	1964	30
 gem	Fair Game	1995	30
 gem	Fame	1980	30
+gem	Fly Me to the Moon	2024	30
 gem	French Kiss	1995	30
 gem	Friendly Persuasion	1956	30
 gem	Funny People	2009	30
@@ -8603,6 +8622,7 @@ gem	Garden State	2004	30
 gem	Geri's Game	1997	30
 gem	Get Him to the Greek	2010	30
 gem	Get Out Your Handkerchiefs	1978	30
+gem	Getaway	2013	30
 gem	Godzilla Minus One	2023	30
 gem	Goya's Ghosts	2006	30
 gem	Great Expectations	1998	30
@@ -8623,6 +8643,7 @@ gem	How to Be Single	2016	30
 gem	Hunger	2008	30
 gem	I Love You, Man	2009	30
 gem	I'm Thinking of Ending Things	2020	30
+gem	IF	2024	30
 gem	In Darkness	2011	30
 gem	In Her Shoes	2005	30
 gem	In the House	2012	30
@@ -8649,6 +8670,7 @@ gem	Life or Something Like It	2002	30
 gem	Lilo & Stitch 2: Stitch Has a Glitch	2005	30
 gem	Lilya 4-ever	2002	30
 gem	Long Shot	2019	30
+gem	Longlegs	2024	30
 gem	Lorenzo's Oil	1992	30
 gem	Los Olvidados	1950	30
 gem	Lost in Space	1998	30
@@ -8679,6 +8701,7 @@ gem	Old	2021	30
 gem	On the Town	1949	30
 gem	Open Your Eyes	1997	30
 gem	Out of the Past	1947	30
+gem	Paddington in Peru	2024	30
 gem	Paprika	2006	30
 gem	Paul Blart: Mall Cop	2009	30
 gem	Paulie	1998	30
@@ -8701,7 +8724,6 @@ gem	Queen Christina	1933	30
 gem	Quills	2000	30
 gem	R.I.P.D.	2013	30
 gem	Rabbit-Proof Fence	2002	30
-gem	Ready or Not	2019	30
 gem	Reality Bites	1994	30
 gem	Red Dawn	2012	30
 gem	Red Sorghum	1988	30
@@ -8721,6 +8743,7 @@ gem	Serena	2014	30
 gem	Shaft	2000	30
 gem	Skippy	1931	30
 gem	Skiptrace	2015	30
+gem	Smile 2	2024	30
 gem	Smokey and the Bandit	1977	30
 gem	Space Dogs	2010	30
 gem	Spanglish	2004	30
@@ -8797,6 +8820,7 @@ gem	The Quest	1996	30
 gem	The Rink	1916	30
 gem	The Rules of Attraction	2002	30
 gem	The Secret of Kells	2009	30
+gem	The Seed of the Sacred Fig	2024	30
 gem	The Shipping News	2001	30
 gem	The Space Between Us	2017	30
 gem	The Squid and the Whale	2005	30
@@ -8857,6 +8881,7 @@ gem	At Eternity's Gate	2018	29
 gem	Atlantis: Milo's Return	2003	29
 gem	BUtterfield 8	1960	29
 gem	Baazigar	1993	29
+gem	Babygirl	2024	29
 gem	Bad Luck Banging or Loony Porn	2021	29
 gem	Bad Times at the El Royale	2018	29
 gem	Bagdad Café	1987	29
@@ -8932,7 +8957,6 @@ gem	Free State of Jones	2016	29
 gem	Friday the 13th Part VII: The New Blood	1988	29
 gem	Félicité	2017	29
 gem	Garfield Gets Real	2007	29
-gem	Getaway	2013	29
 gem	Girl on the Bridge	1999	29
 gem	Glen or Glenda	1953	29
 gem	Good Boys	2019	29
@@ -8983,6 +9007,7 @@ gem	Martyrs	2008	29
 gem	Meet John Doe	1941	29
 gem	Message in a Bottle	1999	29
 gem	Mickey, Donald, Goofy: The Three Musketeers	2004	29
+gem	Monkey Man	2024	29
 gem	Monkeyshines	1889	29
 gem	Monsieur Klein	1976	29
 gem	Mortal Kombat: Annihilation	1997	29
@@ -8995,11 +9020,13 @@ gem	National Security	2003	29
 gem	Nell	1994	29
 gem	Never on Sunday	1960	29
 gem	Nim's Island	2008	29
+gem	No Other Land	2024	29
 gem	No Retreat, No Surrender	1986	29
 gem	Norm of the North	2016	29
 gem	On Deadly Ground	1994	29
 gem	Once Upon a Time in Anatolia	2011	29
 gem	Only God Forgives	2013	29
+gem	Orion and the Dark	2024	29
 gem	Outland	1981	29
 gem	Paranormal Activity 4	2012	29
 gem	Paterson	2016	29
@@ -9116,6 +9143,7 @@ gem	The Quiet Duel	1949	29
 gem	The Racket	1928	29
 gem	The Roaring Twenties	1939	29
 gem	The Rocketeer	1991	29
+gem	The Room Next Door	2024	29
 gem	The Saint	1997	29
 gem	The Scorpion King 2: Rise of a Warrior	2008	29
 gem	The Sheik	1921	29
@@ -9178,6 +9206,7 @@ gem	A Scanner Darkly	2006	28
 gem	A Soldier's Story	1984	28
 gem	A Touch of Class	1973	28
 gem	A Walk in the Clouds	1995	28
+gem	Abigail	2024	28
 gem	About Elly	2009	28
 gem	Act of Valor	2012	28
 gem	Adrift	2018	28
@@ -9185,6 +9214,7 @@ gem	After the Wedding	2006	28
 gem	Airheads	1994	28
 gem	Alam Ara	1931	28
 gem	Algiers	1938	28
+gem	All We Imagine as Light	2024	28
 gem	All the King's Men	2006	28
 gem	Ambulance	2022	28
 gem	An Extremely Goofy Movie	2000	28
@@ -9203,6 +9233,7 @@ gem	Be Kind Rewind	2007	28
 gem	Beastly	2011	28
 gem	Before the Flood	2016	28
 gem	Belle's Magical World	1998	28
+gem	Beverly Hills Cop: Axel F	2024	28
 gem	Bill & Ted's Excellent Adventure	1989	28
 gem	Birdman of Alcatraz	1962	28
 gem	Black Christmas	2006	28
@@ -9244,6 +9275,7 @@ gem	Cyborg 2	1993	28
 gem	Cyrano de Bergerac	1950	28
 gem	Da 5 Bloods	2020	28
 gem	Daisies	1966	28
+gem	Damsel	2024	28
 gem	Danton	1983	28
 gem	Debbie Does Dallas	1978	28
 gem	Defence of Sevastopol	1911	28
@@ -9301,6 +9333,7 @@ gem	House of Usher	1960	28
 gem	Häxan	1922	28
 gem	I Feel Pretty	2018	28
 gem	I Killed My Mother	2009	28
+gem	Immaculate	2024	28
 gem	In & Out	1997	28
 gem	In Hell	2003	28
 gem	In the Heights	2021	28
@@ -9334,6 +9367,7 @@ gem	Little Vera	1988	28
 gem	Little Women	1949	28
 gem	Look Who's Talking Too	1990	28
 gem	Love Happens	2009	28
+gem	Love Lies Bleeding	2024	28
 gem	Love, Rosie	2014	28
 gem	Loving	2016	28
 gem	Mabel's Strange Predicament	1914	28
@@ -9449,6 +9483,7 @@ gem	The Champ	1979	28
 gem	The Cincinnati Kid	1965	28
 gem	The Cloverfield Paradox	2018	28
 gem	The Company Men	2010	28
+gem	The Count of Monte Cristo	2024	28
 gem	The Craft	1996	28
 gem	The Debt	2010	28
 gem	The Devils	1971	28
@@ -9703,6 +9738,7 @@ gem	In the Cut	2003	27
 gem	In the Land of Blood and Honey	2011	27
 gem	Inside Job	2010	27
 gem	Invasion of the Body Snatchers	1978	27
+gem	It Ends With Us	2024	27
 gem	Jab Tak Hai Jaan	2012	27
 gem	James and the Giant Peach	1996	27
 gem	Jesus Christ Superstar	1973	27
@@ -9795,6 +9831,7 @@ gem	Proof	2005	27
 gem	Pulgasari	1985	27
 gem	Pygmalion	1938	27
 gem	Pépé le Moko	1937	27
+gem	Queer	2024	27
 gem	Raees	2017	27
 gem	Random Harvest	1942	27
 gem	Raw	2016	27
@@ -9834,6 +9871,7 @@ gem	Summer of '42	1971	27
 gem	Summer of 85	2020	27
 gem	Sunshine	1999	27
 gem	Sweet Bird of Youth	1962	27
+gem	Tad, The Lost Explorer	2012	27
 gem	Taegukgi	2004	27
 gem	Tarzan and His Mate	1934	27
 gem	Taste the Blood of Dracula	1970	27
@@ -9870,6 +9908,7 @@ gem	The Color of Paradise	1999	27
 gem	The Commitments	1991	27
 gem	The Cook, the Thief, His Wife and Her Lover	1989	27
 gem	The Count	1916	27
+gem	The Crow	2024	27
 gem	The Darkest Minds	2018	27
 gem	The Devil Inside	2012	27
 gem	The Devil's Backbone	2001	27
@@ -9886,10 +9925,12 @@ gem	The Four Musketeers	1974	27
 gem	The Front Page	1931	27
 gem	The Gendarme and the Extra-Terrestrials	1979	27
 gem	The Getaway	1994	27
+gem	The Girl with the Needle	2024	27
 gem	The Goldfinch	2019	27
 gem	The Good German	2006	27
 gem	The Green Inferno	2013	27
 gem	The Green Knight	2021	27
+gem	The Gunfighter	1950	27
 gem	The Harder They Fall	1956	27
 gem	The Hill	1965	27
 gem	The Hitcher	1986	27
@@ -10050,6 +10091,7 @@ gem	Bulworth	1998	26
 gem	Camille Claudel	1988	26
 gem	Captain EO	1986	26
 gem	Carmen Jones	1954	26
+gem	Carry-On	2024	26
 gem	Catch-22	1970	26
 gem	Caught in the Rain	1914	26
 gem	Certified Copy	2010	26
@@ -10141,11 +10183,13 @@ gem	Infiesto	2023	26
 gem	Interstella 5555: The 5tory of the 5ecret 5tar 5ystem	2003	26
 gem	Intimacy	2001	26
 gem	Ironweed	1987	26
+gem	It Could Happen to You	1994	26
 gem	Jackass: The Movie	2002	26
 gem	Jane Got a Gun	2015	26
 gem	Jeepers Creepers 2	2003	26
 gem	Jesse James	1939	26
 gem	Joint Security Area	2000	26
+gem	Juror #2	2024	26
 gem	Katy Perry: Part of Me	2012	26
 gem	Keeping Mum	2005	26
 gem	Kicking & Screaming	2005	26
@@ -10164,6 +10208,7 @@ gem	Love	2015	26
 gem	Loving Pablo	2017	26
 gem	Luxo Jr.	1986	26
 gem	Ma	2019	26
+gem	MaXXXine	2024	26
 gem	Magadheera	2009	26
 gem	Major Grom: Plague Doctor	2021	26
 gem	Malignant	2021	26
@@ -10187,6 +10232,7 @@ gem	My Little Pony: Equestria Girls – Rainbow Rocks	2014	26
 gem	Mystery Men	1999	26
 gem	Nacho Libre	2006	26
 gem	Naruto the Movie: Ninja Clash in the Land of Snow	2004	26
+gem	Nickel Boys	2024	26
 gem	Nine Queens	2000	26
 gem	Ninja Assassin	2009	26
 gem	Oklahoma!	1955	26
@@ -10233,6 +10279,7 @@ gem	Ricochet	1991	26
 gem	Ride Along	2014	26
 gem	Ride the High Country	1962	26
 gem	Ride with the Devil	1999	26
+gem	Road House	2024	26
 gem	Rollerball	1975	26
 gem	Romeo and Juliet	1936	26
 gem	Ruby Sparks	2012	26
@@ -10258,6 +10305,8 @@ gem	Sodom and Gomorrah	1962	26
 gem	Somewhere in Time	1980	26
 gem	Song to Song	2017	26
 gem	Soul Surfer	2011	26
+gem	Spaceman	2024	26
+gem	Speak No Evil	2024	26
 gem	Spies Like Us	1985	26
 gem	Stakeout	1987	26
 gem	Staying Alive	1983	26
@@ -10267,7 +10316,6 @@ gem	Stolen	2012	26
 gem	Strictly Ballroom	1992	26
 gem	Stuart Little 3: Call of the Wild	2006	26
 gem	Sunday, Bloody Sunday	1971	26
-gem	Tad, The Lost Explorer	2012	26
 gem	Taras Bulba	1962	26
 gem	The Adventures of Dollie	1908	26
 gem	The Animal	2001	26
@@ -10308,7 +10356,6 @@ gem	The Go-Between	1971	26
 gem	The Good Girl	2002	26
 gem	The Great Debaters	2007	26
 gem	The Green Berets	1968	26
-gem	The Gunfighter	1950	26
 gem	The Haunting in Connecticut	2009	26
 gem	The Hawks and the Sparrows	1966	26
 gem	The Hitcher	2007	26
@@ -10546,6 +10593,7 @@ gem	Heist	2015	25
 gem	Helen of Troy	1956	25
 gem	Hellraiser: Inferno	2000	25
 gem	Help! I'm a Fish	2000	25
+gem	Here	2024	25
 gem	Here Comes Mr. Jordan	1941	25
 gem	Hero	1983	25
 gem	High Society	1956	25
@@ -10573,7 +10621,6 @@ gem	Infinite	2021	25
 gem	Inherit the Wind	1960	25
 gem	Insidious: The Red Door	2023	25
 gem	Io capitano	2023	25
-gem	It Could Happen to You	1994	25
 gem	Jalsaghar	1958	25
 gem	Jour de Fête	1949	25
 gem	Jump In!	2007	25
@@ -10612,6 +10659,7 @@ gem	Man of Tai Chi	2013	25
 gem	Man of the Year	2006	25
 gem	Man on Wire	2008	25
 gem	Maps to the Stars	2014	25
+gem	Maria	2024	25
 gem	Marked Woman	1937	25
 gem	Mata Hari	1931	25
 gem	McLintock!	1963	25
@@ -10631,6 +10679,7 @@ gem	My Life as a Dog	1985	25
 gem	My Sweet Little Village	1985	25
 gem	New Jack City	1991	25
 gem	New York Minute	2004	25
+gem	Night Swim	2024	25
 gem	Night and the City	1950	25
 gem	Nights in Rodanthe	2008	25
 gem	Nobody Knows	2004	25
@@ -10680,9 +10729,11 @@ gem	Sabata	1969	25
 gem	Sadie Thompson	1928	25
 gem	Sadko	1953	25
 gem	Sahara	2017	25
+gem	Salem's Lot	2024	25
 gem	Sanctum	2011	25
 gem	Sands of Iwo Jima	1949	25
 gem	Save the Tiger	1973	25
+gem	Saving Bikini Bottom: The Sandy Cheeks Movie	2024	25
 gem	Second Act	2018	25
 gem	Seeta Aur Geeta	1972	25
 gem	Shoah	1985	25
@@ -10715,6 +10766,7 @@ gem	Tarzan & Jane	2002	25
 gem	Tekken	2010	25
 gem	Tell No One	2006	25
 gem	Tenebrae	1982	25
+gem	Terrifier 3	2024	25
 gem	The 'Burbs	1989	25
 gem	The 36th Chamber of Shaolin	1978	25
 gem	The 51st State	2001	25
@@ -10752,6 +10804,7 @@ gem	The Emperor’s Club	2002	25
 gem	The End of Evangelion	1997	25
 gem	The Eyes of Tammy Faye	2021	25
 gem	The Fall	2006	25
+gem	The First Omen	2024	25
 gem	The Fourth Kind	2009	25
 gem	The Gift	2015	25
 gem	The Grandmaster	2013	25
@@ -10770,12 +10823,14 @@ gem	The Invisible	2007	25
 gem	The Iron Claw	2023	25
 gem	The Last Station	2009	25
 gem	The Legend of the 7 Golden Vampires	1974	25
+gem	The Life of Chuck	2024	25
 gem	The Loneliness of the Long Distance Runner	1962	25
 gem	The Lower Depths	1957	25
 gem	The Man Who Fell to Earth	1976	25
 gem	The Man in the Moon	1991	25
 gem	The Mauritanian	2021	25
 gem	The Messenger	2009	25
+gem	The Ministry of Ungentlemanly Warfare	2024	25
 gem	The Mirror Crack'd	1980	25
 gem	The Most Dangerous Game	1932	25
 gem	The Music Man	1962	25
@@ -10817,6 +10872,7 @@ gem	The Twelve Chairs	1971	25
 gem	The V.I.P.s	1963	25
 gem	The Warlords	2007	25
 gem	The Watcher	2000	25
+gem	The Watchers	2024	25
 gem	The Way He Looks	2014	25
 gem	The White Tiger	2021	25
 gem	The Wing or the Thigh	1976	25
@@ -10987,6 +11043,7 @@ gem	Drifting Clouds	1996	24
 gem	Drop Zone	1994	24
 gem	Drugstore Cowboy	1989	24
 gem	EO	2022	24
+gem	Eden	2024	24
 gem	Eight Crazy Nights	2002	24
 gem	Endless Love	2014	24
 gem	Enigma	2001	24
@@ -11041,13 +11098,16 @@ gem	Hocus Pocus 2	2022	24
 gem	Hondo	1953	24
 gem	House on Haunted Hill	1958	24
 gem	How to Lose Friends & Alienate People	2008	24
+gem	How to Make Millions Before Grandma Dies	2024	24
 gem	Hum Dil De Chuke Sanam	1999	24
+gem	Hustle & Flow	2005	24
 gem	I Care a Lot	2020	24
 gem	I Could Never Be Your Woman	2007	24
 gem	I Love You to Death	1990	24
 gem	I.Q.	1994	24
 gem	Ice Princess	2005	24
 gem	Ice Station Zebra	1968	24
+gem	In America	2002	24
 gem	Inferno	1980	24
 gem	Invasion of Astro-Monster	1965	24
 gem	JCVD	2008	24
@@ -11101,6 +11161,7 @@ gem	Mary Reilly	1996	24
 gem	Masculin Féminin	1966	24
 gem	Matador	1986	24
 gem	Maximum Overdrive	1986	24
+gem	Mean Girls	2024	24
 gem	Men Boxing	1891	24
 gem	Menace II Society	1993	24
 gem	Metropolis	2001	24
@@ -11188,6 +11249,7 @@ gem	Sandra	1965	24
 gem	Secondhand Lions	2003	24
 gem	Self/less	2015	24
 gem	September	1987	24
+gem	September 5	2024	24
 gem	Set It Up	2018	24
 gem	Sex and Lucia	2001	24
 gem	Shalako	1968	24
@@ -11197,6 +11259,7 @@ gem	She Said	2022	24
 gem	Shree 420	1955	24
 gem	Silent Movie	1976	24
 gem	Sissi – Fateful Years of an Empress	1957	24
+gem	Small Things Like These	2024	24
 gem	Sniper	1993	24
 gem	Soldier of Orange	1977	24
 gem	Sorority Row	2009	24
@@ -11225,6 +11288,7 @@ gem	Sátántangó	1994	24
 gem	T-34	2018	24
 gem	Tale of the Mummy	1998	24
 gem	Tangerine	2015	24
+gem	Tarot	2024	24
 gem	Tea with Mussolini	1999	24
 gem	Teen Wolf	1985	24
 gem	Tetris	2023	24
@@ -11323,6 +11387,7 @@ gem	The Second Best Exotic Marigold Hotel	2015	24
 gem	The Secret Garden	1993	24
 gem	The Seventh Continent	1989	24
 gem	The Silent World	1956	24
+gem	The Snow Queen	1957	24
 gem	The Snow Queen	2012	24
 gem	The Soft Skin	1964	24
 gem	The Son of the Sheik	1926	24
@@ -11401,6 +11466,7 @@ gem	10 Items or Less	2006	23
 gem	100 Rifles	1969	23
 gem	11:14	2003	23
 gem	1922	2017	23
+gem	2 Days in Paris	2007	23
 gem	200 Cigarettes	1999	23
 gem	36 Quai des Orfèvres	2004	23
 gem	49th Parallel	1941	23
@@ -11603,6 +11669,7 @@ gem	Half Nelson	2006	23
 gem	Hallelujah!	1929	23
 gem	Hamlet	1964	23
 gem	Harley Davidson and the Marlboro Man	1991	23
+gem	Harold and the Purple Crayon	2024	23
 gem	Hawaii	1966	23
 gem	Heartbreaker	2010	23
 gem	Heaven	2002	23
@@ -11624,12 +11691,10 @@ gem	House of Frankenstein	1944	23
 gem	Hum Tum	2004	23
 gem	Human Nature	2001	23
 gem	Hush	2016	23
-gem	Hustle & Flow	2005	23
 gem	I Am Love	2009	23
 gem	I Never Sang for My Father	1970	23
 gem	I'm Your Man	2021	23
 gem	Imagine That	2009	23
-gem	In America	2002	23
 gem	In July	2000	23
 gem	In Which We Serve	1942	23
 gem	In the Land of Women	2007	23
@@ -11880,6 +11945,7 @@ gem	The Harder They Come	1972	23
 gem	The Hate U Give	2018	23
 gem	The Highwaymen	2019	23
 gem	The Hour-Glass Sanatorium	1973	23
+gem	The Idea of You	2024	23
 gem	The Incredible Shrinking Man	1957	23
 gem	The Inn of the Sixth Happiness	1958	23
 gem	The Invitation	2015	23
@@ -11925,7 +11991,6 @@ gem	The Sentinel	2006	23
 gem	The Shack	2017	23
 gem	The Singing Detective	2003	23
 gem	The Smiling Lieutenant	1931	23
-gem	The Snow Queen	1957	23
 gem	The Son of Bigfoot	2017	23
 gem	The Son of Kong	1933	23
 gem	The Sound Barrier	1952	23
@@ -11975,6 +12040,7 @@ gem	Valentine	2001	23
 gem	Valley of the Dolls	1967	23
 gem	Velvet Buzzsaw	2019	23
 gem	Venus	2006	23
+gem	Vermiglio	2024	23
 gem	Virgin Territory	2007	23
 gem	Voices of a Distant Star	2002	23
 gem	Völkerball	2006	23
@@ -11988,6 +12054,7 @@ gem	Whiskey Tango Foxtrot	2016	23
 gem	White God	2014	23
 gem	White Nights	1985	23
 gem	Without a Paddle	2004	23
+gem	Wolfs	2024	23
 gem	Wrong Turn	2021	23
 gem	Yi Yi	2000	23
 gem	You Again	2010	23
@@ -12004,7 +12071,6 @@ gem	.45	2006	22
 gem	100% Wolf	2020	22
 gem	13 Assassins	2010	22
 gem	13 Sins	2014	22
-gem	2 Days in Paris	2007	22
 gem	3 Ninjas	1992	22
 gem	3096 Days	2013	22
 gem	47 Meters Down: Uncaged	2019	22
@@ -12034,6 +12100,7 @@ gem	Apostle	2018	22
 gem	Arch of Triumph	1948	22
 gem	Argentina, 1985	2022	22
 gem	At Close Range	1986	22
+gem	Atlas	2024	22
 gem	Attack on Titan	2015	22
 gem	Bad Education	2019	22
 gem	Bad Girls	1994	22
@@ -12290,6 +12357,7 @@ gem	Men, Women & Children	2014	22
 gem	Meshes of the Afternoon	1943	22
 gem	Michael Jackson's Thriller	1983	22
 gem	Mighty Morphin Power Rangers: The Movie	1995	22
+gem	Miller's Girl	2024	22
 gem	Miracle of Marcelino	1955	22
 gem	Miss Julie	1951	22
 gem	Miss Pettigrew Lives for a Day	2008	22
@@ -12347,6 +12415,7 @@ gem	Poetic Justice	1993	22
 gem	Pokémon Heroes	2002	22
 gem	Pokémon the Movie: I Choose You!	2017	22
 gem	Pokémon: Giratina & the Sky Warrior	2008	22
+gem	Presence	2024	22
 gem	Pretty Village, Pretty Flame	1996	22
 gem	RRRrrrr!!!	2004	22
 gem	Rafiki	2018	22
@@ -12506,6 +12575,7 @@ gem	The Mistress of Spices	2005	22
 gem	The Monster Squad	1987	22
 gem	The Morning After	1986	22
 gem	The Mummy's Hand	1940	22
+gem	The Order	2024	22
 gem	The Paper	1994	22
 gem	The Perfect Score	2004	22
 gem	The Photographical Congress Arrives in Lyon	1895	22
@@ -12631,7 +12701,9 @@ gem	365 Days: This Day	2022	21
 gem	4 for Texas	1963	21
 gem	A Charlie Brown Christmas	1965	21
 gem	A Civil Action	1998	21
+gem	A Different Man	2024	21
 gem	A Dog's Life	1962	21
+gem	A Family Affair	2024	21
 gem	A Little Bit of Heaven	2011	21
 gem	A Patch of Blue	1965	21
 gem	A Perfect Day	2015	21
@@ -12698,6 +12770,7 @@ gem	Blacklight	2022	21
 gem	Blacula	1972	21
 gem	Bleach: Memories of Nobody	2006	21
 gem	Bleach: The DiamondDust Rebellion	2007	21
+gem	Blink Twice	2024	21
 gem	Blood and Sand	1922	21
 gem	Blood on the Sun	1945	21
 gem	Blueberry	2004	21
@@ -12741,7 +12814,9 @@ gem	Corbett and Courtney Before the Kinetograph	1894	21
 gem	Critters 4	1992	21
 gem	Crossing Over	2009	21
 gem	Cry Wolf	2005	21
+gem	Cuckoo	2024	21
 gem	Cuties	2020	21
+gem	Dahomey	2024	21
 gem	Damien: Omen II	1978	21
 gem	Dangerous Beauty	1998	21
 gem	Dark Habits	1983	21
@@ -12759,6 +12834,7 @@ gem	Destination Wedding	2018	21
 gem	Destroy All Monsters	1968	21
 gem	Diabolique	1996	21
 gem	Die Deutsche Wochenschau	1940	21
+gem	Dinner for One	1963	21
 gem	Dirty Dancing: Havana Nights	2004	21
 gem	Dobermann	1997	21
 gem	Don	1978	21
@@ -12858,6 +12934,7 @@ gem	Hysteria	2011	21
 gem	Hôtel du Nord	1938	21
 gem	I Knew Her Well	1965	21
 gem	I Know Where I'm Going!	1945	21
+gem	I Saw the TV Glow	2024	21
 gem	I mostri	1963	21
 gem	I nuovi mostri	1977	21
 gem	Idle Hands	1999	21
@@ -12879,6 +12956,7 @@ gem	Jonah: A VeggieTales Movie	2002	21
 gem	Ju Dou	1990	21
 gem	Juice	1992	21
 gem	Kabhi Haan Kabhi Naa	1993	21
+gem	Kalki 2898 AD	2024	21
 gem	Keeping Up with the Joneses	2016	21
 gem	Ken Park	2002	21
 gem	King Uncle	1993	21
@@ -12893,6 +12971,7 @@ gem	L'Argent	1983	21
 gem	La Bamba	1987	21
 gem	Ladies of the Chorus	1948	21
 gem	Land Without Bread	1933	21
+gem	Land of Bad	2024	21
 gem	Last Train from Gun Hill	1959	21
 gem	Le Amiche	1955	21
 gem	Le Guignolo	1980	21
@@ -12970,6 +13049,7 @@ gem	Pacific Heights	1990	21
 gem	Paper Man	2009	21
 gem	Paranormal Activity: The Ghost Dimension	2015	21
 gem	Parental Guidance	2012	21
+gem	Parthenope	2024	21
 gem	Passage to Marseille	1944	21
 gem	Passion	2012	21
 gem	Paul, Apostle of Christ	2018	21
@@ -13008,6 +13088,7 @@ gem	Saawariya	2007	21
 gem	Same Old Song	1997	21
 gem	Sanju	2018	21
 gem	Sarah's Key	2010	21
+gem	Saturday Night	2024	21
 gem	Savage Nights	1992	21
 gem	Scaramouche	1952	21
 gem	Scars of Dracula	1970	21
@@ -13166,6 +13247,7 @@ gem	The Set-Up	1949	21
 gem	The Seventh Sign	1988	21
 gem	The Sign of the Cross	1932	21
 gem	The Silence	2019	21
+gem	The Six Triple Eight	2024	21
 gem	The Son	2022	21
 gem	The Song of Sparrows	2008	21
 gem	The Southerner	1945	21
@@ -13242,6 +13324,7 @@ gem	Walk of Shame	2014	21
 gem	Walking with Dinosaurs	2013	21
 gem	Walking with Monsters	2005	21
 gem	War Witch	2012	21
+gem	We Live in Time	2024	21
 gem	What Have I Done to Deserve This?	1984	21
 gem	What Men Want	2019	21
 gem	Where Do We Go Now?	2011	21
@@ -13254,6 +13337,7 @@ gem	Who's Nailin' Paylin?	2008	21
 gem	Who's Singin' Over There?	1980	21
 gem	Wildlife	2018	21
 gem	Winchester	2018	21
+gem	Winnie-the-Pooh: Blood and Honey 2	2024	21
 gem	Wish Upon	2017	21
 gem	With a Song in My Heart	1952	21
 gem	Wolf Totem	2015	21
@@ -13445,7 +13529,6 @@ gem	Detective Conan: Zero the Enforcer	2018	20
 gem	Devi	1960	20
 gem	Diary of a Wimpy Kid: The Long Haul	2017	20
 gem	Dinner at Eight	1933	20
-gem	Dinner for One	1963	20
 gem	Disconnect	2012	20
 gem	Distant Thunder	1973	20
 gem	Disturbing Behavior	1998	20
@@ -13456,6 +13539,7 @@ gem	Double Trouble	1984	20
 gem	Down to Earth	2001	20
 gem	Dragon Ball Z: The World's Strongest	1990	20
 gem	Dragonfly	2002	20
+gem	Dreams	2024	20
 gem	Drillbit Taylor	2008	20
 gem	Drowning by Numbers	1988	20
 gem	Drums Along the Mohawk	1939	20
@@ -13641,6 +13725,7 @@ gem	Mean Girls 2	2011	20
 gem	Meet the Feebles	1989	20
 gem	Melissa P.	2005	20
 gem	Melvin and Howard	1980	20
+gem	Memoir of a Snail	2024	20
 gem	Men	2022	20
 gem	Merci pour le chocolat	2000	20
 gem	Merry Madagascar	2009	20
@@ -13719,6 +13804,7 @@ gem	Pokémon: Arceus and the Jewel of Life	2009	20
 gem	Pokémon: Jirachi, Wish Maker	2003	20
 gem	Pokémon: The Rise of Darkrai	2007	20
 gem	Police Story 2013	2013	20
+gem	Porcelain War	2024	20
 gem	Priceless	2006	20
 gem	Princess O'Rourke	1943	20
 gem	Promised Land	2012	20
@@ -13907,6 +13993,7 @@ gem	The Last Circus	2010	20
 gem	The Last Kiss	2001	20
 gem	The Last Kiss	2006	20
 gem	The Last Letter from Your Lover	2021	20
+gem	The Last Showgirl	2024	20
 gem	The Last Stage	1948	20
 gem	The Last Wave	1977	20
 gem	The Last of the Mohicans	1920	20
@@ -13936,6 +14023,7 @@ gem	The Passion of Anna	1969	20
 gem	The Patriot	1998	20
 gem	The Personal History of David Copperfield	2019	20
 gem	The Photo-Drama of Creation	1914	20
+gem	The Piano Lesson	2024	20
 gem	The Pumpkin Eater	1964	20
 gem	The Queen of Spades	1916	20
 gem	The Quiet Girl	2022	20
@@ -14037,6 +14125,7 @@ gem	Yes Day	2021	20
 gem	Yolki	2010	20
 gem	Yossi & Jagger	2002	20
 gem	You Can Count on Me	2000	20
+gem	Young Woman and the Sea	2024	20
 gem	Yuva	2004	20
 gem	Z for Zachariah	2015	20
 gem	Zama	2016	20
@@ -14109,7 +14198,9 @@ gem	Another Stakeout	1993	19
 gem	Another Year	2010	19
 gem	Antebellum	2020	19
 gem	Anthony Zimmer	2005	19
+gem	Apartment 7A	2024	19
 gem	Arjun Reddy	2017	19
+gem	Armand	2024	19
 gem	Armed and Dangerous	1986	19
 gem	Armored	2009	19
 gem	Assassination of a High School President	2008	19
@@ -14118,6 +14209,7 @@ gem	Audrey Rose	1977	19
 gem	Author! Author!	1982	19
 gem	Avalon	2001	19
 gem	Back to Bataan	1945	19
+gem	Back to Black	2024	19
 gem	Back to School	1986	19
 gem	Bait 3D	2012	19
 gem	Balkan Spy	1984	19
@@ -14137,6 +14229,7 @@ gem	Bell, Book and Candle	1958	19
 gem	Ben Hur	1907	19
 gem	Beowulf	1998	19
 gem	Best Defense	1985	19
+gem	Better Man	2024	19
 gem	Better Than Chocolate	1999	19
 gem	Between Calais and Dover	1897	19
 gem	Beyond Silence	1996	19
@@ -14416,6 +14509,7 @@ gem	Kick	2014	19
 gem	Kill Your Friends	2015	19
 gem	Kim Possible Movie: So the Drama	2005	19
 gem	Kings of the Sun	1963	19
+gem	Kneecap	2024	19
 gem	Knights of the Zodiac	2023	19
 gem	Kuhle Wampe or Who Owns the World?	1932	19
 gem	KylieFever2002: Live in Manchester	2002	19
@@ -14504,6 +14598,7 @@ gem	Momentum	2015	19
 gem	Momotaro: Sacred Sailors	1945	19
 gem	Mon oncle Benjamin	1969	19
 gem	Monkey Shines	1988	19
+gem	Mothers’ Instinct	2024	19
 gem	Mr. Majestyk	1974	19
 gem	Mrs. Harris Goes to Paris	2022	19
 gem	Mug	2018	19
@@ -14748,6 +14843,7 @@ gem	The Crush	1993	19
 gem	The Curse of the Werewolf	1961	19
 gem	The Dam Busters	1955	19
 gem	The Dawn Patrol	1930	19
+gem	The Day the Earth Blew Up: A Looney Tunes Movie	2024	19
 gem	The Dead	1987	19
 gem	The Death of Ivan the Terrible	1909	19
 gem	The Deep End of the Ocean	1999	19
@@ -14760,6 +14856,7 @@ gem	The Doom Generation	1995	19
 gem	The Eight Hundred	2020	19
 gem	The Elementary School	1991	19
 gem	The Enchanted Drawing	1900	19
+gem	The Exorcism	2024	19
 gem	The Eye	2002	19
 gem	The F Word	2013	19
 gem	The Family	1987	19
@@ -14770,6 +14867,7 @@ gem	The Four Troublesome Heads	1898	19
 gem	The Garage	1980	19
 gem	The General Line	1929	19
 gem	The Girl with the Pistol	1968	19
+gem	The Glassworker	2024	19
 gem	The Golden Coach	1952	19
 gem	The Good Night	2007	19
 gem	The Gorgon	1964	19
@@ -14856,6 +14954,7 @@ gem	The Sinking of the Lusitania	1918	19
 gem	The Skin Game	1931	19
 gem	The Son	2002	19
 gem	The Stepfather	2009	19
+gem	The Strangers: Chapter 1	2024	19
 gem	The Swarm	1978	19
 gem	The Tailor from Torzhok	1925	19
 gem	The Ten	2007	19
@@ -14903,6 +15002,7 @@ gem	Traffic Crossing Leeds Bridge	1888	19
 gem	Transit	2018	19
 gem	Triple Cross	1966	19
 gem	Trouble	2019	19
+gem	Tupac: Resurrection	2003	19
 gem	Two Soldiers	1943	19
 gem	Two of Us	2019	19
 gem	Un paseo a Playa Ancha	2022	19
@@ -15024,6 +15124,7 @@ gem	Anne of Green Gables	1985	18
 gem	Another Thin Man	1939	18
 gem	Antwone Fisher	2002	18
 gem	Anything for Her	2008	18
+gem	Arcadian	2024	18
 gem	Arsenal	1929	18
 gem	Artists Under the Big Top: Perplexed	1968	18
 gem	Ashfall	2019	18
@@ -15060,6 +15161,7 @@ gem	Bhowani Junction	1956	18
 gem	Bhuvan Shome	1969	18
 gem	Big Trouble	2002	18
 gem	Billy Liar	1963	18
+gem	Bird	2024	18
 gem	Birdemic: Shock and Terror	2008	18
 gem	Black God, White Devil	1964	18
 gem	Black Moon	1975	18
@@ -15202,11 +15304,13 @@ gem	Elena and Her Men	1956	18
 gem	Eli	2019	18
 gem	Elstree Calling	1930	18
 gem	Emily	2022	18
+gem	Emmanuelle	2024	18
 gem	Empire	1965	18
 gem	Encounter at the Elbe	1949	18
 gem	Enemies, a Love Story	1989	18
 gem	Eureka	1983	18
 gem	Every Day	2018	18
+gem	Exhuma	2024	18
 gem	Exposed	2016	18
 gem	Extraordinary Measures	2010	18
 gem	Eye of the Needle	1981	18
@@ -15294,6 +15398,7 @@ gem	I've Loved You So Long	2008	18
 gem	Iceman	1984	18
 gem	If Lucy Fell	1996	18
 gem	If These Walls Could Talk 2	2000	18
+gem	Imaginary	2024	18
 gem	Immoral Tales	1973	18
 gem	Immortal	2004	18
 gem	Impostor	2001	18
@@ -15318,6 +15423,7 @@ gem	Jewish Luck	1925	18
 gem	Jhoom Barabar Jhoom	2007	18
 gem	Jinnah	1998	18
 gem	Jiu Jitsu	2020	18
+gem	Joachim and the Apocalypse	2024	18
 gem	Josee, the Tiger and the Fish	2020	18
 gem	Josie and the Pussycats	2001	18
 gem	Joyland	2022	18
@@ -15362,6 +15468,7 @@ gem	Life	1999	18
 gem	Life Stinks	1991	18
 gem	Life of the Party	2018	18
 gem	Life-Size	2000	18
+gem	Lift	2024	18
 gem	Little Door Gods	2016	18
 gem	Little Fish	2005	18
 gem	Little Monsters	2019	18
@@ -15427,6 +15534,7 @@ gem	Moon 44	1990	18
 gem	Morgan - A Suitable Case for Treatment	1966	18
 gem	Mother and Child	2009	18
 gem	Mothra	1961	18
+gem	Mouse Trouble	1944	18
 gem	Mr. Blandings Builds His Dream House	1948	18
 gem	Mr. Destiny	1990	18
 gem	Mr. Mom	1983	18
@@ -15469,6 +15577,7 @@ gem	One Piece Film: Gold	2016	18
 gem	One from the Heart	1982	18
 gem	Onegin	1999	18
 gem	Open Doors	1990	18
+gem	Our Gang	1922	18
 gem	Our Man in Havana	1959	18
 gem	Out in the Dark	2012	18
 gem	Over Her Dead Body	2008	18
@@ -15515,7 +15624,10 @@ gem	Railroad Tigers	2016	18
 gem	Rampage	2009	18
 gem	Rangeela	1995	18
 gem	Read It and Weep	2006	18
+gem	Reagan	2024	18
 gem	Reality	2023	18
+gem	Rebel Moon — Part Two: The Scargiver	2024	18
+gem	Rebel Ridge	2024	18
 gem	Red Devils	1923	18
 gem	Red Hot Riding Hood	1943	18
 gem	Red Joan	2018	18
@@ -15545,6 +15657,7 @@ gem	Run Fatboy Run	2007	18
 gem	Run Silent, Run Deep	1958	18
 gem	Running Out of Time	1994	18
 gem	Rurouni Kenshin	2012	18
+gem	Rust	2024	18
 gem	S.O.B.	1981	18
 gem	Saaho	2019	18
 gem	Sahib Bibi Aur Ghulam	1962	18
@@ -15589,6 +15702,7 @@ gem	Song for a Raggy Boy	2003	18
 gem	Space Chimps	2008	18
 gem	Speak	2004	18
 gem	Species III	2004	18
+gem	Spermageddon	2024	18
 gem	Spontaneous	2020	18
 gem	Springtime	1947	18
 gem	Spun	2002	18
@@ -15837,6 +15951,7 @@ gem	The Witness	1979	18
 gem	The Wolf's Call	2019	18
 gem	The Wound	2017	18
 gem	The Wrecking Crew	1969	18
+gem	Thelma	2024	18
 gem	They Died with Their Boots On	1941	18
 gem	This Can't Happen Here	1950	18
 gem	This Gun for Hire	1942	18
@@ -15862,7 +15977,6 @@ gem	Treasure Island	1934	18
 gem	Tremors 3: Back to Perfection	2001	18
 gem	Trick	1999	18
 gem	Trilogy: The Weeping Meadow	2004	18
-gem	Tupac: Resurrection	2003	18
 gem	Turistas	2006	18
 gem	Twinkle, Twinkle Lucky Stars	1985	18
 gem	Two Moon Junction	1988	18
@@ -15890,6 +16004,7 @@ gem	Walter Defends Sarajevo	1972	18
 gem	Waltzes from Vienna	1934	18
 gem	War	2002	18
 gem	Waves	2019	18
+gem	Waves	2024	18
 gem	Waxworks	1924	18
 gem	We Are Marshall	2006	18
 gem	Wendy and Lucy	2008	18
@@ -16060,6 +16175,7 @@ gem	Black Robe	1991	17
 gem	Blackpink: Light Up The Sky	2020	17
 gem	Bleeding Steel	2017	17
 gem	Blink	1994	17
+gem	Blitz	2024	17
 gem	Block-Heads	1938	17
 gem	Blood Alley	1955	17
 gem	Blood: The Last Vampire	2000	17
@@ -16183,6 +16299,7 @@ gem	Dragon Ball: Curse of the Blood Rubies	1986	17
 gem	Dragonwyck	1946	17
 gem	Drama in the Futurists' Cabaret No. 13	1914	17
 gem	Drifting Home	2022	17
+gem	Drive-Away Dolls	2024	17
 gem	Dunston Checks In	1996	17
 gem	Dynamite	1929	17
 gem	Démolition d'un mur	1896	17
@@ -16282,6 +16399,7 @@ gem	Hichki	2018	17
 gem	Home of the Brave	2006	17
 gem	Honey Boy	2019	17
 gem	Hoodwinked Too! Hood vs. Evil	2011	17
+gem	Horizon: An American Saga	2024	17
 gem	Host	2020	17
 gem	Hours	2013	17
 gem	House of Games	1987	17
@@ -16307,6 +16425,7 @@ gem	I'm a Cyborg, But That's OK	2006	17
 gem	Ibu Mertua-ku	1962	17
 gem	Idiot	1958	17
 gem	If Anything Happens I Love You	2020	17
+gem	Igor	2008	17
 gem	Il Mare	2000	17
 gem	Ilo Ilo	2013	17
 gem	Images	1972	17
@@ -16354,6 +16473,7 @@ gem	Keoma	1976	17
 gem	Kickboxer 3	1992	17
 gem	Kid Galahad	1962	17
 gem	Kidnapping Freddy Heineken	2014	17
+gem	Kill the Jockey	2024	17
 gem	Kim	1950	17
 gem	Kim Possible	2019	17
 gem	Kin	2018	17
@@ -16466,7 +16586,6 @@ gem	Monkeybone	2001	17
 gem	Moolaadé	2004	17
 gem	Moon Child	2003	17
 gem	Moonlight and Valentino	1995	17
-gem	Mouse Trouble	1944	17
 gem	Mr Hublot	2013	17
 gem	Mr. Church	2016	17
 gem	Mr. Right	2015	17
@@ -16495,6 +16614,7 @@ gem	Next of Kin	1989	17
 gem	Night Hunter	2018	17
 gem	Night of the Demon	1957	17
 gem	Night of the Kings	2020	17
+gem	Nightbitch	2024	17
 gem	Nights and Days	1975	17
 gem	Nine Lives	1957	17
 gem	No Mercy	1986	17
@@ -16507,6 +16627,7 @@ gem	November	2017	17
 gem	Now and Then	1995	17
 gem	Nuts	1987	17
 gem	OSS 117: From Africa with Love	2021	17
+gem	Oh, Canada	2024	17
 gem	Oh, God!	1977	17
 gem	On the Milky Road	2016	17
 gem	On the Path	2010	17
@@ -16522,7 +16643,6 @@ gem	Open Windows	2014	17
 gem	Operation Thunderbolt	1977	17
 gem	Ophelia	2018	17
 gem	Ordinary Decent Criminal	2000	17
-gem	Our Gang	1922	17
 gem	Out for a Kill	2003	17
 gem	Page 3	2005	17
 gem	Pain Hustlers	2023	17
@@ -16586,6 +16706,7 @@ gem	Return of the Killer Tomatoes	1988	17
 gem	Return of the Living Dead Part II	1987	17
 gem	Return of the Seven	1966	17
 gem	Return to House on Haunted Hill	2007	17
+gem	Ricky Stanicky	2024	17
 gem	Ride Your Wave	2019	17
 gem	Ride in the Whirlwind	1966	17
 gem	Riff-Raff	1991	17
@@ -16710,6 +16831,7 @@ gem	The Children of the Marshland	1999	17
 gem	The Chipmunk Adventure	1987	17
 gem	The Clowns	1970	17
 gem	The Collection	2012	17
+gem	The Colors Within	2024	17
 gem	The Contractor	2022	17
 gem	The Countess	2009	17
 gem	The Craft: Legacy	2020	17
@@ -16772,6 +16894,7 @@ gem	The I Inside	2004	17
 gem	The Incredibly True Adventure of Two Girls in Love	1995	17
 gem	The Inner Circle	1991	17
 gem	The Inquiry	2006	17
+gem	The Instigators	2024	17
 gem	The Invisible Circus	2001	17
 gem	The Invisible Man Returns	1940	17
 gem	The Jerk	1979	17
@@ -16804,6 +16927,7 @@ gem	The Love of Siam	2007	17
 gem	The Lure	2015	17
 gem	The Man Who Invented Christmas	2017	17
 gem	The Mask of Fu Manchu	1932	17
+gem	The Master and Margarita	2024	17
 gem	The Mating Season	1951	17
 gem	The Measure of a Man	2015	17
 gem	The Midwife	2017	17
@@ -16936,6 +17060,7 @@ gem	Two Distant Strangers	2020	17
 gem	Two Lives	2012	17
 gem	Two Night Stand	2014	17
 gem	Two of a Kind	1983	17
+gem	Uglies	2024	17
 gem	Ulzana's Raid	1972	17
 gem	Umi yori mo Mada Fukaku	2016	17
 gem	Unaccompanied Minors	2006	17
@@ -16980,6 +17105,7 @@ gem	Yella	2007	17
 gem	Yellow Earth	1984	17
 gem	Yellow Sky	1948	17
 gem	You Were Never Lovelier	1942	17
+gem	Young Hearts	2024	17
 gem	Zandy's Bride	1974	17
 gem	Zee and Co.	1972	17
 gem	Zoya	1944	17
@@ -17113,6 +17239,7 @@ gem	Batman: Assault on Arkham	2014	16
 gem	Batman: Hush	2019	16
 gem	Battle in Heaven	2005	16
 gem	Bear Island	1979	16
+gem	Beating Hearts	2024	16
 gem	Beauty and the Devil	1950	16
 gem	Beauty and the Dogs	2017	16
 gem	Bedtime Story	1964	16
@@ -17166,6 +17293,7 @@ gem	Burnt Offerings	1976	16
 gem	Buying the Cow	2002	16
 gem	Cabin Fever 2: Spring Fever	2009	16
 gem	Cachorro	2004	16
+gem	Caddo Lake	2024	16
 gem	Candy	1968	16
 gem	Catch and Release	2006	16
 gem	Caught	1949	16
@@ -17353,6 +17481,7 @@ gem	Golden Earrings	1947	16
 gem	Goliath and the Barbarians	1959	16
 gem	Gone Nutty	2002	16
 gem	Goodbye to Language	2014	16
+gem	Grand Tour	2024	16
 gem	Great Balls of Fire!	1989	16
 gem	Greetings	1968	16
 gem	Grey Gardens	1975	16
@@ -17364,6 +17493,7 @@ gem	Hammett	1982	16
 gem	Hands of Stone	2016	16
 gem	Happiness Never Comes Alone	2012	16
 gem	Hard Times	1975	16
+gem	Hard Truths	2024	16
 gem	Harrison's Flowers	2000	16
 gem	Hatchet II	2010	16
 gem	He Named Me Malala	2015	16
@@ -17398,7 +17528,6 @@ gem	I Saw What You Did	1965	16
 gem	I Spit on Your Grave III: Vengeance is Mine	2015	16
 gem	I.T.	2016	16
 gem	If Looks Could Kill	1991	16
-gem	Igor	2008	16
 gem	Imaginary Heroes	2004	16
 gem	Imagining Argentina	2002	16
 gem	Import/Export	2007	16
@@ -17418,6 +17547,7 @@ gem	Inu-Oh	2021	16
 gem	Invaders from Mars	1986	16
 gem	Invisible Stripes	1939	16
 gem	Irina Palm	2007	16
+gem	Irish Wish	2024	16
 gem	Iron Will	1994	16
 gem	Island in the Sun	1957	16
 gem	It Happened at the World's Fair	1963	16
@@ -17502,6 +17632,7 @@ gem	Light of My Life	2019	16
 gem	Lights in the Dusk	2006	16
 gem	Lights of New York	1928	16
 gem	Like Someone in Love	2012	16
+gem	Lisa Frankenstein	2024	16
 gem	Lisztomania	1975	16
 gem	Little Lord Fauntleroy	1921	16
 gem	Little Man Tate	1991	16
@@ -17566,6 +17697,7 @@ gem	Monte Carlo or Bust	1969	16
 gem	More	1969	16
 gem	Morgan	2016	16
 gem	Mostly Martha	2001	16
+gem	Mother of the Bride	2024	16
 gem	Motown 25: Yesterday, Today, Forever	1983	16
 gem	Ms. 45	1981	16
 gem	Mulan	2009	16
@@ -17581,6 +17713,7 @@ gem	My Father's Glory	1990	16
 gem	My Fellow Americans	1996	16
 gem	My Golden Years	2015	16
 gem	My Science Project	1985	16
+gem	My Spy: The Eternal City	2024	16
 gem	My Worst Nightmare	2011	16
 gem	Nairobi Half Life	2012	16
 gem	Naked	2017	16
@@ -17764,6 +17897,7 @@ gem	Sinbad the Sailor	1947	16
 gem	Singh Is Kinng	2008	16
 gem	Slack Bay	2016	16
 gem	Sleep	1964	16
+gem	Sleeping Dogs	2024	16
 gem	Sleeping with Other People	2015	16
 gem	Smiley Face	2007	16
 gem	Smokey and the Bandit II	1980	16
@@ -17774,6 +17908,7 @@ gem	Soldier of Fortune	1955	16
 gem	Sorority Boys	2002	16
 gem	Sorry to Bother You	2018	16
 gem	Speedway	1968	16
+gem	Spellbound	2024	16
 gem	Spinout	1966	16
 gem	Spiritual Kung Fu	1978	16
 gem	Spy Kids: Armageddon	2023	16
@@ -17889,6 +18024,7 @@ gem	The Duke of Burgundy	2014	16
 gem	The Eclipse, or the Courtship of the Sun and Moon	1907	16
 gem	The Eight Mountains	2022	16
 gem	The Elusive Avengers	1967	16
+gem	The End	2024	16
 gem	The End of the Tour	2015	16
 gem	The Endless	2017	16
 gem	The English Teacher	2013	16
@@ -17998,6 +18134,7 @@ gem	The Pedestrian	1973	16
 gem	The Perils of Pauline	1914	16
 gem	The Pillar of Fire	1899	16
 gem	The Plainsman	1936	16
+gem	The Platform 2	2024	16
 gem	The Poet and the Tsar	1927	16
 gem	The Policeman	1970	16
 gem	The Poor Little Rich Girl	1917	16
@@ -18014,6 +18151,7 @@ gem	The Purple Plain	1954	16
 gem	The Reader	1988	16
 gem	The Red Badge of Courage	1951	16
 gem	The Red Inn	1951	16
+gem	The Return	2024	16
 gem	The Return of Monte Cristo	1968	16
 gem	The Riot Club	2014	16
 gem	The Rite	1969	16
@@ -18028,6 +18166,7 @@ gem	The Secret Agent	1996	16
 gem	The Seduction of Joe Tynan	1979	16
 gem	The Seven-Per-Cent Solution	1976	16
 gem	The Shout	1978	16
+gem	The Shrouds	2024	16
 gem	The Siege of Jadotville	2016	16
 gem	The Snow Queen 2: The Snow King	2014	16
 gem	The Son of No One	2011	16
@@ -18102,13 +18241,16 @@ gem	Top Five	2014	16
 gem	Torch Song Trilogy	1988	16
 gem	Torrent	1926	16
 gem	Tortilla Flat	1942	16
+gem	Touch	2024	16
 gem	Trasgredire	2000	16
 gem	Triage	2009	16
+gem	Trigger Warning	2024	16
 gem	Trojan War	1997	16
 gem	True Friends	1954	16
 gem	Tubelight	2017	16
 gem	Turbulence	1997	16
 gem	Turn Me On, Dammit!	2011	16
+gem	Turtles All the Way Down	2024	16
 gem	Twenty Bucks	1993	16
 gem	Twins of Evil	1971	16
 gem	Two Evil Eyes	1990	16
@@ -18118,6 +18260,7 @@ gem	U2 3D	2008	16
 gem	Ulee's Gold	1997	16
 gem	Ultimate Avengers	2006	16
 gem	Unconquered	1947	16
+gem	Under Paris	2024	16
 gem	Under the Hawthorn Tree	2010	16
 gem	Undercover Blues	1993	16
 gem	Unity	2015	16
@@ -18161,6 +18304,7 @@ gem	Winnie the Pooh and the Honey Tree	1966	16
 gem	Winx Club: The Mystery Of The Abyss	2014	16
 gem	Woman on Top	2000	16
 gem	Woman to Woman	1923	16
+gem	Y2K	2024	16
 gem	Year of the Dog	2007	16
 gem	Yeh Dillagi	1994	16
 gem	Yes Boss	1997	16
@@ -18168,6 +18312,7 @@ gem	Yo-kai Watch: Tanjō no Himitsu da Nyan!	2014	16
 gem	You Are Not Alone	1978	16
 gem	You'll Never Get Rich	1941	16
 gem	You're Not You	2014	16
+gem	Your Fault	2024	16
 gem	Your Friend the Rat	2007	16
 gem	Yu-Gi-Oh!: Bonds Beyond Time	2010	16
 gem	Zamaana Deewana	1995	16
@@ -18226,6 +18371,7 @@ gem	Achilles and the Tortoise	2008	15
 gem	Acts of Vengeance	2017	15
 gem	Admiral Ushakov	1953	15
 gem	Afire	2023	15
+gem	Afraid	2024	15
 gem	Against The Ice	2022	15
 gem	Against the Ropes	2004	15
 gem	Agent Vinod	2012	15
@@ -18288,6 +18434,7 @@ gem	Arms and the Man	1958	15
 gem	Army	1996	15
 gem	Arrowhead	1953	15
 gem	Arsène Lupin contra Sherlock Holmes	1910	15
+gem	Arthur the King	2024	15
 gem	As Luck Would Have It	2011	15
 gem	As Tears Go By	1988	15
 gem	As the Gods Will	2014	15
@@ -18388,6 +18535,7 @@ gem	Captive	2015	15
 gem	Cargo	2017	15
 gem	Carla's Song	1996	15
 gem	Carmen	2003	15
+gem	Caught by the Tides	2024	15
 gem	Caveman	1981	15
 gem	Cemetery Man	1994	15
 gem	Chaos Theory	2007	15
@@ -18476,6 +18624,7 @@ gem	Denial	2016	15
 gem	Deprisa, Deprisa	1981	15
 gem	Der Herr der Liebe	1919	15
 gem	Der Kongreß tanzt	1931	15
+gem	Descendants: The Rise of Red	2024	15
 gem	Despair	1978	15
 gem	Destination Tokyo	1943	15
 gem	Detective Chinatown 2	2018	15
@@ -18538,6 +18687,7 @@ gem	Fatale	2020	15
 gem	Father Hood	1993	15
 gem	Fear	1954	15
 gem	Fidelity	2000	15
+gem	Fighter	2024	15
 gem	Fill the Void	2012	15
 gem	Filth and Wisdom	2008	15
 gem	Final Cut	2022	15
@@ -18811,6 +18961,7 @@ gem	Marley	2012	15
 gem	Marry My Dead Body	2022	15
 gem	Martha, Meet Frank, Daniel and Laurence	1998	15
 gem	Martin	1978	15
+gem	Mary	2024	15
 gem	Masks	1987	15
 gem	Master Z: The Ip Man Legacy	2018	15
 gem	Matewan	1987	15
@@ -18840,6 +18991,7 @@ gem	Morituri	1965	15
 gem	Morphine	2008	15
 gem	Mortal Kombat Legends: Scorpion's Revenge	2020	15
 gem	Most Wanted	1997	15
+gem	Motel Destino	2024	15
 gem	Mother's Day	2010	15
 gem	Mother/Android	2021	15
 gem	Mountains May Depart	2015	15
@@ -18897,6 +19049,7 @@ gem	Old Surehand	1965	15
 gem	Omar Killed Me	2011	15
 gem	Omen IV: The Awakening	1991	15
 gem	On Chesil Beach	2017	15
+gem	On Swift Horses	2024	15
 gem	On the Trail of the Bremen Town Musicians	1973	15
 gem	Once Upon a Snowman	2020	15
 gem	Once Upon a Time in China III	1993	15
@@ -18908,8 +19061,10 @@ gem	One Night with the King	2006	15
 gem	One Potato, Two Potato	1964	15
 gem	Only the Animals	2019	15
 gem	Only the Strong	1993	15
+gem	Ordinary Angels	2024	15
 gem	Our Daily Bread	1934	15
 gem	Our Kind of Traitor	2016	15
+gem	Our Little Secret	2024	15
 gem	Out to Sea	1997	15
 gem	Outpost	2008	15
 gem	Overnight Delivery	1998	15
@@ -18962,6 +19117,7 @@ gem	Pumpkin	2002	15
 gem	Puppet Master II	1990	15
 gem	Puppet Master III: Toulon's Revenge	1991	15
 gem	Pusher II	2004	15
+gem	Pushpa 2: The Rule	2024	15
 gem	Pyaar Impossible!	2010	15
 gem	Pyaar Kiya To Darna Kya	1998	15
 gem	Pygmalion and Galatea	1896	15
@@ -18996,6 +19152,7 @@ gem	Robinson Crusoe	2016	15
 gem	Robot Monster	1953	15
 gem	Rogue Trader	1999	15
 gem	Romance on the High Seas	1948	15
+gem	Rome 11:00	1952	15
 gem	Romeo and Juliet	1908	15
 gem	Rooster Cogburn	1975	15
 gem	Rough Night in Jericho	1967	15
@@ -19080,6 +19237,7 @@ gem	Stargirl	2020	15
 gem	Starlet	2012	15
 gem	Stars at Noon	2022	15
 gem	Stay As You Are	1978	15
+gem	Stay Tuned	1992	15
 gem	Steel Dawn	1987	15
 gem	Still Life	2006	15
 gem	Stockholm	2018	15
@@ -19091,6 +19249,7 @@ gem	Street of Shame	1956	15
 gem	StreetDance 3D	2010	15
 gem	Student of the Year 2	2019	15
 gem	Subject for a Short Story	1969	15
+gem	Subservience	2024	15
 gem	Summer Snow	1995	15
 gem	Summer Storm	2004	15
 gem	Summer and Smoke	1961	15
@@ -19270,6 +19429,7 @@ gem	The Journey	1959	15
 gem	The Joy Luck Club	1993	15
 gem	The Jungle Bunch	2017	15
 gem	The Key	1958	15
+gem	The Killer's Game	2024	15
 gem	The Kindergarten Teacher	2018	15
 gem	The Kitchen in Paris	2014	15
 gem	The Land Before Time VIII: The Big Freeze	2001	15
@@ -19296,6 +19456,7 @@ gem	The Man Standing Next	2020	15
 gem	The Man in the Glass Booth	1975	15
 gem	The Man on the Roof	1976	15
 gem	The Man with the Gun	1938	15
+gem	The Marching Band	2024	15
 gem	The Marquise of O	1976	15
 gem	The Medium	2021	15
 gem	The Mercenary	1968	15
@@ -19314,6 +19475,7 @@ gem	The Oranges	2011	15
 gem	The Other Side of the Door	2016	15
 gem	The Other Woman	2009	15
 gem	The Outpost	2019	15
+gem	The Outrun	2024	15
 gem	The Overcoat	1959	15
 gem	The Page Turner	2006	15
 gem	The Peasants	2023	15
@@ -19366,11 +19528,13 @@ gem	The Story of Esther Costello	1957	15
 gem	The Story of Ruth	1960	15
 gem	The Subject Was Roses	1968	15
 gem	The Sun	2005	15
+gem	The Surfer	2024	15
 gem	The Swan Princess III: The Mystery of the Enchanted Treasure	1998	15
 gem	The Tale	2018	15
 gem	The Tale of Tsar Saltan	1967	15
 gem	The Tales of Hoffmann	1951	15
 gem	The Tavern Keeper's Daughter	1908	15
+gem	The Tearsmith	2024	15
 gem	The Temptress	1926	15
 gem	The Third Generation	1979	15
 gem	The Tit and the Moon	1994	15
@@ -19382,6 +19546,7 @@ gem	The Twelve Months	1956	15
 gem	The Two Faces of Dr. Jekyll	1960	15
 gem	The Two Mouseketeers	1952	15
 gem	The Two Mrs. Carrolls	1947	15
+gem	The Union	2024	15
 gem	The Unknown Soldier	1955	15
 gem	The Vanishing of Sidney Hall	2017	15
 gem	The Vast of Night	2019	15
@@ -19692,6 +19857,7 @@ gem	Backfire	1964	14
 gem	Backlash	1956	14
 gem	Backtrace	2018	14
 gem	Bad Hair Day	2015	14
+gem	Badland Hunters	2024	14
 gem	Balzaminov's Marriage	1964	14
 gem	Bamboozled	2000	14
 gem	Bang Bang You're Dead	2002	14
@@ -19755,6 +19921,7 @@ gem	Boy Culture	2006	14
 gem	Brain Donors	1992	14
 gem	Brass Target	1978	14
 gem	Breaking News in Yuba County	2021	14
+gem	Breathe	2024	14
 gem	Brewster's Millions	1921	14
 gem	Brief Encounters	1967	14
 gem	Brigsby Bear	2017	14
@@ -19770,9 +19937,11 @@ gem	CBGB	2013	14
 gem	Cabin Boy	1994	14
 gem	Cabin Fever: Patient Zero	2014	14
 gem	Cabin in the Sky	1943	14
+gem	Cabrini	2024	14
 gem	Caddyshack II	1988	14
 gem	Cameo Kirby	1923	14
 gem	Camille	1921	14
+gem	Canary Black	2024	14
 gem	Captivity	2007	14
 gem	Carmen	1918	14
 gem	Carolina	2003	14
@@ -19805,6 +19974,7 @@ gem	Cities and Years	1930	14
 gem	Citizen Ruth	1996	14
 gem	Citizen Toxie: The Toxic Avenger IV	2000	14
 gem	Clash	2016	14
+gem	Cloud	2024	14
 gem	Club Zero	2023	14
 gem	Cluny Brown	1946	14
 gem	Cobra	1925	14
@@ -19859,6 +20029,7 @@ gem	Delirious	2006	14
 gem	Demon Slayer: Kimetsu no Yaiba – To the Swordsmith Village	2023	14
 gem	Dersu Uzala	1961	14
 gem	Descente Aux Enfers	1986	14
+gem	Detective Conan: The Million-dollar Pentagram	2024	14
 gem	Devil's Doorway	1950	14
 gem	Devil's Due	2014	14
 gem	Dhool Ka Phool	1959	14
@@ -19884,6 +20055,7 @@ gem	Don Camillo's Last Round	1955	14
 gem	Don Camillo: Monsignor	1961	14
 gem	Don Donald	1937	14
 gem	Don't Call Him Dimon	2017	14
+gem	Don't Move	2024	14
 gem	Don't Touch the White Woman!	1974	14
 gem	Donovan's Brain	1953	14
 gem	Don’t Tell a Soul	2020	14
@@ -19913,6 +20085,7 @@ gem	Driving Lessons	2006	14
 gem	Driving with Greenland Dogs	1897	14
 gem	DuBarry Was a Lady	1943	14
 gem	Dunki	2023	14
+gem	Dìdi	2024	14
 gem	Early Works	1969	14
 gem	East Palace, West Palace	1996	14
 gem	Eaten Alive!	1980	14
@@ -20057,6 +20230,7 @@ gem	Hell	2005	14
 gem	Hell Drivers	1957	14
 gem	Hell Is for Heroes	1962	14
 gem	Hell Ride	2008	14
+gem	Hellboy: The Crooked Man	2024	14
 gem	Hello, My Name Is Doris	2015	14
 gem	Hells Angels on Wheels	1967	14
 gem	Her First Biscuits	1909	14
@@ -20134,6 +20308,7 @@ gem	Inside Men	2015	14
 gem	Inspector Blunder	1980	14
 gem	Inspiration	1931	14
 gem	Intimate Enemies	2007	14
+gem	Intoxicated by Love	2024	14
 gem	Intruder in the Dust	1949	14
 gem	Intruders	2011	14
 gem	Invitation to a Gunfighter	1964	14
@@ -20145,6 +20320,7 @@ gem	Ithaca	2015	14
 gem	Ivan Brovkin on the State Farm	1959	14
 gem	J'accuse	1919	14
 gem	Jaan-E-Mann	2006	14
+gem	Jackpot!	2024	14
 gem	Jacquou le Croquant	2007	14
 gem	Jagga Jasoos	2016	14
 gem	Jai Ho	2014	14
@@ -20251,6 +20427,7 @@ gem	Liger	2022	14
 gem	Light Sleeper	1992	14
 gem	Like a Dragon	2007	14
 gem	Limite	1931	14
+gem	Limonov: The Ballad	2024	14
 gem	Lines of Wellington	2012	14
 gem	Lingui	2021	14
 gem	Little Hare	1964	14
@@ -20359,6 +20536,7 @@ gem	My Brilliant Career	1979	14
 gem	My Brother the Pig	1999	14
 gem	My Favorite Brunette	1947	14
 gem	My Favorite Season	1993	14
+gem	My Favourite Cake	2024	14
 gem	My Geisha	1962	14
 gem	My Hero Academia: Heroes Rising	2019	14
 gem	My Little Bride	2004	14
@@ -20417,6 +20595,7 @@ gem	Palmer	2021	14
 gem	Paradise Highway	2022	14
 gem	Paranoid	2000	14
 gem	Paranormal Activity 2: Tokyo Night	2010	14
+gem	Paranormal Activity: Next of Kin	2021	14
 gem	Pardon Us	1931	14
 gem	Paris Blues	1961	14
 gem	Paris, 13th District	2021	14
@@ -20455,6 +20634,7 @@ gem	Praia do Futuro	2014	14
 gem	Prehistoric Park	2006	14
 gem	Prick Up Your Ears	1987	14
 gem	Prime Cut	1972	14
+gem	Private Hell 36	1954	14
 gem	Private Ivan	1955	14
 gem	Professor Layton and the Eternal Diva	2009	14
 gem	Promises! Promises!	1963	14
@@ -20511,7 +20691,6 @@ gem	Roman Scandals	1933	14
 gem	Romance	1999	14
 gem	Romance of a Jewess	1908	14
 gem	Romantics Anonymous	2010	14
-gem	Rome 11:00	1952	14
 gem	Romeo and Juliet	1955	14
 gem	Romola	1924	14
 gem	SLC Punk!	1998	14
@@ -20607,7 +20786,6 @@ gem	Stalin	1992	14
 gem	Star!	1968	14
 gem	StarDog and TurboCat	2019	14
 gem	State and Main	2000	14
-gem	Stay Tuned	1992	14
 gem	Steins;Gate: The Movie − Load Region of Déjà Vu	2013	14
 gem	Stella	1990	14
 gem	Stenka Razin	1908	14
@@ -20649,6 +20827,7 @@ gem	TerrorVision	1986	14
 gem	Terry Pratchett's Going Postal	2010	14
 gem	Tess of the Storm Country	1914	14
 gem	Texas, Adios	1966	14
+gem	That Christmas	2024	14
 gem	That's Entertainment!	1974	14
 gem	The Adventures of Milo and Otis	1986	14
 gem	The Adventures of Quentin Durward	1955	14
@@ -20740,6 +20919,7 @@ gem	The Dream Team	1989	14
 gem	The Dry	2020	14
 gem	The Effect of Gamma Rays on Man-in-the-Moon Marigolds	1972	14
 gem	The Elm-Chanted Forest	1986	14
+gem	The Empire	2024	14
 gem	The Englishman and the Girl	1910	14
 gem	The Evil That Men Do	1984	14
 gem	The Exception	2016	14
@@ -20849,6 +21029,7 @@ gem	The Mermaid	1904	14
 gem	The Miller's Beautiful Wife	1955	14
 gem	The Mitten	1967	14
 gem	The Most Charming and Attractive	1985	14
+gem	The Most Precious of Cargoes	2024	14
 gem	The Muppets' Wizard of Oz	2005	14
 gem	The Muse	1999	14
 gem	The Mysterians	1957	14
@@ -20909,6 +21090,7 @@ gem	The Secret Six	1931	14
 gem	The Secret: Dare to Dream	2020	14
 gem	The Sentinel	1977	14
 gem	The Seven Brides of Lance-Corporal Zbruyev	1971	14
+gem	The Shaggy Dog	1959	14
 gem	The Shining Hour	1938	14
 gem	The Silences of the Palace	1994	14
 gem	The Silencing	2020	14
@@ -20981,6 +21163,7 @@ gem	Thomas & Friends: Hero of the Rails	2009	14
 gem	Those Who Love Me Can Take the Train	1998	14
 gem	Three Fat Men	1966	14
 gem	Three Friends	1913	14
+gem	Three Kilometres to the End of the World	2024	14
 gem	Three Poplars in Plyushcikha	1968	14
 gem	Three Seasons	1999	14
 gem	Thuppakki	2012	14
@@ -21024,11 +21207,13 @@ gem	UHF	1989	14
 gem	Un amour de Swann	1984	14
 gem	Un plan parfait	2012	14
 gem	Undine	2020	14
+gem	Unfrosted	2024	14
 gem	Untamable Angelique	1967	14
 gem	Untamed	1929	14
 gem	Until the Birds Return	2017	14
 gem	Up for Love	2016	14
 gem	Up in Smoke Tour	2000	14
+gem	Upgraded	2024	14
 gem	Uranus	1990	14
 gem	Urumi	2011	14
 gem	Valdez Is Coming	1971	14
@@ -21092,6 +21277,7 @@ gem	Without Leaving an Address	1951	14
 gem	Wolfen	1981	14
 gem	Woman Between Wolf and Dog	1979	14
 gem	Wonderful Days	2003	14
+gem	Wonderland	2024	14
 gem	Words Bubble Up Like Soda Pop	2020	14
 gem	Worlds Apart	2008	14
 gem	Wow! Wow! Wubbzy!	2006	14
@@ -21276,6 +21462,7 @@ gem	Another Time, Another Place	1958	13
 gem	Apex	2021	13
 gem	Apollo 11	2019	13
 gem	Approaching the Unknown	2016	13
+gem	April	2024	13
 gem	April 9th	2015	13
 gem	April Captains	2000	13
 gem	April in Paris	1952	13
@@ -21283,6 +21470,7 @@ gem	Ardh Satya	1983	13
 gem	Area 51	2015	13
 gem	Argentine Love	1924	13
 gem	Arirang	2011	13
+gem	Armor	2024	13
 gem	Army of One	2016	13
 gem	Article 15	2019	13
 gem	Asphalt City	2023	13
@@ -21318,10 +21506,12 @@ gem	Be Careful, Grandma!	1961	13
 gem	Be With You	2018	13
 gem	Beatriz at Dinner	2017	13
 gem	Beau Brummel	1924	13
+gem	Beautiful Wedding	2024	13
 gem	Becky	2020	13
 gem	Bedtime for Bonzo	1951	13
 gem	Before the Deluge	1954	13
 gem	Behemoth, the Sea Monster	1959	13
+gem	Being Maria	2024	13
 gem	Ben 10: Destroy All Aliens	2012	13
 gem	Bengasi	1942	13
 gem	Benjamin	1968	13
@@ -21348,6 +21538,7 @@ gem	Black Beauty	2020	13
 gem	Black Friday	1940	13
 gem	Black Fury	1935	13
 gem	Black Hunters	2008	13
+gem	Black Tea	2024	13
 gem	Black Water	2007	13
 gem	Blade of the Immortal	2017	13
 gem	Bleeder	1999	13
@@ -21566,6 +21757,7 @@ gem	Easy Come, Easy Go	1967	13
 gem	Edward, My Son	1950	13
 gem	El Dorado	1921	13
 gem	Election 2	2006	13
+gem	Elevation	2024	13
 gem	Elisa, vida mía	1977	13
 gem	Emanuelle in Bangkok	1976	13
 gem	Emergency Declaration	2022	13
@@ -21755,6 +21947,7 @@ gem	Holiday Affair	1949	13
 gem	Holiday in the Wild	2019	13
 gem	Holiday: A Soldier Is Never Off Duty	2014	13
 gem	Hollywood Canteen	1944	13
+gem	Holy Cow	2024	13
 gem	Holy Week	1995	13
 gem	Home	2008	13
 gem	Hope Springs	2003	13
@@ -21900,6 +22093,7 @@ gem	La Reine Margot	1954	13
 gem	La Zona	2007	13
 gem	La bandera argentina	1897	13
 gem	La caza	1966	13
+gem	La cocina	2024	13
 gem	La moglie più bella	1970	13
 gem	La prima Angélica	1974	13
 gem	Ladies vs Ricky Bahl	2012	13
@@ -21955,6 +22149,7 @@ gem	Little Senegal	2001	13
 gem	Little Women	1918	13
 gem	Live from Paris	2011	13
 gem	Lonesome Jim	2005	13
+gem	Long Distance	2024	13
 gem	Lord Edgware Dies	1934	13
 gem	Lord of Illusions	1995	13
 gem	Losing Isaiah	1995	13
@@ -22061,8 +22256,10 @@ gem	Muzhiki!..	1981	13
 gem	My Dream Is Yours	1949	13
 gem	My Foolish Heart	1950	13
 gem	My Girlfriend Is an Agent	2009	13
+gem	My Hero Academia: You're Next	2024	13
 gem	My Joy	2010	13
 gem	My Mother Likes Women	2002	13
+gem	My Name Is Loh Kiwan	2024	13
 gem	My Old Lady	2014	13
 gem	My Son	1928	13
 gem	My Son	2021	13
@@ -22118,7 +22315,6 @@ gem	Our Relations	1936	13
 gem	Our Souls at Night	2017	13
 gem	Outsourced	2006	13
 gem	Palindromes	2004	13
-gem	Paranormal Activity: Next of Kin	2021	13
 gem	Pardon Mon Affaire	1976	13
 gem	Paris Manhattan	2012	13
 gem	Partition	2007	13
@@ -22162,12 +22358,12 @@ gem	Ponette	1996	13
 gem	Port of Call	2015	13
 gem	Post Mortem	2021	13
 gem	Prem Sanyas	1925	13
+gem	Premalu	2024	13
 gem	Preparations to Be Together for an Unknown Period of Time	2020	13
 gem	President McKinley Inauguration Footage	1901	13
 gem	Pretty Ladies	1925	13
 gem	Prisoners of the Ghostland	2021	13
 gem	Private Fears in Public Places	2006	13
-gem	Private Hell 36	1954	13
 gem	Private Life	2018	13
 gem	Private School	1983	13
 gem	Project A-ko	1986	13
@@ -22204,6 +22400,7 @@ gem	Red Planet Mars	1952	13
 gem	Redhead	1962	13
 gem	Redline	2009	13
 gem	Relationship of the heart	2003	13
+gem	Relay	2024	13
 gem	Remember That Night	2007	13
 gem	Rendezvous in July	1949	13
 gem	Rent-a-Cop	1987	13
@@ -22241,6 +22438,7 @@ gem	Rouge	1987	13
 gem	Rough Sea at Dover	1895	13
 gem	Ruby	1992	13
 gem	Ruby in Paradise	1993	13
+gem	Rumours	2024	13
 gem	Run, Man, Run!	1968	13
 gem	Running Scared	1986	13
 gem	Running on Karma	2003	13
@@ -22299,6 +22497,7 @@ gem	Sharknado 5: Global Swarming	2017	13
 gem	She Hate Me	2004	13
 gem	Sheep and Wolves: Pig Deal	2019	13
 gem	Sheikh Jackson	2017	13
+gem	Shelby Oaks	2024	13
 gem	Sherlock Holmes and the Case of the Silk Stocking	2004	13
 gem	Shershaah	2021	13
 gem	Shield of Straw	2013	13
@@ -22345,12 +22544,15 @@ gem	Sonar Kella	1974	13
 gem	Song One	2014	13
 gem	Song of Love	1947	13
 gem	Song to the Sun	2006	13
+gem	Sons	2024	13
 gem	Sons and Daughters in a Time of Storm	1935	13
 gem	Sons of Ingmar	1919	13
 gem	Soorarai Pottru	2020	13
+gem	Souleymane's Story	2024	13
 gem	Souls at Sea	1937	13
 gem	Sous les jupes des filles	2014	13
 gem	Space Amoeba	1970	13
+gem	Space Cadet	2024	13
 gem	Speechless	1994	13
 gem	Splendid Days	1960	13
 gem	Stage Fright	1987	13
@@ -22494,6 +22696,7 @@ gem	The Burnt Orange Heresy	2019	13
 gem	The Caiman	2006	13
 gem	The Call of the Wild	1972	13
 gem	The Captain	2019	13
+gem	The Casagrandes Movie	2024	13
 gem	The Case of the Bloody Iris	1972	13
 gem	The Castle of Fu Manchu	1969	13
 gem	The Chain Reaction	1980	13
@@ -22529,6 +22732,7 @@ gem	The Death of Superman	2018	13
 gem	The Decline of Western Civilization	1981	13
 gem	The Dentist 2	1998	13
 gem	The Devil	1908	13
+gem	The Devil's Bath	2024	13
 gem	The Devil-Doll	1936	13
 gem	The Devil-Ship Pirates	1964	13
 gem	The Dictator's Guns	1965	13
@@ -22668,6 +22872,7 @@ gem	The New York Hat	1912	13
 gem	The Next 365 Days	2022	13
 gem	The Night Before Christmas	1951	13
 gem	The Night Listener	2006	13
+gem	The Night of the Following Day	1969	13
 gem	The Nine Lives of Fritz the Cat	1974	13
 gem	The Notorious Bettie Page	2005	13
 gem	The Nutcracker	1973	13
@@ -22727,18 +22932,19 @@ gem	The Rookie	2002	13
 gem	The Root of All Evil?	2006	13
 gem	The Roots of Heaven	1958	13
 gem	The Roundup: No Way Out	2023	13
+gem	The Roundup: Punishment	2024	13
 gem	The Rumyantsev Case	1956	13
 gem	The Runaway Bride	2006	13
 gem	The Sacrifice	1909	13
 gem	The Scarlet Drop	1918	13
 gem	The Sea Wolf	1941	13
+gem	The Second Act	2024	13
 gem	The Secret of the Sword	1985	13
 gem	The Sense of Wonder	2015	13
 gem	The Sense of an Ending	2017	13
 gem	The Seven Deadly Sins	1952	13
 gem	The Seven-Ups	1973	13
 gem	The Shadow in My Eye	2021	13
-gem	The Shaggy Dog	1959	13
 gem	The Shamer's Daughter	2015	13
 gem	The Sheep Has Five Legs	1954	13
 gem	The Sheepman	1958	13
@@ -22812,6 +23018,7 @@ gem	The White Eagle	1928	13
 gem	The White Ship	1976	13
 gem	The White Sister	1923	13
 gem	The Whole Wide World	1996	13
+gem	The Wishing Ring: An Idyll of Old England	1914	13
 gem	The Witch: Part 1. The Subversion	2018	13
 gem	The Woman Who Ran	2020	13
 gem	The Woman and the Stranger	1985	13
@@ -22882,6 +23089,7 @@ gem	Turksib	1929	13
 gem	Twelfth Night	1955	13
 gem	Twelfth Night	1996	13
 gem	Twice in a Lifetime	1985	13
+gem	Twilight of the Warriors: Walled In	2024	13
 gem	Twilight's Last Gleaming	1977	13
 gem	Twitches Too	2007	13
 gem	Two Bits	1995	13
@@ -22896,6 +23104,7 @@ gem	Uncle Tom's Cabin	1914	13
 gem	Under the Same Moon	2007	13
 gem	Under the Sun	1998	13
 gem	Unfaithfully Yours	1984	13
+gem	Universal Language	2024	13
 gem	Unknown Origins	2020	13
 gem	Unlocked	2023	13
 gem	Unpregnant	2020	13
@@ -22952,6 +23161,7 @@ gem	What Price Glory?	1926	13
 gem	What Time Is It?	1989	13
 gem	What's Love Got to Do With It?	2022	13
 gem	When Eight Bells Toll	1971	13
+gem	When Fall Is Coming	2024	13
 gem	When Knighthood Was in Flower	1922	13
 gem	When You're Strange	2010	13
 gem	When the Game Stands Tall	2014	13
@@ -23014,6 +23224,7 @@ gem	Zus & Zo	2001	13
 gem	Ánimas Trujano	1962	13
 gem	Épouse-moi mon pote	2017	13
 gem	...And the Wild Wild Women	1959	12
+gem	10 Lives	2024	12
 gem	10 Minutes Gone	2019	12
 gem	100 Days	1991	12
 gem	11.6	2013	12
@@ -23097,6 +23308,7 @@ gem	A Summer Dress	1996	12
 gem	A Sun	2019	12
 gem	A Tale of Two Cities	1917	12
 gem	A Thousand Times Good Night	2013	12
+gem	A Traveler’s Needs	2024	12
 gem	A Visitor to a Museum	1989	12
 gem	A Wild Hare	1940	12
 gem	A Woman's Way	1908	12
@@ -23274,6 +23486,7 @@ gem	Bitch Slap	2009	12
 gem	Black '47	2018	12
 gem	Black Box	2020	12
 gem	Black Coffee	1931	12
+gem	Black Dog	2024	12
 gem	Black Gull	1962	12
 gem	Black Rain	1989	12
 gem	Black Souls	2014	12
@@ -23514,6 +23727,7 @@ gem	Donald's Golf Game	1938	12
 gem	Doppelgänger	1969	12
 gem	Doraemon: Nobita Drifts in the Universe	1999	12
 gem	Doraemon: Nobita in the Wan-Nyan Spacetime Odyssey	2004	12
+gem	Doraemon: Nobita's Earth Symphony	2024	12
 gem	Dot the i	2003	12
 gem	Double Dhamaal	2011	12
 gem	Double Take	2001	12
@@ -23596,6 +23810,7 @@ gem	Fair Play	2014	12
 gem	Faithless	2000	12
 gem	Falling	2017	12
 gem	Falling Inn Love	2019	12
+gem	Family Pack	2024	12
 gem	Far from Home: The Adventures of Yellow Dog	1995	12
 gem	Far from Vietnam	1967	12
 gem	Fathers and Sons	1959	12
@@ -23610,6 +23825,7 @@ gem	Fiesta	1947	12
 gem	Fifty Dead Men Walking	2008	12
 gem	Fifty-Fifty	1916	12
 gem	Fight and Love with a Terracotta Warrior	1989	12
+gem	Fight or Flight	2024	12
 gem	Figures in a Landscape	1970	12
 gem	Finding 'Ohana	2021	12
 gem	Fire Island	2022	12
@@ -23649,6 +23865,7 @@ gem	Frat Party at the Pankake Festival	2001	12
 gem	Freaky Friday	2018	12
 gem	Freeheld	2007	12
 gem	From Hand to Mouth	1919	12
+gem	From Mao to Mozart: Isaac Stern in China	1980	12
 gem	Front Without Flanks	1975	12
 gem	Frostbite	2006	12
 gem	Fulltime Killer	2001	12
@@ -23672,6 +23889,7 @@ gem	Giallo	2009	12
 gem	Gifted Hands: The Ben Carson Story	2009	12
 gem	Giovanni's Island	2014	12
 gem	Giovannona Long-Thigh	1973	12
+gem	Girls Will Be Girls	2024	12
 gem	Give 'em Hell, Harry!	1975	12
 gem	Glass	1958	12
 gem	Glory	2016	12
@@ -23700,6 +23918,7 @@ gem	Grand Theft Auto	1977	12
 gem	Grandmaster	1973	12
 gem	Grandmother	1989	12
 gem	Grass Stains	2015	12
+gem	Greedy People	2024	12
 gem	Green Lantern: Emerald Knights	2011	12
 gem	Green Street 2: Stand Your Ground	2009	12
 gem	Gridlocked	2015	12
@@ -23722,6 +23941,7 @@ gem	Hammersmith Is Out	1972	12
 gem	Hamsun	1996	12
 gem	Hangmen	1987	12
 gem	Hannah	2017	12
+gem	Hanu Man	2024	12
 gem	Hapkido	1972	12
 gem	Happy Endings	2005	12
 gem	Harem Suare	1999	12
@@ -23822,6 +24042,7 @@ gem	Illegal	2010	12
 gem	Ilsa, Harem Keeper of the Oil Sheiks	1976	12
 gem	Imaginaerum	2012	12
 gem	Imagine: John Lennon	1988	12
+gem	In Her Place	2024	12
 gem	In Safe Hands	2018	12
 gem	In Search of Captain Grant	1986	12
 gem	In Search of the Castaways	1962	12
@@ -24042,6 +24263,7 @@ gem	Mademoiselle Fifi	1944	12
 gem	Madonna Live: The Virgin Tour	1985	12
 gem	Magdana's Donkey	1956	12
 gem	Mahabharat	2013	12
+gem	Maharaja	2024	12
 gem	Mahogany	1975	12
 gem	Maigret Sees Red	1963	12
 gem	Main Street	2010	12
@@ -24057,12 +24279,14 @@ gem	Man on the Tracks	1957	12
 gem	Mandela and de Klerk	1997	12
 gem	Manglehorn	2014	12
 gem	Manichitrathazhu	1993	12
+gem	Manjummel Boys	2024	12
 gem	Manslaughter	1922	12
 gem	Manthan	1976	12
 gem	Mantrap	1926	12
 gem	Manuale d'amore	2005	12
 gem	Mao's Last Dancer	2009	12
 gem	Mara	2018	12
+gem	Marcello Mio	2024	12
 gem	Mard	1985	12
 gem	Mardaani 2	2019	12
 gem	Marguerite's Theorem	2023	12
@@ -24112,6 +24336,7 @@ gem	Mini's First Time	2006	12
 gem	Minnal Murali	2021	12
 gem	Mirch Masala	1985	12
 gem	Mirror for a Hero	1987	12
+gem	Misericordia	2024	12
 gem	Miss Lulu Bett	1921	12
 gem	Miss Oyu	1951	12
 gem	Miss Stevens	2016	12
@@ -24127,6 +24352,7 @@ gem	Mockingbird Don't Sing	2001	12
 gem	Molly	1999	12
 gem	Money from Home	1953	12
 gem	Monga	2010	12
+gem	Monsieur Aznavour	2024	12
 gem	Monster on the Campus	1958	12
 gem	Montevideo, God Bless You!	2010	12
 gem	Moon in the Gutter	1983	12
@@ -24163,6 +24389,8 @@ gem	My Hero	1912	12
 gem	My Hero Academia: World Heroes' Mission	2021	12
 gem	My Love	1940	12
 gem	My Mother's Castle	1990	12
+gem	My Old Ass	2024	12
+gem	My Oni Girl	2024	12
 gem	My Step Brother Frankenstein	2004	12
 gem	My Summer in Provence	2014	12
 gem	My Way	2012	12
@@ -24189,6 +24417,7 @@ gem	Neighbors	1920	12
 gem	Neither Seen Nor Recognized	1958	12
 gem	Nero's Weekend	1956	12
 gem	Neuf mois ferme	2013	12
+gem	Never Let Go	2024	12
 gem	Never Say Goodbye	1956	12
 gem	New Dragon Gate Inn	1992	12
 gem	New Moon	1940	12
@@ -24209,6 +24438,7 @@ gem	No One Lives	2012	12
 gem	No One Will Save You	2023	12
 gem	No Place to Go	2000	12
 gem	No Rest for the Wicked	2011	12
+gem	No Time to Spy: A Loud House Movie	2024	12
 gem	No Way Back	1995	12
 gem	Nobody Wanted to Die	1965	12
 gem	Nobody Will Speak of Us When We're Dead	1995	12
@@ -24302,6 +24532,7 @@ gem	Pennies from Heaven	1981	12
 gem	People in Luck	1963	12
 gem	People on Sunday	1930	12
 gem	People on the Bridge	1959	12
+gem	Pepe	2024	12
 gem	Peppermint Soda	1977	12
 gem	Perceval le Gallois	1978	12
 gem	Perfect Strangers	1945	12
@@ -24312,6 +24543,7 @@ gem	Peterloo	2018	12
 gem	Phata Poster Nikla Hero	2013	12
 gem	Phffft!	1954	12
 gem	Piazza Fontana: The Italian Conspiracy	2012	12
+gem	Piece by Piece	2024	12
 gem	Pilate and Others	1972	12
 gem	Pilot	1990	12
 gem	Piter FM	2006	12
@@ -24396,6 +24628,7 @@ gem	Richie Rich's Christmas Wish	1998	12
 gem	Ride On	2023	12
 gem	Ride the Pink Horse	1947	12
 gem	Riding the Bullet	2004	12
+gem	Riff Raff	2024	12
 gem	Rikki-Tikki-Tavi	1976	12
 gem	Riley's First Date?	2015	12
 gem	Rio Conchos	1964	12
@@ -24404,6 +24637,7 @@ gem	Robert et Robert	1978	12
 gem	Robert the Bruce	2019	12
 gem	Rocky Aur Rani Ki Prem Kahani	2023	12
 gem	Rogue Agent	2022	12
+gem	Role Play	2024	12
 gem	Rollover	1981	12
 gem	Romance of Astree and Celadon	2007	12
 gem	Rome Adventure	1962	12
@@ -24454,8 +24688,10 @@ gem	Scooby-Doo! Abracadabra-Doo	2009	12
 gem	Scooby-Doo! Adventures: The Mystery Map	2013	12
 gem	Scooby-Doo! Frankencreepy	2014	12
 gem	Scooby-Doo! and the Curse of the 13th Ghost	2019	12
+gem	Scoop	2024	12
 gem	Scream of Stone	1991	12
 gem	Seal Team Six: The Raid on Osama Bin Laden	2012	12
+gem	Sebastian	2024	12
 gem	Second Fiddle	1939	12
 gem	Secret Society of Second-Born Royals	2020	12
 gem	See No Evil 2	2014	12
@@ -24464,10 +24700,12 @@ gem	Sentinelle	2021	12
 gem	Sesame Street Presents: Follow That Bird	1985	12
 gem	Seven Brave Men	1936	12
 gem	Seventeen	1916	12
+gem	Sex	2024	12
 gem	Shadow	1971	12
 gem	Shadow of Doubt	1998	12
 gem	Shadows	1922	12
 gem	Shakuntala Devi	2020	12
+gem	Shambala	2024	12
 gem	Share	2019	12
 gem	She's Gotta Have It	1986	12
 gem	Shin Kamen Rider: Prologue	1992	12
@@ -24550,6 +24788,7 @@ gem	Steal	2002	12
 gem	Steal This Film	2006	12
 gem	Steel Rain	2017	12
 gem	Stepmom	1973	12
+gem	Sting	2024	12
 gem	Stomp the Yard	2007	12
 gem	Strange Affair	1981	12
 gem	Strange But True	2019	12
@@ -24640,6 +24879,7 @@ gem	The Awakening	1928	12
 gem	The Awakening	1980	12
 gem	The Babe	1992	12
 gem	The Badlanders	1958	12
+gem	The Balconettes	2024	12
 gem	The Ballad of Narayama	1958	12
 gem	The Ballad of the Daltons	1978	12
 gem	The Banquet	2006	12
@@ -24676,6 +24916,7 @@ gem	The Burning Hills	1956	12
 gem	The Burning Soil	1922	12
 gem	The Camp Followers	1965	12
 gem	The Captain's Daughter	1958	12
+gem	The Care Bears Movie	1985	12
 gem	The Career of a Chambermaid	1976	12
 gem	The Cars That Ate Paris	1974	12
 gem	The Cement Garden	1993	12
@@ -24716,6 +24957,7 @@ gem	The Day and the Hour	1963	12
 gem	The Death Disc: A Story of the Cromwellian Period	1909	12
 gem	The Deep End	2001	12
 gem	The Delicious Little Devil	1919	12
+gem	The Deliverance	2024	12
 gem	The Detective	1968	12
 gem	The Detonator	2006	12
 gem	The Devil Probably	1977	12
@@ -24897,6 +25139,7 @@ gem	The Magnificent Cuckold	1964	12
 gem	The Main Event	1979	12
 gem	The Main Event	2020	12
 gem	The Maltese Falcon	1931	12
+gem	The Man Who Could Not Remain Silent	2024	12
 gem	The Man Who Could Work Miracles	1937	12
 gem	The Man Who Loved Cat Dancing	1973	12
 gem	The Man and the Woman	1908	12
@@ -24938,7 +25181,7 @@ gem	The New Barbarians	1983	12
 gem	The New Legend of Shaolin	1994	12
 gem	The Next Man	1976	12
 gem	The Night Eats the World	2018	12
-gem	The Night of the Following Day	1969	12
+gem	The Nightcomers	1971	12
 gem	The Nightingale	1980	12
 gem	The Nines	2007	12
 gem	The Noel Diary	2022	12
@@ -24956,6 +25199,7 @@ gem	The Other Side of the Bed	2002	12
 gem	The Outfit	1973	12
 gem	The Pajama Game	1957	12
 gem	The Palace of the Arabian Nights	1905	12
+gem	The Paradise of Thorns	2024	12
 gem	The Paramedic	2020	12
 gem	The Passengers of the Night	2022	12
 gem	The Passion of Darkly Noon	1995	12
@@ -24986,6 +25230,7 @@ gem	The Rare Breed	1966	12
 gem	The Rat Savior	1976	12
 gem	The Red Lantern	1919	12
 gem	The Red Queen Kills Seven Times	1972	12
+gem	The Remarkable Life of Ibelin	2024	12
 gem	The Renunciation	1909	12
 gem	The Return of a Man Called Horse	1976	12
 gem	The Revenge	2002	12
@@ -25064,6 +25309,8 @@ gem	The Theory of Flight	1998	12
 gem	The Thief Lord	2006	12
 gem	The Thirteen Chairs	1969	12
 gem	The Three Christs of Ypsilanti	2017	12
+gem	The Thundermans Return	2024	12
+gem	The Tiger's Apprentice	2024	12
 gem	The Tornado	1917	12
 gem	The Tower of Lies	1925	12
 gem	The Trench	1999	12
@@ -25088,6 +25335,7 @@ gem	The Visitors	1972	12
 gem	The Visitors: Bastille Day	2016	12
 gem	The Voice of the Child	1911	12
 gem	The Voyage of the Bourrichon Family	1913	12
+gem	The Wages of Fear	2024	12
 gem	The Wanderer	1913	12
 gem	The Warriors Gate	2016	12
 gem	The Wax Mask	1997	12
@@ -25108,7 +25356,6 @@ gem	The Wild Party	1975	12
 gem	The Window	1949	12
 gem	The Windshield Wiper	2021	12
 gem	The Wings of a Serf	1926	12
-gem	The Wishing Ring: An Idyll of Old England	1914	12
 gem	The Wizard of Lies	2017	12
 gem	The Wolf	2004	12
 gem	The Woman who Sings	1979	12
@@ -25145,6 +25392,7 @@ gem	Through the Back Door	1921	12
 gem	Thunder	1929	12
 gem	Tiger Shark	1932	12
 gem	Till Marriage Do Us Part	1974	12
+gem	Time Cut	2024	12
 gem	Time of Miracles	1989	12
 gem	Time of Violence	1988	12
 gem	Time, Forward!	1965	12
@@ -25233,6 +25481,7 @@ gem	Vadim	1910	12
 gem	Valentino	1977	12
 gem	Valiant Is the Word for Carrie	1936	12
 gem	Vamp	1986	12
+gem	Vanishing Point	1997	12
 gem	Vasyok Trubachyov and His Comrades	1955	12
 gem	Vaxxed	2016	12
 gem	Venom	1981	12
@@ -25320,6 +25569,7 @@ gem	Winning London	2001	12
 gem	Winter in Prostokvashino	1984	12
 gem	Wir Wunderkinder	1958	12
 gem	Wish Upon a Star	1996	12
+gem	Without Blood	2024	12
 gem	Without Witness	1983	12
 gem	Wizards	1977	12
 gem	Woman on the Run	1950	12
@@ -25339,6 +25589,7 @@ gem	You I Love	2004	12
 gem	Young Goethe in Love	2010	12
 gem	Young Ones	2014	12
 gem	Young Wife	1979	12
+gem	Your Monster	2024	12
 gem	Your Name Is Justine	2005	12
 gem	Z.P.G.	1972	12
 gem	Zakhm	1998	12
@@ -25349,6 +25600,7 @@ gem	Zombillenium	2017	12
 gem	Zoo	2007	12
 gem	¡Dispara!	1993	12
 gems	'Allo 'Allo!	1982	34
+gems	3 Body Problem	2024	34
 gems	90210	2008	34
 gems	A.N.T. Farm	2011	34
 gems	American Crime Story	2016	34
@@ -25368,9 +25620,9 @@ gems	Jumong	2006	34
 gems	Lizzie McGuire	2001	34
 gems	Mayday	2003	34
 gems	Medium	2005	34
+gems	Mi amor sin tiempo	2024	34
 gems	NCIS: New Orleans	2014	34
 gems	One Piece	2023	34
-gems	Pocoyo	2005	34
 gems	Samurai Champloo	2004	34
 gems	Scooby-Doo, Where Are You!	1969	34
 gems	Shadowhunters	2016	34
@@ -25383,6 +25635,7 @@ gems	The Grim Adventures of Billy & Mandy	2001	34
 gems	The Punisher	2017	34
 gems	The X Factor	2004	34
 gems	Violetta	2012	34
+gems	Agatha All Along	2024	33
 gems	Alice in Borderland	2020	33
 gems	Angel Beats!	2010	33
 gems	Arrested Development	2003	33
@@ -25395,6 +25648,7 @@ gems	Blue Bloods	2010	33
 gems	Bob's Burgers	2011	33
 gems	Codename: Kids Next Door	2002	33
 gems	Darkwing Duck	1991	33
+gems	Echo	2024	33
 gems	Elena of Avalor	2016	33
 gems	Endless Love	2015	33
 gems	Ezel	2009	33
@@ -25423,12 +25677,14 @@ gems	Terra Nova	2011	33
 gems	The 4400	2004	33
 gems	The Man in the High Castle	2015	33
 gems	The Newsroom	2012	33
+gems	The Penguin	2024	33
 gems	The Thundermans	2013	33
 gems	W	2016	33
 gems	X-Men	1992	33
 gems	11.22.63	2016	32
 gems	9-1-1	2018	32
 gems	Ahsoka	2023	32
+gems	Avatar: The Last Airbender	2024	32
 gems	Bewitched	1964	32
 gems	Britain's Got Talent	2007	32
 gems	Everybody Hates Chris	2005	32
@@ -25546,6 +25802,7 @@ gems	Reply 1988	2015	30
 gems	Robot Chicken	2005	30
 gems	Snowpiercer	2020	30
 gems	Star Wars Resistance	2018	30
+gems	The Acolyte	2024	30
 gems	The Ed Sullivan Show	1948	30
 gems	The King of Queens	1998	30
 gems	The Marvelous Mrs. Maisel	2017	30
@@ -25574,11 +25831,13 @@ gems	Dynasty	2017	29
 gems	FlashForward	2009	29
 gems	Goof Troop	1992	29
 gems	Guiding Light	1937	29
+gems	Just for Laughs Gags	2000	29
 gems	Kick Buttowski: Suburban Daredevil	2010	29
 gems	Kojak	1973	29
 gems	La Linea	1972	29
 gems	Law & Order: Criminal Intent	2001	29
 gems	MacGyver	2016	29
+gems	Masters of the Air	2024	29
 gems	Melrose Place	1992	29
 gems	My Friends Tigger & Pooh	2007	29
 gems	Pinky and the Brain	1995	29
@@ -25590,6 +25849,7 @@ gems	Red Dwarf	1988	29
 gems	Roots	1977	29
 gems	Sherlock Holmes	1984	29
 gems	Slugterra	2012	29
+gems	Star Wars: Skeleton Crew	2024	29
 gems	Starsky & Hutch	1975	29
 gems	TaleSpin	1990	29
 gems	The Bridge	2011	29
@@ -25606,6 +25866,7 @@ gems	Wonder Woman	1975	29
 gems	Yu-Gi-Oh! GX	2004	29
 gems	iZombie	2015	29
 gems	Anohana	2011	28
+gems	Baby Reindeer	2024	28
 gems	Back at the Barnyard	2007	28
 gems	Batman: The Brave and the Bold	2008	28
 gems	Being Human	2008	28
@@ -25629,10 +25890,10 @@ gems	Felicity	1998	28
 gems	Foundation	2021	28
 gems	Freaks and Geeks	1999	28
 gems	General Hospital	1963	28
+gems	Heidi, Girl of the Alps	1974	28
 gems	Inhumans	2017	28
 gems	Itaewon Class	2020	28
 gems	Jake and the Never Land Pirates	2011	28
-gems	Just for Laughs Gags	2000	28
 gems	Justified	2010	28
 gems	Kid vs. Kat	2008	28
 gems	Kingdom	2019	28
@@ -25661,12 +25922,14 @@ gems	What's New, Scooby-Doo?	2002	28
 gems	What? Where? When?	1975	28
 gems	Wheel of Fortune	1983	28
 gems	While You Were Sleeping	2017	28
+gems	X-Men '97	2024	28
 gems	A Series of Unfortunate Events	2017	27
 gems	Abbott Elementary	2021	27
 gems	Alcatraz	2012	27
 gems	All Hail King Julien	2014	27
 gems	Alvinnn!!! and the Chipmunks	2015	27
 gems	Angels in America	2003	27
+gems	Are You Afraid of the Dark?	1990	27
 gems	Attack on Titan	2013	27
 gems	Babylon Berlin	2017	27
 gems	Bambi Award	1948	27
@@ -25683,7 +25946,6 @@ gems	Good Omens	2019	27
 gems	Handy Manny	2006	27
 gems	Hawaii Five-O	1968	27
 gems	He-Man and the Masters of the Universe	1983	27
-gems	Heidi, Girl of the Alps	1974	27
 gems	Hercules: The Legendary Journeys	1995	27
 gems	Hi Bye, Mama!	2020	27
 gems	High School Musical: The Musical: The Series	2019	27
@@ -25734,15 +25996,18 @@ gems	The Carrie Diaries	2013	27
 gems	The Fall	2013	27
 gems	The Fixies	2010	27
 gems	The Looney Tunes Show	2011	27
+gems	The New Adventures of Winnie the Pooh	1988	27
 gems	The Prisoner	1967	27
 gems	The Replacements	2006	27
 gems	The Secret Circle	2011	27
 gems	The Tom and Jerry Show	2014	27
 gems	The Voice	2011	27
+gems	The Wonder Years	1988	27
 gems	Thomas & Friends: All Engines Go	2021	27
 gems	Top Cat	1961	27
 gems	Transformers: Prime	2010	27
 gems	Unbreakable Kimmy Schmidt	2015	27
+gems	W.I.T.C.H.	2004	27
 gems	Wild Kratts	2011	27
 gems	Zig and Sharko	2012	27
 gems	12 Monkeys	2015	26
@@ -25752,7 +26017,6 @@ gems	Aaron Stone	2009	26
 gems	According to Jim	2001	26
 gems	Alfred Hitchcock Presents	1955	26
 gems	Ancient Aliens	2009	26
-gems	Are You Afraid of the Dark?	1990	26
 gems	Batang Quiapo	2023	26
 gems	Battlestar Galactica	1978	26
 gems	Body of Proof	2011	26
@@ -25761,6 +26025,7 @@ gems	Breadwinners	2014	26
 gems	Democracy Now!	1996	26
 gems	Devil May Cry: The Animated Series	2007	26
 gems	Digimon Tamers	2001	26
+gems	Dune: Prophecy	2024	26
 gems	Early Edition	1996	26
 gems	Empire	2015	26
 gems	Endeavour	2012	26
@@ -25809,11 +26074,10 @@ gems	The OA	2016	26
 gems	The Powerpuff Girls	2016	26
 gems	The Secret Life of the American Teenager	2008	26
 gems	The Unit	2006	26
-gems	The Wonder Years	1988	26
 gems	The Young Indiana Jones Chronicles	1992	26
+gems	Thunderbirds	1965	26
 gems	Tiger King: Murder, Mayhem and Madness	2020	26
 gems	Touch	2012	26
-gems	W.I.T.C.H.	2004	26
 gems	What I Like About You	2002	26
 gems	X-Men: Evolution	2000	26
 gems	Xiaolin Showdown	2003	26
@@ -25836,6 +26100,7 @@ gems	Clifford the Big Red Dog	2000	25
 gems	Continuum	2012	25
 gems	Count Duckula	1988	25
 gems	Covert Affairs	2010	25
+gems	Creature Commandos	2024	25
 gems	Critics' Choice Television Award	2011	25
 gems	Dead to Me	2019	25
 gems	Death Parade	2015	25
@@ -25858,6 +26123,7 @@ gems	Hell Girl	2005	25
 gems	Hometown Cha-Cha-Cha	2021	25
 gems	How I Met Your Father	2022	25
 gems	I, Claudius	1976	25
+gems	Invader Zim	2001	25
 gems	Jimmy Kimmel Live!	2003	25
 gems	Jurassic World Camp Cretaceous	2020	25
 gems	Keeping Up Appearances	1990	25
@@ -25892,6 +26158,7 @@ gems	Pororo the Little Penguin	2003	25
 gems	Preacher	2016	25
 gems	Punk'd	2003	25
 gems	Queen Seondeok	2009	25
+gems	Queen of Tears	2024	25
 gems	Queer as Folk	1999	25
 gems	Rebelde	2004	25
 gems	Revolutionary Girl Utena	1997	25
@@ -25917,14 +26184,12 @@ gems	The Knick	2014	25
 gems	The Little Mermaid	1992	25
 gems	The Love Boat	1977	25
 gems	The Mask: Animated Series	1995	25
-gems	The New Adventures of Winnie the Pooh	1988	25
 gems	The Night Agent	2023	25
 gems	The Physician	2013	25
 gems	The Thorn Birds	1983	25
 gems	The Untamed	2019	25
 gems	The Wonderful Adventures of Nils	1980	25
 gems	ThunderCats	1985	25
-gems	Thunderbirds	1965	25
 gems	Titans	2018	25
 gems	Today	1952	25
 gems	Trailer Park Boys	2001	25
@@ -25952,6 +26217,9 @@ gems	Constantine	2014	24
 gems	Cory in the House	2007	24
 gems	Craig of the Creek	2018	24
 gems	Cuando seas mía	2001	24
+gems	Degrassi: The Next Generation	2001	24
+gems	Dexter: Original Sin	2024	24
+gems	Digimon Frontier	2002	24
 gems	Doc Martin	2004	24
 gems	Dong Yi	2010	24
 gems	Duck Dodgers	2003	24
@@ -25973,7 +26241,6 @@ gems	Hell on Wheels	2011	24
 gems	Hilda	2018	24
 gems	Hot in Cleveland	2010	24
 gems	I Can Hear Your Voice	2013	24
-gems	Invader Zim	2001	24
 gems	Judging Amy	1999	24
 gems	Justice League Unlimited	2004	24
 gems	Kabaneri of the Iron Fortress	2016	24
@@ -26020,6 +26287,7 @@ gems	The Adventures of Tintin	1991	24
 gems	The Brady Bunch	1969	24
 gems	The Doctors	2016	24
 gems	The Fall of the House of Usher	2023	24
+gems	The Gentlemen	2024	24
 gems	The Killing	2007	24
 gems	The Politician	2019	24
 gems	The Sylvester & Tweety Mysteries	1995	24
@@ -26056,9 +26324,7 @@ gems	City Hunter	2011	23
 gems	Corazón Salvaje	1993	23
 gems	Crossing Jordan	2001	23
 gems	Dancing with the Stars	2005	23
-gems	Degrassi: The Next Generation	2001	23
 gems	Derrick	1974	23
-gems	Digimon Frontier	2002	23
 gems	Digimon Fusion	2010	23
 gems	Dracula	2020	23
 gems	Emmerdale	1972	23
@@ -26131,6 +26397,7 @@ gems	Survivor	2000	23
 gems	Tatort	1970	23
 gems	Taxi	1978	23
 gems	Team Umizoomi	2010	23
+gems	Ted	2024	23
 gems	Terra Nostra	1999	23
 gems	The 10th Kingdom	2000	23
 gems	The 7D	2014	23
@@ -26191,6 +26458,7 @@ gems	Dead Like Me	2003	22
 gems	Deutschland 83	2015	22
 gems	Dogtanian and the Three Muskehounds	1981	22
 gems	Don Matteo	2000	22
+gems	Doug	1991	22
 gems	Dracula	2013	22
 gems	Eden of the East	2009	22
 gems	El privilegio de amar	1998	22
@@ -26242,6 +26510,7 @@ gems	Naagin	2015	22
 gems	Nashville	2012	22
 gems	Ninja Turtles: The Next Mutation	1997	22
 gems	Once Upon a Time... Man	1978	22
+gems	One Hundred Years of Solitude	2024	22
 gems	Our Planet	2019	22
 gems	Pair of Kings	2010	22
 gems	Pam & Tommy	2022	22
@@ -26284,6 +26553,7 @@ gems	The Walking Dead: Dead City	2023	22
 gems	The Watcher	2022	22
 gems	Timeless	2016	22
 gems	Touch Your Heart	2019	22
+gems	Transformers: Cybertron	2005	22
 gems	Unforgettable	2011	22
 gems	Virgin River	2019	22
 gems	WWE Superstars	2009	22
@@ -26300,6 +26570,7 @@ gems	iCarly	2021	22
 gems	100 Things to Do Before High School	2014	21
 gems	2 Stupid Dogs	1993	21
 gems	2gether: The Series	2020	21
+gems	A Good Girl's Guide To Murder	2024	21
 gems	Abot-Kamay na Pangarap	2022	21
 gems	Absolutely Fabulous	1992	21
 gems	Agatha Christie's Marple	2004	21
@@ -26333,8 +26604,8 @@ gems	Die Deutsche Wochenschau	1940	21
 gems	Diff'rent Strokes	1978	21
 gems	Don't Trust the B---- in Apartment 23	2012	21
 gems	Doom Patrol	2019	21
-gems	Doug	1991	21
 gems	Dr. Horrible's Sing-Along Blog	2008	21
+gems	Dragon Ball Daima	2024	21
 gems	Dragon Ball Z Kai	2009	21
 gems	Drop Dead Diva	2009	21
 gems	Eddsworld	2004	21
@@ -26367,7 +26638,9 @@ gems	Inspector Montalbano	1999	21
 gems	Into the Badlands	2015	21
 gems	Iris	2009	21
 gems	Joan of Arcadia	2003	21
+gems	Kaos	2024	21
 gems	Kitchen	2012	21
+gems	Knuckles	2024	21
 gems	Krypton	2018	21
 gems	Kōhaku Uta Gassen	1951	21
 gems	La Madrastra	2005	21
@@ -26381,6 +26654,7 @@ gems	Maid	2021	21
 gems	Major Crimes	2012	21
 gems	Make It or Break It	2009	21
 gems	Man with a Plan	2016	21
+gems	Marry My Husband	2024	21
 gems	Martin Mystery	2003	21
 gems	McLeod's Daughters	2001	21
 gems	Mi pecado	2009	21
@@ -26458,7 +26732,6 @@ gems	The X Factor	2011	21
 gems	The Yogi Bear Show	1961	21
 gems	Through the Wormhole	2010	21
 gems	Transformers: Animated	2007	21
-gems	Transformers: Cybertron	2005	21
 gems	Trapped	2015	21
 gems	Twin Peaks	2017	21
 gems	Ultraman	1966	21
@@ -26483,6 +26756,7 @@ gems	Aşk ve Ceza	2010	20
 gems	Beast Wars	1996	20
 gems	Bella and the Bulldogs	2015	20
 gems	Beyblade Burst	2016	20
+gems	Black Doves	2024	20
 gems	Blade: The Series	2006	20
 gems	Blue's Clues & You!	2019	20
 gems	Call the Midwife	2012	20
@@ -26531,10 +26805,12 @@ gems	Matlock	1986	20
 gems	Metalocalypse	2006	20
 gems	Meteor Garden	2001	20
 gems	Mobile Suit Gundam SEED Destiny	2004	20
+gems	Monsters: The Lyle and Erik Menendez Story	2024	20
 gems	Muñeca brava	1998	20
 gems	Mīmu Iro Iro Yume no Tabi	1983	20
 gems	NBC Nightly News with Tom Llamas	1948	20
 gems	Ned's Declassified School Survival Guide	2004	20
+gems	Ninjago: Dragons Rising	2023	20
 gems	OK K.O.! Let's Be Heroes	2017	20
 gems	Occupied	2015	20
 gems	Once Upon a Time in Wonderland	2013	20
@@ -26557,6 +26833,7 @@ gems	SKY Castle	2018	20
 gems	Samantha Who?	2007	20
 gems	Sandmännchen	1959	20
 gems	Secret Healer	2016	20
+gems	Sed de venganza	2024	20
 gems	Servant	2019	20
 gems	Shades of Blue	2016	20
 gems	Shrinking	2023	20
@@ -26580,6 +26857,7 @@ gems	The Best Intentions	1991	20
 gems	The Bible	2013	20
 gems	The Big Four: Live from Sofia, Bulgaria	2010	20
 gems	The Cramp Twins	2001	20
+gems	The Day of the Jackal	2024	20
 gems	The Dragon Prince	2018	20
 gems	The Empress	2022	20
 gems	The Flight Attendant	2020	20
@@ -26727,10 +27005,10 @@ gems	Missing You	2012	19
 gems	Modern Love	2019	19
 gems	Mona the Vampire	1999	19
 gems	Mork & Mindy	1978	19
+gems	Mr. & Mrs. Smith	2024	19
 gems	Mrs. America	2020	19
 gems	Mrs. Pepper Pot	1983	19
 gems	Nancy Drew	2019	19
-gems	Ninjago: Dragons Rising	2023	19
 gems	Once Upon a Time... Space	1982	19
 gems	Oscar's Oasis	2011	19
 gems	Our Beloved Summer	2021	19
@@ -26800,12 +27078,14 @@ gems	The Munsters	1964	19
 gems	The Partridge Family	1970	19
 gems	The Proud Family	2001	19
 gems	The Returned	2012	19
+gems	The Rocky and Bullwinkle Show	1959	19
 gems	The Secret Saturdays	2008	19
 gems	The Spanish Princess	2019	19
 gems	The Story of Perrine	1978	19
 gems	The Swiss Family Robinson: Flone of the Mysterious Island	1981	19
 gems	The Ultimate Fighter	2005	19
 gems	The Uncanny Counter	2020	19
+gems	The Walking Dead: The Ones Who Live	2024	19
 gems	Titanic	1996	19
 gems	Transporter: The Series	2012	19
 gems	Ulysses 31	1981	19
@@ -26928,6 +27208,8 @@ gems	Lindenstraße	1985	18
 gems	Lipstick Jungle	2008	18
 gems	Little Women	2022	18
 gems	Los Serrano	2003	18
+gems	Love Next Door	2024	18
+gems	Lovely Runner	2024	18
 gems	Mao Mao: Heroes of Pure Heart	2019	18
 gems	Marseille	2016	18
 gems	Masters of Horror	2005	18
@@ -26953,6 +27235,7 @@ gems	Oh My Venus	2015	18
 gems	Olive Kitteridge	2014	18
 gems	Orange Marmalade	2015	18
 gems	Ozzy & Drix	2002	18
+gems	Parasyte: The Grey	2024	18
 gems	Parenthood	2010	18
 gems	Perry Mason	2020	18
 gems	Pet Alien	2005	18
@@ -26995,6 +27278,7 @@ gems	Swamp Thing	2019	18
 gems	Sıla	2006	18
 gems	Taken	2002	18
 gems	Tayo the Little Bus	2010	18
+gems	Terminator Zero	2024	18
 gems	The Adventures of Peter Pan	1989	18
 gems	The Adventures of Super Mario Bros. 3	1990	18
 gems	The Amanda Show	1999	18
@@ -27059,6 +27343,7 @@ gems	Aquí no hay quien viva	2003	17
 gems	Attila	2001	17
 gems	BNA: Brand New Animal	2020	17
 gems	Barbarians	2020	17
+gems	Batman: Caped Crusader	2024	17
 gems	Bible Black	2000	17
 gems	Bleach	2004	17
 gems	Blood	2015	17
@@ -27079,6 +27364,7 @@ gems	Crank Yankers	2002	17
 gems	Crashbox	1999	17
 gems	Curious George	2006	17
 gems	DC Super Hero Girls	2015	17
+gems	Dead Boy Detectives	2024	17
 gems	Dengeki Sentai Changeman	1985	17
 gems	Dennis the Menace	1986	17
 gems	Descendants: Wicked World	2015	17
@@ -27101,9 +27387,11 @@ gems	Fire Country	2022	17
 gems	Fosse/Verdon	2019	17
 gems	Frank Herbert's Children of Dune	2003	17
 gems	Franklin & Bash	2011	17
+gems	Georgie & Mandy's First Marriage	2024	17
 gems	Go! Princess Pretty Cure	2015	17
 gems	Goede tijden, slechte tijden	1990	17
 gems	Graduados	2012	17
+gems	Griselda	2024	17
 gems	Guillermo del Toro's Cabinet of Curiosities	2022	17
 gems	Gunbuster	1988	17
 gems	Gyeongseong Creature	2023	17
@@ -27165,6 +27453,7 @@ gems	My Favorite Martian	1963	17
 gems	My Princess	2011	17
 gems	My-Otome	2005	17
 gems	Mythic Quest	2020	17
+gems	Nobody Wants This	2024	17
 gems	Nobody's Boy: Remi	1977	17
 gems	Numb Chucks	2014	17
 gems	Once Upon a Time... The Discoverers	1994	17
@@ -27182,6 +27471,7 @@ gems	RahXephon	2002	17
 gems	Randy Cunningham: 9th Grade Ninja	2012	17
 gems	ReBoot	1994	17
 gems	Real Humans	2012	17
+gems	Ripley	2024	17
 gems	Ronja, the Robber's Daughter	2014	17
 gems	Roswell, New Mexico	2019	17
 gems	RuPaul's Drag Race All Stars	2012	17
@@ -27228,6 +27518,7 @@ gems	The Legend of Zorro	1996	17
 gems	The Neighborhood	2018	17
 gems	The New Normal	2012	17
 gems	The Outsider	2020	17
+gems	The Perfect Couple	2024	17
 gems	The Pink Panther	1993	17
 gems	The Power of Nightmares	2004	17
 gems	The Protector	2018	17
@@ -27235,9 +27526,9 @@ gems	The Real Adventures of Jonny Quest	1996	17
 gems	The Really Loud House	2022	17
 gems	The River	2012	17
 gems	The Rockford Files	1974	17
-gems	The Rocky and Bullwinkle Show	1959	17
 gems	The Story of Pollyanna, Girl of Love	1986	17
 gems	The Super Mario Bros. Super Show!	1989	17
+gems	The Sympathizer	2024	17
 gems	The Thin Blue Line	1995	17
 gems	The Tribe	1999	17
 gems	The Triplets	1995	17
@@ -27274,6 +27565,7 @@ gems	Willow	2022	17
 gems	Wimzie's House	1995	17
 gems	Wipeout	2008	17
 gems	Witch Hunter Robin	2002	17
+gems	Wizards Beyond Waverly Place	2024	17
 gems	Yaprak Dökümü	2006	17
 gems	Yargı	2021	17
 gems	You're the Worst	2014	17
@@ -27336,6 +27628,7 @@ gems	Cake Boss	2009	16
 gems	Cannon	1971	16
 gems	Chappelle's Show	2003	16
 gems	Cheese in the Trap	2016	16
+gems	Chiquititas	1995	16
 gems	Choushinsei Flashman	1986	16
 gems	Chuno	2010	16
 gems	Citadel	2023	16
@@ -27352,6 +27645,7 @@ gems	Dear White People	2017	16
 gems	Deutschland sucht den Superstar	2002	16
 gems	Devilman	1989	16
 gems	Digimon Universe: App Monsters	2016	16
+gems	Doctor Slump	2024	16
 gems	Earth 2	1994	16
 gems	Earth to Luna!	2014	16
 gems	Earthsea	2004	16
@@ -27375,6 +27669,7 @@ gems	Goddess of Fire	2013	16
 gems	Good Trouble	2019	16
 gems	Grand Hotel	2019	16
 gems	Grantchester	2014	16
+gems	Grimm's Fairy Tale Classics	1987	16
 gems	Gümüş	2005	16
 gems	Güneşin Kızları	2015	16
 gems	Happy Together	2006	16
@@ -27425,6 +27720,7 @@ gems	Meryem	2017	16
 gems	Mickey Mouse Works	1999	16
 gems	Mighty Morphin Alien Rangers	1996	16
 gems	Mike, Lu & Og	1999	16
+gems	Mister Rogers' Neighborhood	1968	16
 gems	Mistresses	2013	16
 gems	Mixels	2014	16
 gems	Mobile Suit Zeta Gundam	1985	16
@@ -27593,6 +27889,7 @@ gems	Bamse	1972	15
 gems	Bangkok Hilton	1989	15
 gems	Batman and Robin	1949	15
 gems	Battle B-Daman	2004	15
+gems	Beast Games	2024	15
 gems	Beast Machines	1999	15
 gems	Behind your Touch	2023	15
 gems	Believe	2014	15
@@ -27612,7 +27909,6 @@ gems	Canaan	2009	15
 gems	Carole & Tuesday	2019	15
 gems	Castlevania: Nocturne	2023	15
 gems	Celebridade	2003	15
-gems	Chiquititas	1995	15
 gems	Chiquititas	2013	15
 gems	Choudenshi Bioman	1984	15
 gems	Chōjin Sentai Jetman	1991	15
@@ -27627,6 +27923,7 @@ gems	Critical Role	2015	15
 gems	Dai Sentai Goggle-V	1982	15
 gems	Daisy Jones & The Six	2023	15
 gems	Dance Academy	2010	15
+gems	Dark Matter	2024	15
 gems	Dark Shadows	1966	15
 gems	Dash & Lily	2020	15
 gems	Denji Sentai Megaranger	1997	15
@@ -27634,6 +27931,7 @@ gems	Denshi Sentai Denziman	1980	15
 gems	Deus Salve o Rei	2018	15
 gems	Digimon Adventure	2020	15
 gems	Dirty John	2018	15
+gems	Disclaimer	2024	15
 gems	Divorce	2016	15
 gems	Do Do Sol Sol La La Sol	2020	15
 gems	Dolunay	2017	15
@@ -27656,6 +27954,8 @@ gems	Fast & Furious: Spy Racers	2019	15
 gems	Father Dowling Mysteries	1987	15
 gems	Fear Itself	2008	15
 gems	Find Me in Your Memory	2020	15
+gems	Flint the Time Detective	1998	15
+gems	Fool Me Once	2024	15
 gems	For the People	2018	15
 gems	Fractale	2011	15
 gems	Freddy's Nightmares	1988	15
@@ -27673,12 +27973,12 @@ gems	Goliath	2016	15
 gems	Goosebumps	1995	15
 gems	Graceful Family	2019	15
 gems	Great Pretender	2020	15
-gems	Grimm's Fairy Tale Classics	1987	15
 gems	Grounded for Life	2001	15
 gems	Gunman in Joseon	2014	15
 gems	Hailey's On It!	2023	15
 gems	Hanna	2019	15
 gems	Hi! School: Love On	2014	15
+gems	High Potential	2024	15
 gems	High School Fleet	2016	15
 gems	Hikari Sentai Maskman	1987	15
 gems	Histoire(s) du cinéma	1989	15
@@ -27686,6 +27986,7 @@ gems	Hong Kong Phooey	1974	15
 gems	Horseland	2006	15
 gems	Hotel Babylon	2006	15
 gems	Hudson & Rex	2019	15
+gems	Hugo	1990	15
 gems	Hulk and the Agents of S.M.A.S.H.	2013	15
 gems	Human Target	2010	15
 gems	Human Trafficking	2005	15
@@ -27721,6 +28022,7 @@ gems	La Brea	2021	15
 gems	La ley del corazón	2016	15
 gems	Laguna Beach: The Real Orange County	2004	15
 gems	Lalola	2007	15
+gems	Landman	2024	15
 gems	Last of the Summer Wine	1973	15
 gems	Late Night with Conan O'Brien	1993	15
 gems	Law & Order: UK	2009	15
@@ -27751,7 +28053,6 @@ gems	Mickey Mouse Mixed-Up Adventures	2017	15
 gems	Mike the Knight	2011	15
 gems	Mirai Sentai Timeranger	2000	15
 gems	Mission Force One	2015	15
-gems	Mister Rogers' Neighborhood	1968	15
 gems	Mobile Suit Gundam ZZ	1986	15
 gems	Mobile Suit Gundam: The 08th MS Team	1996	15
 gems	Mobile Suit Victory Gundam	1993	15
@@ -27789,6 +28090,7 @@ gems	Penguindrum	2011	15
 gems	Pippi Longstocking	1998	15
 gems	Poor Nastya	2003	15
 gems	Por Amor	1997	15
+gems	Presumed Innocent	2024	15
 gems	Price of Passion	2017	15
 gems	Produce X 101	2019	15
 gems	Profiler	1996	15
@@ -27805,6 +28107,7 @@ gems	Resurrection	2014	15
 gems	Rich Man, Poor Man	1976	15
 gems	Rita	2012	15
 gems	Robin of Sherwood	1984	15
+gems	Rock Paper Scissors	2024	15
 gems	Rocket Monkeys	2013	15
 gems	Rolie Polie Olie	1998	15
 gems	Romeo and the Black Brothers	1995	15
@@ -27845,6 +28148,7 @@ gems	Temperature of Love	2017	15
 gems	Texhnolyze	2003	15
 gems	TharnType	2019	15
 gems	That '90s Show	2023	15
+gems	The 8 Show	2024	15
 gems	The Addams Family	1992	15
 gems	The Adventures of Kid Danger	2018	15
 gems	The Adventures of the Elektronic	1980	15
@@ -27888,10 +28192,12 @@ gems	The Tonight Show Starring Jimmy Fallon	2014	15
 gems	The Twilight Zone	2002	15
 gems	The Vicar of Dibley	1994	15
 gems	Thirtysomething	1987	15
+gems	Those About to Die	2024	15
 gems	Timothy Goes to School	2000	15
 gems	Tiny Ones Transport Service	2019	15
 gems	Titanic	2012	15
 gems	Tokumei Sentai Go-Busters	2012	15
+gems	Tomb Raider: The Legend of Lara Croft	2024	15
 gems	Tomorrow Is Ours	2017	15
 gems	Too Old to Die Young	2019	15
 gems	Top of the Lake	2013	15
@@ -27944,6 +28250,7 @@ gems	A Força do Querer	2017	14
 gems	A Love So Beautiful	2017	14
 gems	A Love to Last	2017	14
 gems	A Murder at the End of the World	2023	14
+gems	A Shop for Killers	2024	14
 gems	A Thousand Days' Promise	2011	14
 gems	A Time Called You	2023	14
 gems	A que no me dejas	2015	14
@@ -27952,6 +28259,7 @@ gems	Abismo de pasión	2012	14
 gems	Abraham	1993	14
 gems	Absentia	2017	14
 gems	Addicted	2016	14
+gems	Adım Farah	2023	14
 gems	After War Gundam X	1996	14
 gems	Al diablo con los guapos	2007	14
 gems	Aldnoah.Zero	2014	14
@@ -28044,6 +28352,7 @@ gems	Droopy, Master Detective	1993	14
 gems	Dude, That's My Ghost!	2013	14
 gems	East of Eden	2008	14
 gems	Eerie, Indiana	1991	14
+gems	El ángel de Aurora	2024	14
 gems	Eleventh Hour	2008	14
 gems	Elimi Bırakma	2018	14
 gems	Elisa di Rivombrosa	2003	14
@@ -28056,7 +28365,7 @@ gems	Festival da Canção	1964	14
 gems	Find Me in Paris	2018	14
 gems	Firefly Lane	2021	14
 gems	First Love	1996	14
-gems	Flint the Time Detective	1998	14
+gems	Flex X Cop	2024	14
 gems	Flower Boy Ramen Shop	2011	14
 gems	Forbidden Passions	2013	14
 gems	Fox & Friends	1998	14
@@ -28088,7 +28397,6 @@ gems	Hinterland	2013	14
 gems	Hit the Top	2017	14
 gems	Home for Christmas	2019	14
 gems	How to Become a Tyrant	2021	14
-gems	Hugo	1990	14
 gems	Huntik: Secrets & Seekers	2009	14
 gems	I Am Frankie	2017	14
 gems	I Know This Much Is True	2020	14
@@ -28159,6 +28467,7 @@ gems	Man from Atlantis	1977	14
 gems	Maple Town	1986	14
 gems	Martian Successor Nadesico	1996	14
 gems	Marvin Marvin	2012	14
+gems	Mary & George	2024	14
 gems	Mask Girl	2023	14
 gems	MasterChef Australia	2009	14
 gems	MasterChef USA	2010	14
@@ -28168,6 +28477,7 @@ gems	Melrose Place	2009	14
 gems	Mental	2009	14
 gems	Mi Corazón Insiste… en Lola Volcán	2011	14
 gems	Middlemost Post	2021	14
+gems	Miss Night and Day	2024	14
 gems	Mistresses	2008	14
 gems	Mobile Suit Gundam 0083: Stardust Memory	1991	14
 gems	Mononoke	2007	14
@@ -28206,7 +28516,9 @@ gems	Pokémon Chronicles	2002	14
 gems	Police Academy: The Series	1997	14
 gems	Prehistoric Park	2006	14
 gems	Pretty Little Liars	2022	14
+gems	Primos	2024	14
 gems	Princess Sissi	1997	14
+gems	Pyramid Game	2024	14
 gems	Queen of Ambition	2013	14
 gems	Rafael Orozco, el ídolo	2012	14
 gems	Ramayan	1986	14
@@ -28252,10 +28564,12 @@ gems	Star Wars: Young Jedi Adventures	2023	14
 gems	Star in My Heart	1997	14
 gems	Static Shock	2000	14
 gems	Station Eleven	2021	14
+gems	Steins;Gate	2011	14
 gems	Stoked	2009	14
 gems	Strawberry Shortcake	2003	14
 gems	Street Hawk	1985	14
 gems	Sue Thomas: F.B.Eye	2002	14
+gems	Sugar	2024	14
 gems	Tabaluga	1997	14
 gems	Taggart	1983	14
 gems	Taiyo Sentai Sun Vulcan	1981	14
@@ -28267,6 +28581,7 @@ gems	Terry Pratchett's Going Postal	2010	14
 gems	The ABC Murders	2018	14
 gems	The Adventures of Brisco County, Jr.	1993	14
 gems	The Adventures of Hutch the Honeybee	1970	14
+gems	The Atypical Family	2024	14
 gems	The Bachelor	2002	14
 gems	The Big O	1999	14
 gems	The Borgia	2006	14
@@ -28279,8 +28594,10 @@ gems	The Eddy	2020	14
 gems	The Electric Company	1971	14
 gems	The English	2022	14
 gems	The Exorcist	2016	14
+gems	The Fairly OddParents: A New Wish	2024	14
 gems	The Firm	2012	14
 gems	The First Lady	2022	14
+gems	The Frog	2024	14
 gems	The Get Down	2016	14
 gems	The Hollow Crown	2012	14
 gems	The Hour	2011	14
@@ -28316,6 +28633,7 @@ gems	Tico and Friends	1994	14
 gems	Time Between Dog and Wolf	2007	14
 gems	Titanic: Blood and Steel	2012	14
 gems	Total Drama Presents: The Ridonculous Race	2015	14
+gems	Tracker	2024	14
 gems	Transformers: Rescue Bots	2011	14
 gems	Triangle	2014	14
 gems	Trolls: The Beat Goes On!	2018	14
@@ -28362,13 +28680,13 @@ gems	1864	2014	13
 gems	1983	2018	13
 gems	20/20	1978	13
 gems	A Different World	1987	13
+gems	A Killer Paradox	2024	13
 gems	A Touch of Frost	1992	13
 gems	A Young Doctor's Notebook	2012	13
 gems	AJ and the Queen	2020	13
 gems	About Time	2018	13
 gems	Ace Attorney	2016	13
 gems	Acı Hayat	2005	13
-gems	Adım Farah	2023	13
 gems	Alles was zählt	2006	13
 gems	Allsång på Skansen	1979	13
 gems	America's Best Dance Crew	2008	13
@@ -28415,6 +28733,7 @@ gems	Catherine the Great	2019	13
 gems	Chambers	2019	13
 gems	Charlie's Angels	2011	13
 gems	Cheer Up!	2015	13
+gems	Chicken Nugget	2024	13
 gems	Children in Need	1955	13
 gems	China Beach	1988	13
 gems	Cinderella Man	2009	13
@@ -28445,6 +28764,7 @@ gems	Der Bergdoktor	2008	13
 gems	Diary of a Future President	2020	13
 gems	Dinosaur Planet	2003	13
 gems	Dirk Gently's Holistic Detective Agency	2016	13
+gems	Distant City	2024	13
 gems	Doctor Doctor	2016	13
 gems	Doctor John	2019	13
 gems	Doki	2013	13
@@ -28457,12 +28777,15 @@ gems	Eastbound & Down	2009	13
 gems	El Clon	2010	13
 gems	El color de la pasión	2014	13
 gems	El hormiguero	2006	13
+gems	Elsbeth	2024	13
 gems	Emma	2009	13
 gems	Empty Nest	1988	13
 gems	En otra piel	2014	13
+gems	Eric	2024	13
 gems	Escape at Dannemora	2018	13
 gems	Extreme Makeover: Home Edition	2003	13
 gems	Eye Candy	2015	13
+gems	Family by Choice	2024	13
 gems	Fast Layne	2019	13
 gems	Fated to Love You	2014	13
 gems	Father Knows Best	1954	13
@@ -28484,6 +28807,7 @@ gems	Genesis of Aquarion	2005	13
 gems	George Harrison: Living in the Material World	2011	13
 gems	Ghost Hound	2007	13
 gems	Go On	2012	13
+gems	Goodbye Earth	2024	13
 gems	Grachi	2011	13
 gems	Great Mazinger	1974	13
 gems	Great News	2017	13
@@ -28524,6 +28848,7 @@ gems	Jet Lag: The Game	2022	13
 gems	Jonathan Creek	1997	13
 gems	Jordskott	2015	13
 gems	Juego de mentiras	2023	13
+gems	Jurassic World: Chaos Theory	2024	13
 gems	Just Add Magic	2015	13
 gems	Just Roll with It	2019	13
 gems	Kamen Rider Zi-O	2018	13
@@ -28573,6 +28898,7 @@ gems	María Isabel	1997	13
 gems	Mashin Sentai Kiramager	2020	13
 gems	Master of Study	2010	13
 gems	Masters of the Universe: Revelation	2021	13
+gems	Maxton Hall — The World Between Us	2024	13
 gems	Maya the Bee	2012	13
 gems	Mega Man	1994	13
 gems	Miami Medical	2010	13
@@ -28601,6 +28927,7 @@ gems	My Father is Strange	2017	13
 gems	My Liberation Notes	2022	13
 gems	My Only One	2018	13
 gems	My Secret Romance	2017	13
+gems	NCIS: Origins	2024	13
 gems	NXT UK	2018	13
 gems	Nasha Russia	2006	13
 gems	New Amsterdam	2008	13
@@ -28615,6 +28942,7 @@ gems	October Road	2007	13
 gems	On Becoming a God in Central Florida	2019	13
 gems	On My Block	2018	13
 gems	Once Upon a Small Town	2022	13
+gems	One Day	2024	13
 gems	Onegai My Melody	2005	13
 gems	Operación Triunfo	2001	13
 gems	Operation Love	2007	13
@@ -28660,12 +28988,15 @@ gems	Ruler: Master of the Mask	2017	13
 gems	Sad Love Story	2005	13
 gems	Samurai Sentai Shinkenger	2009	13
 gems	Santiago of the Seas	2020	13
+gems	Sarah & Duck	2013	13
 gems	Sassy Girl Chun-hyang	2005	13
+gems	Sausage Party: Foodtopia	2024	13
 gems	School 2021	2021	13
 gems	Sea Monsters	2003	13
 gems	Secret Affair	2014	13
 gems	Seijuu Sentai Gingaman	1998	13
 gems	Selfie	2014	13
+gems	Senna	2024	13
 gems	Shine or Go Crazy	2015	13
 gems	Shortland Street	1992	13
 gems	Silk Stalkings	1991	13
@@ -28683,16 +29014,17 @@ gems	Sport Billy	1979	13
 gems	Stargate Origins	2018	13
 gems	State of Play	2003	13
 gems	Stateless	2020	13
-gems	Steins;Gate	2011	13
 gems	Steven Universe Future	2019	13
 gems	Stitchers	2015	13
 gems	Storage Wars	2010	13
 gems	Storm Hawks	2007	13
 gems	Strong Girl Nam-soon	2023	13
 gems	Stuart Little	2003	13
+gems	Suicide Squad Isekai	2024	13
 gems	Super Dimension Fortress Macross	1982	13
 gems	Superstar K	2009	13
 gems	Survivorman	2004	13
+gems	Tales of the Teenage Mutant Ninja Turtles	2024	13
 gems	Tales of the Walking Dead	2022	13
 gems	Taskmaster	2015	13
 gems	Tenkai Knights	2013	13
@@ -28745,6 +29077,7 @@ gems	The Millers	2013	13
 gems	The Muppets	2015	13
 gems	The Mysterious Benedict Society	2021	13
 gems	The Nevers	2021	13
+gems	The New Look	2024	13
 gems	The New Scooby and Scrappy-Doo Show	1983	13
 gems	The Nine Lives of Chloe King	2011	13
 gems	The Old Man	2022	13
@@ -28754,6 +29087,7 @@ gems	The Phantom of the Opera	1990	13
 gems	The Playlist	2022	13
 gems	The Real Housewives of Beverly Hills	2010	13
 gems	The Real World	1992	13
+gems	The Regime	2024	13
 gems	The Return of Iljimae	2009	13
 gems	The Return of Ultraman	1971	13
 gems	The Root of All Evil?	2006	13
@@ -28813,6 +29147,7 @@ gems	Watership Down	2018	13
 gems	Wayside	2007	13
 gems	WeCrashed	2022	13
 gems	When Flowers Bloom, I Think of the Moon	2021	13
+gems	When the Phone Rings	2024	13
 gems	White Lines	2020	13
 gems	Whitechapel	2009	13
 gems	Wilfred	2011	13
@@ -28870,11 +29205,13 @@ gems	Babar and the Adventures of Badou	2010	12
 gems	Bachelor's Vegetable Store	2011	12
 gems	Backstrom	2015	12
 gems	Bad and Crazy	2021	12
+gems	Bakuage Sentai Boonboomger	2024	12
 gems	Bana Sevmeyi Anlat	2016	12
 gems	Barbie Dreamhouse Adventures	2018	12
 gems	Barney Miller	1975	12
 gems	Based on a True Story	2023	12
 gems	Beautiful World	2019	12
+gems	Beauty and Mr. Romantic	2024	12
 gems	Belíssima	2005	12
 gems	Better Off Ted	2009	12
 gems	Between	2015	12
@@ -28888,6 +29225,7 @@ gems	Boss	2011	12
 gems	Bouli	1989	12
 gems	Brain Games	2011	12
 gems	Brave New World	2020	12
+gems	Breathless	2024	12
 gems	Bridal Mask	2012	12
 gems	Bridges of Love	2015	12
 gems	Brookside	1982	12
@@ -28898,6 +29236,7 @@ gems	Burning Body	2023	12
 gems	Cadillacs and Dinosaurs	1993	12
 gems	Café, con aroma de mujer	1994	12
 gems	Calls	2020	12
+gems	Captivating the King	2024	12
 gems	Carl²	2005	12
 gems	Caroline in the City	1995	12
 gems	Cash Cab	2005	12
@@ -28951,8 +29290,10 @@ gems	Dog Whisperer with Cesar Millan	2004	12
 gems	Dogs of Berlin	2018	12
 gems	Dolce Amore	2016	12
 gems	Doom at Your Service	2021	12
+gems	Dora	2024	12
 gems	Dorothy and The Wizard of Oz	2017	12
 gems	Doubutsu Sentai Zyuohger	2016	12
+gems	Dream Productions	2024	12
 gems	Dug Days	2021	12
 gems	Duty After School	2023	12
 gems	Duy Beni	2022	12
@@ -28970,6 +29311,7 @@ gems	Enamorándome de Ramón	2017	12
 gems	Esme & Roy	2018	12
 gems	Eternal Love	2017	12
 gems	Evil Con Carne	2003	12
+gems	Expats	2024	12
 gems	Extreme Dinosaurs	1997	12
 gems	Fabeltjeskrant	1968	12
 gems	Fafner in the Azure	2004	12
@@ -28994,6 +29336,7 @@ gems	Geordie Shore	2011	12
 gems	Germany's Next Topmodel	2006	12
 gems	Getter Robo	1974	12
 gems	Girlboss	2017	12
+gems	Girls Band Cry	2024	12
 gems	Glitch	2015	12
 gems	Godzilla Singular Point	2021	12
 gems	Golden Butterfly Awards	1973	12
@@ -29161,6 +29504,7 @@ gems	Mobile Suit Gundam: The Witch from Mercury	2022	12
 gems	Modern Farmer	2014	12
 gems	More Than Friends	2020	12
 gems	Mortal Kombat: Defenders of the Realm	1996	12
+gems	Mr. Plankton	2024	12
 gems	Mujer de Madera	2004	12
 gems	Mundo de Fieras	2006	12
 gems	My First First Love	2019	12
@@ -29177,6 +29521,7 @@ gems	Night Queen	2016	12
 gems	Nightflyers	2018	12
 gems	Nightmares & Dreamscapes: From the Stories of Stephen King	2006	12
 gems	Niña Amada Mía	2003	12
+gems	No Gain No Love	2024	12
 gems	Noobees	2018	12
 gems	North Shore	2004	12
 gems	Not Born Beautiful	2005	12
@@ -29189,6 +29534,7 @@ gems	One Day at a Time	2017	12
 gems	Out of This World	1987	12
 gems	PB&J Otter	1998	12
 gems	Padam Padam... The Sound of His and Her Heartbeats	2011	12
+gems	Palm Royale	2024	12
 gems	Pandora: Beneath the Paradise	2023	12
 gems	Parallels	2022	12
 gems	Patria	2020	12
@@ -29235,7 +29581,6 @@ gems	Ruyi's Royal Love in the Palace	2018	12
 gems	SS-GB	2017	12
 gems	Salem's Lot	2004	12
 gems	Salomé	2001	12
-gems	Sarah & Duck	2013	12
 gems	Scarlet Heart	2011	12
 gems	Scarlett	1994	12
 gems	Scavengers Reign	2023	12
@@ -29295,6 +29640,7 @@ gems	The Adventures of Blinky Bill	1993	12
 gems	The Adventures of Paddington	2019	12
 gems	The Adventures of Pete & Pete	1993	12
 gems	The Adventures of Pinocchio	1972	12
+gems	The Agency	2024	12
 gems	The Aquatope on White Sand	2021	12
 gems	The Baby-Sitters Club	2020	12
 gems	The Barrier	2020	12
@@ -29323,6 +29669,7 @@ gems	The Good Cop	2018	12
 gems	The Guild	2007	12
 gems	The Hard Times of RJ Berger	2010	12
 gems	The Idle Mermaid	2014	12
+gems	The Impossible Heir	2024	12
 gems	The Invaders	1967	12
 gems	The Jack Benny Program	1950	12
 gems	The L Word: Generation Q	2019	12
@@ -29335,10 +29682,12 @@ gems	The Lost Village	2016	12
 gems	The Lost World	2001	12
 gems	The Mantis	2017	12
 gems	The Midnight Gospel	2020	12
+gems	The Midnight Romance in Hagwon	2024	12
 gems	The Million Pound Drop	2010	12
 gems	The Missing	2014	12
 gems	The Mummy	2001	12
 gems	The Mézga Family	1969	12
+gems	The Naked Brothers Band	2007	12
 gems	The New Adventures of Lucky Luke	2001	12
 gems	The O'Reilly Factor	1996	12
 gems	The Odd Couple	1970	12
@@ -29376,6 +29725,7 @@ gems	Thirty Cases of Major Zeman	1975	12
 gems	Thirty-Nine	2022	12
 gems	Those Who Kill	2011	12
 gems	Tin Man	2007	12
+gems	To Catch a Predator	2004	12
 gems	Tomorrow	2022	12
 gems	Top Gear	2010	12
 gems	Totalmente Demais	2015	12
@@ -29403,6 +29753,7 @@ gems	Veronica's Closet	1997	12
 gems	Vic the Viking	2013	12
 gems	Vigil	2021	12
 gems	Vino el amor	2016	12
+gems	Vivir de amor	2024	12
 gems	Voroniny	2009	12
 gems	WWE Saturday Morning Slam	2012	12
 gems	Wacky Races	2017	12

@@ -3655,7 +3655,8 @@ ME|mnesport3cg	Adriatic Sport 3
 #=UA|ternopil1	UA|тернопіль1
 AU|seven	7
 BA|federalna	Federalna televizija
-BE|rtcteleliege	Qu4tre Liège Média
+BE|rtcliege	QU4TRE Liege Media
+BE|rtcteleliege	QU4TRE Liege Media
 BR|gefast	ge TV
 BR|viva	Globoplay Novelas
 CA|atnsport	ATN DD Sports
@@ -3693,14 +3694,23 @@ HU|rtl2	RTL Kettő
 IE|realityxtra	True Crime Xtra
 IE|skysportarena	Sky Sports+
 IN|dhinchaak2	Goldmines Bollywood
+IN|etvmusicfast	ETV Beats
 IN|maamusic	Star Maa Music
+IN|news18jklh	News18 Delhi NCR JK
 IN|sony10 4	Sony Sports Ten 4
 IN|sony6	Sony Sports Ten 5
 IN|starjalshamovie	Jalsha Movies
+IN|starvijaysuper	Vijay Super
 IN|surya	Sun Surya
+IN|suryacomedy	Sun Surya Comedy
+IN|suryamovie	Sun Surya Movies
+IN|suryamusic	Sun Surya Music
 IN|ten1	Sony Sports Ten 1
 IN|tensport	Sony Sports Ten 1
 IN|udaya	Sun Udaya
+IN|udayacomedy	Sun Udaya Comedy
+IN|udayamovie	Sun Udaya Movies
+IN|udayamusic	Sun Udaya Music
 IN|vijaymusic	Vijay Takkar
 IN|zeeanmol	Anmol TV
 IN|zeebanglacinema	Zee Bangla Sonar

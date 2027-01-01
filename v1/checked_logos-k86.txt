@@ -1314,6 +1314,7 @@ AU|seven	+t:commons/5/55/Seven_Network_logo.svg/500|p
 BA|federalna	+i:astdRrE.png
 BE|canvas	+i:nMQE1jh.png
 BE|een	+i:wPAGbNb.png
+BE|rtcliege	+i:GHFuvmZ.png
 BE|rtcteleliege	+i:GHFuvmZ.png
 BR|gefast	+https://i.ibb.co/WGXHDnF/logo-ge-fast.png
 BR|viva	+https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png
@@ -1356,15 +1357,24 @@ HU|filmboxstars	+https://spiintl.com/data/files/kcfinderUploadDir/images/filmbox
 HU|rtl2	+i:IVv0qrI.png
 IE|realityxtra	+i:17govRf.png
 IE|skysportarena	+https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png
+IN|etvmusicfast	+https://d3bd0tgyk368z1.cloudfront.net/etvimages/etvbeats/LG/Logowithtransparentbackground400%C3%97200.png
 IN|maagold	+https://dtil.tmsimg.com/assets/s143822_ld_h15_aa.png?lock=720x540
 IN|maamovie	+https://dtil.tmsimg.com/assets/s143825_ld_h15_aa.png?lock=720x540
 IN|maamusic	+https://dtil.tmsimg.com/assets/s143828_ld_h15_aa.png?lock=720x540
+IN|news18jklh	+https://jiotvimages.cdn.jio.com/dare_images/images/News18JKLH.png
 IN|sony10 4	+i:dVRMHM4.png
 IN|sony6	+https://dtil.tmsimg.com/assets/s157593_ld_h15_aa.png?lock=720x540
 IN|starjalshamovie	+https://dtil.tmsimg.com/assets/s143218_ld_h15_aa.png?lock=720x540
+IN|starvijaysuper	+https://dtil.tmsimg.com/assets/s144077_ld_h15_aa.png?lock=720x540
+IN|suryacomedy	+https://jiotvimages.cdn.jio.com/dare_images/images/Surya_Comedy.png
+IN|suryamovie	+https://jiotvimages.cdn.jio.com/dare_images/images/Surya_Movies.png
+IN|suryamusic	+https://jiotvimages.cdn.jio.com/dare_images/images/Surya_Music.png
 IN|ten1	+https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540
 IN|tensport	+https://dtil.tmsimg.com/assets/s157591_ld_h15_aa.png?lock=720x540
 IN|udaya	+https://sund-images.sunnxt.com/193239/300x300_SunUdaya_193239_bc806bb9-e348-4cbf-a152-48a2abd0a7c5.png
+IN|udayacomedy	+https://jiotvimages.cdn.jio.com/dare_images/images/Udaya_Comedy.png
+IN|udayamovie	+https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Udaya%20Movies.png
+IN|udayamusic	+https://jiotvimages.cdn.jio.com/dare_images/images/Udaya_Music.png
 IN|vijaymusic	+https://dtil.tmsimg.com/assets/s144078_ld_h15_aa.png?lock=720x540
 IN|zeeanmol	+https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/AnmolTV_Transparent_6e1b4782-0685-4ccd-bac0-436a0c0ea947.png
 IN|zeebanglacinema	+https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ZeeBanglaSonar_Transparent_6bea30f2-39ba-462c-a2c8-317d68f08519.png

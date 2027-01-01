@@ -1,6 +1,6 @@
 # DuduZap: names of channels made for a whole region, from iptv-org's public channel database.
 # "REGION|name TAB the countries with a feed of their own (- none)". Lines that begin with # say nothing.
-# made 2026-12-30
+# made 2027-01-01
 AFRICA|abnafrica	US
 AFRICA|africa24	FR
 AFRICA|africa24 en	FR

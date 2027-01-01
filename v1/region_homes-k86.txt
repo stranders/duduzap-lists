@@ -1,6 +1,6 @@
 # DuduZap: channels of the one Arab region that are one Arab state's own, from iptv-org's public channel database.
 # "key TAB state TAB id". Lines that begin with # say nothing.
-# made 2026-12-30
+# made 2027-01-01
 ARAB|1tv	IQ	alawlatv.iq
 ARAB|218	LY	218tv.ly
 ARAB|218news	LY	218news.ly
@@ -723,6 +723,12 @@ ARAB|sscactionwaleedextra	SA	sscactionwaleedextra.sa
 ARAB|sscextra1	SA	sscextra1.sa
 ARAB|sscextra2	SA	sscextra2.sa
 ARAB|sscextra3	SA	sscextra3.sa
+ARAB|starzplayaction	AE	starzplayaction.ae
+ARAB|starzplaycricket	AE	starzplaycricket.ae
+ARAB|starzplaymovie	AE	starzplaymovies.ae
+ARAB|starzplaysport1	AE	starzplaysports1.ae
+ARAB|starzplaysport2	AE	starzplaysports2.ae
+ARAB|starzplaysport3	AE	starzplaysports3.ae
 ARAB|suboro	LB	suborotv.lb
 ARAB|sudan	SD	sudantv.sd
 ARAB|sudandrama	SD	sudandrama.sd
