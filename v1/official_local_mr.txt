@@ -1,0 +1,2234 @@
++/HrHD	f	2022	774806	Toolsidas Junior
++1SxjK	s	2020	101352	Panchayat
++20M1L	f	1969	112053	Uski Roti
++4y7R9	f	2000	432334	Kairee
++CabO2	f	1977	402040	Swami
++CwFDW	f	1952	1215955	Lakhachi Gosht|लाखाची गोष्ट
++DK18n	f	1970	300918	Dastak|दस्तक
++Dpc1I	f	2017	470934	Kaccha Limbu
++E9qpw	f	1979	30627	Kaala Patthar|काला पत्थर
++GPb9a	f	2026	1718397	Ghabadkund
++HBIn7	s	2010	19885	Sherlock
++HWKhb	f	1980	101737	Ram Balram
++JAcmR	f	2006	30244	Kabul Express|काबुल एक्सप्रेस
++JgOpa	f	2010	29538	Pyaar Impossible!
++MN2p7	f	1995	108366	Ham Sab Chor Hain
++PNhbB	f	2009	158492	Vihir
++U556N	f	2005	442320	Revati
++VjM+G	f	2022	783723	Thank God
++XGDmr	f	2010	337456	Agadbam
++ZeuGL	f	1962	683034	Rakhi
++cb6y/	f	2004	177360	Ab Tumhare Hawale Watan Saathiyo
++e0GpI	f	2000	8584	Shanghai Noon
++gJfEd	f	1997	382544	Loha
++hbDmG	s	2020	103759	Betaal
++hdaOm	f	1983	54357	Sadma|सदमा
++hwaJ2	f	2017	413646	Badrinath Ki Dulhania
++iK/z2	f	2024	1247465	Amaltash
++iLIor	f	2012	82698	Ladies vs Ricky Bahl
++ivx0m	f	1986	55658	Ek Ruka Hua Faisla
++kEVNk	f	2020	665685	Jhund
++lLfMf	f	2015	338065	Dil Dhadakne Do|दिल धड़कने दो
++lR0Ch	f	2010	78593	Jaggubhai|ஜக்குபாய்
++mBlI7	f	2010	39525	Angadi Theru|அங்காடித் தெரு
++o+G/l	f	1987	653651	Gammat Jammat|गंमत जंमत
++p0hJP	f	1986	744	Top Gun
++pyXWf	f	1962	70366	Sahib Bibi Aur Ghulam|साहिब बीबी और ग़ुलाम
++rWNRU	s	2012	323954	Eka Lagnachi Dusri Goshta
++t0rJn	f	1986	232820	Naam
++vIQvh	f	1961	1218530	Kalank Shobha|कलंक शोभा
++vJJ2C	f	1992	308272	Zulm Ki Hukumat
++vnrsj	f	2014	247645	Queen
++vtykj	f	2011	258541	Jai Bhim Comrade
++y1AnA	f	1994	591923	Juaari
+/+1AlF	f	2007	23767	Billa|பில்லா
+/+76Hh	f	2002	97437	Hum Kisise Kum Nahin
+/+LZzR	f	1979	382613	Cinema Cinema
+/+ea3B	f	1965	15121	The Sound of Music
+//ARVv	f	2014	304274	Lai Bhaari
+/0IKnN	s	2000	911	Kaun Banega Crorepati
+/1LzXF	f	2009	13448	Angels & Demons
+/2k4Sy	f	1984	311	Once Upon a Time in America|C'era una volta in America
+/354cg	s	2018	79352	Sacred Games
+/4LMb0	f	2013	49521	Man of Steel
+/4akRk	f	2020	735919	AK vs AK
+/98tt1	f	2019	619701	Girlfriend
+/C4Kp2	f	2020	839684	Vegali Vaat|वेगळी वाट
+/COMvJ	f	2010	495125	Ideachi Kalpana
+/DeAki	f	2021	755836	Chandigarh Kare Aashiqui
+/DoqYc	f	2003	165402	Main Prem Ki Diwani Hoon
+/F4l/A	s	1989	12971	Dragon Ball Z|ドラゴンボールZ
+/HRWmh	f	1989	302905	Main Azaad Hoon
+/Iv6sw	f	2008	32137	Dashavatar
+/MP5kI	f	1997	25519	Pardes|परदेश malayalam
+/QGrjP	f	1989	424248	Kamla Ki Maut
+/S6CuL	f	1989	228979	Toofan
+/TKqbx	f	2019	545071	99 Songs
+/UH5Ps	f	2010	51728	Crook
+/VHfie	f	1947	875352	Lokshahir Ram Joshi
+/VRAIm	f	1980	87168	Albert Pinto Ko Gussa Kyoon Aata Hai
+/XtbG/	f	1961	308230	Nazrana
+/YMZnm	f	1998,1999	2109	Rush Hour
+/YOO/t	f	2017	461816	Daddy
+/bfHRN	s	2019	93352	The Family Man
+/c6HkD	f	1978	108016	Trishul
+/diXa7	f	2000	955	Mission: Impossible 2|Mission: Impossible II
+/fby1e	f	2022	505642	Black Panther: Wakanda Forever
+/h4YmT	f	2006	8453	Fanaa|फ़ना
+/otf4V	f	1987	507398	Hukumat
+/papwF	f	2006	605857	Aai Shappath..!
+/r0lWQ	f	2022	678835	Heropanti 2
+/sUzgG	f	2018	540468	Geetha Govindam|geetha govindham
+/vD2rX	f	2017	465954	Shab
+/vrLlB	f	1948	282067	Chandralekha|Chandraleka
+/wsR84	f	2019	622409	Ye Re Ye Re Paisa 2
+/xDFlD	f	1991	198343	Narsimha
+0+RV9b	f	1979	146096	Lahu Ke Do Rang
+0/l5/R	f	1965	172662	Himalay Ki Godmein
+00hKTo	f	2020	645484	Dil Bechara
+0BbxUK	f	2019	491625	Gully Boy
+0CdEv3	f	1998	1631038	Tu Tithe Mee
+0Mcgg3	f	1975	198524	Nishant|निशांत
+0NCCtx	f	1986	143889	Nagina|नगीना
+0NRfOq	f	2013,2014	191726	Ugly
+0QSdIo	f	1977,1978	11	Star Wars: Episode IV – A New Hope|Star Wars
+0VI4yn	f	2013	243904	Touring Talkies
+0d8Y7O	f	2023	1163258	12th Fail
+0e1pym	f	2023	956272	Chengiz
+0eOu/X	f	2021	837695	Befaam
+0f8H1i	f	2016	378227	Natsamrat|नटसम्राट
+0f8H1i	f	2018	699966	Natsamrat
+0nmKRo	f	1982	218788	Vidhaata|विधाता
+0npUcG	f	1972	257138	Maya Darpan
+0ojYfj	s	1998	105	Sex and the City
+0pOFFe	f	2002	20656	Saathiya|साथिया
+0tOQPU	f	2005	15084	Salaam Namaste|सलाम नमस्ते
+0v3t5d	f	1956	1216711	Andhala Magto Ek Dola|आंधळा मागतो एक डोळा
+0vIu0f	f	2009	92198	Me Shivajiraje Bhosale Boltoy
+0y3jHc	f	2006	701073	Khabardar
+0zn/G5	f	2019	585062	Luka Chuppi
+0zxu1W	f	1999	809619	Nyaydaata
+1+e+7f	f	2023	885184	Dasara
+14ldn6	f	1955	127758	Seema
+15WFyd	f	2010	52696	Band Baaja Baaraat|बैंड बाजा बारात
+16MQff	f	2017	486703	Sisak
+17JlcX	f	2021	767377	Dhamaka
+17yJb5	f	2004	15774	Swades|स्वदेश
+19uMjl	f	2013	79698	Singularity
+1BK9mY	f	1972	174061	Raaste Kaa Patthar
+1E8Ewx	s	2018	230625	Tula Pahate Re
+1EbTqY	f	1983	251131	Betaab
+1FdCdf	f	1999	395026	Godmother
+1G13eN	f	2000	40096	O Auto da Compadecida
+1G5WsD	f	1988	562	Die Hard
+1HQ5+q	f	2004	334397	Trust|एतबार
+1HnY0Q	f	2002,2008	425	Ice Age
+1IRNnt	f	1986,1987	792	Platoon
+1IfsbF	f	1984	204146	Paar
+1JLBbK	f	2002	166870	Filhaal...|फिलहाल
+1JbmH3	f	1995	334449	Bangarwadi
+1LK5wF	f	1990	37403	Agneepath|अग्निपथ
+1N5D7a	f	1989	10144	The Little Mermaid
+1PRp7P	f	2022	1189561	Takatak 2|टकाटक २
+1SLNoq	f	1968	1220883	Khandobachi Aan|खंडोबाची आण
+1SqgwO	f	2006	950	Ice Age: The Meltdown
+1SsCCi	f	1951	39039	Awaara|आवारा
+1TbS58	f	2002	20731	Raaz|राज़
+1aoyxC	f	2004	15774	Swades|स्वदेश
+1bFK0j	f	2004	361866	Rudraksh|रुद्राक्ष
+1e30vF	f	2007	313430	Aggar
+1eDxIR	f	1950	1554758	Khiladi
+1gMst8	f	1992	33	Unforgiven
+1h99sD	f	1988	27964	Qayamat Se Qayamat Tak|कयामत से कयामत तक
+1i0yH/	f	2015	337876	Gabbar Is Back|गब्बर
+1kWUdY	f	1978	518954	Devata
+1mT5Uk	f	2026	1269325	Drishyam: The Conclusion
+1oRTf2	f	1981	306423	Kudrat
+1olaMl	s	1995	1146	Hum Paanch
+1qhsVk	f	1950	1215543	Vanshacha Diva|वंशाचा दिवा
+1rDVGR	f	2019	596650	Chhichhore
+1rnEtS	f	2007	76839	Chennai 600028|சென்னை 600028
+1uy7Yo	f	2019	590404	Chhapaak
+1vE/Kg	f	2007	20535	Nishabd
+1vNOww	f	2020	606535	Shubh Mangal Zyada Saavdhan|शुभ मंगल ज़्यादा सावधान
+1vX7DN	f	2017	564221	Ti Saddhya Kay Karte|ती सध्या काय करते
+1xJiQY	f	2019	534075	Super 30
+1yP3Jb	f	1976	742911	Arjun Pandit
+1zxSOJ	s	1988	17896	Luv Kush
+2++7RL	f	2006	58	Pirates of the Caribbean: Dead Man's Chest
+2+bMoj	f	2001	565696	Daman
+2+tnMD	f	1984	206202	Mashaal
+217bKL	f	1964,1965	433	Mary Poppins
+22ZRS0	f	2011	495826	Sharyat
+23O0tX	f	1988	366395	Mahaveera
+23QrwP	f	1966	420826	Phool Aur Patthar|फूल और पत्थर
+23zcTP	f	2014	291200	Pyaar Vali Love Story
+25S91J	f	2022	765019	Jug Jugg Jeeyo
+27r1oW	f	2024	1233531	Article 370
+28Mdmq	f	2013	882796	Pitruroon
+29rYAx	f	2024	1323046	Dharmaveer 2
+2AIlNx	f	2023	763118	Ganapath
+2Aa4dp	f	1998	51216	Ghulam|ग़ुलाम
+2AuC80	s	2009	96844	As Aventuras de Gui & Estopa
+2AvNbd	f	1984	87	Indiana Jones and the Temple of Doom
+2HLgF2	f	2022	664332	Gangubai Kathiawadi
+2HNTdX	f	1987	746	The Last Emperor
+2IUj0a	f	2019	661412	Vicky Velingkar
+2Lzsjh	f	1962	316821	Professor
+2Ok8s3	f	2014	283589	Bang Bang!|बैंग बैंग
+2QMZdA	f	1997	197658	Gudia
+2Ujcys	f	2008	14394	Sarkar Raj|सरकार राज
+2aErcp	f	2024	869760	Hanu Man
+2csCa0	s	2017	75308	Chandrakanta
+2d49AR	f	2017	518148	Kanika
+2eWJQK	f	2020	757305	Miss India
+2gmBQF	f	1988	304546	Bandiwan Mi Ya Sansari
+2i3BLC	f	2010	45316	Udaan
+2kk2oW	f	1976	170645	Hera Pheri
+2lYfI1	f	1981	911843	Meri Aawaz Suno
+2mPPqQ	f	1978	46622	Khatta Meetha|खट्टा मीठा
+2n/noX	f	1977	275877	Dulhan Wahi Jo Piya Man Bhaye
+2nZhNj	f	1973	103236	Zanjeer|ज़ंजीर
+2notqK	f	1970	591920	Ishq Par Zor Nahin
+2p7mOA	f	2013	206851	D Day
+2pSbyL	f	1986,1987,1988	9671	Crocodile Dundee
+2tCBy5	f	2017	413884	Half Girlfriend
+2tsBCy	f	2020	683002	Malgudi Days
+2tsBCy	s	1986	15211	Malgudi Days
+2uBcuD	f	2003	161816	Raghu Romeo
+2uzfcC	f	2006	19628	Bas Ek Pal
+30CipQ	f	1988	462655	Sone Pe Suhaaga
+34X3OB	f	1977	302143	Charandas
+38qsOR	f	1996	102353	Chaahat|चाहत
+38rvyl	f	2010	32861	Striker
+39EXDV	f	2000	166231	Refugee|रिफ्युज़ी
+3BmRwJ	f	1972	614176	Do Chor
+3DQokP	f	1996	118632	Ghatak
+3EPdd9	f	1964	305893	Mera Qasoor Kya Hai
+3ESkk3	f	1995,2016,2023	19404	Dilwale Dulhania Le Jayenge|दिलवाले दुल्हनिया ले जायेंगे
+3GtTbP	f	1948	33706	Aag|आग
+3MC4AB	f	1987	29971	Nayagan|நாயகன்
+3OHog+	f	2023	884434	Shehzada
+3QL2DR	f	2001	671	Harry Potter and the Philosopher's Stone
+3Qg/Fr	f	2001	152035	Aks
+3RgQzc	s	2015	63180	TVF Pitchers
+3W1dxU	f	2003	22	Pirates of the Caribbean: The Curse of the Black Pearl
+3XxTyn	f	2006	63818	Pattiyal|பட்டியல்
+3ch+w3	f	1989	800822	Kalat Nakalat|कळत नकळत
+3dJ4GY	s	2008	8630	Taarak Mehta Ka Ooltah Chashmah
+3gRPkq	f	2014,2015	277432	Happy New Year|हैप्पी न्यू ईयर
+3hXjWd	s	2007	1418	The Big Bang Theory
+3jZfW/	f	2021	910711	Bali
+3m7LOv	f	2023	660360	Noryang|노량
+3oCvsu	f	1971	322320	Uphaar
+3oXkbP	f	2004	917533	Insaaf: The Justice
+3pW6hr	f	2016	690578	Laal Ishq
+3sep75	f	2015	348892	Bajrangi Bhaijaan|बजरंगी भाईजान
+3t+OUi	f	2020	679994	Devi
+3tjLZt	f	1965	15121	The Sound of Music
+3zTiEp	f	2001	19666	Lagaan
+3zU1Om	f	2019	597089	Article 15
+3zlUzm	f	1987	1057486	Khara Kadhi Bolu Naye|खरं कधी बोलू नये
+41wbq8	f	1980	300312	Thodisi Bewafaii
+42X+a8	f	1994	58128	Andaz Apna Apna|अंदाज़ अपना अपना
+43pi5P	s	2018	80056	Fancy Nancy
+44Hp2C	s	2019	122623	Enfermeras
+44ezDH	f	1996,1997	8818	Evita
+44f4E6	f	1964	672984	Jahan Ara
+45aIgr	f	2007	69409	Aalwar|ஆழ்வார்
+45aumD	f	2016,2017,2018	333667	Rock Dog
+48+EUN	f	1989	128567	Jaadugar
+480lxZ	f	2018	515802	Baban
+4AoFLj	f	2001	136615	Kasoor
+4EJijg	f	1992	108372	Kal Ki Awaz
+4F93g5	f	2011	80237	Vithagan
+4GPeH4	f	2004	434034	Kis Kis Ki Kismat
+4IFIyz	f	1975	504391	Chaitali
+4LA1P6	f	2005,2006	4348	Pride & Prejudice
+4OjN2f	f	1966	306169	Mera Saaya
+4SNiiZ	f	1995	591910	Aazmayish
+4Y8X+i	f	1978	300925	Ankhiyon Ke Jharokhon Se
+4YPrG4	f	2008	14394	Sarkar Raj|सरकार राज
+4aQOeT	f	1977,1978	11319	The Rescuers
+4b2dMF	f	1998	4518	Elizabeth
+4bKOWo	f	1974	269973	Dukh Bhanjan Tera Naam
+4cQ/B2	f	2008	22241	Firaaq|फ़िराक
+4lkHdG	f	1973	1221346	Varhadi Ani Vajantri|वऱ्हाडी आणि वाजंत्री
+4nAaVj	f	1990,1991	242	The Godfather Part III
+4nQ3Pj	f	1969	258413	Sara Akash
+4oYs8f	f	2004,2005	14134	Main Hoon Na
+4rBmhT	f	2008	576575	The Penguins of Madagascar
+4rBmhT	s	2008	7869	The Penguins of Madagascar
+4tfW0r	f	1972	190873	Ek Nazar
+4uHOY1	f	2004	63825	Aayutha Ezhuthu|ஆய்த எழுத்து
+4vOpDO	f	1993	685121	Meherbaan
+4w0/oF	f	1961	307517	Dharmputra|धर्मपुत्र
+50jtPa	f	1979	204848	Noorie
+52sMD1	f	1984	238547	Utsav
+57x9/L	f	2000	16987	Kaho Naa... Pyaar Hai|कहो ना प्यार है
+5G/Y7G	f	1977	210915	Doosra Aadmi|दूसरा आदमी
+5GNfZv	f	2015	1155202	Carry On Maratha
+5Gy433	f	1978	307501	Badalte Rishtey
+5Gy5tQ	f	1994	161447	Yeh Dillagi|ये दिल्लगी
+5H6cIH	f	2018,2019	518497	Sir|Monsieur
+5HOKtu	f	1971	1286765	Seema
+5J5u5i	f	1996	413170	Protector|रक्षक
+5KG9F+	s	2010	34014	An Idiot Abroad
+5M0Q8q	s	2013	59375	Liv and Maddie
+5PA8H1	f	2019	556271	Kalank
+5PRxQd	s	2007	2942	The Tudors
+5QlEma	f	1954	172109	Jagriti
+5SZ0SL	f	2017	462063	G Kutta Se
+5UO3jN	f	1975	22460	Deewaar|दीवार
+5Uwwys	f	1935	284396	Hunterwali
+5Xft2f	f	2017,2018	494680	Pahuna: The Little Visitors
+5Yj3Xv	f	2002,2003	1574	Chicago
+5aKG/6	f	1976	107964	Adalat
+5aVVc8	f	1987	653651	Gammat Jammat|गंमत जंमत
+5b1Mq2	f	1989	159636	Raakh
+5hnABP	s	2019	87407	Made in Heaven
+5lCR9t	f	1973	75352	Abhimaan
+5moSUj	f	1974	104722	Majboor
+5oyvYc	s	2022	279077	Lokmanya (TV series)
+5qZ56J	f	2025	1276073	Bullet Train Explosion|新幹線大爆破
+5vtKIr	f	2010	44978	Golmaal 3
+5xMNX8	f	1969	1220893	Aparadh|अपराध
+5xvOm7	f	2021	608746	Mumbai Saga
+6+/7Y3	f	2006	38440	Gangster|गैंगस्टर
+6+g5ir	f	1992	277872	Chembaruthi|செம்பருத்தி
+60ktjO	f	2002	21982	Aankhen
+61q4a5	f	2005	258688	Ramji Londonwaley
+6378VB	f	2024	1323828	Navra Maza Navsacha 2
+63YwFK	f	2017,2018	354912	Coco
+644PuB	f	1965	679729	Akashdeep
+649IzH	f	2016	385453	Poshter Girl
+6532ax	f	2021	776303	Kaagaz
+6EuJwX	f	2013	177358	Jolly LLB|जॉली एलएलबी
+6GWaMx	f	2005,2006,2007	10982	Hoodwinked!
+6HL9MM	f	1978	71298	Muqaddar Ka Sikandar|मुकद्दर का सिकन्दर
+6OaLt9	f	2022	959834	Sher Shivraj
+6SQdmz	f	1996	21460	Maachis
+6UJA3T	f	2013	237214	Duniyadari
+6W2EUU	f	1963	1218980	Tu Sukhi Raha|तू सुखी रहा
+6WsJLQ	f	1998	46373	Bade Miyan Chote Miyan
+6b2F8p	f	1974	125292	Roti Kapda Aur Makaan
+6eQZoi	f	2021	774098	Nail Polish
+6emJ8R	f	2003	205211	Saaya
+6gKW/w	f	2004	136527	Dev
+6jLrQv	f	1992	528586	Virodhi
+6kyApy	f	2008	81145	Thodi Life Thoda Magic
+6lybaA	f	1971	276448	Naya Zamana
+6nnqSO	s	2022	153950	Yeh Kaali Kaali Ankhein
+6nrkRB	f	2022	900783	The Kashmir Files
+6p/nAb	f	2021	814609	Zombivli
+6qlzSd	s	2000	2004	Malcolm in the Middle
+6r1UVR	f	2012	103640	Ishaqzaade|इशकज़ादे
+7+Lulx	f	1958	72576	Do Aankhen Barah Haath|दो आँखें बारह हाथ
+7/U1Cx	f	2008	274746	Woodstock Villa
+70vDrr	f	2008	19669	Kidnap|किडनैप
+711SSr	f	1981	71301	Lawaaris|लावारिस
+71CFNe	f	2020	718206	Prawaas
+73U5k5	s	2020	111188	Scam 1992: The Harshad Metha story
+73zP3z	f	2001	22316	Ajnabee|अज़नबी
+775o6C	s	2021	117162	Go, Dog. Go!
+7ALSfK	f	1978	378672	Ghar
+7Augxw	f	2015	368330	Katyar Kaljat Ghusali|कट्यार काळजात घुसली
+7HpPPa	f	2014	285803	Singham Returns|सिंघम रिटर्न्स
+7IAKRh	f	1995,1996	862	Toy Story
+7IhElI	f	2010,2011	54890	Dhobi Ghat
+7IklqS	f	2020	673072	Choricha Mamla|चोरिचा मामला
+7KDqEy	f	1955	172281	Azaad
+7TdmiA	f	2006	17501	Don|डॉन
+7U1dOl	f	2009	35572	Harishchandrachi Factory
+7WIsma	f	1999	411832	Kohram
+7X5dK/	f	1994	80931	Criminal
+7Xal6S	s	1943	71494	Golden Globes
+7XbT0v	f	1948	1215521	Vande Mataram|वंदे मातरम्
+7fgiDd	f	1988	48390	Gangaa Jamunaa Saraswati
+7gxyk2	f	2006	312597	Jatra: Hyalagaad Re Tyalagaad
+7hIAxF	f	2019	585268	War
+7i6D/E	f	2022	1049611	Aapdi Thaapdi
+7iEdXM	f	1978	1170417	Nasbandi
+7iin/L	f	2007	20742	Shootout at Lokhandwala|शूट आउट एट लोखंडवाला
+7inYVB	f	2008	15974	Bhoothnath|भूतनाथ
+7oYXYy	f	2006	7913	Rang De Basanti
+7pNk06	f	1974,1975	240	The Godfather Part II
+7q1ip3	f	2002	33146	Om Jai Jagadish|ओम जय जगदीश
+7rXOwi	s	2009	18686	Fanboy & Chum Chum
+7vGWJl	f	2012	521628	Badam Rani Gulam Chor
+7w0otH	f	2008	46408	Money Hai Toh Honey Hai
+7x6OAr	f	1998	21210	Dil Se..|दिल से
+7x7lSZ	f	2015	322039	Classmates|क्लासमेट्स
+8+WoUo	f	2005	31364	Waqt: The Race Against Time|वक्त
+80ODOi	f	1968	300718	Aamhi Jato Amuchya Gava
+81Fc9i	f	2017,2018	441889	Secret Superstar
+825uYZ	f	1955	172287	Biraj Bahu
+8405Kn	f	2009	8355	Ice Age: Dawn of the Dinosaurs
+84hM1Z	f	2013	235984	Goliyon Ki Rasleela Ram-Leela|गोलियों की रासलीला रामलीला
+86EWjN	f	1967	121473	Anita
+8AkfxI	f	1962	307621	Son of India
+8HshFc	s	2001	314	Star Trek: Enterprise|Enterprise
+8HtMvV	f	1996	513	Fire
+8JrKXe	f	2012	85985	Ek Tha Tiger|एक था टाइगर
+8KYgrW	s	1963	121	Doctor Who
+8LtLUT	f	2018	572434	Mumbai-Pune-Mumbai 3
+8MioW7	f	2010	158503	Natarang
+8NFOeG	f	2007	14162	Jhoom Barabar Jhoom
+8O1HjL	f	1987	404404	Jalwa
+8VfcFW	f	2010	40779	Milenge Milenge|मिलेंगे मिलेंगे
+8fyoR5	f	1989	32680	Chandni|चाँदनी
+8hJnjT	f	2013	180680	Himmatwala|हिम्मतवाला
+8hjNGL	f	1990	700945	Kuldeepak
+8hkavZ	f	1971	304349	Rakhwala
+8i+4I4	f	2008	19658	Race|रेस
+8i1p/L	f	1973	307513	Kuchhe Dhaage
+8iHRao	f	2018	534402	Savita Damodar Paranjpe
+8iMAfp	f	1977	213188	Dharam Veer
+8jhbzB	f	2017	553778	Boyz
+8ktQul	f	1976	96162	Chitchor|चितचोर
+8p2y6a	f	2014	250551	Gunday|गुंडे
+8vc633	s	1947	26183	British Academy Film Awards
+8wMVYO	f	1966	306426	Mamta
+8x/vMd	f	1975	306150	Ek Mahal Ho Sapno Ka
+8x2vFg	f	1984	71304	Sharaabi
+8x9Umk	f	2013	184793	Nautanki Saala
+8zzNrr	f	1994	114436	Anjaam|अंजाम
+9+cwlT	f	1986	275777	Amrit
+9/tDD6	s	2004	693	Desperate Housewives
+96+dV3	f	2011	56292	Mission: Impossible – Ghost Protocol
+967Lj2	f	1913	129555	Raja Harishchandra|राजा हरिश्चंद्र
+9EYdvH	f	2002	91527	Vastupurush
+9G9PNl	f	1981	10948	The Fox and the Hound
+9Hlj8b	f	1968	48927	Saraswatichandra
+9KIp3s	f	1972	54966	Pakeezah|पाक़ीज़ा
+9QsPHI	f	2005	953	Madagascar
+9TbU6E	f	1986	267504	Aakhree Raasta
+9UUla7	f	1992	345988	Tahalka
+9UWcvH	f	2012	117691	Gangs of Wasseypur
+9W//0c	f	2010	37737	Kites
+9YBzcd	f	2007,2009	25803	Amal
+9cDuoZ	f	2003	46428	Gangaajal
+9eeCRo	f	2014	265712	Stand by Me Doraemon|STAND BY ME ドラえもん
+9fmcoo	f	2014	537842	Punha Gondhal Punha Mujra
+9gW+x7	f	2022	851783	Vikram Vedha
+9mi4r4	f	2003	22	Pirates of the Caribbean: The Curse of the Black Pearl
+9mptl0	f	1975	304913	Amanush|অমানুষ
+9n8itx	f	1985	473075	Shiva Ka Insaaf
+9nnmBU	f	1949	1215526	Manacha Pan|मानाचं पान
+9oxT0W	s	2022	196847	Guilty Minds
+9q/9yo	f	1995	46375	Barsaat
+9qzb7Y	s	2009	18654	Jhansi Ki Rani
+9soTGG	f	1968	1220870	Dhanya Te Santaji Dhanaji|धन्य ते संताजी धनाजी
+9sxT10	f	2007	37092	A Jihad for Love
+9tfHvX	f	2004	21665	Khakee|ख़ाकी
+9u72o5	f	1981,1983	312800	Adi Shankaracharya
+9wKjMY	f	1964	493949	Sawaal Majha Aika!
+9wYfI7	f	1983	113526	Agar Tum Na Hote
+9zag5C	f	1974	307871	Bidaai
+A32ntc	f	2018	526090	Mulk
+A3EfsQ	f	1939	770	Gone with the Wind
+A9Bnka	f	2019	596335	Albert Pinto Ko Gussa Kyun Aata Hai?
+A9SvAj	f	2020	644712	Street Dancer
+AA5ALj	f	2020	744676	Ginny Weds Sunny
+AAgUe8	f	1979	307755	Dil Kaa Heera
+AC95Tc	f	1971	83648	Mere Apne
+AEgx1P	f	1964	1218993	Pathlaag
+AGF7wd	f	2005	69346	Zeher
+AGjZ+v	f	1992	198324	Dharavi
+AGviP9	f	1980	308200	Insaaf Ka Tarazu
+AH3+bO	f	1993,1994	10057	The Three Musketeers
+AIlyhZ	f	1986	9994	The Great Mouse Detective
+ALRHsE	f	2005	304633	Sarivar Sari
+AMyZnM	f	1970	33103	Purab Aur Paschim
+AOgkbz	s	2018	85427	The A List
+APdUAU	f	2022	601635	Laal Singh Chaddha
+AVsyRB	f	2008	544286	Good Luck!
+AWKBxV	f	2015	318106	Hawaizaada|हवाईज़ादा
+AYQ37x	f	2009	22101	Aagey Se Right
+AYX1hD	s	2020	105689	Indian Matchmaking
+AaQBLi	f	1961	54510	Ganga Jamna|गंगा जमना
+Abvq63	f	2000	186110	Dr. Babasaheb Ambedkar
+AcyiZy	f	2017	522842	Cycle
+AedVv5	f	2011	81273	The Dirty Picture|द डर्टी पिक्चर
+Ahyc9F	f	2014	339367	Hamari Adhuri Kahani
+AjIOOL	f	1953	232018	Parineeta|परिणीता
+Ali2Uq	f	2014	251626	Hasee Toh Phasee
+AndKmH	f	2020	679045	Shakuntala Devi
+AoAEks	f	1987	591912	Dadagiri
+AuB7/0	f	1984	159630	Holi
+AwhQQi	s	2022	204684	Oddballs
+AyEsx4	f	1965	301158	Kamapurta Mama|कामापुरता मामा
+AyHqUy	f	2023	1076141	Aatmapamphlet (Autobio-Pamphlet)|Aatmapamphlet
+AzPsqy	f	2012	128206	Shahid
+B3bTxT	f	2024	1187058	Munjya
+B4eG1+	f	2008	15975	Oye Lucky! Lucky Oye!|ओए लक्की! लक्की ओए!
+B512xN	f	2010	27205	Inception
+B5DCef	f	2021	568124	Encanto
+B5KtYa	f	1999	213565	Arjun Pandit
+B9J0OS	f	1978	303383	Ganga Ki Saugandh
+BCjtzq	f	2022	986594	Mrs. Chatterjee vs Norway
+BD1BwW	f	1960	82119	Anuradha|अनुराधा
+BGN/yN	f	2023	1268107	School College Ani Life|स्कूल कॉलेज आणि लिफे
+BJM5G/	f	1967	48922	Jewel Thief|ज्वैलथीफ
+BJwtsA	f	2011	79862	My Friend Pinto
+BK0JYX	f	2024	980599	Bhool Bhulaiyaa 3
+BNMba1	f	2017	467106	Bareilly Ki Barfi
+BNZkrq	f	2002	115124	Awara Paagal Deewana
+BOBsC2	f	2020	730428	Class of '83
+BOUpK3	s	2010	15260	Adventure Time
+BPddUk	f	1959	562668	Chhoti Bahen
+BPgnuq	f	2009	21625	Gulaal
+BRsEKP	f	2010	158503	Natarang
+BSeO4I	f	1991	680899	Aayatya Gharat Gharoba
+BWl0Nn	f	2005	74084	Dil Jo Bhi Kahey...
+BbF4Up	f	2003	198727	Pinjar|पिंजर
+BcaPBD	f	2022	764081	Ram Setu
+BcafSS	f	1955	718391	Rani Rasmani
+BcnK4E	f	2010	46040	Tees Maar Khan|तीसमार खां
+BcprEX	f	2004	917533	Insaaf: The Justice
+BcwjiB	f	2000	46406	Mission Kashmir|मिशन कश्मीर
+BdKLT5	f	1972	29534	Immortal Love|अमर प्रेम
+Bg+9yQ	f	1965	284904	Atithi
+Bj6y3C	f	1979	302180	Jurmana
+BkwYMe	f	2008	33540	Sorry Bhai!
+BmbCRy	f	1981	700939	Sundara Satarkar|सुंदरा सातारकर
+BnO8vY	f	2004	58725	Netaji Subhas Chandra Bose: The Forgotten Hero
+BoGato	f	2020	809321	Lata Bhagwan Kare
+BqytwF	f	1978	464438	Azaad
+BtDDmW	f	1979	247430	Meera
+BtscKb	f	2009	167570	Bokya Satbande
+Bu+GXa	f	1989	165	Back to the Future Part II
+BzCFOF	f	2005	31977	Black
+BzY894	f	1982	309110	Bhujang|भुजंग
+C/rZ6E	s	1977	39651	The Godfather Saga
+C0RliS	f	2018	496316	Baaghi 2|बाग़ी २
+C1y9Tt	f	1987	600	Full Metal Jacket
+C3A/7u	s	2004	1408	House M.D.|House
+CD0yDE	s	2021	106651	Hellbound|Чиок
+CEzVGK	f	1984	543864	Jaag Utha Insan
+CF99xe	f	1969	107756	Khamoshi
+CHSTtQ	f	1989	58045	Parinda|परिन्दा
+CKGKGh	f	1994,1995	14785	Bandit Queen|बैन्डिट क्वीन
+CKNlR7	f	2012	124093	Jism 2|जिस्म २
+CKgJhW	f	2014	307914	Ishq Wala Love
+CNRk6I	f	2004	17478	Dhoom|धूम
+CPAINc	f	1969	586337	Jeene Ki Raah
+CRKMX4	f	1994,1995	47867	Gordy
+CRbxjH	f	1981	173726	Kalyug
+CRtI4j	f	1966	311318	Aaye Din Bahar Ke
+CT7Nja	f	2015	573071	Rajwade and Sons
+CUBsih	f	2010	50093	Goa|கோவா
+CUF0cP	f	2023	939423	Afwaah
+CUpJsU	f	1978	177667	Kasme Vaade
+CVOUgi	f	2009	22609	Dil Bole Hadippa!|दिल बोले हड़ीप्पा
+CX7jvO	f	2009	79352	Vaamanan|வாமனன்
+CYlnUy	f	1972	287901	Koshish
+CZ9qZf	s	2008	5920	The Mentalist
+CZIEGH	f	1983	196846	Andhaa Kaanoon|अंधा कानून
+CZSyUJ	f	2014	309892	Premasathi Coming Suun
+CbTaIc	f	1985	409249	Janam
+CbiBIG	f	1983	287711	Nastik
+Cenraz	f	2018	537803	Ranangan|रणांगन (चित्रपट)
+CeuB7j	f	1957	150108	Journey Beyond Three Seas|Хождение за три моря
+CiUv7G	f	2007	20492	Life in a... Metro|लाइफ़ इन अ... मेट्रो
+Cm/C0B	f	2013	466349	Sri Siddhartha Gautama
+CnBoyw	f	1970	505427	Tum Haseen Main Jawaan
+CnuuT1	f	2023	1020376	Satyaprem Ki Katha
+CrXchU	f	1991	140883	Prahaar: The Final Attack
+CrjnHA	f	2006	59267	Jaan-E-Mann|जानेमन
+CubB+U	f	1964	306129	Aap Ki Parchhaiyan
+CviDZF	f	1983,1984	25505	Coolie
+D1bkNN	f	2007	16576	Cheeni Kum|चीनी कम
+D3AA2a	f	1955	199240	Shevagyachya Shenga
+D3DLg8	f	1973	307901	Gehri Chaal|गहरी चाल
+D5XyS7	f	2007	313430	Aggar
+D6WxT2	f	2004	507884	Devrai
+D6wmDP	s	2000	19243	Son Pari
+D76s+e	f	1981	206198	Nakhuda
+D7yLHI	s	2024	249906	Tokyo Swindlers|地面師たち
+D9Mc+M	f	1999	170998	Shool
+DBAmvL	s	1984	2304	Thomas & Friends
+DCQ/gJ	f	2022	1046991	Vadh
+DDLOwl	f	1982	383847	Main Intaquam Loonga
+DGmgzy	f	1977	421816	Tabbaliyu Neenade Magane
+DH2sJz	f	2009	767	Harry Potter and the Half-Blood Prince
+DHYWIo	s	1987	655	Star Trek: The Next Generation
+DIBccQ	f	2006	11170	We Are Marshall
+DJ18IO	f	1979	1230766	Jeena Yahan
+DMgj0M	f	1981	298552	Aas Paas
+DN1h5U	f	1989	168430	ChaalBaaz
+DNY/g5	f	1999	194136	Sooryavansham
+DO+Wih	f	2009	15977	Dev.D|देव-डी
+DP7hQk	s	2018	75758	Lost in Space
+DSOCXy	f	1979	83832	Sargam
+DW8fup	f	1953	54352	Do Bigha Zamin|दो बीघा ज़मीन
+DWT2vd	f	2004	494160	Pachhadlela
+DXpSey	f	1979	303270	22 June 1897
+DXvBVh	s	2013	155938	Julun Yeti Reshimgathi
+DYB+WS	f	2007	675	Harry Potter and the Order of the Phoenix
+DZkwJR	f	1977	209506	Jait Re Jait
+DbU6rV	f	1958	456448	Parvarish
+Dfl7UB	f	2013	185008	Yeh Jawaani Hai Deewani|ये जवानी है दीवानी
+DkfZcx	s	2020	101644	Samantar
+DnaR+g	s	2021	124411	Aspirants
+DoHPBW	f	2010	26022	My Name Is Khan
+Dpw6vB	s	1995	1146	Hum Paanch
+DraBQn	f	2018	542460	Pataakha
+DtPdmm	f	1986	96159	Chameli Ki Shaadi
+DwLrSj	s	2019	94144	The Verdict - State vs Nanavati
+DxC3lU	f	1999	458939	Lal Baadshah
+Dzjfxp	s	2023	232281	Taali|Taali: Bajaungi Nahi, Bajwaungi
+E++2ag	f	2008	605839	Checkmate
+E03n3s	f	1975	396128	Faraar
+E2EdNr	f	1995	161459	Maidan-E-Jung
+E5pizJ	f	1994	242821	Drohkaal
+E6OWBl	f	1975	83910	Khushboo
+E7XCMc	f	1981	60392	Chashme Buddoor
+E94wOe	f	1982	304156	Baghavat
+E9jFma	f	1999	75253	Aa Ab Laut Chalen
+E9peh7	f	1991	1323163	Balak Ambedkar
+EBIbyy	f	1965	224231	Chand Aur Suraj
+ECHCyS	f	2003	71920	LOC Kargil|एल ओ सी कारगिल
+EF9A1b	f	1999	5319	Hum Dil De Chuke Sanam|हम दिल दे चुके सनम
+EFJHZU	f	2004	116753	Shwaas
+EFRRRE	f	2016	376812	Sultan
+EIINXW	f	2020	497582	Enola Holmes
+EN6MG3	f	2020	590397	Bhuj: The Pride of India
+EOG4vI	f	1974	171492	Ankur|अंकुर
+ERTNhu	f	2010	44070	Aashayein
+ETjCfU	f	2015	336211	Tanu Weds Manu Returns|तनु वेड्स मनु: रिटर्न्स
+EeIxs3	f	1994	143980	Krantiveer
+EffDA1	f	1975	605845	Pandu Havaldar
+EgVvP3	f	1958	64743	Chalti Ka Naam Gaadi
+EhKKFJ	f	1988	636952	Waaris
+EhxtJG	f	1951	199486	Amar Bhoopali|अमर भूपाळी
+EjotZ+	f	1982	51615	Namak Halaal|नमक हलाल
+EkVktt	f	1989	501976	Sachai Ki Taqat
+Elgj1f	f	1974	400451	Dost
+ElnsWk	s	2004	4165	Sarabhai vs Sarabhai
+EmQRaJ	s	2020	89233	Away
+EoDwQ2	f	1975	1224036	Apne Dushman
+EsCCW/	f	1986	412888	Main Balwaan
+EsJUin	f	2020	614179	Coolie No. 1
+Esj6/P	f	1944	381143	Ramshastri|रामशास्त्री
+EszUXu	s	2009	16413	Yeh Rishta Kya Kehlata Hai
+EtqqxX	f	1979	319960	Kartavya
+ExBna0	f	1976	307814	Tapasya
+F+aIyc	f	1967	1220504	Madhuchandra|मधुचंद्र
+F57eIS	f	1959	110847	Dhool Ka Phool|धूल का फूल
+F70p6n	f	2008	20653	Roadside Romeo
+F8nJGF	f	2023	611359	Tu Jhoothi Main Makkaar
+FAaYvp	f	1975	307383	Bhakta Pundalik|भक्त पुंडलीक
+FAt0Rx	f	2010	34418	Teen Patti
+FCtXfJ	s	2017	71712	The Good Doctor
+FCyJMz	f	2005	58302	Dus
+FEWqLs	f	2026	1239134	Bhooth Bangla
+FFqOmb	s	1984	9601	Hum Log
+FGP1S0	f	2025	1084242	Zootopia 2
+FGpFAo	f	2016	375199	Jai Gangaajal|जय गंगाजल
+FKYzgp	f	1984	1213410	Mumbaicha Faujdar
+FO9Yvg	s	2022	275995	Appi Aamchi Collector
+FOVZ5G	f	2003	48391	Jism
+FObmVF	f	2022	799177	Bhediya
+FP3An8	f	2022	894803	Sita Ramam
+FQM4xZ	f	1983	183586	Katha
+FStrIL	f	2013	217446	Satyagraha – Democracy Under Fire
+FTbyLM	f	2012,2013	121598	Midnight's Children
+FVMiAI	f	2002	46369	16 December
+FXmhBe	f	2013	168245	Kai Po Che!|काय पो छे!
+FZ+0ld	f	2006	1422	The Departed
+FbMXJ+	f	1980	338161	Paap Ko Jalaa Kar Raakh Kar Doonga
+FboWga	f	1992	703441	Waqt Ka Badshah
+FcamgQ	f	2001,2002	5175	Rush Hour 2
+FdIVGq	f	1975,1977	47634	The Bullet Train|新幹線大爆破
+FhODYF	f	2007	14165	Ta Ra Rum Pum
+FjUFMN	f	2009	268283	Gandha
+Fjwrm0	f	2019	611356	Gulabo Sitabo
+FkkQ++	f	1987	700944	Sarja
+FnOERt	f	2024	1323046	Dharmaveer 2
+FnPqSq	f	2010	340722	The Hangman
+Fq9q+w	f	1973	160148	Namak Haraam
+Fs5Wd0	f	2015	284729	Killa|किल्ला
+FsJs13	f	2014	315226	Lokmanya: Ek Yug Purush
+FuZEyb	f	2025	1276073	Bullet Train Explosion|新幹線大爆破
+FvuPmS	f	2017	432140	Gurgaon
+FwpYZe	f	1972	410246	Piya Ka Ghar|पिया का घर
+FxpBxz	f	2017	335984	Blade Runner 2049
+Fyf7PY	f	1971	406489	Pyar Ki Kahani
+G+5iZL	f	2009	20027	Delhi-6|दिल्ली ६
+G+T1Oi	f	2000,2001	18327	Office Office
+G+T1Oi	s	2000,2001	18327	Office Office
+G+VK1W	f	2007	7508	Taare Zameen Par|Her Çocuk Özeldir
+G1D2BH	f	1997	21906	Gupt: The Hidden Truth|गुप्त
+G56bGe	f	2019	633559	Fatteshikast
+G5CjZh	f	1985	264323	Chidambaram|ചിദംബരം
+G5XKsT	f	2014	259340	Pune Via Bihar
+G5cpVE	f	1969	444948	Aansoo Ban Gaye Phool
+G62xyM	f	2019	609790	Luckee
+GAXiQ/	f	1983	21462	Masoom|मासूम
+GAekxP	f	1980	168498	The Burning Train
+GL+aeU	f	1984	338122	Ghar Ek Mandir
+GLvdLL	f	1955	172111	Jhanak Jhanak Payal Baaje
+GLzD37	f	2021	797394	Secret Magic Control Agency
+GNct9w	f	1981	85	Raiders of the Lost Ark
+GO2987	f	2024	1301330	Alyad Palyad
+GOCKvG	s	1994	19120	Shrimaan Shrimati
+GP2i+o	f	2006	20971	Zinda|ज़िन्दा
+GPj2iu	f	1984	216969	Sohni Mahiwal|सोनी महिवाल
+GPlfRx	f	2012	127501	Barfi!|बर्फी!
+GR0frK	f	1976	445383	Barood
+GRdXC5	f	2013	209410	Shuddh Desi Romance|शुद्ध देसी रोमांस
+GUtm5a	f	2013	117251	White House Down
+GV7oPD	f	1988	101728	Vijay
+GX2B4F	f	2014	287499	Margarita, with a Straw
+GXYRJp	f	1975	12259	Sholay|शोले
+GYhhE2	f	2009	767	Harry Potter and the Half-Blood Prince
+GZKhj/	f	1954	222225	Naukari
+GciraU	f	1972	276864	Shor
+Gclg1L	f	2014	277223	CityLights
+GdXqa+	s	1990	6747	The Sword of Tipu Sultan
+Ghr/uV	f	2001	19666	Lagaan
+GjlHMk	f	1941	307396	Padosi|पड़ोसी
+Gk7r+2	f	2000	491916	Champion
+Gl0+k4	f	1942	1516048	Vijay
+GqZ5Jh	s	2014	62211	Sonic Boom
+Gr9v6T	f	2018	496327	Sui Dhaaga
+Gu0lCJ	f	1963	327508	Shehar Aur Sapna
+GuLG0x	f	2003	33067	Chameli|चमेली
+GwevOc	f	1967	48922	Jewel Thief|ज्वैलथीफ
+H/m8g+	f	1999	161226	Biwi No.1|बीवी नम्बर वन
+H1piDa	s	2020	100074	Biohackers
+H4i/09	f	1932	495819	Ayodhyecha Raja|अयोध्येचा राजा
+H5EG5r	f	2001	80156	Gadar: Ek Prem Katha
+H7ROLE	f	2019	523278	Saand Ki Aankh
+H8UtJ7	f	2012	493964	Chintoo
+H8ZBhc	f	1993	281583	The Substitute
+H8ZBhc	f	1996,1997	20762	The Substitute
+H9i5cs	f	2020	606717	Angrezi Medium
+H9p3L1	f	2004	136527	Dev
+HCfVhy	f	2018	596088	Lagna Mubarak
+HGRkCu	s	2021	91363	What If...?
+HGpReV	f	2016	391629	Baaghi: A Rebel For Love|बागी: ए रेबेल फॉर लव
+HHU5cP	f	2021	690957	Pushpa: The Rise
+HKa06u	f	2019	582316	Chaal Jeevi Laiye!
+HRQyQ7	f	1980	304180	Aasha
+HSQ8tb	f	1978	46382	Dillagi
+HUa1SS	f	2023,2024	1163194	Laapataa Ladies
+HWGOaL	f	1990	11135	The Rescuers Down Under
+HX7Haf	s	2018	76719	The Rain
+HYyITU	f	1970	304557	Sharafat
+Ha/YTk	f	1983	170643	Pukar
+HdhibA	f	2023	814215	Sam Bahadur
+Hg/0y4	f	2013	534985	Bhaiaji Superhit
+HlEUc5	f	2019	579224	Dream Girl
+Hmkd/W	f	1961	402205	Prapanch|प्रपंच
+HnC80r	s	1986	10490	Pound Puppies
+Hncw6U	f	1990	591932	Naaka Bandi
+Hq/5W9	f	2017	497027	Muramba
+Hs1OfI	f	2013	228914	Narbachi Wadi
+HtfWn2	f	2007	1271	300
+HuA4wK	f	1953	700985	Gulacha Ganapati|गुळाचा गणपती
+Huy0mQ	f	2002	2501	The Bourne Identity
+HvxfeV	f	2018	529202	Bucket List
+I0PCQR	f	1989	823622	Goonj
+I58jah	f	1994	568278	Naaraaz
+I5Touw	f	1954	1203563	Aulad
+I9E++t	f	2023	604198	Bad Boy
+IApOI8	f	2003	73259	Armaan|अरमान
+ICbXz7	f	1971	317371	Kati Patang
+IDUM/k	f	2006	14705	Omkara|ओमकारा
+IFvNs3	f	2005	53122	Chandramukhi|சந்திரமுகி
+IHmkXC	f	1957	48925	Naya Daur|नया दौर
+IJMyux	f	2003	348152	Jajantaram Mamantaram
+IJgVSX	f	1987,1988	10673	Wall Street
+IMQX2B	f	2025	1000438	Emergency
+IOhVWm	f	1987	631785	Pratighaat
+IOwDTh	f	1991	1544164	Chaukat Raja
+IPOHcZ	f	1988	242618	Om-Dar-Ba-Dar
+IQO9rG	f	1993,1994	329	Jurassic Park
+IRauc0	f	1987	311404	Watan Ke Rakhwale
+IRoEtX	f	2019,2020	567646	Extreme Job|극한직업
+IZSPxe	f	1940	257396	Sant Dnyaneshwar
+IaH97C	f	1975	118347	Sanyasi
+Ib39Ad	f	2009	15980	Raaz – The Mystery Continues
+Ibk+Rl	f	2000,2023	98	Gladiator
+Id9eoz	f	1941	11360	Dumbo
+IhAxpj	f	1999	166012	Sangharsh
+IkZUo+	f	2010	39491	Sura|சுறா
+In3NVO	f	2012	716894	Kony 2012
+IoM8Gl	s	2000	6060	Kyunki Saas Bhi Kabhi Bahu Thi
+IozYfR	f	1969	316807	Saat Hindustani|सात हिन्दुस्तानी
+Ip+WKD	f	2020	813940	Mhorkya
+IxN6tz	f	2004	543905	Aga Bai Arrecha!
+Ixl7n4	f	2006,2007	16727	The Namesake
+J+0V7t	f	2025	1455440	Ajey: The Untold Story of a Yogi
+J3DOcx	f	1994	46387	Hum Aapke Hain Koun..!|हम आपके हैं कौन
+JFhNsL	f	1977	80556	The Chess Players|शतरंज के खिलाड़ी
+JGtjdg	f	1991	257587	Kasba|कस्बा
+JM9siQ	f	1993	171000	Sir
+JMAAyC	f	1995	205075	Raja|राजा
+JVZp00	f	2019	591101	Mardaani 2
+JVw16c	f	2006,2008	7861	Outsourced
+JWTVLI	s	2023	156616	Pupstruction
+JWipdA	f	1999	73110	Thakshak
+JXYgfD	f	2023	1160018	Kill|किल
+JbB7Ee	f	1977	38022	Amar Akbar Anthony|अमर अकबर एन्थोनी
+Jd47eT	f	2008	10527	Madagascar: Escape 2 Africa
+JdtqkS	f	1972,1973	60389	Bawarchi|बावर्ची
+JhCyct	f	2014	297752	Dr. Prakash Baba Amte: The Real Hero
+Jj/M+x	f	2021	782848	Madam Chief Minister
+JmJIkf	f	2022	799713	Dasvi
+Js0z+T	f	2009,2013	20453	3 Idiots|थ्री ईडियट्स
+JvAfKU	f	1969	48930	Satyakam
+JwVKB8	f	2002	2135	The Time Machine
+K+y2KL	f	2005	46415	Neal 'n' Nikki
+K//TCG	f	1963	643304	Sehra
+K256HP	f	2012	87827	Life of Pi
+K2ZRN6	f	1978	464438	Azaad
+K5AwGn	f	2020	635503	Lootcase
+K5lz75	f	1993	19657	Baazigar|बाज़ीगर
+K6PU/W	s	1986	15211	Malgudi Days
+K8Smhd	f	1985	528368	Karishma Kudrat Kaa
+K8dCDu	f	2016	1463283	Chapekar Brothers
+K8jPE9	f	2022	1014729	Daagadi Chawl 2
+KA6PkX	f	2026	1384514	The Vvaan: Force of the Forrest
+KAD8Qe	f	2008	14214	Thoda Pyaar Thoda Magic
+KAosuB	f	2007	39817	Dharm
+KFAfR1	f	1977	38022	Amar Akbar Anthony|अमर अकबर एन्थोनी
+KH3TKl	f	1980	190213	Aakrosh|आक्रोश
+KK1h3P	f	1999	146270	Vaastav: The Reality
+KKkAn8	f	2019	611594	Mission Mangal
+KMkcD6	f	1992	51725	Khuda Gawah
+KOe4VF	f	2022	496331	Brahmāstra Part One: Shiva
+KPmt0J	s	2009	96844	As Aventuras de Gui & Estopa
+KRVtbO	f	2012	261944	Shudra: The Rising
+KTLvvk	f	2004	393	Kill Bill: Volume 2
+KTW8aX	f	1982	33145	Satte Pe Satta
+KfAANB	f	1993	192573	Zapatlela
+KgNEzL	f	2006	46371	Apna Sapna Money Money|अपना सपना मनी मनी
+Kn5v10	f	2005	277883	London|லண்டன்
+Kn9Ks+	f	1955,1958	5801	Pather Panchali|পথের পাঁচালী
+Kqtak1	f	2009	323152	Ananda Thandavam|ஆனந்த தாண்டவம்
+KsTTM3	f	1956	395429	Ek Hi Raasta|एक ही रास्ता
+KshR9k	s	1979	57911	Doraemon|ドラえもん
+Kuzn/i	f	1967	393269	Milan
+Kvl5Oo	f	2011	103243	Vicky Donor|विकी डोनर
+KyEFwl	f	2015	378926	Double Seat
+Kz2GEY	f	2024	1224364	Shivrayancha Chhava
+L0IbFy	f	2015,2016,2017	256040	Baahubali: The Beginning|பாகுபலி
+L1cmnP	f	2000	1360387	The Revenge: Geeta Mera Naam
+L2B/bz	f	2024	668340	Maidaan
+L2Osqn	f	2022	695962	Bhool Bhulaiyaa 2
+L63vuh	s	1988	18301	Bharat Ek Khoj
+L8roXv	f	2007	23767	Billa|பில்லா
+L8utgK	f	2020	595228	Soorarai Pottru|சூரரைப் போற்று
+LAuFyB	f	1991	274	The Silence of the Lambs
+LCwLLS	f	1974	109365	Manzilein Aur Bhi Hain
+LFevCc	f	1969	410306	Aya Sawan Jhoom Ke
+LHc/XU	f	1999	41902	Baadshah|बादशाह
+LIWKGR	f	1977	410269	Chacha Bhatija
+LK3k4p	f	1989	700806	Bhutacha Bhau
+LLAeNV	f	1982	379542	Samraat
+LMUbbR	f	2018,2019	416144	Hotel Mumbai
+LNTfSk	f	1938	1202093	Brahmachari
+LNTfSk	f	1968	110846	Brahmachari
+LPBCiM	f	2002	161179	Shakti: The Power|शक्ति
+LQ4VDM	f	1987	167595	Superman
+LRF80Q	f	2003	166256	Main Madhuri Dixit Banna Chahti Hoon|मैं माधुरी दीक्षित बनना चाहती हूँ
+LTm9cj	s	2024	270667	Manvat Murders
+LU03UT	f	1988	528019	Mardon Wali Baat
+LUfBXS	f	1968	1220868	Ekati|एकटी
+LVT0OC	f	2011	53569	No One Killed Jessica
+LYGOWP	f	2003	271677	The Hero: Love Story of a Spy
+Laugms	f	1982	680883	Ek Daav Bhutacha
+Lf520m	f	2001	23305	The Warrior
+LfQQFJ	f	1985	96154	Ankahee
+LgfWW4	f	2023	1095424	Satarcha Salman
+LhtV6S	f	2023	1156120	Aflatoon
+LhzYN+	f	1977	307690	Gharaonda
+LitJUm	f	2016	908130	Vazandar|वझनदार
+LitcLQ	f	1974	71297	Kasauti
+LkhTbd	f	1981	82578	Kranti
+LmTQV0	f	1987	809389	Jaan Hatheli Pe
+LmeY8f	f	1974	213851	Kunwara Baap
+Lo4zL6	f	1973,1974	9277	The Sting|L'Arnaque
+LoOJ2u	f	1996	328842	Is Raat Ki Subah Nahin
+Lpg225	f	2008	35695	Welcome to Sajjanpur|वेल्कम टू सज्जनपुर
+LrFgi0	f	1986	301226	Ankush
+LrWdZw	f	1984	442532	Jagir
+LuZXgx	f	2019	621443	Smile Please
+Lvqc95	f	2007	25869	Salaam-e-Ishq|सलाम-ए-इश्क़
+LvzmKB	f	2001,2003	10757	Sometimes Happiness Sometimes Sadness...|कभी खुशी कभी ग़म
+Lwr2aw	f	2022	766116	Runway 34
+Ly65Pt	f	2018	517975	Manto|मंटो
+LzszTF	f	1997	30537	Aur Pyaar Ho Gaya
+M+z4bg	f	2002	139656	Mere Yaar Ki Shaadi Hai
+M0CZP6	f	1989,1990	207	Dead Poets Society
+M14zbK	f	2016	390437	Ki and Ka
+M2Blh8	f	1998,2005	11854	Kuch Kuch Hota Hai|कुछ कुछ होता है
+M8cWi/	f	1982,1983	783	Gandhi
+M8cWi/	f	2009	268283	=
+M9/Pvt	f	2013	261074	72 Miles
+MC636v	f	2015	323426	Shamitabh|शमिताभ
+MD8GeL	f	1990	125297	Kishen Kanhaiya|किशन कन्हैया
+MFDTWS	f	2002	31525	The Legend of Bhagat Singh|द लीज़ेंड ऑफ़ भगत सिंह
+MGFEqz	f	2008,2009	12405	Slumdog Millionaire
+MHplsI	f	1985	703953	Lava
+MKhWgA	f	1968	445396	Duniya
+MO4UmW	f	1973	121129	Jugnu
+MPa2Gx	f	2022	939411	Pawankhind|पावनखिंड
+MU6TZP	f	2009	767	Harry Potter and the Half-Blood Prince
+MUcami	f	2007	14159	Come, let's dance|आजा नचले
+MVZykL	f	2016	399068	Phobia
+MW7VlM	f	2023	1076682	Sarla Ek Koti
+MWHkUr	f	2010	38253	City of Gold
+MWW21T	f	2003	21250	Charlotte's Web 2: Wilbur's Great Adventure
+MY7+aa	f	1993	395030	Patang
+MYv8qe	f	2003	73237	3 Deewarein
+MZBKeO	f	1993,1994	9800	Philadelphia
+MZZZ5j	f	1977	307613	Ram Ram Gangaram
+MaCqYc	f	2025	900838	The Bengal Files|The Delhi Files
+MbfMvX	f	1966,1967,1968	429	The Good, the Bad and the Ugly|Il buono, il brutto, il cattivo
+MbqIxP	f	1959	82567	Sujata|सुजाता
+McMH+A	f	1967	697975	Mehrbaan
+MgXbL9	f	1981	28472	Silsila|सिलसिला
+MgpYHd	f	1973	170859	Daag|दाग
+Mi5aQ9	f	1989	89	Indiana Jones and the Last Crusade
+MjpqUQ	f	1992	161436	Khiladi
+MnQPYr	f	2020	682153	Doraemon: Nobita's New Dinosaur|映画ドラえもん のび太の新恐竜
+MnpmMN	f	2009	66536	Eeram|ஈரம்
+MqFX5W	f	2010	10193	Toy Story 3
+MrhxXb	f	2008	19667	Chamku
+MrwtZr	f	2002	15761	Company|कंपनी
+MticWG	f	2006	9530	RV
+MuZjKN	s	1994	1668	Friends
+MuhImk	f	1989	128677	Salim Langde Pe Mat Ro
+MvwMJw	f	2026	1825111	Aadi Anant
+MwLLUW	f	2023	1029947	Kaathal: The Core
+Mz8DFm	s	2005	1100	How I Met Your Mother
+N+er8X	f	1983	25499	Jaane Bhi Do Yaaro|जाने भी दो यारों
+N0EF2+	s	2001	314	Star Trek: Enterprise|Enterprise
+N2S7xg	f	1961	307879	Manini|मानिनी
+N2pKZI	f	1961,1962	1725	West Side Story
+N344JA	f	1971	262868	Parwana
+N6uP3P	f	1985	528299	Sitamgar
+N7OUlG	f	2000	633558	Sultaan
+N7qbM8	f	2006	48184	Baabul|बाबुल
+NBXs7F	f	1982	382989	Namkeen
+NDioQC	f	2016	417009	Guru
+NFUyuu	f	1957	310840	Sharada|शारदा
+NGraWY	f	1995	591939	Paappi Devataa
+NI417j	f	1957	265630	Kabuliwala|কাবুলিওয়ালা
+NJyzkX	f	2023	346698	Barbie
+NK5vUb	f	1962	410239	Shaadi
+NSkbAi	f	2004	9806	The Incredibles
+NVP3oM	f	1999,2000	14	American Beauty
+NWUFTG	f	2010	624522	Irada Pakka
+NX643R	f	1996	31521	Indian|இந்தியன்
+NXv5CH	f	1996	12258	Kadhal Desam|காதல் தேசம்
+NYY0jC	f	1983	206459	Mahaan
+NZQiRr	s	1998	2777	Oggy and the Cockroaches|Oggy et les Cafards
+NbjEpT	f	1997	348166	Mrityudata
+NeoHL/	f	2011,2012	41109	Don 2|डॉन २: द चेज़ कन्टिन्युज़
+NjvEij	f	2005	495697	Kaydyacha Bola
+NkFkWy	f	1970	1220937	Gharkul|घरकुल
+Nmru+T	f	2002	78827	Deewangee
+NpMN4s	f	1942	3170	Bambi
+NqIQAa	f	1985	551493	Sanjog
+NsDDHO	s	2020	154517	Kaay Ghadla Tya Ratri?|Kay ghadla tya ratri
+Nx44bB	f	1987	331566	Insaaf Kaun Karega
+NzQjkO	f	2004	494065	Saatchya Aat Gharat
+O/5x8q	f	2002	498713	23rd March 1931: Shaheed
+O/Q5vJ	f	2016	269149	Zootopia
+O4GrO4	s	2019,2021	90966	Gullak
+O4zreb	f	1991	703444	Kohraam
+OA9TqQ	f	1965	539411	Khandan
+OB/N7o	f	2002	165979	Haan Maine Bhi Pyaar Kiya|हाँ मैंने भी प्यार किया
+OCEX1b	f	1982	159487	Shakti|शक्ति
+OEWToF	f	2006,2007	14194	Dhoom 2|धूम २
+OM3wiq	s	2006	7821	El Chavo Animado
+OOMVSI	f	1996	1645	A Time to Kill
+OP13cq	s	2014	48866	The 100
+OYbJZw	f	1977	38022	Amar Akbar Anthony|अमर अकबर एन्थोनी
+OazHvg	f	1990	196	Back to the Future Part III
+Og/hlC	f	2023	502356	The Super Mario Bros. Movie
+Oh+m09	f	1996,1997	409	The English Patient
+Oi2UeM	f	2019	507941	Section 375
+OiWxQf	f	2009,2010	10528	Sherlock Holmes
+OimWUj	f	1960	409248	Kanoon
+OjqMgP	f	1992	227957	Khel
+OjqMgP	f	2009	1321417	=
+OjqMgP	f	2013	269414	=
+OjqMgP	f	2021	1120313	=
+OrGfeF	f	2015,2016	370665	Dilwale|दिलवाले
+Ovemcv	f	1985	223091	Mard
+OvjY3q	f	2003	451920	Mumbai Se Aaya Mera Dost
+P/7iDu	f	2023	937220	Bank of Dave
+P86Xo1	f	2008	73485	De Taali
+PANQfA	f	1989	302435	Ashi Hi Banwa Banwi
+PE7mgM	s	2014	94399	Samvidhaan
+PIjtzc	f	1973	420825	Phagun|फागुन
+PKhnSu	f	1989	72127	Ram Lakhan|राम लखन
+PKoPy2	f	2014	393472	Happy Journey
+PLYOug	f	1970	48928	Safar
+PMM9i9	f	1992	504407	Khule-Aam
+PQ5tZA	f	1998	45533	Pyaar Kiya To Darna Kya|प्यार किया तो डरना क्या
+PQLIGG	f	1977	96158	Chala Murari Hero Banne
+PRbQ4r	f	1997	13986	Dil To Pagal Hai|दिल तो पागल है
+PS5Eig	f	2025	1377946	Match Fixing
+PSGJJh	f	1991	146255	Ajooba|अज़ूबा
+PXXK3e	f	2011	61202	Zindagi Na Milegi Dobara|ज़िन्दगी न मिलेगी दोबारा
+PeQM+Z	f	1983	258677	Avtaar
+PfJFPV	f	1995	26247	Bombay|பம்பாய்
+PgIf6O	s	2007	3902	Shaun the Sheep
+Pnp6+y	f	1996	458151	Dastak
+PqW9j4	f	2008	26153	God Tussi Great Ho|गॉड तुस्सी ग्रेट हो
+PsZmxF	f	2012	223258	Investment
+PuGI/u	f	2012	261944	Shudra: The Rising
+PvV7mD	f	1977	38022	Amar Akbar Anthony|अमर अकबर एन्थोनी
+Pvz6gB	f	1967	322242	Noor Jehan
+PwQHd2	f	2013	209419	Neelakasham Pachakadal Chuvanna Bhoomi|നീലാകാശം പച്ചക്കടൽ ചുവന്ന ഭൂമി
+PzI4l6	f	2011	61202	Zindagi Na Milegi Dobara|ज़िन्दगी न मिलेगी दोबारा
+PzgVF1	f	1968	304177	Anokhi Raat
+Q+0Hhk	f	1931	273111	Alam Ara|आलमआरा
+Q+pDyo	f	2002	166258	Road
+Q/YqVq	f	2002	26277	Mujhse Dosti Karoge!|मुझसे दोस्ती करोगे
+Q2+TWS	f	2004	15774	Swades|स्वदेश
+Q3roQC	f	2022	508947	Turning Red
+QBU8rD	f	2022	579974	RRR
+QBhZz+	f	2018	561118	Ani... Dr. Kashinath Ghanekar
+QDNDKM	f	2010	315417	Paradh
+QDYuGJ	f	2007	31248	Aag
+QDr98M	f	1983	700	Octopussy
+QDsUw7	f	1925	288078	Savkari Pash
+QFIuS4	f	1998	857	Saving Private Ryan
+QJJo8W	f	1979	65106	The Great Gambler
+QK/wMW	f	2008	10523	W.
+QM192Z	f	1975	12259	Sholay|शोले
+QNWHTS	f	1981	161792	Ek Duuje Ke Liye|एक दूजे के लिये
+QODxUC	f	2004	21175	Lakshya|लक्ष्य
+QPt6Da	f	2016	436548	YZ
+QUTeWA	f	2006	7913	Rang De Basanti
+QY1fcU	f	1963	121487	Mere Mehboob
+QYWEW6	f	1998	165068	Dushman|दुश्मन
+QaIobF	s	1999	387	SpongeBob SquarePants
+Qcb377	f	1987	653651	Gammat Jammat|गंमत जंमत
+QgG12l	f	1973	46619	Yaadon Ki Baaraat|यादों की बारात
+Qlm3GJ	s	1995	14307	Aahat
+QnMmxy	s	2022	156441	The Fame Game
+QnVFit	s	2011	39390	Iss Pyaar Ko Kya Naam Doon?
+QsvHFO	s	2013	1424	Orange Is the New Black
+QzJgf1	f	2004	253707	Tumsa Nahin Dekha – A Love Story
+R15uUA	f	2015	371791	Rajkahini|রাজকাহিনী
+R5L4TR	f	1977	464584	Khel Khilari Ka
+R5gjq+	f	2014	304274	Lai Bhaari
+R6rDYK	f	1960	546311	Kohinoor
+R74cWe	f	2012	138122	Student of the Year
+R7tLOj	f	2012	68734	Argo
+R8Ojck	f	1984	700803	Navri Mile Navryala|नवरी मिळे नवऱ्याला
+RF8+sb	f	2019	535144	Sonchiriya
+RGRcZ6	f	2005	20651	Parineeta|परिणीता
+RHzzQM	s	2017	75200	Bose: Dead/Alive
+RO3qnj	f	2003	24	Kill Bill: Volume 1
+ROX+Aq	f	1993	673634	Yugpurush Dr. Babasaheb Ambedkar
+RS0znx	f	1978	173720	Junoon
+RSXm2N	f	2021	799676	Shyam Singha Roy
+RTeMxW	f	1999	117345	Mast
+RTpoCn	f	2022	966719	Kisi Ka Bhai Kisi Ki Jaan
+RVA3Ff	f	2026	1303331	Dhamaal 4
+RVsgTQ	f	2017	484038	Faster Fene
+RVwpM0	f	2010	41518	Guzaarish|गुजारिश
+RYkQ1t	f	2010	44425	Dabangg|दबंग
+RZhKEl	s	2021	107113	Only Murders in the Building|Only Murders in London
+RZrr37	f	2015	325138	Dum Laga Ke Haisha|दम लगा के हईशा
+Rc+OQ7	f	1982	307456	Teri Kasam
+RcwLzk	f	2008	217	Indiana Jones and the Kingdom of the Crystal Skull
+RiSnxf	f	2013	304134	Zapatlela 2
+Rk9LAG	f	1993,1994	424	Schindler's List
+RkIbVm	f	2007	69598	Paruthiveeran|பருத்திவீரன்
+RkSZBk	f	2020	589615	Raat Akeli Hai|रात अकेली है
+RqDxFl	f	2000	166255	Jungle
+RrW/dY	f	2011	46195	Rio
+RrxchE	f	1992	89490	Angaar
+Rt2E3e	f	1968	190215	Aashirwad
+Rv36Bi	f	2015	320295	Detective Byomkesh Bakshi|डिटेक्टिव ब्योमकेश बक्शी!
+Rw1m06	f	2025	1190511	Sitaare Zameen Par
+Ry/jwA	f	2009	19663	Love Aaj Kal|लव आज कल
+S/rLgD	f	2007	11807	Jab We Met|जब वी मेट
+S0kbLj	f	2010	12444	Harry Potter and the Deathly Hallows – Part 1
+S37xze	f	2009	22101	Aagey Se Right
+S7NURv	f	2023	866440	2018|2018: എവരിവൺ ഇസ് എ ഹീറോ
+S7hQPL	f	2009	26815	Rocket Singh: Salesman of the Year|रॉकेट सिंह
+SBdl99	f	2005	21567	Iqbal|इकबाल
+SIMRsc	f	2017,2018	399055	The Shape of Water
+SMOaCN	f	1979	276856	Griha Pravesh
+SQOV/B	f	1995	102358	Trimurti|त्रिमूर्ति
+STvzb+	f	1993	5503	The Fugitive
+Scdbwi	f	2002,2003,2024	598	City of God|Cidade de Deus
+ShkKsG	f	2009	30886	Veer|वीर
+SiG6dh	f	2023	1218153	Butterfly
+SlRLJb	f	2021	813360	Flight
+SnKmvs	f	2008	63813	Santosh Subramaniam|சந்தோஷ் சுப்பிரமணியம்
+StCNrq	f	2022,2025	76600	Avatar: The Way of Water
+Sv/Jw0	f	2014	284288	Mary Kom
+Sv0swW	f	2004	63825	Aayutha Ezhuthu|ஆய்த எழுத்து
+SvFhY6	f	2004	22315	Aitraaz|एतराज़
+SvHNga	f	2019	589291	PM Narendra Modi
+Svn1n1	s	1997	1682	Teletubbies
+Swy2Us	f	2015	177677	Mission: Impossible – Rogue Nation
+SxR8Q9	f	1954	272166	Amar|अमर
+T+6JMl	s	2016	65143	Descendants of the Sun|태양의 후예
+T+DQs6	f	2014	271200	Heropanti
+T+xQha	f	2019	611748	Housefull 4|Houseful 4
+T0bbED	f	2009	20291	Sankat City
+T3GFT/	f	1981	302157	Gondhalat Gondhal|गोंधळात गोंधळ
+T54dTT	f	2016	388333	M.S.Dhoni : The Untold Story
+T6lhbv	f	2007	23717	Khuda Kay Liye
+T7lIzM	f	1972	131156	Raja Jani|राजा जानी
+T9zY9V	f	1953	308155	Shyamchi Aai|श्यामची आई
+TAD54J	f	2022	754716	Badhaai Do
+TGTFHv	f	1991	140883	Prahaar: The Final Attack
+TIfVFC	s	1999,2005	1434	Family Guy
+TJrhMS	f	2014	297222	PK|पीके
+TNLyKd	f	2014,2015	177572	Big Hero 6
+TNkcp8	f	2005,2022	674	Harry Potter and the Goblet of Fire
+TPUi8E	f	1977	150731	Hum Kisise Kum Naheen|हम किसी से कम नहीं
+TQXqHw	f	1957	41053	Pyaasa|प्यासा
+TSP6S8	f	1955,1956	10340	Lady and the Tramp
+TTmd1e	f	2000	165573	Kya Kehna|क्या कहना
+TTpQwL	f	2013	191112	Premachi Goshta
+TVrwTe	f	2017	412090	Jolly LLB 2
+TWYSNn	f	1959	304335	Paigham
+TXpMYd	f	2003	4252	Chalte Chalte|चलते चलते
+TXvMXR	f	2001	46418	Rehnaa Hai Terre Dil Mein
+Ta9DOe	f	2010	59368	Shaapit
+TaYNnX	f	2009	24827	Ajab Prem Ki Ghazab Kahani|अजब प्रेम की ग़ज़ब कहानी
+TcXc5k	s	2013	60698	Comedy Nights with Kapil
+Tdtm2C	f	1998	159090	Duplicate|डबल
+Tfmn7e	f	2007,2008	7280	The Last Lear
+Tgzoht	f	1991	276498	Diksha
+ThptLj	f	2015	377544	Deool Band
+Ti7BFx	f	2011	90532	Shala
+Tj7m0X	s	2022	205434	Indian Predator: The Butcher of Delhi
+TjRYUZ	f	1985	265652	Damul
+TkvDdS	f	2002	498713	23rd March 1931: Shaheed
+TmTLZ9	f	1973	365585	Bandhe Haath
+TqpOte	f	2001	304139	Rahul
+TrK/c/	s	1986	6976	Buniyaad
+Trae7c	f	1992	45001	Deewana
+TwnmEM	f	1999,2000	302466	Kadhalar Dhinam|காதலர் தினம்
+TyfnhA	f	1949	198755	Barsaat|बरसात
+TzEmzp	f	2017	471892	Shubh Mangal Saavdhan
+U0S2vi	f	1971	264405	Ashadh Ka Ek Din
+U0Y39h	f	1965	324796	Oonche Log
+U1BO8T	f	1979	30627	Kaala Patthar|काला पत्थर
+U1a6ji	f	2004	320803	Hum Kaun Hai?
+U4M5vx	f	1982	961545	Aadharshila
+U4v4s3	f	2021	674531	Bob Biswas
+U55dRr	f	2003	48923	Kuch Naa Kaho|कुछ ना कहो
+U5EloI	f	1976	280272	Nagin
+UDzYBW	f	1989	671978	Pheka Pheki
+UIjGKn	f	1962	1442368	Soorat Aur Seerat
+UJMzV9	f	2005	20132	Kaal|काल
+UJp2l5	f	1991	212051	Ek Doctor Ki Maut|एक डॉक्टर की मौत
+UMiz2a	f	1991	347951	Trinetra
+UMzNJL	f	1938	1192200	Vachan|वचन
+UNojXc	f	2005	269421	Parzania
+UO3Vp7	f	1972	238	The Godfather
+UOSoJa	f	1977	142139	Khoon Pasina
+UQOWJn	f	1976	347839	Mehbooba
+URxbfb	f	1984	533722	Dharm Aur Qanoon
+UVLUFQ	f	2004	2502	The Bourne Supremacy
+UYIXUe	f	1972	64864	Bombay to Goa|बॉम्बे टू गोआ
+UcJauU	f	2022	726207	Phone Bhoot
+UdtmN9	f	2002	11362	The Count of Monte Cristo
+UesWIT	f	2010	78848	Drohi|துரோகி
+Uf6hBC	f	2007	22448	Awarapan
+UfOGcZ	f	2020	714338	Bulbbul
+UfoaTy	f	2011	60740	Game
+Ugbr6X	f	2019,2020	431693	Spies in Disguise
+UgorQo	f	1989	326804	Hathyar
+UgzqLT	f	2002,2003	672	Harry Potter and the Chamber of Secrets
+UjuvsT	f	2010	447292	Jhing Chik Jhing
+UnPe/A	f	2021	628534	The White Tiger
+UoFbUS	s	2016	245170	Majhya Navryachi Bayko
+UpusTX	f	2004	435	The Day After Tomorrow
+Uq86uU	f	1968	306455	Shikar
+Uq86uU	f	2020	661671	Shikara
+Uqn/Na	f	2002	134841	Makdee
+UrjCTj	f	2023	1135326	Chowk
+Uwszzg	f	2016	374173	Kapoor & Sons|कपूर एण्ड सन्स
+UykOAC	f	2003	508	Love Actually
+V/4M5Z	f	1998	54959	Soldier
+V4xmP3	f	1975	453292	Charandas Chor
+V59q/G	f	1958	845733	Chandan
+V6VIHJ	f	1991	671968	Shame To Shame
+V75sT/	f	2000,2006	11518	Mohabbatein|मोहब्बतें
+V8SvHx	f	2004	16566	Ab Tak Chhappan
+V97q22	f	2023	720557	Tiger 3
+VA74PM	f	2012	82825	Kahaani|कहानी
+VDks7b	f	1985	82193	Saaheb
+VEPio3	f	2009	18480	Brüno
+VFE0j9	f	2011	69891	Chillar Party
+VILEol	f	2016	340666	Nocturnal Animals
+VKnHwV	f	1992	307986	Humlaa
+VSnOWi	f	2018	507203	Ye Re Ye Re Paisa
+VTnyra	f	1996	163394	Doraemon: Nobita and the Spiral City|ドラえもん のび太のねじ巻き都市冒険記
+VZgRso	f	2021	784167	The Power
+VcXw+S	f	1973,1974	9277	The Sting|L'Arnaque
+VlCAi4	f	2009	21297	Wake Up Sid|वेक अप सिड
+Vln7Se	f	1977	38022	Amar Akbar Anthony|अमर अकबर एन्थोनी
+Vn/bm+	f	1991	1594763	Maherchi Sadi
+VpxByP	f	1965	82243	Gumnaam
+Vq6EWm	f	1991	10020	Beauty and the Beast
+VqUvqx	f	2009	701473	Goshta Choti Dongraevadhi
+VrT9ts	f	2019	698992	AB Aani CD
+VscILG	f	1977	303726	Agent Vinod
+VsfVEq	s	1995	1855	Star Trek: Voyager
+VvlM1C	f	1972	172678	Be-Imaan|बेईमान
+Vx2oYp	f	2020	645489	Gunjan Saxena: The Kargil Girl
+W+04Rj	f	1987	347573	Sutradhar
+W1kF6v	f	1993	304142	Aag Ka Toofan
+W5h4Dx	f	2007	24049	Sivaji|சிவாஜி
+W7Ophh	f	2016	431892	Trapped
+WDnFNl	f	1983	213187	Naukar Biwi Ka
+WFLgn/	f	1982	680883	Ek Daav Bhutacha
+WIr490	f	2012	208637	Kaksparsh
+WJNqs7	f	1982	238134	Vijeta
+WLK5M0	f	2000	97356	Astitva
+WLUe7x	f	1982	106093	Teesri Aankh
+WLnwaQ	f	1991	274	The Silence of the Lambs
+WP5DLr	f	2001	461789	Farz
+WS450r	f	1969	166874	Ittefaq
+WTJRMR	f	2026	1269325	Drishyam: The Conclusion
+WTYv2D	f	2011	86279	Fakta Ladh Mhana
+WTtQ+E	f	2008	73485	De Taali
+WV/Xzs	f	2017	455470	Meri Pyaari Bindu
+WY/3+F	f	1975	161433	Suhaag
+WY/ghh	f	1994	345984	Insaniyat
+WY2o64	f	1993	15419	Kabhi Haan Kabhi Naa
+WZFpcg	f	1988	62201	Shahenshah
+Wd0Owa	f	1994,1995	278	The Shawshank Redemption
+WeKQmw	f	2020	794819	Rashmi Rocket
+WgzHRN	f	2013	200342	Aajcha Divas Majha
+Wi+kLC	f	2013,2014	44977	Dhoom 3|धूम ३
+WkEFuS	f	1990	238553	Drishti
+WnmnND	f	2014	262903	Main Tera Hero|मैं तेरा हीरो
+Wntar/	f	1981,1982	208632	Umbartha|उंबरठा
+WrKgvm	s	2015	115765	Sumit Sambhal Lega
+WsEZ/m	f	1998	1214331	Sarkarnama
+WwWOb+	f	2012,2014	83382	Players|प्लेयर्स
+Wx6Jvy	f	1983	700788	Ranine Daav Jinkla|राणीने डाव जिंकला
+WxKkgH	f	1996	232724	Return of Jewel Thief
+X+mvMB	f	2005	28868	Being Cyrus
+X0sc9t	f	2011	41517	Ra.One|रा.वन
+X62E6b	f	1986	277258	Sultanat|सल्तनत
+X7/0BN	f	1936	154636	Sant Tukaram|संत तुकाराम
+X9KJ1S	f	2008,2009	12405	Slumdog Millionaire
+XFqbdr	f	1973	103931	Duvidha|Duvidha – Zwei Gesichter
+XKu/0T	f	1991	168495	Henna|हिना
+XMonwW	f	2013	165904	Special 26
+XO7/2y	f	1964	412648	Kohra
+XOJUcQ	f	1999	509	Notting Hill
+XOknU8	f	2003	315418	Not Only Mrs. Raut
+XUabSp	f	1971,1972	1051	The French Connection
+XX6fO+	f	1994	453423	Abhay
+XXL+vm	f	2006	19670	Golmaal: Fun Unlimited
+XXSex2	f	1981	271816	Barsaat Ki Ek Raat
+XXqk1y	f	2015	372689	Waiting
+Xdl+WW	f	2011	126803	Balgandharva
+XerjAS	f	1978	170863	Des Pardes
+Xf7bt6	f	2017	441909	Tiger Zinda Hai
+XgeSuP	s	2017	76530	Price of Passion|Siyah Beyaz Aşk
+Xj0Q/l	f	2004	4253	Hum Tum
+XjHVX4	s	1997	42135	Shaktimaan
+XkAK5E	f	2005	137303	My Brother… Nikhil
+Xkd/6w	f	1978	461792	Besharam
+XlhdWM	f	2011	69785	Shaitan
+Xm4cRZ	f	2008	20493	Love Story 2050
+XmJRia	f	2010	52696	Band Baaja Baaraat|बैंड बाजा बारात
+Xrs9wf	f	2010	702216	Mee Sindhutai Sapkal
+XtzwC/	f	2001	56317	Lajja|लज्जा
+Xvr/l6	f	1964	304213	Geet Gaya Patharon Ne
+XzTFfo	f	2008	14193	Tashan
+Y0eK1Z	f	2020	839664	Bhaybheet
+Y2cfGm	f	2023	335977	Indiana Jones and the Dial of Destiny
+Y4snjy	f	1994	669979	Senthamizh Selvan|செந்தமிழ்ச்செல்வன்
+Y4xeoP	f	1976	891	All the President's Men
+Y9FCu5	f	2003	950077	Kaise Kahoon Ke... Pyaar Hai
+YBZnxZ	f	2008	19623	Drona
+YBjaKO	f	1983	231799	Razia Sultan
+YD3Tzv	s	2008	7420	MTV Splitsvilla
+YEW3lo	f	2015	330072	Coffee: Ani Barach Kahi|कॉफ्फी आणि भरच काही
+YGgbN3	s	1998	1087	Serial Experiments Lain
+YI09NW	f	1965	80484	Guide
+YIExUD	f	1973	15171	Charlotte's Web
+YIExUD	f	2006,2007	9986	Charlotte's Web
+YLYIdV	f	1988,1989	380	Rain Man
+YLy11d	f	1975	21459	Chupke Chupke|चुपके चुपके
+YNSIQr	f	2017	363343	Raees|रईस
+YPF1VP	f	2008	19671	Ugly Aur Pagli
+YV1++a	f	2016	393445	Ae Dil Hai Mushkil|ऐ दिल है मुश्किल
+YWWCvj	f	2019	579230	Bala
+YYw83m	f	1990	106862	Vardi
+YbbYew	f	2000	35064	Dhadkan|धड़कन
+YcMl6Z	f	2014	248698	Dedh Ishqiya
+YdtLHn	s	1998	15226	CID
+YfeesR	f	1966	257284	Teesri Kasam|तीसरी कसम
+YgKDO+	f	1974	213851	Kunwara Baap
+Ykt8Ys	s	2019	71912	The Witcher
+Yl9Mpj	f	2012	132316	Jab Tak Hai Jaan|जब तक है जान
+YmVgBI	f	2023,2024	960876	Dunki
+YmupCF	f	1964	306365	Pooja Ke Phool
+YsTt1r	f	2015	355606	Online Binline|ऑनलाइन बिनलाइन
+Yz5G0T	f	1982	249720	Arohan
+Z+V15t	f	1989	800822	Kalat Nakalat|कळत नकळत
+Z+nHpd	f	1996	69423	Kadhal Kottai|காதல் கோட்டை
+Z/cWjn	f	1970	1220948	Dhakti Bahin|धाकटी बहीण
+Z0GWE+	f	1927,1928	1113646	Devdas
+Z0GWE+	f	1935	848451	Devdas|দেবদাস
+Z0GWE+	f	1936	320262	Devdas|देवदास
+Z0GWE+	f	1953	306373	Devadasu|தேவதாஸ்
+Z0GWE+	f	1955	136627	Devdas|देवदास
+Z0GWE+	f	1979	1230713	Devdas|দেবদাস
+Z0GWE+	f	2002	15917	Devdas|देवदास
+Z0x8Rt	f	1995	16894	Akele Hum Akele Tum|अकेले हम अकेले तुम
+Z4LAx8	f	2013	117319	Vishwaroopam
+Z6ngPN	f	1976	128082	Arvind Desai Ki Ajeeb Dastaan
+ZA5sMV	f	1985	105	Back to the Future
+ZBTxGf	f	2019	584270	Anandi Gopal
+ZDAqCG	f	1955	48929	Shree 420|श्री ४२०
+ZE7kFj	s	2023	221566	Happy Family: Conditions Apply
+ZFLTjX	s	1990	4327	Mr. Bean
+ZHRpp/	f	2006	20359	Phir Hera Pheri
+ZHv0Fa	f	2020	728116	The Disciple
+ZI4UMf	f	1982	125225	Star
+ZKFOix	f	2016	401285	Jagga Jasoos|जग्गा जासूस
+ZKPe5z	f	1989	230433	Daddy
+ZMPQOL	f	1991	137439	Dil Hai Ke Manta Nahin|दिल है कि मानता नहीं
+ZNWM65	f	1969	343390	Aadmi Aur Insaan
+ZOeEjX	f	1973	38714	Save the Tiger
+ZPhm0w	f	2014	280795	Haider
+ZUNb1q	f	2008	383275	De Dhakka
+ZUxlXL	s	1999	1126	Happy Tree Friends
+ZYMQw1	f	1967	352395	Naunihal
+ZZuKwb	f	1987	591916	Insaf Ki Pukar
+ZaBgPJ	f	2010	37941	Vinnaithaandi Varuvaayaa|விண்ணைத்தாண்டி வருவாயா
+ZbPXWz	f	2012	100783	Yedyanchi Jatra
+ZeULPp	f	2026	1625582	The Kerala Story 2: Goes Beyond
+ZgU4ct	f	2004	20534	Murder|मर्डर
+ZiFw/A	s	1989	456	The Simpsons
+ZkEd4v	f	1993	270916	Gardish|गर्दिश
+Zof7dJ	f	2004	21175	Lakshya|लक्ष्य
+ZpY6TQ	f	1965	198567	Mahapurush|মহাপুরুষ
+ZqdudJ	f	2004,2022	673	Harry Potter and the Prisoner of Azkaban
+ZtAKEE	f	1980	5689	The Blue Lagoon
+ZtbAYd	f	1978	389558	Pati Patni Aur Woh
+ZuBGjl	f	2007	192675	Eklavya: The Royal Guard|एकलव्य
+ZuTWq1	f	2011	56338	7 Khoon Maaf
+Zv8/Kr	s	1996	2140	Everybody Loves Raymond
+ZvB4TO	f	1994	345984	Insaniyat
+Zvh2aL	f	1990	307490	Aaj Ka Arjun
+Zvn6b5	f	2016	422254	Lathe Joshi
+Zx2Pex	f	2017	462682	Chi Va Chi Sau Ka
+a0wIJ8	f	1996	97449	Khamoshi: The Musical|खामोशी
+a2PsHO	f	2001	80226	Narendran Makan Jayakanthan Vaka|നരേന്ദ്രൻ മകൻ ജയകാന്തൻ വക
+a44avb	f	1996	305649	Halo
+a5iaFs	f	2021	855400	Jai Bhim|ஜெய் பீம்
+aFke05	f	1987	507404	Insaniyat Ke Dushman
+aIXh+4	f	1979,2019	28	Apocalypse Now
+aIyMqj	f	2018	499588	Aapla Manus
+aMmao0	f	1972	238	The Godfather
+aNad/t	f	1980	395035	Kasturi
+aP6Des	f	1979	30066	Gol Maal|गोल माल
+aQaWjE	f	1989	27641	Tridev|त्रिदेव
+aS5X+C	f	2020	695969	Haseen Dillruba
+aTTMR6	f	2023	1067209	Gandhi Godse – Ek Yudh
+aTzr0V	f	1975	71756	Chhoti Si Baat|छोटी सी बात
+aWozeU	f	2018	547654	Badhaai Ho
+aXsIbs	f	2026	1673393	Krishnavataram Part 1: The Heart
+aZtUNZ	f	1984	700803	Navri Mile Navryala|नवरी मिळे नवऱ्याला
+aaJ1NG	f	1980	645136	Bara
+aaVedj	f	1989	27624	Maine Pyar Kiya|मैंने प्यार किया
+aeZaBD	s	2018	84105	Mirzapur
+aexM4w	f	1967	341480	Majhli Didi
+afyfyZ	f	2026	1275574	O'Romeo|ओ'रोमियो
+aghAYM	f	1972	1221333	Eakta Jeev Sadashiv
+ah8UFM	f	2022	926085	36 Farmhouse
+aiIvaR	f	2003	21265	Maqbool
+ajIn+d	f	2007,2008	8079	Om Shanti Om|ओम शांति ओम
+akUI4a	f	2004,2005	29269	Tony Takitani|トニー滝谷
+aoGKQj	f	1990	161392	Baaghi|बाग़ी
+apjuVa	f	1968	499179	Saathi
+arq7Bl	f	1977,1979	307457	Dooriyaan
+atKjOE	f	2019	1440540	Kulkarni Chaukatla Deshpande
+aw+qf/	f	2008	19703	A Wednesday!|अ वेडनसडे
+azbxRm	f	1999	1409283	Ratra Aarambh
+b/P5QR	f	1990	304676	Veeru Dada
+b0vTAA	f	1999	31524	Sarfarosh|सरफ़रोश
+b5bt+n	s	2013	48891	Brooklyn Nine-Nine
+b5oyiH	f	2008	14546	Golmaal Returns
+b6RHdJ	f	1992	45001	Deewana
+b7TKQ0	f	2007	214576	India Untouched: Stories of a People Apart
+bAMpBl	f	2003	56969	Tere Naam|तेरे नाम
+bCU7jL	f	2017	456562	Raabta
+bDPg3/	f	1960	929095	Masoom
+bDVyZo	f	1969	210923	Bhuvan Shome|भुवन सोम
+bEeMyg	f	2020	743382	Serious Men
+bEr1iA	f	2010	27573	The Bounty Hunter
+bIrBev	f	1981	90835	36 Chowringhee Lane
+bMFCXf	f	1973	303347	Black Mail
+bP88su	f	1973	341482	Saudagar|सौदागर
+bVzYKX	f	1996	954	Mission: Impossible
+bXxU5l	f	2005	40017	Kalyug
+bZ3NNy	f	1988	48390	Gangaa Jamunaa Saraswati
+bc17VO	f	1994	824553	Maha Shaktishaali
+beZKU1	f	1994	9331	Clear and Present Danger
+bgPFQ+	f	2009	740828	Vartul|Circle
+bgXvhf	f	1975	284495	Jai Santoshi Maa
+bjQtTI	f	1989	528011	Ilaaka
+bl2U25	f	2012	86004	Talaash: The Answer Lies Within|तलाश
+bqczGf	f	1961	680302	Boy Friend
+bsSKEe	f	2020	728754	Stand by Me Doraemon 2|STAND BY ME ドラえもん 2
+bstgnN	f	1957	265630	Kabuliwala|কাবুলিওয়ালা
+btgoKt	f	1971	1221208	Kunkwacha Karanda|कुंकवाचा करंडा
+bvLKvl	f	1981	407824	Love Story
+bvNtMl	f	2011	12445	Harry Potter and the Deathly Hallows – Part 2
+bvcnKg	f	2009	24603	All the Best: Fun Begins
+bw/Iqd	f	2022	673392	Radhe Shyam
+bzrfF4	f	2004,2005	70	Million Dollar Baby
+c/VF9Z	f	1969	343390	Aadmi Aur Insaan
+c1/z3/	f	2008	20358	Yuvvraaj|युवराज
+c3Us9h	f	2015	358996	Hero
+c7TVQQ	f	2012	128207	Ship of Theseus
+c8O9Z/	s	2008	7460	Criminal Justice
+cBs1Tv	f	1985	383198	Dhoom Dhadaka
+cD+2Gy	s	2009	46080	Masha and the Bear|Маша и Медведь
+cGYsJP	f	1982	81253	Prem Rog|प्रेम रोग
+cGvm32	f	2004	63825	Aayutha Ezhuthu|ஆய்த எழுத்து
+cPbzxn	f	1982	326494	Desh Premee
+cRRrdc	f	1968	603518	Kismat
+cRXLl2	f	1983	196846	Andhaa Kaanoon|अंधा कानून
+cSmbt6	f	2008	20563	Heroes|हीरोज़
+cT0zD8	f	1954	409234	Maharani Yesubai|महाराणी येसुबाई
+cUbygg	f	1990	305251	Jeevan Ek Sanghursh
+cV/DRj	f	2020	656690	The Social Dilemma
+cWRDRc	f	2012	161064	Filmistaan
+cXUM0Y	f	2003	25516	Koi... Mil Gaya|कोई मिल गया
+caoirx	f	1994,1995	465640	Amodini|আমোদিনী
+cb31xT	f	2018	491629	Raazi
+cb4trE	f	1954	317691	Dig That Dog
+cdHgj8	f	1993	364525	Kshatriya
+ce54YB	f	1963,1964	657	From Russia with Love
+cfjCj4	f	2010	148284	Enthiran|எந்திரன்
+cg+9jw	f	1999	46422	Rockford
+chkIOI	f	1995	538599	Jallaad
+ciXUQT	f	1961	12230	One Hundred and One Dalmatians
+cidAGZ	f	2008	19951	1920
+clx4Sx	f	1981	121125	Kaalia|कालिया
+cm4Ht4	s	2000	12502	Oobi
+cvKNCA	f	1986	797976	Maaficha Sakshidar
+cw0REy	f	2004	127531	Deewaar|दीवार
+cxZAHq	f	2017,2018	456570	Hindi Medium
+cyb0pd	f	2010	59368	Shaapit
+czurya	f	1963	110868	Gumrah|गुमराह
+czxdZj	f	1993	281583	The Substitute
+d+p0up	f	2018	447856	Pad Man
+d20Fp+	f	2001	453	A Beautiful Mind
+d4UZKo	f	2007	494056	Mumbaicha Dabewala
+d58Vmv	f	1988	45129	Salaam Bombay!|सलाम बॉम्बे
+d6wUFy	f	1960,1961	93610	Chaudhvin Ka Chand
+d85qVm	f	2012	182380	Carrossel
+d85qVm	s	2012	46150	Carrossel
+d9VeAq	f	2022	660046	Ponniyin Selvan: I|பொன்னியின் செல்வன் 1
+dAb4+Q	f	1997	326908	The Puzzling Challenge Letter of the Mysterious Thief Dorapan
+dCNMjN	f	1998	134446	Chachi 420
+dIw1jA	f	2026	1081010	Prahaar: The Ujjwal Nikam Story
+dMUJmF	f	2005	20390	No Entry|नो एन्ट्री
+dOY3+I	f	2012	85985	Ek Tha Tiger|एक था टाइगर
+dQRcVu	f	2019	554600	Uri: The Surgical Strike
+dVBaUg	f	2022	980167	Sarsenapati Hambirrao
+dYkOsq	f	2018	504080	Dhadak
+dZGEHo	f	1977	96158	Chala Murari Hero Banne
+dfqXqu	f	1977	197388	Dream Girl
+dg+DZ9	f	2008	20976	Mission Istaanbul
+dgGVm+	f	1997	597	Titanic
+dhPZxY	f	2026	1709391	Hanuman Ansh|हनुमान अंश
+djeqdN	f	1973	307788	Bada Kabutar
+dn1c6y	f	2010	114564	Shikshanachya Aaicha Gho
+dn20Xi	f	1960	82119	Anuradha|अनुराधा
+ds62Ex	s	2023	156888	Mask Girl|마스크걸
+duIRhN	f	2015	322039	Classmates|क्लासमेट्स
+dub8pm	f	2016	375290	Airlift|एयरलिफ्ट
+e/Vv6M	f	1992	555535	Ek Hota Vidushak|एक होता विदूषक
+e/ucyH	f	1982	96156	Arth
+e1cdUz	f	1991	238534	Lekin...
+e2TPkX	f	1973	21496	Bobby|बॉबी
+e3wmsz	f	1989	800822	Kalat Nakalat|कळत नकळत
+e8BrOM	f	1997	375289	Dharma Karma
+e8WzCl	f	2015	362136	Prem Ratan Dhan Payo|प्रेम रत्न धन पायो
+e8g0lA	s	2016	66465	The Kapil Sharma Show|द कपिल शर्मा शो
+eEXV8s	f	1997	326908	The Puzzling Challenge Letter of the Mysterious Thief Dorapan
+eF0Amc	f	1967	140426	Chandan Ka Palna
+eHHwxb	s	2014	71734	Kumkum Bhagya|कुमकुम भाग्य
+eJQGsH	f	2011	67109	Delhi Belly|देली बेली
+eJZbj+	f	2010	96398	Paan Singh Tomar|पान सिंह तोमर
+ePrjLy	f	1982	108343	Nikaah
+eRuN3l	f	2006	136542	Family|फैमिली: खून के रिश्ते
+eSTT3O	f	1960	83595	Parakh
+eSWpE3	f	2009	17059	Aa Dekhen Zara
+eTSDqn	f	1987	604175	Mera Karam Mera Dharam
+eV/TAu	f	1971	231449	Guddi|गुड्डी
+eVKM8C	s	2002	46260	Naruto|NARUTO -ナルト-
+eXIJQ5	f	2019	498448	Kesari
+eYFYvv	f	2012	100681	Shanghai
+eYP7BJ	f	2015,2016,2017	334543	Lion
+eZ85Yk	f	1986	700977	Gadbad Ghotala
+ebJxVp	f	1988	347711	Khatron Ke Khiladi
+eclv2K	f	2012	135718	OMG – Oh My God!|oh my long long donkey don
+efO9Ud	f	1987	118133	Ijaazat
+ehZgRU	f	1979	65804	Mr. Natwarlal
+enCDow	f	2010	525613	Chal Dhar Pakad
+eog9ol	f	2003	19625	Munna Bhai M.B.B.S.|मुन्ना भाई एम बी बी एस
+ep43tq	f	1991	529114	Paap Ki Aandhi
+eps8Mj	f	2016	426024	Ventilator
+eqLLZL	f	1959	53767	Kaagaz Ke Phool|कागज़ के फूल
+erMg9l	s	1973	47	El Chavo del 8|El Chavo del Ocho
+esFyPi	f	2003,2004	11820	Mona Lisa Smile
+et0EUq	f	2002	557	Spider-Man
+euFboo	f	1961	159439	Junglee|जंगली
+eyslcZ	s	1995	1146	Hum Paanch
+f1iV6f	f	1995	391811	Prem
+f27JmE	f	2016	383367	Sairat
+f3OGA1	f	2010	572520	Haapus
+f8QCWs	f	1932	495819	Ayodhyecha Raja|अयोध्येचा राजा
+f8Srhn	f	2023	1076141	Aatmapamphlet (Autobio-Pamphlet)|Aatmapamphlet
+fA5XzR	f	2012	37724	Skyfall
+fAsW4t	f	2005	227600	Dombivali Fast
+fByRTv	f	2015	362045	Bajirao Mastani|बाजीराव मस्तानी
+fDBW1F	f	2009	19616	New York
+fEvV8c	f	2011	78442	Mujhse Fraaandship Karoge
+fEza4r	s	2020	96420	Pokémon: Twilight Wings|薄明の翼
+fFGUVo	s	2019	86165	Four More Shots Please!
+fFKwEL	f	2021	721048	Bell Bottom
+fGAiFc	s	2019	114771	Kingdom Force
+fI9q8z	f	1981	71303	Umrao Jaan|उमराव जान
+fIQ7Wh	f	1983	113526	Agar Tum Na Hote
+fJD5VT	f	1988	859513	Saazish
+fK1VJ5	f	2003	117322	Footpath
+fKIdY0	f	2014	252841	Highway|हाईवे
+fKfTBW	f	1980	143844	Dostana
+fQa3mc	f	1984	221028	Khandhar|कंधार
+fRqiwP	f	2003	161834	Jhankaar Beats
+fSvy5Q	s	2013	82115	Ye Hai Mohabbatein
+fT7brG	f	1953	992905	Jeewan Jyoti
+fW5xPh	f	1962	48924	Main Chup Rahungi
+fWk7sf	f	1962	306156	Half Ticket
+fXZ5ug	f	1966	543969	Suraj
+fYcIej	f	1989	304082	Batwara
+fYwAlh	f	2009	523369	Ek Daav Dhobi Pachad
+faQ0MP	f	2019,2020	515001	Jojo Rabbit
+fbN27h	s	2021	93405	Squid Game|오징어 게임
+fbTcc0	f	1996	127768	Aatank
+fc/n2F	f	2011	58333	Tanu Weds Manu
+fesQMX	f	1993	33124	1942: A Love Story|1942: अ लव स्टोरी
+ff5tcW	f	2020	670027	Kaal
+ffLxtS	f	1978	552097	Naukri
+fq+04N	s	2016	68398	Dr. Romantic|낭만닥터 김사부
+fqcPGv	f	2006	21461	Lage Raho Munna Bhai|लगे रहो मुन्ना भाई
+fsDJMy	f	2018	541495	Mard Ko Dard Nahi Hota
+fskAjx	f	2007	2503	The Bourne Ultimatum
+fv0PPf	f	1959	720093	Chirag Kahan Roshni Kahan
+fvB9Rr	f	2001	411636	Bas Itna Sa Khwaab Hai|बस इतना सा ख्वाब है
+fvqIDZ	f	2003	1479878	Chimani Pakhar
+fzERNw	s	1997	2190	South Park|South America
+g0k3V/	f	2022	587412	K.G.F: Chapter 2
+g1xhTy	f	1974	159365	Benaam
+gAqIxG	f	2023	937020	Jailer|ஜெயிலர்
+gDOcH7	f	2014,2015	266038	Titli
+gEF6w8	f	2006	14395	Kabhi Alvida Naa Kehna|कभी अलविदा ना कहना
+gFsc0l	f	1971,1972	1051	The French Connection
+gMe4uZ	f	2007	69550	Kattradhu Thamizh|கற்றது தமிழ்
+gNZZrO	f	1984	213195	Raaj Tilak
+gNa2w+	f	2018	534780	Andhadhun|अंधाधुन
+gQq8Vm	f	1999	39347	Hello Brother|हैलो ब्रदर
+gV/MX6	s	2005	2316	The Office
+gX2qDg	f	1955	850863	Garam Coat
+gZ0DHI	f	1999	605787	Bindhaast
+gZN6+l	f	1975	551498	Dhoti Lota Aur Chowpatty
+gZyydc	f	2002	35907	Kaante|काँटे
+gaVHip	f	1956	48387	Chori Chori|चोरी चोरी
+gb+zDl	f	2010	26388	Buried
+gbnsE5	f	1974	432516	Prem Nagar
+gePsig	f	1960	44519	Mughal-e-Azam|मुग़ल-ए-आज़म
+ghHoKs	f	2020	603673	Laxmii
+ghsrR3	f	2014	276935	Ek Villain|एक विलन
+ghySgy	f	2017	460530	Indu Sarkar
+gnay9Z	f	1953	1216308	Sant Bahinabai|संत बहिणाबाई
+gofwLn	f	1991	1486549	Balidaan
+gpWYut	f	2016	408624	A Death In The Gunj
+gqxQDS	s	2021	127862	Grahan
+gtp+oc	f	2026	1213898	Border 2
+gtss0d	f	1992	45001	Deewana
+gzk0fu	f	2015	606050	Tu Hi Re
+h+39+u	f	2000	21614	Hera Pheri
+h+pfV+	f	1957	140422	Tumsa Nahin Dekha
+h18pV2	f	1964	1219029	Ya Malak|या मालक
+h3S9SB	f	2015	382959	Balkadu|बाळकडू
+h6y9i8	s	2016	95532	Carinha de Anjo
+hA3KwT	f	1999	39347	Hello Brother|हैलो ब्रदर
+hEnF7u	f	1977	304257	Immaan Dharam
+hEsvjQ	f	1995	93519	Karan Arjun|करन अर्जुन
+hGIX1Z	f	2010	340722	The Hangman
+hIbXaD	f	1959	241380	Navrang
+hIytAE	f	2003	39839	Baghban|बाग़बान
+hLTJ0x	s	2011	1399	Game of Thrones
+hOxBNa	f	2025	758923	Baaghi 4
+hPS1rp	f	1936	214742	Achhoot Kanya|अछूत कन्या
+hPqLAs	f	1987	413916	Loha
+hR5enr	s	2023	209265	Terra e paixão|Land of Desire
+hRHv/H	f	1957	265630	Kabuliwala|কাবুলিওয়ালা
+hXudMQ	f	2007,2008	7280	The Last Lear
+hYCjyH	f	2013,2014	109445	Frozen
+ha1oV5	s	2009	1435	The Good Wife
+hbCbW5	f	1975	307786	Pratigya
+hdedTN	f	1991	166017	Saudagar|सौदागर
+heEA4Q	f	2008	60239	Tahaan
+hgsrmt	f	1991	304087	Mast Kalandar
+hh++Sa	f	2023	1189493	Naal 2
+hhUz2I	f	2005	78701	Kisna: The Warrior Poet|किस्ना
+hiTGrI	f	1970	364973	Heer Raanjha
+hjK/ZH	s	2015	346675	Dil Dosti Duniyadari
+hkQJON	f	2007	14159	Come, let's dance|आजा नचले
+hlLkiP	f	2007	16283	Saawariya|सांवरिया
+hlYAJ8	f	2003	433718	Fun2shh... Dudes in the 10th Century
+hlZBYr	f	1984	129652	Jhootha Sach
+hmFjbz	f	2010	44565	Khatta Meetha
+hmTs5s	f	2025	1288748	Cactus Pears|Amar bajo las espinas
+hns9zr	f	1989,1990	403	Driving Miss Daisy
+ho5htV	f	1993	96147	Aankhen
+hq8HYu	f	1974	528443	Pocket Maar
+hqMJ/y	f	1992,1993,1994	881	A Few Good Men
+hvERm3	f	2000	407312	Shikari
+hvh3hT	f	1963	301173	Molkarin|मोलकरीण
+hwkRy4	s	2010	66219	The Daltons|Les Dalton
+hyG6ws	f	2015	353464	Talvar
+i/p/et	f	2008	12273	Singh Is Kinng|सिंह इज़ किंग
+i1vhut	f	2003	222955	Janasheen
+i1yUPV	f	2016,2017	360814	Dangal|दंगल
+i2PRV3	f	2008	31897	U Me Aur Hum
+i3TcAe	f	1982	21984	Angoor
+i6OfFG	f	1956	71284	C.I.D.
+iAEGM4	f	1958	1216750	Padada|पडदा
+iBFuSy	f	2015	315286	Astu
+iD8mH6	f	1968	185132	Mere Hamdam Mere Dost
+iDlfZQ	f	1980	54442	Do Aur Do Paanch|दो और दो पाँच
+iDqt+G	f	2021	534081	Sandeep Aur Pinky Faraar
+iGUwYI	f	1996	21566	Raja Hindustani|राजा हिन्दुस्तानी
+iJZhQc	f	2018	460868	The Accidental Prime Minister
+iKomK+	f	2016,2017	360814	Dangal|दंगल
+iLGhaF	f	1976	413892	Charas
+iLsecA	f	1988	994835	Libaas
+iOPBRJ	f	1974	108141	Rajnigandha
+iPQt36	f	1964	171195	Woh Kaun Thi?|वो कौन थी
+iQ1bHW	f	2008	16928	Black and White
+iQ7wkC	f	2020	584850	Tanhaji
+iR7sXQ	f	2016	614903	Nashibvaan
+iRCViU	f	2008	15864	Bachna Ae Haseeno|बचना ऐ हसीनो
+ia9bTa	s	2021	130780	Bigg Boss OTT
+ib94k+	s	2016	66857	Shooter
+ie5u20	f	1978	143975	Satyam Shivam Sundaram|सत्यम शिवम सुन्दरम
+if4+XB	f	2017	465642	Parmanu: The Story Of Pokhran
+igCiG6	f	1965	71299	Waqt|वक़्त
+ihHi1G	f	2011	68256	Stanley Ka Dabba
+in/ZZn	f	2026	1081010	Prahaar: The Ujjwal Nikam Story
+iugzA0	f	2023	920679	Zara Hatke Zara Bachke
+ivCMmM	f	1967	121594	Upkar
+ivmZFR	f	1990	304137	Pratibandh
+j095yq	s	2019	96421	Hostel Daze
+j1z5gm	f	1975	301161	Karava Tasa Bharava|करावं तसं भरावं
+j3GUQM	f	2006	33142	Vivah|विवाह
+j4bgOn	f	1989	700773	Thartharat
+j6iQAN	f	1979	44059	Baton Baton Mein|बातों बातों में
+j9nbBl	f	1997	33125	Border|बॉर्डर
+jDGbV3	f	1994	109028	Mohra|मोहरा
+jIBBRn	f	1969	213183	Talash
+jLPv8t	s	2015	224870	Shiva
+jTNzI5	f	2008	14394	Sarkar Raj|सरकार राज
+jTa946	f	1974	1032616	Har Har Mahadev
+jTcA/Q	f	1957	418648	Musafir
+jUk5fU	f	1999	354694	Agnisakshi|അഗ്നിസാക്ഷി
+jUpeSF	f	1997	160265	Koyla|कोयला
+jXhiCM	f	1934	278903	Amrut Manthan|अमृत मंथन
+jY2iCN	f	1979	303428	Khandaan
+jZLXha	f	2019	551688	Judgementall Hai Kya
+jb8GWJ	s	2011	40382	Diya Aur Baati Hum
+jbZk0m	f	1975	125216	Julie
+jbpQ6W	f	2010	158503	Natarang
+jc2Kpk	f	2005	11763	Bunty Aur Babli|बंटी और बबली
+jch07l	f	2011	86279	Fakta Ladh Mhana
+jdbjO/	f	1980	173728	Sparsh|स्पर्श
+jhcrZB	f	2013	218197	Thanga Meenkal|தங்க மீன்கள்
+jiVpXf	f	2023	872585	Oppenheimer
+jnmfcI	f	1972	265326	Reshma Aur Shera
+joCeOS	f	2008	40617	Abhiyum Naanum|அபியும் நானும்
+jrT07D	f	1981	159420	Yaarana
+jscBZW	f	2022	682401	Ek Villain Returns
+jtCDGX	f	2008,2022	155	The Dark Knight
+jw45Wn	f	2019	652460	Khari biscuit
+k/fWzX	f	2019	638665	Eeb Allay Ooo!
+k35LlQ	f	1991	55627	100 Days|100 दिन
+k3zKRZ	f	1967	297898	Hamraaz
+k5Dqgt	f	1987,1988	26371	Maurice
+k8gT2y	f	1962,1963	947	Lawrence of Arabia
+kB33/C	f	1973	48386	Achanak
+kCXrrj	s	2024	276075	Punha Kartavya Aahe
+kHkN5i	f	2014	259720	2 States|टू स्टेट्स
+kIS4L+	f	1978	308069	Phandebaaz
+kNy+FT	f	1962,1963	646	Dr. No
+kNy+FT	f	1978	33104	=
+kOhbPm	f	2001	64880	Tum Bin
+kQPoRA	f	1981	107226	Ahista Ahista
+kQjnBn	f	2001,2003	10757	Sometimes Happiness Sometimes Sadness...|कभी खुशी कभी ग़म
+kR4JAW	f	1982	324971	Khud-Daar
+kRAeeh	f	1983	103073	Ardh Satya|अर्द्ध सत्य
+kRqh3E	f	1994	103800	Vijaypath
+kTlAj3	f	1969	210923	Bhuvan Shome|भुवन सोम
+kW5bQR	f	2012	170854	Tukaram
+kWjxtR	f	2008	14072	Rab Ne Bana Di Jodi|रब ने बना दी जोड़ी
+kX1mep	f	1973	499236	Joshila
+kZs+av	s	1994	1668	Friends
+kf1yOh	f	2013	258686	Mangalashtak Once More
+kgt6S8	f	2023	1025067	Dream Girl 2
+khGYsY	f	2003	114813	Haasil
+khpJtq	f	1989	543385	Sikka
+klKylN	f	2007	285	Pirates of the Caribbean: At World's End
+klrmCz	f	1973	103558	Loafer
+knz8K5	s	2015	76791	Naagin
+kohawH	f	1990	65683	Dil|दिल
+kpYUi3	f	2020,2021	464052	Wonder Woman 1984
+krSS5r	f	1975	213729	Zameer
+ksGc4z	f	2013	1265765	A Journey of Samyak Buddha
+kv6lCZ	f	2023	885331	Gadar 2
+kw77pM	f	1992	45003	Raju Ban Gaya Gentleman|राजू बन गया जेंटलमैन
+kwP8Ea	f	2014	280690	Kick|किक
+kwYeUo	f	2008	19951	1920
+kz9VV+	f	1985,1987	232791	Mirch Masala|मिर्च मसाला
+kzozEP	f	1970	261016	Johny Mera Naam
+l1Mj1X	f	2007,2008	6589	Underdog
+l7G+Gt	f	2023	734253	Adipurush
+lEwhlp	f	2015	499196	Daagdi Chaawl
+lHIMUI	s	2011	96842	Trunk Train
+lHZ+Rm	f	2011	86718	7aum Arivu|ஏழாம் அறிவு
+lHa7Fy	f	2018,2019	543562	Bulbul Can Sing
+lKOb+t	f	2007	20129	Johnny Gaddaar|जॉनी गद्दार
+lKgdLp	f	2018,2019	496076	Zero
+lKuMXd	f	1988	61271	Tezaab|तेज़ाब
+lO/Tlj	f	1989	302435	Ashi Hi Banwa Banwi
+lPCQdJ	f	2011	653303	Shahanpan Dega Deva
+lQYNg0	f	1965,1966	412829	Yeh Raat Phir Na Aayegi
+lQlkUN	f	2018	1214371	Mahasatta 2035|महासत्ता २०३५ (चित्रपट)
+lRjhzF	f	2006	1491	The Illusionist
+lSGUD+	f	1976	1225036	Ha Khel Sawalyancha|हा खेळ सावल्यांचा
+lUCZsa	f	2017	439124	Baghtos Kay Mujra Kar
+lVch0s	f	2022	414906	The Batman
+lWVDOo	f	2001	107548	Chori Chori Chupke Chupke|चोरी चोरी चुपके चुपके
+lYFuA/	f	2010	359002	Daayen Ya Baayen
+ld53p8	f	2023	848116	Rocky Aur Rani Ki Prem Kahani|Rocky Aur Rani Kii Prem Kahaani
+lf6HD1	f	1977	192535	Kinara
+li6jw4	f	2006	339827	Thagapansamy|தகப்பன்சாமி
+liVT9P	f	1991	230435	Sadak
+ljDH/v	f	2008	14071	Dostana|दोस्ताना
+lnRtyT	f	2020	740866	Prashna
+loGpfk	f	2011	69775	Murder 2
+loZqcw	f	2009	23790	Magadheera|మగధీర
+lqSOJ4	f	2009	306406	Gaiir
+lsM/QR	f	1988	331192	Hatya
+luUtc2	f	2005	69636	Ghajini|கஜினி
+luUtc2	f	2008	14070	Ghajini|गजनी
+lurSwf	f	1985	352331	Tawaif
+lv/CIr	f	2019	301528	Toy Story 4
+lvv+7T	f	2002	165404	Humraaz
+lwiTRD	f	1992	101820	Junoon
+m/mXUR	f	2021	618911	Atrangi Re
+m0mLLN	f	2024	981773	The Story of Yuvraj and Shahajahan
+m1Wswn	f	1965	121610	Shaheed
+m2agLk	f	2014	287767	Mardaani
+m4CtLi	f	1969	306400	Do Raaste
+m4i5Y9	s	2004	441	Father of the Pride
+m53n5u	f	2008	32137	Dashavatar
+m53n5u	f	2025	1539455	Dashavatar
+m8dp1g	s	1991	9780	Rupert
+mD2+bU	f	2017	439128	Newton
+mD2ynh	f	2022	939411	Pawankhind|पावनखिंड
+mFKAdE	f	2008	9502	Kung Fu Panda
+mFwvOy	f	1968	340774	Neel Kamal
+mFxBql	f	1990	700927	Eka Peksha Ek
+mIxg5H	f	2014,2015	282631	The Admiral: Roaring Currents|명량
+mJ/uK/	f	1992	159655	Parampara
+mLBKby	f	2017	401552	Sachin: A Billion Dreams
+mP15LZ	f	1982	1359871	Do Dishayen
+mQXJ9Q	f	1987	26262	De Danadan|दे दणा दण
+mRW3hE	f	2006	46432	Woh Lamhe
+mTzHV7	f	1960	48388	Dil Apna Aur Preet Parai
+mWLc6m	f	2007	20742	Shootout at Lokhandwala|शूट आउट एट लोखंडवाला
+mZSVEt	f	1960	790749	Umaj Padel Tar|उमज पडेल तर
+mZgA75	f	2006	112309	Thiruvilaiyaadal Aarambam|திருவிளையாடல் ஆரம்பம்
+maPsN9	s	2020	246833	Majha Hoshil Na|माझा होशील ना
+mbLIjB	f	1990	482233	Hum Se Na Takrana
+mfwkBp	f	1976	147195	Maa
+mhABo1	f	1984	337497	Mohan Joshi Hazir Ho!
+mhUTAW	f	2016	363189	Aur Devdas
+mlflXB	f	2008	15532	Ek Vivaah... Aisa Bhi
+mmwhSM	f	1973	82177	Aaj Ki Taaza Khabar
+moHKoM	f	1990	532158	Pathar Ke Insan
+mpYTBi	f	1988	374949	Ganga Tere Desh Mein
+muHx7M	f	2005	87995	Ek Ajnabee
+muI8LZ	f	1957	82246	Ab Dilli Dur Nahin
+mv8Ax1	f	2012	84533	Ek Main Aur Ekk Tu
+mxhOlc	f	2003	21557	Hazaaron Khwaishein Aisi
+n00DgY	f	1971	393615	Sanjog|संजोग
+n01M2U	f	2012,2013,2014	118628	English Vinglish
+n25RDl	f	2019	616454	Mogra Phulaalaa
+n5T7cb	f	1969,1984	504390	The Gold Medal
+n61KmJ	f	2019	596178	Music Teacher
+n6VJ19	f	2003	107937	Bhoot|भूत
+n7Qyol	f	1993	112306	Thiruda Thiruda|திருடா திருடா
+n83oCq	f	1985	154311	Geraftaar
+n8kvmh	f	1977	38022	Amar Akbar Anthony|अमर अकबर एन्थोनी
+n9mXFf	f	1992,1993	8845	Under Siege
+nBY800	f	1966	1219432	Gurukilli|गुरुकिल्ली
+nCe28O	s	1986,1987	1990	Ramayan
+nD7uiV	f	2018	525399	Noor Jahaan
+nJTwAQ	f	2013	222430	Phata Poster Nikla Hero
+nNfubt	f	1997	166259	Virasat
+nNp/zf	f	2017	433327	Kirik Party
+nQUQbE	f	2000	302309	Baaghi
+nSaCp6	s	2013	61520	Sanjay and Craig
+nV3/90	f	2010	53284	Do Dooni Chaar
+nW4xum	f	1981	71301	Lawaaris|लावारिस
+nXfdYK	f	2011	74458	Mere Brother Ki Dulhan|मेरे ब्रदर की दुल्हन
+nXqxeT	f	2004	16566	Ab Tak Chhappan
+nauuSa	f	2022	539686	Shamshera
+nbB6mo	f	1981	306039	Krodhi
+nbB6mo	f	1990	591954	Kroadh
+nfHI65	f	1974	301662	Patthar Aur Payal
+nfkgGy	f	1976,1977	240307	Balika Badhu
+ngNf1A	f	1983	196846	Andhaa Kaanoon|अंधा कानून
+nhofGk	f	2026	1582770	Dhurandhar: The Revenge
+nmVODV	f	2008	115933	Anamika
+nmVlMJ	f	2007	38428	Gandhi, My Father
+ns7seX	f	1993	700930	Ghayaal
+nthx9C	f	1998,1999	2657	Pleasantville
+nu4Bd0	f	1984	143421	Baazi
+nvy6wa	f	1970	21466	Mera Naam Joker|मेरा नाम जोकर
+nwmoH0	f	2000	131940	Josh|जोश
+nzpLuj	f	1998	60397	Pyaar To Hona Hi Tha|प्यार तो होना ही था
+o/FSD7	f	2017	335984	Blade Runner 2049
+o0hnlA	f	1976	991468	Jeevan Jyoti
+o1VRH+	f	2006	493989	Shevri
+o4YFAq	f	2006	112309	Thiruvilaiyaadal Aarambam|திருவிளையாடல் ஆரம்பம்
+o7nEQx	f	2008	14467	Jaane Tu... Ya Jaane Na|जाने तू या जाने ना
+o9jm0b	f	2017	521315	Nude
+o9tMTJ	f	2020	598826	Sardar Udham|সর্দার উধম
+o9xTTY	f	1988	265651	Trishagni
+oDxKrv	s	2012	60334	Baal Veer
+oEZDdY	f	1958	37451	The Inn of the Sixth Happiness
+oJTuyB	f	2013	205022	Chennai Express
+oNNA2J	f	1995	160247	Zamaana Deewana|ज़माना दीवाना
+oOG7ag	f	2013	168114	Murder 3
+oPqVfS	f	1965	306161	Kaajal
+oQ3e07	f	1997	370645	Yeshwant
+oU18Bf	f	1982	259042	Bazaar
+oUZHaU	f	1972	586183	Bansi Birju
+oW+bz7	f	2021	660042	The Big Bull
+oXZ6gT	f	1985	633540	Awara Baap
+oXoLbf	f	2014	547203	Swami Public Ltd.
+oZwGAm	f	2025	1291608	Dhurandhar|دهوراندار
+ocjFyP	f	2003	22	Pirates of the Caribbean: The Curse of the Black Pearl
+ocqCKR	f	2013	278337	Lagna Pahave Karun
+odeH1Y	f	2022	858485	Kantara
+of3D6y	f	1974	304658	Avishkaar
+oiqL1m	f	1993	32295	Khalnayak|खलनायक
+ojYhPB	f	2007	5174	Rush Hour 3
+ojvPyW	f	1985	96112	Arjun
+oldNG8	f	2021	744991	Tribhanga|Tribhanga: Tedhi Medhi Crazy
+omfrfc	f	1989	505426	Shehzaade
+oopHVS	f	1995	21570	Rangeela|रंगीला
+opED7P	f	2005	304633	Sarivar Sari
+opLAMc	f	1975	107564	Mausam
+otzD5R	s	2020	107588	Aashram
+owKjMx	f	1990	604062	Azaad Desh Ke Gulam
+oxiX4m	s	2020	107451	Masaba Masaba
+p+SRoZ	f	2005	20623	Page 3
+p/rL/g	f	2019	643807	Ramprasad Ki Tehrvi
+p/sUkY	f	1980	307193	Apne Paraye
+p083EO	f	2007	1242164	Jaane Bhi Do Yaaron
+p8HRJx	f	1981	306039	Krodhi
+p8hRuK	f	2014	1667451	Por Baazar
+p9UsFI	f	1985	54654	Meri Jung
+pBPwpe	f	1969	3116	Midnight Cowboy
+pDekm6	f	1970	172671	Khilona
+pEeAh9	f	1965	82199	Bhoot Bungla
+pJ4IQ0	f	1999,2000	863	Toy Story 2
+pJH9As	f	1992	33202	Jo Jeeta Wohi Sikandar|जो जीता वही सिकन्दर
+pSFZrU	f	1968	198674	Aankhen
+pVH8gX	f	2004	19491	Kyun! Ho Gaya Na...|क्यूँ ! हो गया ना
+pXLeb6	f	2012	135469	Shirin Farhad Ki Toh Nikal Padi
+paE3n6	f	1982	504404	Rajput
+pbamto	f	2006	31983	Fear is necessary|डरना जरूरी है
+pkVREi	f	2010	44549	Peepli Live|पीपली लाइव
+pmQ2Bd	s	1980	282382	Dinheiro Vivo
+pnTjR9	f	1999	332910	Hu Tu Tu
+powB60	s	2024	247885	Papás por conveniencia
+pskQs+	f	1979	377063	Amar Deep
+puXGyG	f	2015	316654	Bombay Velvet|बॉम्बे वेलवेट
+q+tTOP	f	2020	594669	Baaghi 3
+q1JfKU	f	2022	882826	An Action Hero
+q2+s3r	s	2022	99966	All of Us Are Dead|지금 우리 학교는
+q2D6No	f	1989	528098	Nafrat Ki Aandhi
+q4N1aH	f	1997	79982	Yes Boss
+q52XcY	f	1961,1962	1725	West Side Story
+q5NjlB	f	1991	703444	Kohraam
+q87a+n	s	1978	18222	BBC Television Shakespeare
+qACcHD	f	2015,2016	358893	Angry Indian Goddesses
+qC/qo1	f	1983	171004	Mandi
+qDPv9t	f	2008	15467	Kismat Konnection
+qEYW76	f	2013	241882	Ankhon Dekhi|आंखों देखी
+qEwxPp	f	1972	172681	Anuraag
+qHVnpe	f	2014	307583	Mumbai Delhi Mumbai
+qI9SVP	f	2010	495795	Aata Pita
+qNud46	f	1974	922540	Mere Saath Chal
+qQCiic	f	1989,1990	403	Driving Miss Daisy
+qTSH8Z	f	1991	340775	Indrajeet
+qWig+0	f	1993	54814	Hum Hain Rahi Pyar Ke|हम हैं राही प्यार के
+qWxYms	f	1956	305919	Yasmin
+qcJMlm	s	1969	502	Sesame Street
+qdzJso	f	1977	695952	Kissa Kursi Ka
+qfgedS	f	2008	23848	Halla Bol
+qiJjyU	f	1971	231449	Guddi|गुड्डी
+qijCLj	f	1987	249914	Pestonjee
+qjaV8N	f	2019,2026	299534	Avengers: Endgame
+qkd2nT	f	1990	309671	Sailaab
+ql3OgU	f	2010	50099	Break Ke Baad
+qoALEG	f	2020	839684	Vegali Vaat|वेगळी वाट
+qodBAz	s	2011	34307	Shameless
+qrSNsV	f	2003	10327	Legally Blonde 2: Red, White & Blonde
+qs5ls/	f	1967,1968	307322	Baharon Ke Sapne
+qt5pVK	f	1963	306146	Dil Ek Mandir
+qu0Yat	f	1991	1544164	Chaukat Raja
+quE1fK	f	2015	352173	Drishyam|दृश्यम्
+quWc4B	f	1992	162066	Muskurahat
+qx+mPU	f	2005	33081	Paheli|पहेली
+qyejIo	f	1981	495820	Baseraa
+qywVOj	f	1996,1997	409	The English Patient
+r+Aa2u	f	1963	700969	Mohityanchi Manjula
+r+Jkxy	f	2010	44050	Madrasapattinam|மதராசபட்டினம்
+r/gWft	f	2000,2006	11518	Mohabbatein|मोहब्बतें
+r2Eh6U	f	2028	1485839	Elden Ring
+r2J4O+	f	2004,2005	4251	Veer-Zaara|वीर-ज़ारा
+r2nyEK	f	2013	230846	Fandry
+r31N2J	s	1992	90576	Aap Ki Adalat
+r3uhN1	f	1962	377498	Bees Saal Baad
+r81kzt	f	1978	172687	Main Tulsi Tere Aangan Ki
+rBMfOy	s	2016	65529	Trepalium
+rDIwOl	s	2020	113457	Mismatched
+rGGDP9	f	1977	261156	Kitaab
+rGdqBV	f	2021	599925	Shershaah
+rHAI7r	f	2007	14159	Come, let's dance|आजा नचले
+rK+iGY	f	2007	20413	Dhamaal
+rKrsXv	f	2008	117134	Bombay to Bangkok
+rL2wXi	f	2001	262120	Zubeidaa|ज़ुबेदा
+rMQPAB	f	1980	60730	Khubsoorat|खूबसूरत
+rNTMdM	f	2010	224714	Kshanbhar Vishranti
+rNdEVs	f	1983	304713	Jaani Dost
+rSgSoM	f	2018	353081	Mission: Impossible – Fallout
+rTWv+0	f	2018	527851	Kuchh Bheege Alfaaz
+rTnHGD	f	2018	432527	Padmaavat|पद्मावत
+rUfCSq	f	2002	498713	23rd March 1931: Shaheed
+rW1zMN	f	1999	1631037	Gharabaher
+rWlZqk	s	2003	15785	Hatim
+rY+McO	f	1985	674834	Rao Saheb
+rZ8zVy	f	1980	14478	Alibaba Aur 40 Chor|अलीबाबा और चलीस चोर
+rbbalU	f	2002	21982	Aankhen
+rdyYQe	f	2008	117134	Bombay to Bangkok
+reXP9R	f	1952	164284	Anand Math
+rfivqW	f	1998	238531	Hazaar Chaurasi Ki Maa
+rkfQyX	f	1964	115235	Yaadein|यादें
+rvbOeU	f	1971	103865	Mera Gaon Mera Desh
+rwk2g4	f	2005	9928	Robots
+s36Tw4	f	1950,1951,1952	548	Rashomon|羅生門
+s4gOPF	f	1983	231799	Razia Sultan
+s5M/W+	f	2001,2002	480	Monsoon Wedding
+s7F8QK	f	2008	14546	Golmaal Returns
+s8hg1m	f	1989	347634	Khayal Gatha
+s9c9wV	f	2021,2022	745881	The Medium|ร่างทรง
+sABwdC	f	1976	1366	Rocky
+sBKRmY	f	1976	410336	Bairaag
+sCjy7U	f	1998	103048	China Gate|चाइना गेट
+sD8Lf4	f	1974	47861	Kora Kagaz
+sGuu6q	f	2022,2023	962571	Joyland
+sJ9vXa	f	2017,2018	441875	Toilet - Ek Prem Katha
+sK0M9f	f	1999	441139	Hindustan Ki Kasam|हिन्दुस्तान की कसम
+sKc4ox	f	1999	62883	Hum Saath-Saath Hain|हम साथ साथ हैं
+sMSBSP	f	2015	323517	Badlapur|बदलापुर
+sQZRxS	f	2016	412849	Kanha
+sVOjFZ	f	2014	307342	Sanngto Aika
+sWC3W6	f	2008	19672	Rock On!!|रॉक ऑन!!
+saTf9W	f	1977	78819	Bhumika|भूमिका
+seaHaV	f	2015	382960	Mumbai-Pune-Mumbai 2
+shmXCU	f	1993	138934	Damini
+sjBIlF	f	1973	183654	Garm Hava|गर्म हवा
+sojvPB	f	1987	746	The Last Emperor
+ss6l9T	s	1992	104237	Idiot
+stkJY3	f	1988	1738838	Soorma Bhopali
+sw+x8W	f	1972	82439	Parichay
+swpyQQ	f	2006	15412	Khosla Ka Ghosla|खोसला का घोसला
+sx+84W	f	1997	8916	Antz
+t/PoKn	f	2013	204435	Krrish 3|कृष ३
+t2dmhW	f	2007	25638	Laaga Chunari Mein Daag|लागा चुनरी में दाग
+t4yopn	f	2021	802403	Ajeeb Daastaans
+t6TjrQ	f	1994	712	Four Weddings and a Funeral
+tBQzPg	f	2001	808	Shrek
+tEXNYV	f	2025	1383072	Mahavatar Narsimha|महावतार नरसिंह
+tTFGLI	f	2007	69634	Vel|வேல்
+tYTpSA	f	1974	307405	Roti
+tYaUOg	f	1986	700962	Amhi Doghe Raja Rani
+tcNvlZ	s	2016	65494	The Crown
+tcXFtG	f	2009,2013	20453	3 Idiots|थ्री ईडियट्स
+tdn7tA	f	2019	652601	Hirkani
+tdpX1w	f	2006	956	Mission: Impossible III
+thddUZ	f	2010	313646	Mumbai-Pune-Mumbai
+tluzU5	f	1973	464591	Keemat
+tnY53C	f	1987	41903	Mr. India
+toRe2s	f	2019	621974	Rampaat
+tprbKX	f	2009	16344	Luck by Chance|लक बाय चांस
+tsf07i	f	2006	8453	Fanaa|फ़ना
+tuObNp	f	2023	872906	Jawan
+tw7IN7	f	2020	759084	Doctor Doctor
+twrOUj	f	2000	41381	Pukar
+txLGx4	f	2004	276094	Uttarayan
+tzgNon	f	1975	991196	Do Jhoot
+u1MH3K	f	1978	644671	Sarvasakshi
+u1Mtsr	f	1999	166013	Sirf Tum
+u1pQhG	f	2007	19025	Bhool Bhulaiyaa|भूल भुलैया
+u27tme	f	1979,1980	9659	Mad Max
+u2cDMX	f	1996	166871	Saajan Chale Sasural
+u4xECC	f	2007	59872	Pokkiri|போக்கிரி
+u6eYQL	f	1977	38022	Amar Akbar Anthony|अमर अकबर एन्थोनी
+uAME91	f	1964	326781	Haqeeqat
+uAZidL	f	1964	172658	Dosti
+uAct7/	f	1954	33544	Boot Polish|बूट पॉलिश
+uAwqUS	s	2021	245281	Pahile Na Mi Tula
+uB65/1	f	2008	16537	Mumbai Meri Jaan
+uC3T7q	f	1955	420829	Vachan
+uFGKV7	f	1972	35751	Seeta Aur Geeta|सीता और गीता
+uHRFM9	f	1976	495784	Aaram Haram Aahe|आराम हराम आहे
+uKNJW5	s	2022	210195	The Playlist
+uKzt+O	f	1994	13	Forrest Gump
+uL30UD	f	2018	470641	Mukkabaaz
+uNJM8+	f	2010	27573	The Bounty Hunter
+uNlnLB	f	1963	82595	Bandini
+uO/d9n	f	1972	950452	Jaban
+uPEQWx	f	2001	14752	Dil Chahta Hai|दिल चाहता है
+uPRitx	f	2019	581361	Badla
+uRQiqR	f	1983	680902	Gupchup Gupchup|गुपचूप गुपचूप
+uT/IEn	f	2008	232710	Don Muthu Swami
+uT2Pxe	f	2010	33556	Ishqiya
+uTVwax	f	2006	21173	Death of a President
+uVYN2D	f	1985	173735	Ram Teri Ganga Maili
+uW3o8c	f	2007	59872	Pokkiri|போக்கிரி
+uYrDMc	f	2018	541547	Shikari
+uZAnkA	f	1980	183659	Qurbani
+uaal48	f	2016	538321	Fugay
+udQReT	f	1991	274	The Silence of the Lambs
+ue1l81	f	1985	232794	Ghulami
+uevp4p	f	2002	21982	Aankhen
+ufmChp	f	2023	1110814	Ghar Banduk Biryani
+ug3C51	f	2014	290815	Court
+uipqEV	f	1976	242826	Manthan|मंथन
+ulC8S6	f	2008	13123	Aamir
+ulEatH	f	1950	11224	Cinderella
+ulyZRJ	f	2008	14073	Jodhaa Akbar|जोधा अकबर
+unVfgW	f	2004	41252	Raincoat|रेनकोट
+uoAbjU	f	2014	305594	Elizabeth Ekadashi
+uoM+Ty	f	2010	77745	Zenda
+up8PVb	s	2019	93352	The Family Man
+uqAB9G	f	1965	309214	Arzoo
+usMdQM	f	1955	1216332	Bhalyachi Duniya|भल्याची दुनिया
+utEx9U	f	2010	35687	Love Sex aur Dhokha
+uw1fhN	f	1937	408	Snow White and the Seven Dwarfs
+uwl5Sw	f	2016,2018	413727	Mukti Bhawan
+ux7w8R	f	2014	254171	Bewakoofian
+uyaGxV	f	2004	43410	Yuva|युवा
+v0e1mI	f	1970	319955	Jeevan Mrityu|जीवन मृत्यु
+v1b9LC	f	1987	895261	Kaun Jeeta Kaun Haara
+v4vYQ/	f	1994	8587	The Lion King
+v4vYQ/	f	2019,2021	420818	The Lion King
+v7SAI3	f	1978	33461	Shalimar
+v8zL9t	f	2016	361249	Nil Battey Sannata
+v9Hwmf	f	2014	289781	Poshter Boyz
+vBf5nU	f	2007	192675	Eklavya: The Royal Guard|एकलव्य
+vIvmMe	f	1998	588993	Zulm-O-Sitam
+vJr81Z	s	1975	4331	Wonder Woman
+vK8dGc	f	1990	267500	Pyaar Ka Karz
+vLIZNm	f	2004,2005	1640	Crash
+vLIZNm	f	2006	32740	Krrish|कृष
+vNmgTO	f	2005	227600	Dombivali Fast
+vPke4V	f	2018	596120	Wagherya|वाघेर्य
+vTq3fF	f	2018	527666	X Videos|X வீடியோக்கள்
+vVC7eE	f	1989	363022	Eeshwar
+vVKqLl	f	1998	21502	Satya
+vWv01z	f	2005,2006	142	Brokeback Mountain
+vYzg2M	f	1976	302154	Fakira
+va9hHE	f	1961,1962	307864	Aas Ka Panchhi
+vbsJnw	f	2019	496243	Parasite|기생충
+vf/Oiu	f	1990,1991	581	Dances with Wolves
+vfekiQ	f	2016	398535	Udta Punjab
+vtQrM7	f	2013	191714	The Lunchbox|Dabba
+vwk/9x	f	1996	544266	Fareb
+vy4fIy	f	2022	607145	Rocketry: The Nambi Effect
+vyHAwl	f	1954	422750	Mahatma Phule
+vyJHdb	f	1991	331311	Farishtay
+w0ZnTj	f	2013	215776	Madras Cafe|मद्रास कैफ़े
+w5NSFl	f	2007	23767	Billa|பில்லா
+w5jbXJ	f	2019	577332	Panipat
+w61qOo	f	2006	20092	Corporate
+w89OV0	f	2009	99619	Kunguma Poovum Konjum Puravum|குங்குமப்பூவும் கொஞ்சும் புறாவும்
+w9N0Nn	f	2015	381070	Loev
+wB1SHM	s	2020	111086	Bad Boy Billionaires: India
+wDn2xx	f	2023	888710	OMG 2 – Oh My God! 2
+wDwBVz	s	1980	19521	The Wonderful Adventures of Nils|ニルスのふしぎな旅
+wGWpB0	s	2022	154911	Além da Ilusão
+wI0uc+	s	2024	238419	Killer Soup
+wJ4sSd	f	2026	1196946	Ikkis
+wPItxg	f	2013	989883	Samhita
+wQqoVR	s	2019	89113	Kota Factory
+wUsldP	f	1997	13986	Dil To Pagal Hai|दिल तो पागल है
+wVugT7	f	2009	268283	Gandha
+wWlhcz	f	1983	62803	Hero
+wXgXuc	f	1997	29988	Ishq|इश्क
+wY8deu	f	2013	206324	Bhaag Milkha Bhaag|भाग मिल्खा भाग
+wZ2kcl	f	1987	302546	Mard Ki Zabaan
+wbq/m2	f	2010	40777	I Hate Luv Storys|आई हेट लव स्टोरी
+wjF78s	f	2018	299536	Avengers: Infinity War
+wlz0AW	s	2024	236356	Family Matters|가족계획
+woPbjF	f	2014	485229	Vitti Dandu
+wp/mKt	f	1973	391726	Jheel Ke Us Paar
+wt1YOc	f	1988	262034	Hero Hiralal|हीरो हीरालाल
+wtr0nt	f	1974	464020	International Crook
+wvdg/q	f	1957	917	Mother India|मदर इण्डिया
+wxBjQi	f	2021	653457	Mimi
+wxo4Fc	f	1974	128684	27 Down
+x+CuzJ	f	2022	743563	Vikram
+x+RHSm	f	1995	334308	Doghi
+x/6XQU	f	1984	132338	Saaransh|सारांश
+x7Lhf0	f	1960	71296	Jis Desh Men Ganga Behti Hai|जिस देश में गंगा बहती है
+x9fwM9	s	2017	76530	Price of Passion|Siyah Beyaz Aşk
+x9xmLO	f	2006,2007	9948	The Fox and the Hound 2
+xBPo3f	f	1974	604182	Sagina
+xBgjIE	f	1993	1734566	Enga Thambi
+xCRxif	f	1990	71308	Ghayal|घायल
+xGlyBA	f	1954	307578	Mirza Ghalib
+xI+guj	f	2000	211277	Dhai Akshar Prem Ke|ढ़ाई अक्षर प्रेम के
+xIqw6k	f	1992	320714	Yeh Raat Phir Na Aayegi
+xJCoEl	f	1960	59239	Meghe Dhaka Tara|মেঘে ঢাকা তারা
+xKwjLR	f	1979	86291	Manzil
+xMnsCc	f	2024	1118224	Maharaja
+xO0u08	f	1996	66292	Agni Sakshi
+xS+LIi	f	2001	33457	Nayak|नायक
+xSpVAR	f	2020	786026	Kesari
+xYqfMG	f	1974	307368	Amir Garib
+xaOgfd	f	2008	69568	Dhaam Dhoom|தாம் தூம்
+xajz3c	f	2012	102632	Rowdy Rathore|रावड़ी राठौर
+xbJffh	f	2015	330065	Timepass 2
+xccEOa	f	2005	19636	Garam Masala|गरम मसाला
+xe07k8	f	2016	413543	Dear Zindagi
+xgiidN	f	2009	14161	2012
+xi6Kzd	f	1993	35053	Darr|डर
+xi6Kzd	f	2006	44827	Dor|डोर
+xiSxv+	f	1978	307365	Gaman
+xjJnA4	f	2020	605116	Project Power
+xjK51Y	s	2004	3406	ReGenesis
+xjKDyX	f	2011	495782	Mala Aai Vhhaychy!
+xmSiw9	f	1980,1981	16619	Ordinary People
+xn02jz	f	2017	460844	Tumhari Sulu
+xp5+Eq	f	1988	124595	Khoon Bhari Maang|खून भरी माँग
+xpHNiH	f	1987	746	The Last Emperor
+xrIJQM	f	1967	1220510	Chimukala Pahuna|चिमुकला पाहुणा
+xtc+ji	f	2015	495804	Aga Bai Arechyaa 2
+xv/S1A	f	1955,1958	5801	Pather Panchali|পথের পাঁচালী
+xvS37g	f	2013	192558	Aashiqui 2|आशिकी 2
+xw4fqH	f	1993	43971	Aaina
+xx1RBF	f	2006	1107828	Saade Maade Teen
+y+C7Kg	f	2010	71562	I Am Kalam
+y+yzHG	f	2023	575264	Mission: Impossible – Dead Reckoning Part One|Mission: Impossible - Dead Reckoning
+y2UvPe	f	1979	30627	Kaala Patthar|काला पत्थर
+y4UmLR	f	1960	44519	Mughal-e-Azam|मुग़ल-ए-आज़म
+y6T9Bb	f	2019	570910	Thackeray
+y6p1TB	f	1998,1999	1934	Shakespeare in Love
+y6t+cl	f	2011	79464	Rockstar|रॉकस्टार
+y77Qxl	f	2021	592508	Sooryavanshi
+y9MwsR	f	1979	653299	Sinhasan
+yBAaZA	f	2000	277700	Tera Jadoo Chal Gayaa
+yD8jv4	f	1992	79731	Suraj Ka Satvan Ghoda|सूरज का सातवाँ घोड़ा
+yE1Yst	f	1982	496526	Badle Ki Aag
+yJkSTb	s	1988	12605	Mahabharat
+yLt95I	f	2018	1183133	Asehi Ekada Vhave
+yMAXuD	f	2023	1182389	Boyz 4
+yNFYPI	f	1975	108377	Dharmatma
+yQTBmz	f	2006	701079	Matichya Chuli
+yRdJMk	f	1991	280	Terminator 2: Judgment Day|Terminator 2
+yT8C9e	f	1988,1989	380	Rain Man
+yTnQYf	f	1987	746	The Last Emperor
+yY2J9h	f	2018,2024	538858	Tumbbad
+yZ1gci	f	2005	28805	Apaharan
+ygQfx2	f	2000	7443	Chicken Run
+yhDgGn	f	1988,1989	12233	Oliver & Company
+yi4UTP	f	1991	280	Terminator 2: Judgment Day|Terminator 2
+yjvvQ7	f	2014	304744	Rama Madhav
+yliXfw	f	2017	392271	Rangoon
+yluWmK	f	1991	380593	Akayla
+ynSQDk	f	1965	301196	Sadhi Mansa
+ynonTZ	f	2003,2004	4254	Kal Ho Naa Ho|कल हो ना हो
+yrppgI	f	2003,2004	122	The Lord of the Rings: The Return of the King
+ytFTEU	f	2015	323053	Jai Jawaan Jai Kisaan|जय जवान जय किसान
+yuwIrM	s	2015	65334	Miraculous: Tales of Ladybug & Cat Noir|Miraculous, les aventures de Ladybug et Chat Noir
+z+2g3a	f	2018	803202	Once More
+z+dz4c	f	1984	306336	Aaj Ki Awaaz
+z/6GnN	f	2004	543905	Aga Bai Arrecha!
+z2MMGC	f	2017,2018	350312	Baahubali 2: The Conclusion|பாகுபலி 2
+z2r5lc	f	2018	553979	Boyz 2
+z5wc2+	f	2007	14163	Chak De! India
+z65qtE	f	1996	166229	Papa Kehte Hai
+z9xprS	f	1982	401762	Bemisal
+zB0JMP	f	2023	1117411	The Kerala Story
+zC2pU0	f	2014	249677	Timepass
+zClCpz	f	1974	925268	Chhote Sarkar
+zFPBgI	f	2007	20742	Shootout at Lokhandwala|शूट आउट एट लोखंडवाला
+zGLPs4	f	1989	304082	Batwara
+zHV+a3	f	2021	879142	Godavari
+zNNI8r	f	2001	166253	Pyaar Tune Kya Kiya
+zNxzX8	f	2009,2022	19995	Avatar
+zP07jd	f	2023	1146339	Baipan Bhari Deva
+zQDyZt	f	2014	264085	Bhoothnath Returns
+zZiQG5	f	2018	507964	Gulabjaam
+zc5/9a	f	1996	206573	Sardari Begum
+zdXQhb	f	2014,2025	157336	Interstellar
+zdYYW2	f	1956	301100	Basant Bahar
+zf1P6R	f	1987	302422	Aag Hi Aag
+zgLlZL	f	2005	19636	Garam Masala|गरम मसाला
+zi/jma	f	2016	415358	Pink
+zk80sD	f	1995,1996	8844	Jumanji
+zkiKBn	f	1994	13	Forrest Gump
+zktCOu	f	1985,1986	606	Out of Africa
+zo6j+9	f	2003	506396	Anahat
+zou4Ot	f	1985,1986	10303	The Jewel of the Nile
+zpuM0R	f	1971	402050	Anubhav
+zq7TiQ	f	1985	192534	Faasle
+zqCGGE	f	2009	740828	Vartul|Circle
+zr6lzd	f	2008	20358	Yuvvraaj|युवराज
+zw6Tqa	f	1990	591954	Kroadh
+zwVCz+	f	1958	172291	Talaq
+zybh5R	f	1997	131775	Tamanna
+# end
