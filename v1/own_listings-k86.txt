@@ -6026,7 +6026,6 @@ AFRICA|tracemziki	tracemziki.gh
 AFRICA|tracemziki	saftracemziki.ug
 AFRICA|telemundo	telemundo.ug
 AFRICA|telemundo	telemundo.gh
-AFRICA|supersportfootball	supersportfootball.za
 AFRICA|supersportfootball	supersportfootballafrica.ug
 AFRICA|supersportfootball	supersportfootballafrica.gh
 4K|skysportmainevents	sky.sports.main.event.ie
@@ -6589,7 +6588,6 @@ ARAB|cnbc	cnbc.hd.uk
 ARAB|cnbc	cnbc.ro
 ARAB|cnbc	cnbc.pt
 ARAB|arthekayat	arthekayat1.sa
-AFRICA|supersportgolf	supersportgolf.za
 AFRICA|mnetmovie3	mnetmovies3.ug
 4K|sportsnet1ca	sportsnetone.ca
 4K|sportsnet1ca	sportsnet.one.ca2
@@ -6806,6 +6804,8 @@ MY|hbofamily	hbo.family.(hd).sg
 MY|hbofamily	hbo.family.hk
 ES|mplusligadecampeones	mplusligadecampeones.es
 ES|mplusligadecampeones	mligadecampeones.es
+ES|mplusligadecampeones	movistar.liga.de.campeones.es
+ES|mplusligadecampeones	m+ligadecampeones.es
 AU|abcnews	abcnews.au
 VIP|astrocricket	astrocricket.in
 HU|tv2klub	tv2klub.sk
@@ -7129,4 +7129,36 @@ IN|udayamusickannada	sun.udaya.music.in
 IN|zeesalaam	salaam.tv.in
 IN|zeesalaam	salaamtv.in
 US|jus1	jus.one.hd.in
+GR|ept2	ερτ2.hd.gr
+GR|ept2	ert2.gr
+US|lasexta	lasexta.es
+US|maschic	amcseries.co
+US|maschic	amcseries.gt
+US|maschic	amcseries.mx
+US|maschic	amcseries.uy
+US|telehit	canal.telehit.ar
+US|telehit	canal.telehit.cr
+US|telehit	canal.telehit.ec
+US|telehit	canal.telehit.mx
+US|gol	gol.tv.us2
+US|univisiontlnovelas	univision.tl.novelas.us2
+US|univision	univision.network.hd.us2
+US|universo	universo.hd.us2
+US|unimas	unimas.us2
+US|tudn	tudn.us2
+US|nuestratelenoticias24	ntn24.us2
+US|ntn24	ntn24.us2
+US|natgeomundo	nat.geo.mundo.us2
+US|mtvtr3s	tr3s:.mtv,.musica.y.mas.us2
+US|mega	mega.tv.hd.us2
+US|history es	history.channel.en.español.us2
+US|foro	n+.foro.us2
+US|espndeportes	espn.deportes.hd.us2
+US|discoveryen es	discovery.en.español.us2
+US|discovery es	discovery.en.español.us2
+US|cnn es	cnn.en.español.us2
+US|beinsporten es	bein.sports.en.español.hd.us2
+US|bandamax	bandamax.us2
+US|atreseries	atreseries.us2
+US|antena3	antena.3.internacional.us2
 # end

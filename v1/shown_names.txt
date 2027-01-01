@@ -3756,4 +3756,26 @@ US|news12thebronx	News12 Bronx
 UY|montecarlo	Canal 4
 VN|haugiang	Can Tho TV 2
 VN|travinh	Vinh Long TV 5
+US|maschic	AMC Series
+US|universo	Universo
+US|unimas	UniMás
+US|nuestratelenoticias24	NTN24
+US|ntn24	NTN24
+US|mtvtr3s	TR3S
+US|espndeportes	ESPN Deportes
+US|discoveryen es	Discovery en Español
+US|beinsporten es	beIN SPORTS en Español
+TR|tv8	TV8
+TR|trtworld	TRT World
+TR|trtbelgesel	TRT Belgesel
+TR|trtavaz	TRT Avaz
+TR|tlc	TLC
+TR|kanal7	Kanal 7
+TR|discovery	Discovery Channel
+TR|beyaz	Beyaz TV
+TR|atv	ATV
+TR|anews	A News
+TR|akit	Akit TV
+ES|mplusligadecampeones	M+ Liga de Campeones
+CM|canal2inter	Canal 2 International
 # end
