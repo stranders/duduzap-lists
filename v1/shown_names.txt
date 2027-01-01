@@ -3744,4 +3744,11 @@ US|news12thebronx	News12 Bronx
 UY|montecarlo	Canal 4
 VN|haugiang	Can Tho TV 2
 VN|travinh	Vinh Long TV 5
+US|attsportsnetpittsburgh	SportsNet Pittsburgh
+NZ|skynzespn2	ESPN 2
+NZ|skynzespn	ESPN
+NZ|skyespn2	ESPN 2
+NZ|skyespn1	ESPN
+NZ|skyespn	ESPN
+CA|rogerssportsnet1	Sportsnet One
 # end
