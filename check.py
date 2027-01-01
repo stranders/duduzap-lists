@@ -110,6 +110,8 @@ LOCAL_FILE = re.compile(r"official_local_[a-z]{2}\.txt$")
 LOCAL = "local names"
 LEARNED_FILE = re.compile(r"official_(?:learned|posters)_(films|series)\.txt$")
 LEARNED = "learned names"
+LEARNED_LOCAL = "learned names by language"
+LEARNED_LOCAL_LINE = re.compile(r"([a-z]{2}\t[fs]\t\d{1,9})\t((?:!?[A-Za-z0-9+/]{6})+)(?:\t(\d{4})\t([^\t]+))?$")
 LEARNED_LINE = re.compile(r"(\d{1,9})\t((?:[A-Za-z0-9+/]{6})+)$")
 LOCAL_LINE = re.compile(r"([A-Za-z0-9+/]{6}\t[fs])\t(\d{4}(?:,\d{4}){0,2})\t(\d{1,9})\t([^\t]+)$")
 FEWEST_LOCAL = 300
@@ -190,6 +192,8 @@ def kind_of(name):
         return GENRES
     if LOCAL_FILE.match(name):
         return LOCAL
+    if name == "official_learned_local.txt":
+        return LEARNED_LOCAL
     if LEARNED_FILE.match(name):
         return LEARNED
     if name == "shown_names.txt":
@@ -300,6 +304,19 @@ def entries(text, kind):
                 faults.append(f"line {n}: not 'number TAB keys'")
             elif m[1] in out:
                 faults.append(f"line {n}: the number stands twice")
+            else:
+                out[m[1]] = m[2]
+        return out, faults
+    if kind == LEARNED_LOCAL:
+        out, faults = {}, []
+        for n, line in enumerate(text.split("\n"), 1):
+            if not line or line.startswith("#"):
+                continue
+            m = LEARNED_LOCAL_LINE.match(line)
+            if not m:
+                faults.append(f"line {n}: not 'language TAB f or s TAB number TAB keys'")
+            elif m[1] in out:
+                faults.append(f"line {n}: the work stands twice")
             else:
                 out[m[1]] = m[2]
         return out, faults
@@ -637,7 +654,7 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
-            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG, OFFICIAL, GENRES, LOCAL, LEARNED):
+            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG, OFFICIAL, GENRES, LOCAL, LEARNED, LEARNED_LOCAL):
                 if lost * 10 > len(old):
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
