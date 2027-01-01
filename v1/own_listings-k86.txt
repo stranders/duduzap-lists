@@ -7000,4 +7000,6 @@ HU|davincilearning	davincitv.hu
 RU|fox	fox.ru
 PL|discovery	discovery.channel.pl
 PL|discovery	discoverychannel.pl
+GB|beinsport2 en	bein_sports2_english_digital_mono_en.bein
+GB|beinsport1 en	bein_sports1_english_digital_mono_en.bein
 # end

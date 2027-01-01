@@ -3751,4 +3751,9 @@ NZ|skyespn2	ESPN 2
 NZ|skyespn1	ESPN
 NZ|skyespn	ESPN
 CA|rogerssportsnet1	Sportsnet One
+US|vicefree	VICE
+US|nhlchannel	NHL Channel
+US|nbachannel	NBA Channel
+US|mlbchannel	MLB Channel
+US|accdn	ACC Digital Network
 # end

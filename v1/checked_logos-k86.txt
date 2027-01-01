@@ -1431,4 +1431,7 @@ FR|cineclub	+i:ROvEXf9.jpeg
 FR|cineplusclub	+i:ROvEXf9.jpeg
 PT|pandabiggs	+https://static.wikia.nocookie.net/logopedia/images/5/5b/VinTV_Portugal_2026.png
 SE|tv4sportkanalen	+t:commons/f/fd/TV4_Sportkanalen_Logo_2023.svg/960|p
+US|nhlchannel	+t:en/3/3a/05_NHL_Shield.svg/960|p
+US|nbachannel	+t:commons/3/3c/National_Basketball_Association_logo_2017-present.svg/960|p
+US|mlbchannel	+t:commons/a/a6/Major_League_Baseball_logo.svg/960|p
 # end
