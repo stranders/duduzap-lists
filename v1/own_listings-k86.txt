@@ -6182,6 +6182,7 @@ ASIA|indiatodaynews	india.today.in
 ASIA|indiatodaynews	indiatodaytvindia.in
 ASIA|harvest24 7	harvest.tv.24x7.in
 ASIA|divyabhajan	divyabhajantv.in
+ASIA|divyabhajan	divya.bhajan.in
 ASIA|dailypost	daily.post.phh.in
 ASIA|dailypost	dailypostphh.in
 ASIA|cvrenglishnews	cvr.english.in
@@ -6610,6 +6611,7 @@ US|sanantoniospurs	nba-sanantoniospurs.us
 US|sacramentokings	nba-sacramentokings.us
 US|qelloconcertsbystingray	qelloconcertsbystingray.ca
 US|punjabishorts	punjabishorts.in
+US|punjabishorts	punjabi.shorts.in
 US|portlandtrailblazers	nba-portlandtrailblazers.us
 US|pittsburghpirates	mlb-pittsburghpirates.us
 US|philadelphiaphillies	mlb-philadelphiaphillies.us
