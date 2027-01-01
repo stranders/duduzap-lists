@@ -7161,4 +7161,8 @@ US|beinsporten es	bein.sports.en.español.hd.us2
 US|bandamax	bandamax.us2
 US|atreseries	atreseries.us2
 US|antena3	antena.3.internacional.us2
+GB|starsport1tamil	starsports1tamil.in
+GB|starsport1tamil	star.sports.1.tamil.hd.in
+ASIA|starsport1tamil	starsports1tamil.in
+ASIA|starsport1tamil	star.sports.1.tamil.hd.in
 # end
