@@ -280,6 +280,7 @@ HU|rtl	rtl.de.hu
 KR|ebs	ebs.english.kr
 MT|aljazeera en	al.jazeera.arabic.mt
 UA|культура	культура.(+2).[ru].ua
+US|cbskgbt	loc.cbs (kgbt) harlingen, tx
 AFRICA|bbclifestyle	bbc.lifestyle.es
 AFRICA|canalplussport4	canal+sport4.pl
 AFRICA|gulliafrica	gulli.fr
@@ -1882,5 +1883,4 @@ PT|rtparena	rtpaçores.pt
 PT|stvnoticias	sicnotícias.pt
 IT|skycinemadueplus24	sky.cinema.due.+24.it
 RU|m1global	mma‑tvcom.ru
-US|cbskgbt	loc.cbs (kgbt) harlingen, tx
 # end

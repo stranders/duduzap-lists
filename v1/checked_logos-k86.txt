@@ -1308,6 +1308,9 @@ US|kmci	+https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/KMCI_The_Spot
 US|kmci38 1	+https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/KMCI_The_Spot_-_Kansas_City_38_%282025%29.svg/960px-KMCI_The_Spot_-_Kansas_City_38_%282025%29.svg.png
 US|kcdo	+https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/KCDO_The_Spot_-_Denver_3_%282025%29.svg/960px-KCDO_The_Spot_-_Denver_3_%282025%29.svg.png
 US|kcdo3 1	+https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/KCDO_The_Spot_-_Denver_3_%282025%29.svg/960px-KCDO_The_Spot_-_Denver_3_%282025%29.svg.png
+US|mlbchannel	+t:commons/a/a6/Major_League_Baseball_logo.svg/960|p
+US|nbachannel	+t:commons/3/3c/National_Basketball_Association_logo_2017-present.svg/960|p
+US|nhlchannel	+t:en/3/3a/05_NHL_Shield.svg/960|p
 US|doraemon	!t:commons/0/01/Doraemon_Merch_EN_Logo.svg/500|p
 AU|foxsport501	+i:V8hb6tJ.png
 AU|seven	+t:commons/5/55/Seven_Network_logo.svg/500|p
@@ -1431,7 +1434,4 @@ FR|cineclub	+i:ROvEXf9.jpeg
 FR|cineplusclub	+i:ROvEXf9.jpeg
 PT|pandabiggs	+https://static.wikia.nocookie.net/logopedia/images/5/5b/VinTV_Portugal_2026.png
 SE|tv4sportkanalen	+t:commons/f/fd/TV4_Sportkanalen_Logo_2023.svg/960|p
-US|nhlchannel	+t:en/3/3a/05_NHL_Shield.svg/960|p
-US|nbachannel	+t:commons/3/3c/National_Basketball_Association_logo_2017-present.svg/960|p
-US|mlbchannel	+t:commons/a/a6/Major_League_Baseball_logo.svg/960|p
 # end

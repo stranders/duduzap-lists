@@ -787,6 +787,7 @@ CA|prise	Prise 2
 CA|rds	RDS
 CA|rds fr	RDS
 CA|rds1	RDS
+CA|rogerssportsnet1	Sportsnet One
 CA|seriesplus	Series+
 CA|seris	Series+
 CA|shopping	TSC
@@ -2365,6 +2366,11 @@ NO|viasatexplorermultisub	Viasat Explore
 NO|viasportplus	V Sport+
 NO|vnature	Viasat Nature
 NO|vnaturemultisub	Viasat Nature
+NZ|skyespn	ESPN
+NZ|skyespn1	ESPN
+NZ|skyespn2	ESPN 2
+NZ|skynzespn	ESPN
+NZ|skynzespn2	ESPN 2
 PA|telemetro13	Telemetro
 PE|sanjuanera	Sanjuanera TV
 PH|abcaustrailia	ABC Australia
@@ -2967,12 +2973,14 @@ US|abcnews	ABC News Live
 US|abcsanfranciscocalifornia	ABC 7 (KGO) San Francisco
 US|abcwls	ABC 7 (WLS) Chicago
 US|abcwplg	Local 10 (WPLG) Miami
+US|accdn	ACC Digital Network
 US|accnetwork	ACC Network
 US|albanycapitalregion	Spectrum News 1 Albany
 US|allrealitywe	All Reality by WE tv
 US|americaheroes	American Heroes Channel
 US|americasvoice	Real America's Voice
 US|americasvoicenews	Real America's Voice
+US|attsportsnetpittsburgh	SportsNet Pittsburgh
 US|attsportsnetsouthwest	Space City Home Network
 US|austin	Spectrum News Austin
 US|baby	BabyTV
@@ -3164,6 +3172,7 @@ US|massn2	MASN 2
 US|mav	Racer Network
 US|mavtvmotorsports	Racer Network
 US|miamiflwplgind10a3miamiftlauderdale	Local 10 (WPLG) Miami
+US|mlbchannel	MLB Channel
 US|motortrend	Discovery Turbo
 US|motortrendfast	Discovery Turbo TV
 US|movieextra	The Movie Channel Xtra
@@ -3190,6 +3199,7 @@ US|my62kansascity	MY62 (KSMO) Kansas City
 US|my62ksmokansascity	MY62 (KSMO) Kansas City
 US|mytvwsbk	TV38 (WSBK) Boston
 US|mytvwuxp	MyTV 30 (WUXP) Nashville
+US|nbachannel	NBA Channel
 US|nbc10columbia	NBC 10 (WIS) Columbia
 US|nbc10wiscolumbia	NBC 10 (WIS) Columbia
 US|nbc13desmoines	NBC 13 (WHO) Des Moines
@@ -3271,6 +3281,7 @@ US|news12conneticut	News 12 Connecticut
 US|newyork	PBS 13 (WNET) New York
 US|nflredzone	NFL RedZone
 US|nflredzonebk	NFL RedZone
+US|nhlchannel	NHL Channel
 US|ny1	Spectrum News NY1
 US|oneamericannews	One America News Network
 US|oxygen	Oxygen True Crime
@@ -3355,6 +3366,7 @@ US|univison	Univision
 US|up	UPtv
 US|usa	USA Network
 US|vice	Vice TV
+US|vicefree	VICE
 US|viceland	Vice TV
 US|washingtonnbc4wrc	NBC 4 (WRC) Washington
 US|washingtonnbcwrc	NBC 4 (WRC) Washington
@@ -3744,16 +3756,4 @@ US|news12thebronx	News12 Bronx
 UY|montecarlo	Canal 4
 VN|haugiang	Can Tho TV 2
 VN|travinh	Vinh Long TV 5
-US|attsportsnetpittsburgh	SportsNet Pittsburgh
-NZ|skynzespn2	ESPN 2
-NZ|skynzespn	ESPN
-NZ|skyespn2	ESPN 2
-NZ|skyespn1	ESPN
-NZ|skyespn	ESPN
-CA|rogerssportsnet1	Sportsnet One
-US|vicefree	VICE
-US|nhlchannel	NHL Channel
-US|nbachannel	NBA Channel
-US|mlbchannel	MLB Channel
-US|accdn	ACC Digital Network
 # end
