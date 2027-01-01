@@ -211,6 +211,9 @@ GB|astrosupersport2	MY
 GB|astrosupersport3	MY
 GB|astrosupersport4	MY
 GB|astrosupersport5	MY
+GB|beinsportau1	AU
+GB|beinsportau2	AU
+GB|beinsportau3	AU
 GB|destinationamerica	US
 GB|foxsport501	AU
 GB|foxsport502	AU
@@ -220,6 +223,17 @@ GB|foxsport505	AU
 GB|foxsport506	AU
 GB|foxsport507	AU
 GB|gabon24	GA
+GB|hubpremier1	SG
+GB|hubpremier10	SG
+GB|hubpremier11	SG
+GB|hubpremier2	SG
+GB|hubpremier3	SG
+GB|hubpremier4	SG
+GB|hubpremier5	SG
+GB|hubpremier6	SG
+GB|hubpremier7	SG
+GB|hubpremier8	SG
+GB|hubpremier9	SG
 GB|supersportaction	ZA
 GB|supersportafrica	ZA
 GB|supersportblitz	ZA
