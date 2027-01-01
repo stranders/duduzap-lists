@@ -553,6 +553,7 @@
 /ZLqmV	f	2009	12244	9
 /ZT559	f	1963	42801	Yesterday, Today and Tomorrow|Ieri, oggi, domani
 /ZWgv3	f	2013	96721	Rush
+/ZeqI1	s	2012	46874	Fast N' Loud
 /Zq7U3	f	2011	50619	The Twilight Saga: Breaking Dawn – Part 1
 /ZtXBx	f	2017,2018	371638	The Disaster Artist
 /ZyXJ4	s	1995	4616	Xena: Warrior Princess
@@ -2253,6 +2254,7 @@
 4e/EwL	s	2012	43348	Pablo Escobar, The Drug Lord
 4e/VGk	f	1963	571	The Birds
 4eFLi0	s	1998	16953	Mad Jack the Pirate
+4eY9rv	s	2021	110948	The Snoopy Show
 4efsm6	f	2013	205724	Welcome to the Jungle
 4f5ACO	f	2026	1408207	Zero A.D.: The Birth of Christ
 4fKq5S	f	2009	19912	The Final Destination
@@ -12706,6 +12708,7 @@ ZW5Xwl	s	2018	76874	Alexa & Katie
 ZW8zk4	s	2012	46162	Gabriela
 ZWETv+	f	1987,1988	580	Jaws: The Revenge
 ZWkknZ	f	1998,1999	9429	A Night at the Roxbury
+ZX3CFm	s	2013	60910	Life Below Zero
 ZX86uR	f	2017,2018	452557	Wolf Warrior 2|战狼2
 ZXSNqF	f	1927	27503	The Unknown
 ZXVu5p	f	2010	62156	De Pernas pro Ar
@@ -12930,6 +12933,7 @@ a7PX1x	s	1997	313262	Spellbinder: Land of the Dragon Lord
 a7W6T3	f	1953	410545	The Terrible Twosome|A Dupla do Barulho
 a7ibL1	f	1967,1968	37247	The Graduate
 a7nVsK	f	2013	176182	The Human Scale
+a8O6nx	s	2009	17610	NCIS: Los Angeles
 a8YwDo	s	1959	38960	The Quick Draw McGraw Show
 a8Z8zX	f	1960	37605	The Last Voyage
 a992TI	f	1991	422179	=
@@ -16990,6 +16994,7 @@ m66o2w	f	2019,2020	533444	Waves
 m6X3Wu	f	2024,2025	756397	Hitpig!
 m6Y3+4	f	2023,2024	1087205	Big Boys
 m6txem	f	2007	559	Spider-Man 3
+m7/64u	s	2011	45303	Salvage Hunters
 m7DLpL	f	2004	15483	The Card Player
 m7mw82	s	2020	104555	The Great Heist|El robo del siglo
 m7nIRN	f	1979	409699	Aria for an Athlete|Aria dla atlety

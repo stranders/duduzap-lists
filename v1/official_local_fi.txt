@@ -8948,6 +8948,7 @@ d/u9fn	f	1985	10849	The Purple Rose of Cairo
 d00mIJ	f	1995	76392	A Family of Cops
 d060RE	f	1959	19715	Donald in Mathmagic Land
 d0MHv7	f	1962	329964	The Rebel Gladiators|Ursus gladiatore ribelle
+d0NfES	s	2016	71322	Aussie Gold Hunters
 d0S0b7	f	2019,2020	416153	Arctic Dogs|Arctic Justice: Thunder Squad
 d0VzWd	f	1936,1937	92257	Un carnet de bal
 d0WvUv	f	1999,2000,2001	56202	Pettson and Findus|Pettson & Findus – Katten och gubbens år

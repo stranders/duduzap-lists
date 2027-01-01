@@ -1568,6 +1568,7 @@
 7fVt4x	f	1975	227107	Oriental Blue
 7fl4W6	f	2001	169104	Garbage Man|Мусорщик
 7gBoM4	f	1974,1975,1980	47406	Arabian Nights|Il fiore delle Mille e una notte
+7h6ge7	s	2010	34045	Sister Wives
 7hkjg/	f	1918	330181	Eye for Eye
 7i9BTr	f	1961,1962	164	Breakfast at Tiffany's
 7iCJ2S	s	2019	96256	Early Swallows|Перші ластівки
@@ -3786,6 +3787,7 @@ Kxp2Q6	f	2006	9761	Elephants Dream
 KxpmLC	f	1931	205722	Politics
 KyoU01	f	1986	9318	Asterix in Britain|Astérix chez les Bretons
 KzvJXL	f	1994	364558	The Chongqing Negotiation|重庆谈判
+L+Qt7C	s	2016	71322	Aussie Gold Hunters
 L+yJrJ	f	1936	61541	Love on the Run
 L/sr0X	f	1985	72811	Winter Cherry|Зимняя вишня
 L12hLw	f	1939	288378	The Oppenheim Family|Семья Оппенгейм
@@ -6881,6 +6883,7 @@ cxnobB	f	2025	1416320	=
 cyUJW8	f	1959	245077	Life in Your Hands|В твоих руках жизнь
 cyWnp1	f	1990	72873	Zimnyaya vishnya 2|Зимняя вишня 2
 cyYofB	f	1961	337720	Be Careful, Grandma!|Осторожно, бабушка!
+czHyM4	s	2011	45303	Salvage Hunters
 czZDer	f	2005	67075	Order|Заказ
 d+9n3M	s	2003	721	Extreme Makeover: Home Edition
 d+O+3r	s	2015	65763	New Looney Tunes
@@ -7831,6 +7834,7 @@ il+QkI	f	1937	1071293	Journey to Arzrum|Путешествие в Арзрум
 il9OR7	f	1967	90543	Passion of Spies|Шпионские страсти
 ileK6r	f	1919	363432	Prostitution|Die Prostitution
 ilgPYg	f	1994,1995	44965	House of Angels – The Second Summer|Änglagård – andra sommaren
+im/6T/	s	2013	60910	Life Below Zero
 imguP0	f	1944	22584	To Have and Have Not
 in65uH	f	2020	632618	The Crimes That Bind|Crímenes de familia
 inQzMP	f	1972	46010	Grandads-Robbers|Старики-разбойники
@@ -9578,6 +9582,7 @@ ticeAO	f	1927	516216	Only a Dancing Girl|Bara en danserska
 tiqQCL	f	2025	1141489	Raptures|Liikheitä
 tj7DOI	f	1927	283046	The Decembrists|Декабристы
 tjOhZI	f	1905	189600	The Lilliputian Minuet|Le Menuet lilliputien
+tjU8Es	s	2016	71322	Aussie Gold Hunters
 tjdxur	f	1966,1967	5923	The Sand Pebbles
 tk1bDY	f	2019,2021,2022	585443	The Orphanage
 tkHbOV	f	2009	134709	Olympus Inferno|Олимпиус инферно

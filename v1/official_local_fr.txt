@@ -5512,6 +5512,7 @@
 2rM0fB	f	2020,2021	667935	There Is No Evil|شیطان وجود ندارد
 2rQxRi	f	2003	62089	The Pact of Silence|Le Pacte du silence
 2rQxRi	s	2023	234729	Pact of Silence|Pacto de silencio
+2rSs5K	s	2019	90046	90 Day Fiancé: The Other Way
 2rVkNH	f	1955	16514	To Hell and Back
 2rWPAV	f	1971	33583	The Decameron|Il Decameron
 2rWPAV	s	2024	250162	=
@@ -11712,6 +11713,7 @@
 8OrDne	f	1981	375356	Next Year, If All Goes Well|L'Année prochaine... si tout va bien
 8OrKlY	f	2001	31002	Ticker
 8OwdHc	f	1966	266549	My Daughter, the Socialist|Η κόρη μου η σοσιαλίστρια
+8P3Y15	s	2016	68267	Trollhunters: Tales of Arcadia|Trollhunters
 8P3Y4E	f	2004	11137	The Prince and Me
 8P9lXl	f	1953	21594	The Blue Gardenia
 8PJBtn	f	2008	1735	The Mummy: Tomb of the Dragon Emperor
@@ -13874,6 +13876,7 @@ AKMRg2	f	2014	339763	The Nurse
 AKU7up	f	1996	59892	Conspirators of Pleasure|Spiklenci slasti
 AKYkEO	f	1967	288709	Trap for Seven Spies|Trappola per sette spie
 AKZ5gK	f	1957	39557	Decision at Sundown
+AKdfsO	s	2003	10710	Wheeler Dealers
 AKgBWn	f	1975	75652	She is the only one|Единственная…
 AKhG7k	f	2018	527729	Asterix: The Secret of the Magic Potion|Astérix : Le Secret de la potion magique
 AKm63C	f	2012	369145	The Snowmen
@@ -33496,6 +33499,7 @@ Re7pBF	f	1977	40339	SS Girls|Casa privata per le SS
 ReF41p	f	1969	74403	The Christmas Tree|L'Arbre de Noël
 ReFFbL	f	2013	233639	Windstorm|Ostwind
 ReGTo5	f	2014	1654016	The Van Doos, 100 Years with the Royal 22e Régiment
+ReGpAb	s	2017	73319	90 Day Fiancé: Before the 90 Days
 ReNKir	f	1957	78183	The Case of Dr. Laurent|Le Cas du docteur Laurent
 RePgDU	f	1935	544847	Annapolis Farewell
 ReQEzn	f	2023	750891	Dusk for a Hitman|Crépuscule pour un tueur
@@ -34529,6 +34533,7 @@ SZoz5C	f	1996	43566	Before and After
 Sa+4uF	f	1995	31034	Legend of Crystania|はじまりの冒険者たち レジェンド・オブ・クリスタニア
 Sa15VQ	f	1947	259470	The End of the River
 Sa3Gmh	f	1975,1977,1978	48855	Four of the Apocalypse|I quattro dell'apocalisse
+Sa8MBt	s	2016	71322	Aussie Gold Hunters
 SaAJmf	f	2017	444713	Commando 2
 SaAYFk	f	2007,2008	7249	Futurama: Bender's Big Score|Bender's Big Score
 SaC3Nl	f	2006	14421	The Year My Parents Went on Vacation|O Ano em que Meus Pais Saíram de Férias
@@ -36842,6 +36847,7 @@ Ug0ccZ	f	1998	27850	Halloweentown
 Ug3gtD	f	1926	476808	The Queen of the Baths|Die Königin des Weltbades
 Ug6c2g	f	1981	32077	True Confessions
 Ug6i8C	s	2000	1431	CSI: Crime Scene Investigation
+UgAbdJ	s	2013	60910	Life Below Zero
 UgV++0	f	2012	107741	My Mother's Secret
 UgV8BN	f	1991	201667	Cairo as Told by Youssef Chahine
 UgViyG	f	1961	155659	Happiness of Us Alone|名もなく貧しく美しく
@@ -58953,6 +58959,7 @@ oR0pEy	f	2005	58377	Vinegar Hill
 oR4TI9	f	1992,1993	9475	Scent of a Woman
 oRVF4z	f	1926	679159	Old Loves and New
 oRdaZC	f	1942	179583	The Draft Horse
+oRk6NG	s	2013	54866	Nowhere Boys
 oRkcrD	f	1954	30036	Rogue Cop
 oRlwPw	f	2021	743873	The Hidden Child|Il bambino nascosto
 oRoU8j	f	2027	1401586	Sonic the Hedgehog 4
@@ -61121,6 +61128,7 @@ qGbHTc	f	1958	37679	Screaming Mimi
 qGfa8j	f	1950	276569	The Benthin Family|Familie Benthin
 qGlV7L	f	1977	340904	The Apprentice Heel|L'Apprenti salaud
 qGqip9	f	1985	8879	Pale Rider
+qGvsbb	s	2012	59097	Highway Thru Hell
 qH+91u	f	2007	419786	Time Crash
 qH+Ac/	f	1951	381843	When the Redskins Rode
 qH0Hm7	f	1979	358801	Tora-san, the Matchmaker|男はつらいよ 翔んでる寅次郎

@@ -1400,6 +1400,7 @@ OvQYao	s	2015	64379	Golden Life|Aranyélet
 OvXprc	f	1966	284160	The Seventh Continent
 OzCCvd	f	2003	8619	Master and Commander: The Far Side of the World
 P+CEPz	f	2008	1724	The Incredible Hulk
+P/ge4j	s	2014	58841	Chicago P.D.
 P5WDfn	f	2022	877269	Strange World
 P7xALP	f	1963	369904	Thundering Mountains
 P83PVF	f	1916	174552	A Life for a Life|Жизнь за жизнь
@@ -2093,6 +2094,7 @@ caylxJ	f	1992	9349	Universal Soldier
 cd3lLW	f	2008	13027	Eagle Eye
 cgghaw	f	2014	261375	Flying Home
 chZp8Q	f	2006	57784	Glass House: The Good Mother|The Good Mother
+ci3ysC	s	2016	71322	Aussie Gold Hunters
 cj6OAf	s	2025	250307	The Pitt
 cjHuno	f	2026	1408207	Zero A.D.: The Birth of Christ
 cldLHv	f	2004,2005	2288	Closer

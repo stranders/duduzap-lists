@@ -3137,6 +3137,7 @@ EPwbfe	f	2015,2016	281957	The Revenant
 EQ+uKn	f	2019	450465	Glass
 EQHjnv	f	1989	19142	The Return of Swamp Thing
 EQP90S	f	1998	9840	The Dreamlife of Angels|La Vie rêvée des anges
+EQcjbi	s	2013	60910	Life Below Zero
 EQfWJO	s	1987	1486	21 Jump Street
 ERs8T5	f	2005	10799	Empire of the Wolves|L'Empire des loups
 ES7wtd	f	1994	123390	Thanks for Every New Morning|Díky za každé nové ráno
@@ -6684,6 +6685,7 @@ XNaPfV	f	2025	1084242	Zootopia 2
 XNmjSC	f	1985	308732	Scalpel, Please
 XNteJ8	f	2025,2026	1291659	The Wizard of the Kremlin|Le Mage du Kremlin
 XOTrNB	f	1998	547	The Horse Whisperer
+XOZFpA	s	2016	71322	Aussie Gold Hunters
 XOjUWO	f	1977	481312	Brigand Jurko|Zbojník Jurko
 XPY6jE	f	2003	10715	Looney Tunes: Back in Action
 XQGXeC	f	2007	9955	Blades of Glory
@@ -7738,6 +7740,7 @@ dHoj/m	f	1993	832640	Tram-tararam, or Bukhty-barakhty|Трам-тарарам, �
 dI3Ftv	f	2015	168259	Furious 7
 dICWAj	f	1900	106809	Going to Bed Under Difficulties|Le Déshabillage impossible
 dIrGvt	f	1974	38359	The Red Snowball Tree|Калина красная
+dIuHDW	s	2003	2691	Two and a Half Men
 dJFyeW	f	1980	33670	Up the Academy
 dJj9EC	s	2004	12225	Peppa Pig
 dJkFl5	f	2026	1381273	Paper Tiger
@@ -8173,6 +8176,7 @@ fT39pL	f	1977,1978,1979	11689	Crime Busters|I due superpiedi quasi piatti
 fTvEUi	s	1998	6227	Invasion America
 fUAdAG	f	2004	12313	Bergkristall
 fUCqVD	f	2015	290764	Tracers
+fUP4bY	s	2003	4614	NCIS
 fUd3Ee	f	1954,1956,1965	346	Seven Samurai|七人の侍
 fUffBF	f	2009	19458	Princess Protection Program
 fUgTDB	s	2006	12683	R.I.S, police scientifique
@@ -9694,6 +9698,7 @@ o5QBJ1	f	1997	181574	=
 o5QBJ1	f	2007	330503	=
 o5QBJ1	f	2023	298618	The Flash
 o5QBJ1	s	2014,2015	60735	=
+o5vJ5x	s	2022	94997	House of the Dragon
 o62Py5	f	2015	294254	Maze Runner: The Scorch Trials|The Maze Runner: Scorch Trials
 o6EZQg	f	1997,1998	10806	In & Out
 o6LWRk	f	2016	384664	Goodbye Berlin|Tschick
@@ -9740,6 +9745,7 @@ oIMK/k	s	2014	64542	Chernobyl: Zone of Exclusion|Чернобыль. Зона о
 oIo5SE	f	2017	511602	Boulevard Voltaire|Bd. Voltaire
 oJg/Dq	f	2012,2013	114150	Pitch Perfect
 oJjdrx	f	1995,1996	38414	The Bait|L'Appât
+oJoC3Y	s	2002	1620	CSI: Miami
 oK/aUR	f	2020	738313	D2: Train to the End of the World
 oKO5ad	s	2006	4623	The Emperor's New School
 oKhJA0	f	2021	615666	A Boy Called Christmas
