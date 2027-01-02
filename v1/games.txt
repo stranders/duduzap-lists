@@ -1,15 +1,8 @@
-# the real games of the coming days, made 2027-01-01T21:49Z
+# the real games of the coming days, made 2027-01-02T10:46Z
 # NBA, NFL, MLB, WNBA: BALLDONTLIE. German leagues, Premier League, Eredivisie, UEFA cups: OpenLigaDB, ODbL 1.0. Spain, Italy, France: openfootball, public domain.
-nhl	2026-12-30T21:00:00Z	New York Islanders	Washington Capitals	scheduled
-nba	2026-12-31T00:00:00Z	Detroit Pistons	New Orleans Pelicans	final	115	97
 nhl	2026-12-31T00:00:00Z	Buffalo Sabres	Florida Panthers	scheduled
-nba	2026-12-31T00:30:00Z	Toronto Raptors	Washington Wizards	final	113	100
 nhl	2026-12-31T00:30:00Z	Boston Bruins	Edmonton Oilers	scheduled
-nba	2026-12-31T01:00:00Z	Chicago Bulls	Boston Celtics	final	100	115
-nba	2026-12-31T02:00:00Z	Phoenix Suns	Philadelphia 76ers	final	123	117
-nba	2026-12-31T02:00:00Z	Utah Jazz	New York Knicks	final	111	115
 nhl	2026-12-31T02:30:00Z	Seattle Kraken	Vancouver Canucks	scheduled
-nba	2026-12-31T03:00:00Z	Golden State Warriors	Houston Rockets	final	106	105
 nhl	2026-12-31T03:00:00Z	Los Angeles Kings	Toronto Maple Leafs	scheduled
 del	2026-12-31T12:00:00Z	Kölner Haie	Pinguins Bremerhaven	final	2	2
 nba	2026-12-31T18:00:00Z	Charlotte Hornets	San Antonio Spurs	final	93	115
@@ -32,16 +25,16 @@ nba	2027-01-01T02:00:00Z	Phoenix Suns	New York Knicks	final	121	102
 nhl	2027-01-01T02:00:00Z	Dallas Stars	New York Rangers	scheduled
 nhl	2027-01-01T19:00:00Z	Florida Panthers	Nashville Predators	scheduled
 nhl	2027-01-01T20:00:00Z	Boston Bruins	Chicago Blackhawks	scheduled
-premierleague	2027-01-01T20:00:00Z	Leeds United	Everton FC	scheduled
+premierleague	2027-01-01T20:00:00Z	Leeds United	Everton FC	final	3	1
 nhl	2027-01-01T21:00:00Z	Anaheim Ducks	New Jersey Devils	scheduled
 nhl	2027-01-01T21:00:00Z	Philadelphia Flyers	San Jose Sharks	scheduled
-nba	2027-01-01T22:00:00Z	Washington Wizards	San Antonio Spurs	scheduled	12-22	30-6
+nba	2027-01-01T22:00:00Z	Washington Wizards	San Antonio Spurs	final	101	120
 nhl	2027-01-01T23:00:00Z	Minnesota Wild	Pittsburgh Penguins	scheduled
-nba	2027-01-02T00:30:00Z	Detroit Pistons	Orlando Magic	scheduled	20-13	18-15
-nba	2027-01-02T00:30:00Z	Toronto Raptors	LA Clippers	scheduled	14-19	6-27
-nba	2027-01-02T01:00:00Z	Milwaukee Bucks	Philadelphia 76ers	scheduled	5-30	22-12
-nba	2027-01-02T01:30:00Z	Houston Rockets	Dallas Mavericks	scheduled	22-11	20-11
-nba	2027-01-02T02:30:00Z	Utah Jazz	Boston Celtics	scheduled	9-25	25-8
+nba	2027-01-02T00:30:00Z	Detroit Pistons	Orlando Magic	final	119	104
+nba	2027-01-02T00:30:00Z	Toronto Raptors	LA Clippers	final	130	95
+nba	2027-01-02T01:00:00Z	Milwaukee Bucks	Philadelphia 76ers	final	101	113
+nba	2027-01-02T01:30:00Z	Houston Rockets	Dallas Mavericks	final	104	114
+nba	2027-01-02T02:30:00Z	Utah Jazz	Boston Celtics	final	107	121
 seriea	2027-01-02T11:30:00Z	Cagliari Calcio	Genoa CFC	scheduled
 premierleague	2027-01-02T12:30:00Z	Brighton & Hove Albion	Manchester United FC	scheduled
 laliga	2027-01-02T13:00:00Z	Rayo Vallecano de Madrid	Club Atlético de Madrid	scheduled
@@ -77,15 +70,15 @@ nhl	2027-01-03T00:00:00Z	Carolina Hurricanes	Nashville Predators	scheduled
 nhl	2027-01-03T00:00:00Z	Minnesota Wild	St. Louis Blues	scheduled
 nhl	2027-01-03T00:00:00Z	Ottawa Senators	Washington Capitals	scheduled
 nhl	2027-01-03T00:00:00Z	San Jose Sharks	Toronto Maple Leafs	scheduled
-nba	2027-01-03T00:30:00Z	Atlanta Hawks	Dallas Mavericks	scheduled	20-13	20-11
+nba	2027-01-03T00:30:00Z	Atlanta Hawks	Dallas Mavericks	scheduled	20-13	21-11
 nba	2027-01-03T01:00:00Z	Chicago Bulls	Los Angeles Lakers	scheduled	13-20	26-8
-nba	2027-01-03T01:00:00Z	Oklahoma City Thunder	Utah Jazz	scheduled	20-14	9-25
+nba	2027-01-03T01:00:00Z	Oklahoma City Thunder	Utah Jazz	scheduled	20-14	9-26
 nfl	2027-01-03T01:00:00Z	Los Angeles Chargers	Kansas City Chiefs	scheduled	3-12	10-5
 nhl	2027-01-03T01:00:00Z	Chicago Blackhawks	Dallas Stars	scheduled
 nba	2027-01-03T01:30:00Z	Golden State Warriors	Brooklyn Nets	scheduled	17-17	13-21
 nba	2027-01-03T02:00:00Z	Phoenix Suns	Sacramento Kings	scheduled	18-16	4-28
 nhl	2027-01-03T02:00:00Z	Los Angeles Kings	New Jersey Devils	scheduled
-nba	2027-01-03T03:00:00Z	Portland Trail Blazers	Boston Celtics	scheduled	18-15	25-8
+nba	2027-01-03T03:00:00Z	Portland Trail Blazers	Boston Celtics	scheduled	18-15	26-8
 nhl	2027-01-03T03:00:00Z	Colorado Avalanche	Vegas Golden Knights	scheduled
 nhl	2027-01-03T03:00:00Z	New York Islanders	Seattle Kraken	scheduled
 nhl	2027-01-03T03:00:00Z	Utah Mammoth	Vancouver Canucks	scheduled
@@ -120,14 +113,14 @@ nhl	2027-01-03T20:00:00Z	Edmonton Oilers	Pittsburgh Penguins	scheduled
 nfl	2027-01-03T21:05:00Z	Arizona Cardinals	Las Vegas Raiders	scheduled	4-11	6-9
 nfl	2027-01-03T21:25:00Z	Chicago Bears	Detroit Lions	scheduled	12-3	12-3
 nfl	2027-01-03T21:25:00Z	San Francisco 49ers	Philadelphia Eagles	scheduled	13-2	4-11
-nba	2027-01-03T22:00:00Z	Denver Nuggets	Detroit Pistons	scheduled	19-13	20-13
-nba	2027-01-03T22:30:00Z	Milwaukee Bucks	Charlotte Hornets	scheduled	5-30	14-19
-nba	2027-01-03T23:00:00Z	Orlando Magic	Memphis Grizzlies	scheduled	18-15	22-13
+nba	2027-01-03T22:00:00Z	Denver Nuggets	Detroit Pistons	scheduled	19-13	21-13
+nba	2027-01-03T22:30:00Z	Milwaukee Bucks	Charlotte Hornets	scheduled	5-31	14-19
+nba	2027-01-03T23:00:00Z	Orlando Magic	Memphis Grizzlies	scheduled	18-16	22-13
 nhl	2027-01-03T23:00:00Z	Columbus Blue Jackets	New York Rangers	scheduled
-nba	2027-01-04T00:00:00Z	Houston Rockets	Cleveland Cavaliers	scheduled	22-11	16-18
-nba	2027-01-04T00:00:00Z	Minnesota Timberwolves	San Antonio Spurs	scheduled	22-13	30-6
-nba	2027-01-04T00:00:00Z	Toronto Raptors	Los Angeles Lakers	scheduled	14-19	26-8
-nba	2027-01-04T00:00:00Z	Washington Wizards	LA Clippers	scheduled	12-22	6-27
+nba	2027-01-04T00:00:00Z	Houston Rockets	Cleveland Cavaliers	scheduled	22-12	16-18
+nba	2027-01-04T00:00:00Z	Minnesota Timberwolves	San Antonio Spurs	scheduled	22-13	31-6
+nba	2027-01-04T00:00:00Z	Toronto Raptors	Los Angeles Lakers	scheduled	15-19	26-8
+nba	2027-01-04T00:00:00Z	Washington Wizards	LA Clippers	scheduled	12-23	6-28
 nhl	2027-01-04T00:00:00Z	Calgary Flames	St. Louis Blues	scheduled
 nba	2027-01-04T01:00:00Z	Oklahoma City Thunder	Sacramento Kings	scheduled	20-14	4-28
 nhl	2027-01-04T01:00:00Z	Anaheim Ducks	Philadelphia Flyers	scheduled
@@ -135,14 +128,14 @@ nhl	2027-01-04T01:00:00Z	Seattle Kraken	Vancouver Canucks	scheduled
 nfl	2027-01-04T01:20:00Z	New England Patriots	Denver Broncos	scheduled	8-7	11-4
 laliga	2027-01-04T19:55:00Z	Real Betis Balompié	Deportivo Alavés	scheduled
 nba	2027-01-05T00:00:00Z	Indiana Pacers	Chicago Bulls	scheduled	15-19	13-20
-nba	2027-01-05T00:00:00Z	Philadelphia 76ers	Atlanta Hawks	scheduled	22-12	20-13
+nba	2027-01-05T00:00:00Z	Philadelphia 76ers	Atlanta Hawks	scheduled	23-12	20-13
 nhl	2027-01-05T00:30:00Z	Chicago Blackhawks	Montréal Canadiens	scheduled
 nhl	2027-01-05T00:35:00Z	Buffalo Sabres	Winnipeg Jets	scheduled
-nba	2027-01-05T01:00:00Z	New Orleans Pelicans	Dallas Mavericks	scheduled	8-28	20-11
+nba	2027-01-05T01:00:00Z	New Orleans Pelicans	Dallas Mavericks	scheduled	8-28	21-11
 nhl	2027-01-05T01:00:00Z	Dallas Stars	Detroit Red Wings	scheduled
 nfl	2027-01-05T01:15:00Z	Green Bay Packers	Houston Texans	scheduled	8-7	6-9
-nba	2027-01-05T02:00:00Z	Phoenix Suns	Boston Celtics	scheduled	18-16	25-8
-nba	2027-01-05T02:00:00Z	Utah Jazz	Brooklyn Nets	scheduled	9-25	13-21
+nba	2027-01-05T02:00:00Z	Phoenix Suns	Boston Celtics	scheduled	18-16	26-8
+nba	2027-01-05T02:00:00Z	Utah Jazz	Brooklyn Nets	scheduled	9-26	13-21
 nba	2027-01-05T03:00:00Z	Portland Trail Blazers	New York Knicks	scheduled	18-15	17-17
 nhl	2027-01-05T03:00:00Z	Los Angeles Kings	Philadelphia Flyers	scheduled
 nhl	2027-01-05T03:00:00Z	New Jersey Devils	San Jose Sharks	scheduled
@@ -163,21 +156,21 @@ premierleague	2027-01-05T19:30:00Z	Nottingham Forest	Hull City	scheduled
 seriea	2027-01-05T19:45:00Z	AC Milan	ACF Fiorentina	scheduled
 premierleague	2027-01-05T20:15:00Z	Sunderland	FC Liverpool	scheduled
 nba	2027-01-06T00:00:00Z	Charlotte Hornets	Atlanta Hawks	scheduled	14-19	20-13
-nba	2027-01-06T00:00:00Z	Cleveland Cavaliers	Toronto Raptors	scheduled	16-18	14-19
-nba	2027-01-06T00:00:00Z	Orlando Magic	LA Clippers	scheduled	18-15	6-27
-nba	2027-01-06T00:00:00Z	Washington Wizards	Los Angeles Lakers	scheduled	12-22	26-8
+nba	2027-01-06T00:00:00Z	Cleveland Cavaliers	Toronto Raptors	scheduled	16-18	15-19
+nba	2027-01-06T00:00:00Z	Orlando Magic	LA Clippers	scheduled	18-16	6-28
+nba	2027-01-06T00:00:00Z	Washington Wizards	Los Angeles Lakers	scheduled	12-23	26-8
 nhl	2027-01-06T00:00:00Z	Carolina Hurricanes	St. Louis Blues	scheduled
 nhl	2027-01-06T00:00:00Z	Columbus Blue Jackets	New York Rangers	scheduled
 nba	2027-01-06T00:30:00Z	Miami Heat	Memphis Grizzlies	scheduled	20-14	22-13
 nhl	2027-01-06T00:30:00Z	Boston Bruins	Buffalo Sabres	scheduled
 nhl	2027-01-06T00:30:00Z	Edmonton Oilers	Nashville Predators	scheduled
-nba	2027-01-06T01:00:00Z	Chicago Bulls	Milwaukee Bucks	scheduled	13-20	5-30
-nba	2027-01-06T01:00:00Z	Houston Rockets	Minnesota Timberwolves	scheduled	22-11	22-13
+nba	2027-01-06T01:00:00Z	Chicago Bulls	Milwaukee Bucks	scheduled	13-20	5-31
+nba	2027-01-06T01:00:00Z	Houston Rockets	Minnesota Timberwolves	scheduled	22-12	22-13
 nhl	2027-01-06T01:00:00Z	Calgary Flames	Florida Panthers	scheduled
 nhl	2027-01-06T02:00:00Z	New York Islanders	Vancouver Canucks	scheduled
 nhl	2027-01-06T02:00:00Z	Ottawa Senators	Utah Mammoth	scheduled
 nba	2027-01-06T03:00:00Z	Denver Nuggets	Phoenix Suns	scheduled	19-13	18-16
-nba	2027-01-06T03:00:00Z	Sacramento Kings	Detroit Pistons	scheduled	4-28	20-13
+nba	2027-01-06T03:00:00Z	Sacramento Kings	Detroit Pistons	scheduled	4-28	21-13
 nhl	2027-01-06T03:00:00Z	Anaheim Ducks	Minnesota Wild	scheduled
 seriea	2027-01-06T11:20:00Z	Juventus FC	Torino FC	scheduled
 seriea	2027-01-06T13:55:00Z	US Lecce	Parma Calcio 1913	scheduled
@@ -188,11 +181,11 @@ premierleague	2027-01-06T19:30:00Z	Fulham FC	Tottenham Hotspur FC	scheduled
 premierleague	2027-01-06T19:30:00Z	Ipswich Town	Coventry City	scheduled
 seriea	2027-01-06T19:40:00Z	SS Lazio	FC Internazionale Milano	scheduled
 premierleague	2027-01-06T20:15:00Z	Leeds United	Manchester City	scheduled
-nba	2027-01-07T00:30:00Z	Brooklyn Nets	Utah Jazz	scheduled	13-21	9-25
-nba	2027-01-07T00:30:00Z	Philadelphia 76ers	Oklahoma City Thunder	scheduled	22-12	20-14
+nba	2027-01-07T00:30:00Z	Brooklyn Nets	Utah Jazz	scheduled	13-21	9-26
+nba	2027-01-07T00:30:00Z	Philadelphia 76ers	Oklahoma City Thunder	scheduled	23-12	20-14
 nhl	2027-01-07T00:30:00Z	Boston Bruins	Montréal Canadiens	scheduled
 nba	2027-01-07T01:00:00Z	New Orleans Pelicans	Portland Trail Blazers	scheduled	8-28	18-15
-nba	2027-01-07T01:00:00Z	San Antonio Spurs	Indiana Pacers	scheduled	30-6	15-19
+nba	2027-01-07T01:00:00Z	San Antonio Spurs	Indiana Pacers	scheduled	31-6	15-19
 nhl	2027-01-07T02:30:00Z	Colorado Avalanche	Ottawa Senators	scheduled
 nba	2027-01-07T03:00:00Z	Golden State Warriors	New York Knicks	scheduled	17-17	17-17
 nhl	2027-01-07T03:00:00Z	Dallas Stars	San Jose Sharks	scheduled
@@ -202,22 +195,22 @@ seriea	2027-01-07T19:30:00Z	SSC Napoli	Cagliari Calcio	scheduled
 premierleague	2027-01-07T20:00:00Z	Manchester United FC	Newcastle United FC	scheduled
 nba	2027-01-08T00:00:00Z	Atlanta Hawks	Indiana Pacers	scheduled	20-13	15-19
 nba	2027-01-08T00:00:00Z	Charlotte Hornets	Denver Nuggets	scheduled	14-19	19-13
-nba	2027-01-08T00:00:00Z	Orlando Magic	Cleveland Cavaliers	scheduled	18-15	16-18
-nba	2027-01-08T00:00:00Z	Washington Wizards	Oklahoma City Thunder	scheduled	12-22	20-14
+nba	2027-01-08T00:00:00Z	Orlando Magic	Cleveland Cavaliers	scheduled	18-16	16-18
+nba	2027-01-08T00:00:00Z	Washington Wizards	Oklahoma City Thunder	scheduled	12-23	20-14
 nhl	2027-01-08T00:00:00Z	Carolina Hurricanes	Pittsburgh Penguins	scheduled
 nhl	2027-01-08T00:00:00Z	Columbus Blue Jackets	New Jersey Devils	scheduled
 nhl	2027-01-08T00:00:00Z	Detroit Red Wings	Utah Mammoth	scheduled
 nhl	2027-01-08T00:00:00Z	Nashville Predators	Winnipeg Jets	scheduled
 nhl	2027-01-08T00:00:00Z	Philadelphia Flyers	Toronto Maple Leafs	scheduled
 nba	2027-01-08T00:30:00Z	Brooklyn Nets	Miami Heat	scheduled	13-21	20-14
-nba	2027-01-08T00:30:00Z	Toronto Raptors	Minnesota Timberwolves	scheduled	14-19	22-13
-nba	2027-01-08T01:00:00Z	Dallas Mavericks	Portland Trail Blazers	scheduled	20-11	18-15
-nba	2027-01-08T01:00:00Z	Milwaukee Bucks	LA Clippers	scheduled	5-30	6-27
+nba	2027-01-08T00:30:00Z	Toronto Raptors	Minnesota Timberwolves	scheduled	15-19	22-13
+nba	2027-01-08T01:00:00Z	Dallas Mavericks	Portland Trail Blazers	scheduled	21-11	18-15
+nba	2027-01-08T01:00:00Z	Milwaukee Bucks	LA Clippers	scheduled	5-31	6-28
 nhl	2027-01-08T01:00:00Z	Edmonton Oilers	Florida Panthers	scheduled
-nba	2027-01-08T01:30:00Z	Houston Rockets	Memphis Grizzlies	scheduled	22-11	22-13
+nba	2027-01-08T01:30:00Z	Houston Rockets	Memphis Grizzlies	scheduled	22-12	22-13
 nhl	2027-01-08T02:00:00Z	Tampa Bay Lightning	Vancouver Canucks	scheduled
-nba	2027-01-08T03:00:00Z	Golden State Warriors	Detroit Pistons	scheduled	17-17	20-13
-nba	2027-01-08T03:00:00Z	Los Angeles Lakers	Boston Celtics	scheduled	26-8	25-8
+nba	2027-01-08T03:00:00Z	Golden State Warriors	Detroit Pistons	scheduled	17-17	21-13
+nba	2027-01-08T03:00:00Z	Los Angeles Lakers	Boston Celtics	scheduled	26-8	26-8
 nba	2027-01-08T03:00:00Z	Sacramento Kings	Chicago Bulls	scheduled	4-28	13-20
 del	2027-01-08T18:30:00Z	ERC Ingolstadt	Augsburger Panther	scheduled
 del	2027-01-08T18:30:00Z	Eisbären Berlin	Schwenninger Wild Wings	scheduled
@@ -227,14 +220,14 @@ del	2027-01-08T18:30:00Z	Pinguins Bremerhaven	Grizzlys Wolfsburg	scheduled
 del	2027-01-08T18:30:00Z	Straubing Tigers	Iserlohn Roosters	scheduled
 eredivisie	2027-01-08T19:00:00Z	FC Twente Enschede	Fortuna Sittard	scheduled
 bundesliga	2027-01-08T19:30:00Z	Borussia Dortmund	1. FSV Mainz 05	scheduled
-nba	2027-01-09T00:00:00Z	Philadelphia 76ers	Miami Heat	scheduled	22-12	20-14
-nba	2027-01-09T00:00:00Z	Washington Wizards	Minnesota Timberwolves	scheduled	12-22	22-13
+nba	2027-01-09T00:00:00Z	Philadelphia 76ers	Miami Heat	scheduled	23-12	20-14
+nba	2027-01-09T00:00:00Z	Washington Wizards	Minnesota Timberwolves	scheduled	12-23	22-13
 nhl	2027-01-09T00:00:00Z	Buffalo Sabres	Columbus Blue Jackets	scheduled
-nba	2027-01-09T00:30:00Z	Toronto Raptors	Utah Jazz	scheduled	14-19	9-25
-nba	2027-01-09T01:00:00Z	New Orleans Pelicans	Orlando Magic	scheduled	8-28	18-15
-nba	2027-01-09T01:00:00Z	San Antonio Spurs	Memphis Grizzlies	scheduled	30-6	22-13
-nba	2027-01-09T02:30:00Z	Dallas Mavericks	Phoenix Suns	scheduled	20-11	18-16
-nba	2027-01-09T03:00:00Z	Los Angeles Lakers	Detroit Pistons	scheduled	26-8	20-13
+nba	2027-01-09T00:30:00Z	Toronto Raptors	Utah Jazz	scheduled	15-19	9-26
+nba	2027-01-09T01:00:00Z	New Orleans Pelicans	Orlando Magic	scheduled	8-28	18-16
+nba	2027-01-09T01:00:00Z	San Antonio Spurs	Memphis Grizzlies	scheduled	31-6	22-13
+nba	2027-01-09T02:30:00Z	Dallas Mavericks	Phoenix Suns	scheduled	21-11	18-16
+nba	2027-01-09T03:00:00Z	Los Angeles Lakers	Detroit Pistons	scheduled	26-8	21-13
 nba	2027-01-09T03:00:00Z	Sacramento Kings	New York Knicks	scheduled	4-28	17-17
 nhl	2027-01-09T03:00:00Z	Anaheim Ducks	Dallas Stars	scheduled
 bundesliga	2027-01-09T14:30:00Z	1. FC Köln	SC Freiburg	scheduled
@@ -248,8 +241,8 @@ eredivisie	2027-01-09T17:45:00Z	PEC Zwolle	FC Utrecht	scheduled
 eredivisie	2027-01-09T19:00:00Z	Willem II	AFC Ajax	scheduled
 eredivisie	2027-01-09T20:00:00Z	AZ Alkmaar	SC Heerenveen	scheduled
 nba	2027-01-09T22:00:00Z	Cleveland Cavaliers	Denver Nuggets	scheduled	16-18	19-13
-nba	2027-01-09T23:00:00Z	Brooklyn Nets	Houston Rockets	scheduled	13-21	22-11
-nba	2027-01-10T00:00:00Z	Indiana Pacers	Milwaukee Bucks	scheduled	15-19	5-30
+nba	2027-01-09T23:00:00Z	Brooklyn Nets	Houston Rockets	scheduled	13-21	22-12
+nba	2027-01-10T00:00:00Z	Indiana Pacers	Milwaukee Bucks	scheduled	15-19	5-31
 nhl	2027-01-10T00:00:00Z	Boston Bruins	Detroit Red Wings	scheduled
 nhl	2027-01-10T00:00:00Z	Buffalo Sabres	Carolina Hurricanes	scheduled
 nba	2027-01-10T01:30:00Z	Golden State Warriors	Chicago Bulls	scheduled	17-17	13-20
@@ -257,7 +250,7 @@ nhl	2027-01-10T02:00:00Z	Dallas Stars	Los Angeles Kings	scheduled
 nba	2027-01-10T03:00:00Z	Portland Trail Blazers	Charlotte Hornets	scheduled	18-15	14-19
 nhl	2027-01-10T03:00:00Z	New York Rangers	San Jose Sharks	scheduled
 nhl	2027-01-10T03:00:00Z	Seattle Kraken	Vegas Golden Knights	scheduled
-nba	2027-01-10T03:30:00Z	LA Clippers	Boston Celtics	scheduled	6-27	25-8
+nba	2027-01-10T03:30:00Z	LA Clippers	Boston Celtics	scheduled	6-28	26-8
 nfl	2027-01-10T05:00:00Z	Arizona Cardinals	San Francisco 49ers	scheduled	4-11	13-2
 nfl	2027-01-10T05:00:00Z	Baltimore Ravens	Pittsburgh Steelers	scheduled	5-10-1	8-6-1
 nfl	2027-01-10T05:00:00Z	Buffalo Bills	New York Jets	scheduled	13-2	6-9
@@ -287,13 +280,19 @@ del	2027-01-10T15:30:00Z	Iserlohn Roosters	Krefeld Pinguine	scheduled
 eredivisie	2027-01-10T15:45:00Z	FC Groningen	Go Ahead Eagles	scheduled
 bundesliga	2027-01-10T16:30:00Z	Hamburger SV	Bayer 04 Leverkusen	scheduled
 del	2027-01-10T18:00:00Z	Schwenninger Wild Wings	Nürnberg Ice Tigers	scheduled
-nba	2027-01-10T20:00:00Z	Atlanta Hawks	San Antonio Spurs	scheduled	20-13	30-6
+nba	2027-01-10T20:00:00Z	Atlanta Hawks	San Antonio Spurs	scheduled	20-13	31-6
 nhl	2027-01-10T20:30:00Z	Anaheim Ducks	Washington Capitals	scheduled
-nba	2027-01-10T23:00:00Z	Detroit Pistons	Utah Jazz	scheduled	20-13	9-25
-nba	2027-01-10T23:00:00Z	Memphis Grizzlies	Dallas Mavericks	scheduled	22-13	20-11
+nba	2027-01-10T23:00:00Z	Detroit Pistons	Utah Jazz	scheduled	21-13	9-26
+nba	2027-01-10T23:00:00Z	Memphis Grizzlies	Dallas Mavericks	scheduled	22-13	21-11
 nba	2027-01-10T23:00:00Z	Miami Heat	New Orleans Pelicans	scheduled	20-14	8-28
-nba	2027-01-10T23:00:00Z	Orlando Magic	Oklahoma City Thunder	scheduled	18-15	20-14
-nba	2027-01-10T23:00:00Z	Toronto Raptors	Philadelphia 76ers	scheduled	14-19	22-12
+nba	2027-01-10T23:00:00Z	Orlando Magic	Oklahoma City Thunder	scheduled	18-16	20-14
+nba	2027-01-10T23:00:00Z	Toronto Raptors	Philadelphia 76ers	scheduled	15-19	23-12
 nba	2027-01-11T00:00:00Z	Phoenix Suns	Chicago Bulls	scheduled	18-16	13-20
 nba	2027-01-11T02:00:00Z	Sacramento Kings	Charlotte Hornets	scheduled	4-28	14-19
+nba	2027-01-12T00:00:00Z	Indiana Pacers	Brooklyn Nets	scheduled	15-19	13-21
+nba	2027-01-12T00:00:00Z	New York Knicks	Denver Nuggets	scheduled	17-17	19-13
+nba	2027-01-12T00:00:00Z	Washington Wizards	Atlanta Hawks	scheduled	12-23	20-13
+nba	2027-01-12T00:30:00Z	Boston Celtics	Houston Rockets	scheduled	26-8	22-12
+nba	2027-01-12T02:30:00Z	Minnesota Timberwolves	Cleveland Cavaliers	scheduled	22-13	16-18
+nba	2027-01-12T03:30:00Z	LA Clippers	Los Angeles Lakers	scheduled	6-28	26-8
 # end
