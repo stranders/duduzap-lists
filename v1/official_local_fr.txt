@@ -70746,6 +70746,7 @@ yWafe7	f	2022	1037858	The Soccer Football Movie
 yWeLaf	f	1963	22233	The Thrill of It All
 yWgQus	f	1930	162928	Let Us Be Gay
 yWoEoP	f	1900	105303	Explosion of a Motor Car
+yWpZn5	s	2020	96884	Dragon Quest: The Adventure of Dai|DRAGON QUEST -ダイの大冒険-
 yWrejC	f	1928	726907	South Pole Flight
 yWuPYD	f	1973,1974,1977	12101	Soylent Green
 yX95jg	f	1954	556262	The Swindlers|Οι παπατζήδες

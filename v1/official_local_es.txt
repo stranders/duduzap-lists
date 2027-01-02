@@ -20769,6 +20769,7 @@ Hds4Vy	s	2013	58940	=
 Hds4Vy	s	2021	133490	Yargı
 Hds4Vy	s	2024	258017	Family Secrets
 HdtkOY	f	1970,1971,1972	278641	Il trapianto
+HdycZ5	s	2022	129959	Kung Fu Panda: The Dragon Knight
 He7XDd	f	1977,1978,1980	97870	The Amsterdam Kill
 HeC2Kf	f	2016	411192	Secondo Me
 HeJhGv	f	1916	174593	Blind Justice|Hævnens Nat
@@ -22790,6 +22791,7 @@ JYyvXP	f	2003	105558	Niki and Flo|Niki Ardelean, colonel în rezervă
 JZ0JOT	f	1991	2071	Shattered
 JZ36ay	f	1982	102973	A Charlie Brown Celebration
 JZ8fys	f	1938	247601	Next Time I Marry
+JZA6df	s	2023	214875	Rubble & Crew
 JZEqoD	f	2019	565470	Roe v. Wade
 JZFm3Y	f	2005	24618	Bee Season
 JZHmoc	f	1972	573	Frenzy
@@ -30036,6 +30038,7 @@ QIOaPA	f	1965	78411	Dark Intruder
 QIPS74	f	1990	216404	Kaleidoscope
 QIPS74	s	2023	156902	Kaleidoscope
 QIQvao	f	2011,2012	85435	A Few Best Men
+QISota	s	2020	99583	Danger Force
 QIVqst	f	1975	258563	Dialogues of Exiles
 QIYTPM	f	1960	46935	Punishment battalion 999|Strafbataillon 999
 QIaC39	f	1987	220346	In Love and War
@@ -58410,6 +58413,7 @@ qsvcDJ	f	1918	117024	The Whispering Chorus
 qt2gAv	f	2024	1169361	10 Days of a Curious Man|Meraklı Adamın 10 Günü
 qt2r4W	f	1997	55712	Demolition University
 qt7EcE	f	2018	451877	I Think We're Alone Now
+qt9ivf	s	2019	95594	Fast & Furious: Spy Racers
 qtMm1K	f	1994,1995	23333	Mrs. Parker and the Vicious Circle
 qtQSdp	f	2016,2017	311324	The Great Wall
 qtW+uu	f	1969,1970,1971	7507	The Specialists|Gli specialisti
@@ -59880,6 +59884,7 @@ sI7KCo	f	1915	53409	A Woman
 sIFAfO	f	2023	1090868	Asedio
 sINFue	f	1952	342845	Estrella of the Sierra Morena
 sISoD6	f	2011,2012	119415	Roman Polanski: A Film Memoir
+sIStaC	s	2019	84971	Watzmann ermittelt
 sIoemR	f	2003	346640	The Three Thousand|Polígono Sur
 sIsRcG	f	2011	269560	Reise nach Tulum
 sJDuCh	f	2000	9011	The Prophecy 3: The Ascent
