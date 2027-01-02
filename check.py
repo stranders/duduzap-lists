@@ -77,6 +77,9 @@ PLACE|name.
 - official_local_LANGUAGE.txt (D-806): under which name a film or a series airs in another country, from Wikidata (CC0). Every entry is "key
   TAB f or s TAB years TAB number TAB English name (and another after a bar), or =", the key a short sum of the name in that language, six
   letters; sorted, as the app looks a name up in place; 300 at least; no more than a tenth lost; 40 MB at most.
+- official_intros.txt (D-940): the sound of series' opening titles as the project's own TVs heard it, 32 bits for every 64 ms (no sound can be
+  made of them): "key TAB seasons TAB print", the key a short sum of the series' number, six letters, the print in base64; or "key TAB = TAB
+  key", another name of it. Sorted, as the app looks a series up in place; 20 at least; no more than a tenth lost.
 - games.txt (D-528): the real games of the coming days, made anew several times a day from open data alone (who may be
   credited stands in its head). Its first line ends in "made 2026-12-22T19:52Z". Every entry is "league TAB start TAB team
   TAB team TAB state [TAB score TAB score] [TAB record TAB record]", the start in UTC, no more than three days before the
@@ -108,6 +111,8 @@ GENRES_FILE = re.compile(r"official_genres_(films|series)(_new)?\.txt$")
 GENRES = "genres"
 LOCAL_FILE = re.compile(r"official_local_[a-z]{2}\.txt$")
 LOCAL = "local names"
+INTROS = "intros"
+INTRO_LINE = re.compile(r"([A-Za-z0-9+/]{6})\t(?:=\t([A-Za-z0-9+/]{6})|(\d{1,4}(?:,\d{1,4})*)\t([A-Za-z0-9+/]{100,16000}))$")
 LEARNED_FILE = re.compile(r"official_(?:learned|posters)_(films|series)\.txt$")
 LEARNED = "learned names"
 LEARNED_LOCAL = "learned names by language"
@@ -192,6 +197,8 @@ def kind_of(name):
         return GENRES
     if LOCAL_FILE.match(name):
         return LOCAL
+    if name == "official_intros.txt":
+        return INTROS
     if name == "official_learned_local.txt":
         return LEARNED_LOCAL
     if LEARNED_FILE.match(name):
@@ -319,6 +326,25 @@ def entries(text, kind):
                 faults.append(f"line {n}: the work stands twice")
             else:
                 out[m[1]] = m[2]
+        return out, faults
+    if kind == INTROS:
+        out, faults, last, leads = {}, [], "", {}
+        for n, line in enumerate(text.split("\n"), 1):
+            if not line or line.startswith("#"):
+                continue
+            m = INTRO_LINE.match(line)
+            size = len(m[4]) * 6 // 8 if m and m[4] else 0
+            if not m or size and size != size * 8 // 33 * 4 + (size * 8 // 33 + 7) // 8:
+                faults.append(f"line {n}: not 'key TAB seasons TAB print' or 'key TAB = TAB key'")
+            elif line < last:
+                faults.append(f"line {n}: not sorted")
+            elif m[2]:
+                leads[m[1]] = m[2]
+            else:
+                out.update({f"{m[1]}\t{x}": "" for x in m[3].split(",")})
+            last = line
+        there = {k.split("\t")[0] for k in out}
+        faults += [f"{k}: leads to {x}, which is not there" for k, x in leads.items() if x not in there]
         return out, faults
     if kind == LOCAL:
         out, faults, last = {}, [], ""
@@ -599,7 +625,7 @@ def main():
             continue
         raw = open(path, "rb").read()
         faults = []
-        if len(raw) > (MOST_OFFICIAL if kind in (OFFICIAL, GENRES, LOCAL) else MAX_BYTES):
+        if len(raw) > (MOST_OFFICIAL if kind in (OFFICIAL, GENRES, LOCAL, INTROS) else MAX_BYTES):
             faults.append("larger than it may be")
         try:
             text = raw.decode("utf-8")
@@ -638,6 +664,8 @@ def main():
             answers = sum(1 for k, v in now.items() if v != TAKEN_BACK and not k.endswith("\t" + TAKEN_BACK))
             if answers < fewest:
                 faults.append(f"{answers} answers where {fewest} are the least")
+        if kind == INTROS and len(now) < 20:
+            faults.append(f"{len(now)} seasons where 20 are the least")
         if kind == LOCAL and len(now) < FEWEST_LOCAL:
             faults.append(f"{len(now)} entries where {FEWEST_LOCAL} are the least")
         if len(now) < FEWEST_OFFICIAL.get(name, 0):
@@ -654,7 +682,7 @@ def main():
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if other * 5 > len(old):
                     faults.append(f"{other} of the {len(old)} entries published before have another logo")
-            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG, OFFICIAL, GENRES, LOCAL, LEARNED, LEARNED_LOCAL):
+            elif kind in (HOMES, WIDE, CHANNELS, TV, SHARED, MARKS, JUDGED, OTHERS, WRONG, OFFICIAL, GENRES, LOCAL, LEARNED, LEARNED_LOCAL, INTROS):
                 if lost * 10 > len(old):
                     faults.append(f"{lost} of the {len(old)} entries published before are gone")
                 if kind == HOMES and other * 10 > len(old):
