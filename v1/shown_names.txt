@@ -3778,4 +3778,13 @@ TR|anews	A News
 TR|akit	Akit TV
 ES|mplusligadecampeones	M+ Liga de Campeones
 CM|canal2inter	Canal 2 International
+UA|unian	UNIAN Serial
+UA|ua	FREEDOM
+UA|tonis	Priamyi
+UA|qtv	OTSE
+UA|news24	24 Kanal
+UA|kievstb	STB
+UA|culture	Suspilne Kultura
+UA|22	2+2
+UA|11	1+1
 # end

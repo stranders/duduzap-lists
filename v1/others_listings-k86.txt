@@ -280,6 +280,7 @@ HU|rtl	rtl.de.hu
 KR|ebs	ebs.english.kr
 MT|aljazeera en	al.jazeera.arabic.mt
 UA|культура	культура.(+2).[ru].ua
+UA|культура	культура.[ru].ua
 US|cbskgbt	loc.cbs (kgbt) harlingen, tx
 AFRICA|bbclifestyle	bbc.lifestyle.es
 AFRICA|canalplussport4	canal+sport4.pl
@@ -1920,4 +1921,9 @@ IN|rajmusixmalayalam	raj.musix.in
 CA|atncolorsmarathi	atncolors.ca
 CA|atncolorsbangla	atncolors.ca
 GB|islambangla	islam.channel.uk
+LT|tv3	tv3plus.lt
+LT|tv3	tv3.plus.lt
+UA|5kanal	5.канал.[ua-ru].ua
+UA|5kanal	5.канал.hd.[ua-ua].ua
+UA|5kanal	5.канал.[ua-ua].ua
 # end
